@@ -10,11 +10,9 @@ tags:
 
 ## Reason for deferring
 
-Moved from the "Maybe Not" list in
-[[health/nutrition/smoothies/h-n-potential-ingredients|Potential Smoothie Ingredients]].
-The original concerns were needing to eat a substantial amount, difficulty
-avoiding bacterial exposure, and apparently losing much of the benefit through
-cooking. These are preserved research notes and have not been rechecked.
+Reason not independently verified:
+
+> Requires eating a good bit of it, difficult to eat without exposure to bacteria and cooking apparently loses much of the health benefits.
 
 ## Source
 

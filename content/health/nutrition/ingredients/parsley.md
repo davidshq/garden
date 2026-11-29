@@ -10,23 +10,20 @@ tags:
 
 ## Recorded nutrition
 
-Moved from [[health/nutrition/smoothies/h-n-potential-ingredients|Potential Smoothie Ingredients]].
-These are the original recorded values; they have not been rechecked. The original
-zero values did not specify units.
+Recorded values (unverified); units were not specified for the zero values.
 
 | Serving | Calories | Protein | Fat | Carbs | Fiber | Sugar |
 | ------- | -------- | ------- | --- | ----- | ----- | ----- |
 | 1 tsp   | 1        | 0       | 0   | 0     | 0     | 0     |
 
-The table listed vitamins A, C, and K, and antioxidants under "Good Source Of",
-and marked AIP compliance "Y".
+Recorded as a good source of vitamins A, C, and K, and antioxidants;
+AIP compliance marked "Y" (unverified).
 
 ## Sources and consideration notes
 
 - [WebMD: Parsley](https://www.webmd.com/diet/health-benefits-parsley)
 - [MedicineNet: Nutrition facts and uses of parsley](https://www.medicinenet.com/21_impressive_health_benefits_and_uses_of_parsley/article.htm)
 
-The original source notes stated that 1 tsp provides 70% of vitamin K, and
-mentioned anti-cancer effects, bone health, and eye health (lutein and zeaxanthin).
-They pointed to MedicineNet for larger servings such as 30 g. These are preserved
-research notes, not verified conclusions or a comprehensive safety review.
+Research notes (unverified):
+
+> 1 tsp provides 70% of Vitamin K. Anti-cancer, bone health, eye health (lutein, zeaxanthin). See also [MedicineNet's article on the nutrition facts of parsley](https://www.medicinenet.com/21_impressive_health_benefits_and_uses_of_parsley/article.htm) for larger servings - e.g. 30 g - where it begins to really pack a punch on the nutritional front.

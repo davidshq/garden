@@ -5,6 +5,7 @@ recipe_group: smoothie
 status: experimental
 date:
 aliases:
+  - "/health/nutrition/smoothies/smoothie-experiment-water-40g-collagen"
   - "h-n-next-next-smoothie-recipe-table"
   - "/health/nutrition/smoothies/h-n-next-next-smoothie-recipe-table"
 tags:
@@ -22,22 +23,22 @@ weight from fluid volume. Do not use it to convert quantities or size a batch.
 
 |     | Ingredient                                                 | Quantity          | Legacy ounces (unverified) | IQScore | Inventory | Ready |
 | --- | ---------------------------------------------------------- | ----------------- | -------------------------- | ------- | --------- | ----- |
-| 1   | Apple Juice                                                | 1 cup             | 8 oz                       | 0       | 1         | Y     |
+| 1   | [Apple Juice](health/nutrition/ingredients/apple-juice.md)| 1 cup             | 8 oz                       | 0       | 1         | Y     |
 | 2   | Water                                                      | 2 cups            | 16 oz                      | 0       | Y         | Y     |
 | 2   | [Blueberries](health/nutrition/ingredients/blueberries.md) | 1 cup             | 5 oz                       | 90      | 1         | Y     |
-| 5   | Strawberries                                               | 1 cup             | 6 oz                       | 90      | 0         | Y     |
-| 7   | Banana                                                     | 2 items (2 cups?) | 8 oz                       | 11      | 10        | Y     |
-| 4   | Blackberries                                               | .5 cups           | 3 oz                       | 90      | 4         | Y     |
-| 6   | Raspberries                                                | .5 cups           | 2 oz                       | 90      | 2         | Y     |
-| 15  | **Mushrooms**                                              | 1 cups            | 3 oz                       | 120     | 1         | Y     |
-| 13  | Lemon                                                      | .5 cups           | 2 oz                       | 10      | 10        | Y     |
-| 9   | **Rainbow Kale**[^kale]                                    | .5 cups           | 1 oz                       | 79      | 1         | Y     |
-| 8   | **Avocado**                                                | 1 cup             | 6 oz                       | 92      | 10        | Y     |
-| 11  | Honey                                                      | 1 tbsp            | -                          | 0       | Y         | Y     |
+| 5   | [Strawberries](health/nutrition/ingredients/strawberries.md)| 1 cup             | 6 oz                       | 90      | 0         | Y     |
+| 7   | [Banana](health/nutrition/ingredients/bananas.md)| 2 items (2 cups?) | 8 oz                       | 11      | 10        | Y     |
+| 4   | [Blackberries](health/nutrition/ingredients/blackberries.md)| .5 cups           | 3 oz                       | 90      | 4         | Y     |
+| 6   | [Raspberries](health/nutrition/ingredients/red-raspberries.md)| .5 cups           | 2 oz                       | 90      | 2         | Y     |
+| 15  | **[Mushrooms](health/nutrition/ingredients/mushrooms.md)**                                              | 1 cups            | 3 oz                       | 120     | 1         | Y     |
+| 13  | [Lemon](health/nutrition/ingredients/lemons.md)| .5 cups           | 2 oz                       | 10      | 10        | Y     |
+| 9   | **[Rainbow Kale](health/nutrition/ingredients/kale.md)**[^kale]                                    | .5 cups           | 1 oz                       | 79      | 1         | Y     |
+| 8   | **[Avocado](health/nutrition/ingredients/avocado.md)**                                                | 1 cup             | 6 oz                       | 92      | 10        | Y     |
+| 11  | [Honey](health/nutrition/ingredients/honey.md)| 1 tbsp            | -                          | 0       | Y         | Y     |
 | 10  | [Chia Seeds](health/nutrition/ingredients/chia-seeds.md)   | 5 tbsp            | NA                         | 102.5   | Y         | Y     |
-| 17  | Collagen Peptides                                          | 40 grams          | NA                         | 0       | Y         | Y     |
-| 14  | Tumeric                                                    | 1 tsp             | NA                         | 10      | Y         | Y     |
-| 12  | Cinnamon                                                   | 2 tsp             | NA                         | 20      | Y         | Y     |
+| 17  | [Collagen Peptides](health/nutrition/ingredients/collagen-peptides.md)| 40 grams          | NA                         | 0       | Y         | Y     |
+| 14  | [Tumeric](health/nutrition/ingredients/turmeric.md)| 1 tsp             | NA                         | 10      | Y         | Y     |
+| 12  | [Cinnamon](health/nutrition/ingredients/cinnamon.md)| 2 tsp             | NA                         | 20      | Y         | Y     |
 | 16  | Stevia                                                     | 2 grams[^stevia]  | NA                         | 0       | Y         | Y     |
 |     | Total                                                      | 11 cups +         | 64 oz                      | 774.5   |           |       |
 |     |                                                            |                   |                            |         |           |       |
@@ -68,4 +69,4 @@ a source for its estimates.
 
 Instructions and results not recorded.
 
-Compared with [[health/nutrition/smoothies/smoothie-experiment-kale-20g-collagen]], this version adds two cups of water, doubles collagen to 40 g and mushrooms to one cup, and reduces honey to one tablespoon. The legacy ounce estimates also differ.
+Compared with [[health/nutrition/smoothies/versions/smoothie-experiment-kale-20g-collagen]], this version adds two cups of water, doubles collagen to 40 g and mushrooms to one cup, and reduces honey to one tablespoon. The legacy ounce estimates also differ.

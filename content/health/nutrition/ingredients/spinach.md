@@ -10,13 +10,12 @@ tags:
 
 ## Nutrition sources and open questions
 
-The original overview raised "Oxalates?" as an open question, without a source or
-conclusion. The [[health/nutrition/smoothies/h-n-smoothies-foods|nutrition source notes]]
+Open question: oxalates; no source or conclusion recorded. The [[health/nutrition/nutrition-methodology|nutrition source notes]]
 identify USDA FoodData Central generally, but no spinach-specific record was selected.
 
 ## Preparation and measured conversions
 
-Undated observation moved from [[health/nutrition/smoothies/h-n-smoothie-maths|Smoothie Maths]]:
+Undated preparation observations:
 
 > 2x 13 oz frozen spinach (microwaved) + 4 cups water = 48 oz
 
@@ -31,7 +30,7 @@ The same note reported:
 
 Water and spinach were divided over several blender runs.
 
-The former "Next Smoothie Recipe" note suggested 0.25 cups of frozen then blended
+The [[health/nutrition/smoothies/versions/smoothie-experiment-spinach-mushroom-boost|spinach and mushroom boost experiment]] suggested 0.25 cups of frozen then blended
 spinach as a kale substitution. Its starting amount and water content were not
 measured there. No measured conversion to one cup of raw spinach was recorded.
 

@@ -1,3 +1,12 @@
+---
+title: Nutrition Sources and Methodology
+type: guide
+aliases:
+  - /health/nutrition/smoothies/h-n-smoothies-foods
+tags:
+  - nutrition
+---
+
 I'm using the [U.S. Department of Agriculture's FoodData Central](https://fdc.nal.usda.gov/) for nutritional values.
 
 # Abbreviations
@@ -9,7 +18,3 @@ I'm using the [U.S. Department of Agriculture's FoodData Central](https://fdc.na
 |              |             |                |                |               |
 
 Where values have been < than I've used the value, e.g. Sodium < 2.49 mg, I've used 2.49 mg
-
-1. Stevia - 2 grams
-2. Collagen Peptides - 20 grams
-3. Spinach - 1 cup

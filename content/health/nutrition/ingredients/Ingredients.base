@@ -55,3 +55,15 @@ views:
     sort:
       - property: file.name
         direction: ASC
+  - type: table
+    name: Unconfirmed
+    filters:
+      and:
+        - 'note.smoothie_status == "unconfirmed"'
+    order:
+      - file.name
+      - note.category
+      - note.smoothie_status
+    sort:
+      - property: file.name
+        direction: ASC

@@ -10,6 +10,5 @@ tags:
 
 ## Consideration notes
 
-Moved from [[health/nutrition/smoothies/h-n-potential-ingredients|Potential Smoothie Ingredients]].
-The original table recorded AIP compliance as "N?"; this remains an open question.
+AIP compliance is uncertain (recorded as "N?").
 No source, serving size, or nutrition values were recorded.

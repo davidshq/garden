@@ -1,18 +1,16 @@
 ---
-title: "Smoothie - December 2025 Simple Swap"
+title: Smoothie - December 2025 Simple Swap
 type: recipe
 recipe_group: smoothie
 status: historical
-date:
+date: 2025-12-01
 tags:
   - nutrition
   - smoothies
 ---
 
-Historical snapshot from [[health/nutrition/smoothies/h-n-smoothies-recipes|Past Smoothie Recipes]].
-Nutritional values were marked as suspect in the original notes and remain
-unverified. Preparation states and additional water are unspecified unless
-explicitly recorded. Quantities and observations below are preserved as written.
+Nutrition calculations may be inaccurate and have not been verified. Preparation
+states and additional water are unspecified unless explicitly recorded.
 
 December 2025; day not recorded.
 
@@ -31,19 +29,19 @@ I initially attempted to include the same amount of blended ingredients as raw i
 
 Here is what ended up being in that mix:
 
-- Apple Juice - 2 cups
+- [[health/nutrition/ingredients/apple-juice|Apple Juice]] - 2 cups
 - (Thrive diluted) Stevia - 2 grams
-- Turmeric - 1 tsp
-- Cinnamon - 2 tsp
-- Collagen Peptides - 20 grams
+- [[health/nutrition/ingredients/turmeric|Turmeric]] - 1 tsp
+- [[health/nutrition/ingredients/cinnamon|Cinnamon]] - 2 tsp
+- [[health/nutrition/ingredients/collagen-peptides|Collagen Peptides]] - 20 grams
 - [[health/nutrition/ingredients/chia-seeds|Chia Seeds]] - 5 tbsp
 - [[health/nutrition/ingredients/spinach|Spinach]] - 1 cup
-- Mushrooms - 1 cup
-- Blackberries - 1 cup
-- Strawberries - 1 cup
-- Bananas - 2 cups
-- Lemons - 1 cup
-- Honey 1 tbsp
+- [[health/nutrition/ingredients/mushrooms|Mushrooms]] - 1 cup
+- [[health/nutrition/ingredients/blackberries|Blackberries]] - 1 cup
+- [[health/nutrition/ingredients/strawberries|Strawberries]] - 1 cup
+- [[health/nutrition/ingredients/bananas|Bananas]] - 2 cups
+- [[health/nutrition/ingredients/lemons|Lemons]] - 1 cup
+- [[health/nutrition/ingredients/honey|Honey]] 1 tbsp
 
 As one can see I didn't have any room for blueberries, raspberries, or avocado.
 

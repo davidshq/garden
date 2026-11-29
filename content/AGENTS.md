@@ -1,0 +1,2 @@
+- Use Quartz built-in mechanisms for updates/upgrades rather than doing things manually when possible.
+- When moving files, make sure to add Quartz aliases if files have been published previously for more than 24 hours.

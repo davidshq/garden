@@ -1,18 +1,16 @@
 ---
-title: "Smoothie - December 2025 Refined Values"
+title: Smoothie - December 2025 Refined Values
 type: recipe
 recipe_group: smoothie
 status: historical
-date:
+date: 2025-12-01
 tags:
   - nutrition
   - smoothies
 ---
 
-Historical snapshot from [[health/nutrition/smoothies/h-n-smoothies-recipes|Past Smoothie Recipes]].
-Nutritional values were marked as suspect in the original notes and remain
-unverified. Preparation states and additional water are unspecified unless
-explicitly recorded. Quantities and observations below are preserved as written.
+Nutrition calculations may be inaccurate and have not been verified. Preparation
+states and additional water are unspecified unless explicitly recorded.
 
 December 2025; day not recorded.
 
@@ -35,20 +33,20 @@ do not interpret them as equivalent amounts of raw produce.
 
 Second time around I reduced the values of some rather haphazardly in an attempt to fit everything:
 
-- Apple Juice - 1 cup
+- [[health/nutrition/ingredients/apple-juice|Apple Juice]] - 1 cup
 - (Thrive diluted) Stevia - 2 grams
-- Turmeric - 1 tsp
-- Cinnamon - 2 tsp
-- Collagen Peptides - 20 grams
+- [[health/nutrition/ingredients/turmeric|Turmeric]] - 1 tsp
+- [[health/nutrition/ingredients/cinnamon|Cinnamon]] - 2 tsp
+- [[health/nutrition/ingredients/collagen-peptides|Collagen Peptides]] - 20 grams
 - [[health/nutrition/ingredients/chia-seeds|Chia Seeds]]- 5 tbsp
 - [[health/nutrition/ingredients/spinach|Spinach]] - 1 cup
-- Mushrooms - .5 cup
+- [[health/nutrition/ingredients/mushrooms|Mushrooms]] - .5 cup
 - [[health/nutrition/ingredients/blueberries|Blueberries]] - .5 cup
-- Strawberries - 1 cup
-- Raspberries - .5 cup
-- Bananas - 2 cups
-- Avocado - .5 cups
-- Lemon - .5 cups
-- Honey - 1 tbsp
+- [[health/nutrition/ingredients/strawberries|Strawberries]] - 1 cup
+- [[health/nutrition/ingredients/red-raspberries|Raspberries]] - .5 cup
+- [[health/nutrition/ingredients/bananas|Bananas]] - 2 cups
+- [[health/nutrition/ingredients/avocado|Avocado]] - .5 cups
+- [[health/nutrition/ingredients/lemons|Lemon]] - .5 cups
+- [[health/nutrition/ingredients/honey|Honey]] - 1 tbsp
 
 I left out Blackberries. This tasted fine but surprisingly was a little watery.

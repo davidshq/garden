@@ -5,6 +5,7 @@ recipe_group: smoothie
 status: experimental
 date:
 aliases:
+  - "/health/nutrition/smoothies/smoothie-experiment-spinach-mushroom-boost"
   - "h-n-next-smoothie-recipe"
   - "Next Smoothie Recipe"
   - "/health/nutrition/h-n-next-smoothie-recipe"
@@ -21,22 +22,22 @@ Based on [[health/nutrition/smoothies/h-n-smoothie-recipe|the current recipe]]. 
 
 | Ingredient                                                  | Quantity | Preparation state / measurement notes                  |
 | ----------------------------------------------------------- | -------- | ------------------------------------------------------ |
-| [Apple Juice](h-n-ingredients.md#Apple%20Juice)             | 1 cup    | Added liquid; no separate water amount recorded        |
+| [Apple Juice](health/nutrition/ingredients/apple-juice.md)             | 1 cup    | Added liquid; no separate water amount recorded        |
 | Stevia                                                      | 2 grams  | Thrive Market Organic Stevia with Inulin blend; weight |
-| [Turmeric](h-n-ingredients.md#Turmeric)                     | 1 tsp    | State not recorded; measure as written                 |
-| [Cinnamon](h-n-ingredients.md#Cinnamon)                     | 2 tsp    | State not recorded; measure as written                 |
-| [Collagen Peptides](h-n-ingredients.md#Collagen%20Peptides) | 20 grams | Weight                                                 |
+| [Turmeric](health/nutrition/ingredients/turmeric.md)                     | 1 tsp    | State not recorded; measure as written                 |
+| [Cinnamon](health/nutrition/ingredients/cinnamon.md)                     | 2 tsp    | State not recorded; measure as written                 |
+| [Collagen Peptides](health/nutrition/ingredients/collagen-peptides.md) | 20 grams | Weight                                                 |
 | [Chia Seeds](health/nutrition/ingredients/chia-seeds.md)    | 5 tbsp   | State not recorded; measure as written                 |
 | [Spinach](health/nutrition/ingredients/spinach.md)          | 1 cup    | State not recorded; measure as written                 |
-| [Mushrooms](h-n-ingredients.md#Mushrooms)                   | .5 cups  | State not recorded; measure as written                 |
+| [Mushrooms](health/nutrition/ingredients/mushrooms.md)                   | .5 cups  | State not recorded; measure as written                 |
 | [Blueberries](health/nutrition/ingredients/blueberries.md)  | 1 cup    | State not recorded; measure as written                 |
-| [Blackberries](h-n-ingredients.md#Blackberries)             | .5 cup   | State not recorded; measure as written                 |
-| [Strawberries](h-n-ingredients.md#Strawberries)             | 1 cup    | State not recorded; measure as written                 |
-| [Raspberries](h-n-ingredients.md#Red%20Raspberries)         | .5 cups  | State not recorded; measure as written                 |
-| [Banana](h-n-ingredients.md#Bananas)                        | 1 cup    | Likely pre-blended volume; inferred from cup measure   |
-| [Avocado](h-n-ingredients.md#Avocado)                       | 1 cup    | Likely pre-blended volume; inferred from cup measure   |
-| [Lemon](h-n-ingredients.md#Lemons)                          | .5 cup   | Likely pre-blended volume; inferred from cup measure   |
-| [Honey](h-n-ingredients.md#Honey)                           | 1 tbsp   | State not recorded; measure as written                 |
+| [Blackberries](health/nutrition/ingredients/blackberries.md)             | .5 cup   | State not recorded; measure as written                 |
+| [Strawberries](health/nutrition/ingredients/strawberries.md)             | 1 cup    | State not recorded; measure as written                 |
+| [Raspberries](health/nutrition/ingredients/red-raspberries.md)         | .5 cups  | State not recorded; measure as written                 |
+| [Banana](health/nutrition/ingredients/bananas.md)                        | 1 cup    | Likely pre-blended volume; inferred from cup measure   |
+| [Avocado](health/nutrition/ingredients/avocado.md)                       | 1 cup    | Likely pre-blended volume; inferred from cup measure   |
+| [Lemon](health/nutrition/ingredients/lemons.md)                          | .5 cup   | Likely pre-blended volume; inferred from cup measure   |
+| [Honey](health/nutrition/ingredients/honey.md)                           | 1 tbsp   | State not recorded; measure as written                 |
 | MUD/WTR Mushroom Boost                                      | 1 tsp    | State not recorded; measure as written                 |
 
 ## Differences and uncertainties
@@ -52,7 +53,7 @@ use the same kind of measurements. Their exact relationship to this version,
 the preparation states of other ingredients, and water already in the mixtures
 were not recorded.
 
-The former linked table is a [[health/nutrition/smoothies/smoothie-experiment-kale-20g-collagen|separate kale experiment]]:
+The former linked table is a [[health/nutrition/smoothies/versions/smoothie-experiment-kale-20g-collagen|separate kale experiment]]:
 it has rainbow kale (0.5 cups), two bananas rather than one cup, two tablespoons
 of honey rather than one, and no MUD/WTR Mushroom Boost. Neither record is treated
 as a correction to the other. No added water quantity was specified here.

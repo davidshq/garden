@@ -14,7 +14,7 @@ tags:
 
 ## Preparation and measured conversions
 
-Undated observation moved from [[health/nutrition/smoothies/h-n-smoothie-maths|Smoothie Maths]]:
+Undated preparation observations:
 
 > 48 oz (3 lbs) of frozen blueberries (microwaved for 2 mins) + 2c water = 7.9 cups
 

@@ -9,10 +9,8 @@ tags:
   - smoothies
 ---
 
-Historical snapshot from [[health/nutrition/smoothies/h-n-smoothies-recipes|Past Smoothie Recipes]].
-Nutritional values were marked as suspect in the original notes and remain
-unverified. Preparation states and additional water are unspecified unless
-explicitly recorded. Quantities and observations below are preserved as written.
+Nutrition calculations may be inaccurate and have not been verified. Preparation
+states and additional water are unspecified unless explicitly recorded.
 
 Based on [[health/nutrition/smoothies/versions/smoothie-2025-05-01-mix-1|Mix 1]]. Original recorded change:
 

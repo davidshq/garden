@@ -61,23 +61,19 @@ Please keep this in mind when viewing leafy veggies. While I'm giving total amou
 
 ## Bananas
 
-- 14x + 1 cup water = 64 fl oz[^4]
-- Per Banana: ~4.6 oz
+![[health/nutrition/ingredients/bananas#Preparation and measured conversions]]
 
 ## Lemons
 
-- 13x + 2 cups water = 64 fl oz
-- Per Lemon: ~ 4.9 oz
+![[health/nutrition/ingredients/lemons#Preparation and measured conversions]]
 
 ## Avocados
 
-- 10x + 3 cups water = 64 fl oz
-- Per Avocado: ~6.4 oz
+![[health/nutrition/ingredients/avocado#Preparation and measured conversions]]
 
 ## Kale
 
-- 1x 12 oz frozen chopped kale (microwaved) + 2 cups (16 oz) water = 20 oz
-- 1x 16 oz fresh kale (washed in hot water, microwaved for 2 mins) + 4-5 cups (32 - 40 oz) water = 6 cups
+![[health/nutrition/ingredients/kale#Preparation and measured conversions]]
 
 ## Spinach
 
@@ -89,22 +85,19 @@ See [[health/nutrition/ingredients/spinach#Preparation and measured conversions|
 
 ## Blackberries
 
-- 16 oz frozen blackberries + 3 cups water = 4.5 cups
-- 16 oz frozen blackberries (microwaved for 3 mins) + 1 cup water = 3 cups
+![[health/nutrition/ingredients/blackberries#Preparation and measured conversions]]
 
 ## Mushrooms
 
-- 4x 8 oz mushrooms + 2 cups water = 7 cups
+![[health/nutrition/ingredients/mushrooms#Preparation and measured conversions]]
 
 ## Strawberries
 
-- 64 oz (4 lbs) of frozen strawberries (microwaved for 2 mins) + 4.5c water = 12 cups
+![[health/nutrition/ingredients/strawberries#Preparation and measured conversions]]
 
 ## Raspberries
 
-- If one does them frozen one needs 4-5 cups of water per 24 oz of raspberries and results in 5.25 cups.
-- 24 oz frozen raspberries (microwaved for 2m) = 4.75 cups.
-- Total this batch: 10c raspberries
+![[health/nutrition/ingredients/red-raspberries#Preparation and measured conversions]]
 
 ## Blueberries
 
@@ -164,5 +157,3 @@ Banana and Avocado (182 fl oz total) need to ripen.
 [^2]: I'm using a Vitamix 5200 Blender, 64 oz.
 
 [^3]: Also so the fresh produce doesn't spoil and I have to throw it away and so that I don't end up delaying making smoothies because I don't have the fresh ingredients on hand or they need time to ripen.
-
-[^4]: This can vary a good bit based on the size of the bananas. I'd probably order 20x just to be safe.
