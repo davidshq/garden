@@ -1,10 +1,11 @@
 ---
-title: "Smoothie Experiment - Spinach and Mushroom Boost"
+title: "Next Smoothie Recipe"
 type: recipe
 recipe_group: smoothie
 status: experimental
 date:
 aliases:
+  - "/health/nutrition/smoothies/versions/smoothie-experiment-spinach-mushroom-boost"
   - "/health/nutrition/smoothies/smoothie-experiment-spinach-mushroom-boost"
   - "h-n-next-smoothie-recipe"
   - "Next Smoothie Recipe"
@@ -15,8 +16,7 @@ tags:
   - smoothies
 ---
 
-Based on [[health/nutrition/smoothies/h-n-smoothie-recipe|the current recipe]]. Previously titled
-"Next Smoothie Recipe"; no date or detailed tasting result was recorded.
+Based on [[health/nutrition/smoothies/h-n-smoothie-recipe|the stable recipe]].
 
 ## Ingredients
 

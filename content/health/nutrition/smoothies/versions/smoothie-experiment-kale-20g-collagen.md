@@ -48,7 +48,7 @@ The quantities suggest mixed preparation states: banana is recorded as "2 items"
 while avocado (1 cup) and lemon (0.5 cups) use the author's volume convention for
 blended ingredients. Those two are likely pre-blended; the banana retains a
 whole-item count. This is less consistently a blended-volume recipe than the
-[[health/nutrition/smoothies/versions/smoothie-experiment-spinach-mushroom-boost|spinach and mushroom boost version]].
+[[health/nutrition/smoothies/h-n-next-smoothie-recipe|Next Smoothie Recipe]].
 
 The column now labeled "Legacy ounces (unverified)" was originally headed
 "Fluid Ounces". Its original entries are unchanged.
@@ -67,4 +67,4 @@ a source for its estimates.
 
 Instructions and results not recorded.
 
-Compare with the distinct [[health/nutrition/smoothies/versions/smoothie-experiment-spinach-mushroom-boost|spinach and mushroom boost experiment]] and [[health/nutrition/smoothies/versions/smoothie-experiment-water-40g-collagen|added water and 40 g collagen experiment]]. No separate added water quantity is recorded in this version.
+Compare with the distinct [[health/nutrition/smoothies/h-n-next-smoothie-recipe|Next Smoothie Recipe]] and [[health/nutrition/smoothies/versions/smoothie-experiment-water-40g-collagen|added water and 40 g collagen experiment]]. No separate added water quantity is recorded in this version.

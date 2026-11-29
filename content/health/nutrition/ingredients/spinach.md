@@ -30,7 +30,7 @@ The same note reported:
 
 Water and spinach were divided over several blender runs.
 
-The [[health/nutrition/smoothies/versions/smoothie-experiment-spinach-mushroom-boost|spinach and mushroom boost experiment]] suggested 0.25 cups of frozen then blended
+The [[health/nutrition/smoothies/h-n-next-smoothie-recipe|Next Smoothie Recipe]] suggested 0.25 cups of frozen then blended
 spinach as a kale substitution. Its starting amount and water content were not
 measured there. No measured conversion to one cup of raw spinach was recorded.
 
