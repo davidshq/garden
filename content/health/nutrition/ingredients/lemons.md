@@ -20,8 +20,6 @@ Package ounces are weight unless marked fl oz.
 
 ## Preparation and measured conversions
 
-Undated preparation observations:
-
 - 13x + 2 cups water = 64 fl oz
 - Per Lemon: ~ 4.9 oz
 

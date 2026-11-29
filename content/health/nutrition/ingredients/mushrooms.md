@@ -19,8 +19,6 @@ Package ounces are weight unless marked fl oz.
 
 ## Preparation and measured conversions
 
-Undated preparation observations:
-
 - 4x 8 oz mushrooms + 2 cups water = 7 cups
 
 These observations include added water. They are not universal conversions for

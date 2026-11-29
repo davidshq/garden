@@ -20,8 +20,6 @@ Package ounces are weight unless marked fl oz.
 
 ## Preparation and measured conversions
 
-Undated preparation observations:
-
 - 10x + 3 cups water = 64 fl oz
 - Per Avocado: ~6.4 oz
 

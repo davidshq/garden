@@ -19,8 +19,6 @@ Package ounces are weight unless marked fl oz.
 
 ## Preparation and measured conversions
 
-Undated preparation observations:
-
 - If one does them frozen one needs 4-5 cups of water per 24 oz of raspberries and results in 5.25 cups.
 - 24 oz frozen raspberries (microwaved for 2m) = 4.75 cups.
 - Total this batch: 10c raspberries

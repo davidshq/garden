@@ -14,8 +14,6 @@ tags:
 
 ## Preparation and measured conversions
 
-Undated preparation observations:
-
 > 48 oz (3 lbs) of frozen blueberries (microwaved for 2 mins) + 2c water = 7.9 cups
 
 The 48 oz (3 lbs) refers to weight; the output is cups of blended mixture. This

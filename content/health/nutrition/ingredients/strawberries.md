@@ -18,8 +18,6 @@ Package ounces are weight unless marked fl oz.
 
 ## Preparation and measured conversions
 
-Undated preparation observations:
-
 - 64 oz (4 lbs) of frozen strawberries (microwaved for 2 mins) + 4.5c water = 12 cups
 
 These observations include added water. They are not universal conversions for

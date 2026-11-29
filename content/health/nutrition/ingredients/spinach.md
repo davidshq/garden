@@ -15,8 +15,6 @@ identify USDA FoodData Central generally, but no spinach-specific record was sel
 
 ## Preparation and measured conversions
 
-Undated preparation observations:
-
 > 2x 13 oz frozen spinach (microwaved) + 4 cups water = 48 oz
 
 The input and output ounces were not explicitly labeled as weight or fluid volume

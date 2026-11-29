@@ -18,8 +18,6 @@ Package ounces are weight unless marked fl oz.
 
 ## Preparation and measured conversions
 
-Undated preparation observations:
-
 - 16 oz frozen blackberries + 3 cups water = 4.5 cups
 - 16 oz frozen blackberries (microwaved for 3 mins) + 1 cup water = 3 cups
 

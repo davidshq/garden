@@ -20,8 +20,6 @@ Package ounces are weight unless marked fl oz.
 
 ## Preparation and measured conversions
 
-Undated preparation observations:
-
 - 14x + 1 cup water = 64 fl oz
 - Per Banana: ~4.6 oz
 

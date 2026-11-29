@@ -20,8 +20,6 @@ Package ounces are weight unless marked fl oz.
 
 ## Preparation and measured conversions
 
-Undated preparation observations:
-
 - 1x 12 oz frozen chopped kale (microwaved) + 2 cups (16 oz) water = 20 oz
 - 1x 16 oz fresh kale (washed in hot water, microwaved for 2 mins) + 4-5 cups (32 - 40 oz) water = 6 cups
 
