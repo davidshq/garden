@@ -2,7 +2,7 @@
 title: Broccoli
 type: ingredient
 category: vegetable
-smoothie_status: unconfirmed
+smoothie_status: excellent
 tags:
   - nutrition
   - smoothies
@@ -10,7 +10,6 @@ tags:
 
 ## Product prices
 
-Prices recorded December 4, 2025. Blank values and `x` mean unknown.
 Package ounces are weight unless marked fl oz.
 
 | Product                             | Size  | Cost  | Pr Oz | Updated |

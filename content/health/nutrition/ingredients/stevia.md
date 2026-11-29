@@ -2,7 +2,7 @@
 title: Stevia
 type: ingredient
 category: sweetener
-smoothie_status: tried
+smoothie_status: good
 tags:
   - nutrition
   - smoothies

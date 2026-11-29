@@ -2,7 +2,7 @@
 title: Cauliflower
 type: ingredient
 category: vegetable
-smoothie_status: tried
+smoothie_status: good
 tags:
   - nutrition
   - smoothies

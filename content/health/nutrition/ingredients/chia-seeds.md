@@ -1,10 +1,10 @@
 ---
-title: "Chia Seeds"
+title: Chia Seeds
 type: ingredient
 category: seed
-smoothie_status: tried
+smoothie_status: excellent
 aliases:
-  - "Chia"
+  - Chia
 tags:
   - nutrition
   - smoothies

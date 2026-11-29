@@ -2,7 +2,7 @@
 title: Apples
 type: ingredient
 category: fruit
-smoothie_status: unconfirmed
+smoothie_status: good
 tags:
   - nutrition
   - smoothies

@@ -1,8 +1,8 @@
 ---
-title: "Spinach"
+title: Spinach
 type: ingredient
 category: vegetable
-smoothie_status: tried
+smoothie_status: excellent
 tags:
   - nutrition
   - smoothies

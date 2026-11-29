@@ -1,8 +1,8 @@
 ---
-title: "Blueberries"
+title: Blueberries
 type: ingredient
 category: fruit
-smoothie_status: tried
+smoothie_status: excellent
 tags:
   - nutrition
   - smoothies

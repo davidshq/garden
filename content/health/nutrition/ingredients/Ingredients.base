@@ -1,7 +1,7 @@
 filters:
   and:
     - file.inFolder("health/nutrition/ingredients")
-    - 'note.type == "ingredient"'
+    - note.type == "ingredient"
 properties:
   file.name:
     displayName: Ingredient
@@ -14,8 +14,20 @@ views:
     name: Ingredients
     order:
       - file.name
-      - note.category
-      - note.smoothie_status
+      - category
+      - smoothie_status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Good
+    filters:
+      and:
+        - note.smoothie_status == "good"
+    order:
+      - file.name
+      - category
+      - smoothie_status
     sort:
       - property: file.name
         direction: ASC
@@ -23,11 +35,11 @@ views:
     name: Tried
     filters:
       and:
-        - 'note.smoothie_status == "tried"'
+        - note.smoothie_status == "tried"
     order:
       - file.name
-      - note.category
-      - note.smoothie_status
+      - category
+      - smoothie_status
     sort:
       - property: file.name
         direction: ASC
@@ -35,11 +47,11 @@ views:
     name: Candidates
     filters:
       and:
-        - 'note.smoothie_status == "candidate"'
+        - note.smoothie_status == "candidate"
     order:
       - file.name
-      - note.category
-      - note.smoothie_status
+      - category
+      - smoothie_status
     sort:
       - property: file.name
         direction: ASC
@@ -47,11 +59,11 @@ views:
     name: Deferred
     filters:
       and:
-        - 'note.smoothie_status == "deferred"'
+        - note.smoothie_status == "deferred"
     order:
       - file.name
-      - note.category
-      - note.smoothie_status
+      - category
+      - smoothie_status
     sort:
       - property: file.name
         direction: ASC
@@ -59,11 +71,11 @@ views:
     name: Unconfirmed
     filters:
       and:
-        - 'note.smoothie_status == "unconfirmed"'
+        - note.smoothie_status == "unconfirmed"
     order:
       - file.name
-      - note.category
-      - note.smoothie_status
+      - category
+      - smoothie_status
     sort:
       - property: file.name
         direction: ASC

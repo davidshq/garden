@@ -1,8 +1,8 @@
 filters:
   and:
     - file.inFolder("health/nutrition/smoothies")
-    - 'note.type == "recipe"'
-    - 'note.recipe_group == "smoothie"'
+    - note.type == "recipe"
+    - note.recipe_group == "smoothie"
 properties:
   file.name:
     displayName: Recipe
@@ -15,13 +15,13 @@ views:
     name: Current
     filters:
       and:
-        - 'note.status == "current"'
+        - note.status == "current"
     order:
       - file.name
-      - note.status
-      - note.date
+      - status
+      - date
     sort:
-      - property: note.date
+      - property: date
         direction: DESC
       - property: file.name
         direction: ASC
@@ -29,13 +29,13 @@ views:
     name: Experimental
     filters:
       and:
-        - 'note.status == "experimental"'
+        - note.status == "experimental"
     order:
       - file.name
-      - note.status
-      - note.date
+      - status
+      - date
     sort:
-      - property: note.date
+      - property: date
         direction: DESC
       - property: file.name
         direction: ASC
@@ -43,13 +43,13 @@ views:
     name: Historical
     filters:
       and:
-        - 'note.status == "historical"'
+        - note.status == "historical"
     order:
       - file.name
-      - note.status
-      - note.date
+      - status
+      - date
     sort:
-      - property: note.date
+      - property: date
         direction: DESC
       - property: file.name
         direction: ASC
