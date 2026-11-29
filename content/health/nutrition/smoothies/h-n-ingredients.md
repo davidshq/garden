@@ -18,14 +18,13 @@ open questions. Quantities belong in each recipe.
 
 ## Ingredient status
 
+- **Excellent:** items are core to recipes I make.
 - **Good:** tried and liked; worth using again, whether or not it is in the current recipe.
 - **Tried:** used in a smoothie or preparation trial, without a recorded verdict.
 - **Candidates:** ingredients being considered.
 - **Deferred:** ingredients set aside for now.
 - **Unconfirmed:** use has not been established.
 
-Good and Tried describe experience with an ingredient, independently of whether it is currently used.
-Set `smoothie_status: good` in an ingredient note to mark it Good.
 See [[health/nutrition/smoothies/h-n-smoothie-recipe|the current recipe]]
 for the current ingredient list. Use the Candidates and Deferred views above
 for ingredients being considered or deferred.

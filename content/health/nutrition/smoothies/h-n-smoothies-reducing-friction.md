@@ -36,7 +36,7 @@ Instead of making a few smoothies at a time I make 50+ at a time. To be able to 
 1. Purchased a deep freezer I can keep the smoothies in.
 2. Purchased lots of mason jars (and plastic lids).
 3. Buy the ingredients in large batches.
-4.  Purchased a large blender (72 oz).
+4. Purchased a large blender (a 64 oz Vitamix 5200).
 
 This means that I only need to do dishes, do a deep clean, etc. every few weeks instead of every few days.
 # Solution 2: Batching Fresh Ingredients

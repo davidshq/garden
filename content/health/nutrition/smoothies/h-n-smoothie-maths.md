@@ -7,28 +7,13 @@ tags:
   - nutrition
   - smoothies
 ---
-
-Use [[health/nutrition/smoothies/h-n-smoothie-recipe|the current recipe]] or select a specific experiment from
-[[health/nutrition/smoothies/Recipes.base|the Recipes Base]] before planning a batch.
-
 ## Workflow and storage
 
 1. Choose the recipe and record whether each amount is whole, raw, cooked, frozen,
    or pre-blended. Record water already included in each prepared ingredient.
-2. Check stock and buy ingredients for the selected version. The scaling table
-   below is an older working snapshot, not a shopping list for the current recipe.
-3. The [[health/nutrition/smoothies/h-n-smoothies-reducing-friction|reducing friction notes]] describe processing
-   fresh ingredients when ripe and freezing them separately from smoothie making.
-4. Blend in manageable runs, then portion into the smoothie jars. The recorded
-   storage setup uses a deep freezer; storage duration and thawing details were
-   not recorded.
-
-## Reading the original working notes
-
-The original introduction targets 52 jars, while the yield discussion targets 51;
-the scaling table mixes 12 and 13 batches. The friction note mentions a 72 oz
-blender while this note specifies a 64 oz Vitamix. These differences remain
-unresolved. Do not treat the table as an automatically calculated plan.
+2. Check stock and buy ingredients for the selected version.
+3. The [[health/nutrition/smoothies/h-n-smoothies-reducing-friction|reducing friction notes]] describe processing fresh ingredients when ripe and freezing them separately from smoothie making.
+4. Blend in manageable runs, then portion into the smoothie jars.
 
 # Introduction
 
@@ -36,7 +21,7 @@ For some of us _friction_ can cause insurmountable obstacles in accomplishing ou
 
 Two ways I'm attempting to do this are:
 
-1. Knowing exactly how much of each ingredient I'll need for a single batch (52x 12 oz mason jars) so I can purchase the appropriate quantities.
+1. Knowing exactly how much of each ingredient I'll need for a single batch (52x 12 oz mason jars)[^1] so I can purchase the appropriate quantities.
 2. Prepping and freezing fresh ingredients so that I the batch process itself is quicker.[^3]
 
 This document attempts to provide a guide to the math required to figure this out.
@@ -111,46 +96,45 @@ There are multiple factors that cause this: (1) I may overfill some smoothie jar
 
 **The takeaway is that 64 oz from a blender fills roughly 4.25 12 oz mason jars.**
 
-This means to make enough smoothies to fill 51 mason jars I need to make 12 batches in the blender.[^1]
+At 4.25 jars per blender run, 12 runs yield 51 jars. At the observed range of
+4.25–4.75 jars per run, 12 runs yield 51–57 jars.
+
+The ingredient table below uses 12 runs, for an estimated yield of 51–57 jars.
 
 # Negligible Impact on Quantities
 
 Certain ingredients can be excluded from our equations because they have a negligible impact on the total ounces being blended. This includes:
 
-1. Stevia - 2g
-2. Tumeric - 1 tsp
-3. Cinnamon - 2 tsp
-4. Collagen Peptides - 20g
-5. Honey - 1 tbsp
-6. Chia Seeds - 5 tbsp
+1. [Stevia](health/nutrition/ingredients/stevia.md) - 2g
+2. [Tumeric](health/nutrition/ingredients/turmeric.md) - 1 tsp
+3. [Cinnamon](health/nutrition/ingredients/cinnamon.md) - 2 tsp
+4. [Collagen Peptides](health/nutrition/ingredients/collagen-peptides.md) - 20g
+5. [Honey](health/nutrition/ingredients/honey.md) - 1 tbsp
+6. [Chia Seeds](health/nutrition/ingredients/chia-seeds.md) - 5 tbsp
 
 # Impactful Quantity Ingredients
 
-This table is another clue to a workflow using pre-blended ingredients: it follows
-the ingredient-and-water blending observations above and labels most per-batch
-produce amounts in fl oz. That context suggests prepared mixture volumes, but the
-table does not explicitly identify every ingredient's preparation state. It also
-mixes oz and fl oz, so those entries remain unresolved. This is a batch-planning
-snapshot, not an additional fully specified recipe.
+Per-batch produce amounts below are volumes of pre-blended mixtures, including
+the water used in preparation. All volumes are in fl oz.
 
 I've bolded the fresh ingredients that could be prepped and italicized liquid ingredients that cna be used to ensure the blender actually works.
 
-| Ingredient       | Per Batch | Batches | Total      | Qty |
-| ---------------- | --------- | ------- | ---------- | --- |
-| _Apple Juice_    | 8 fl oz   | 12      | 96 fl oz   | 3x  |
-| **Rainbow Kale** | 2.5 fl oz | 12      | 30 fl oz   | 1x  |
-| **Mushrooms**    | 3 fl oz   | 12      | 36 fl oz   | 5x  |
-| Blueberries      | 5 fl oz   | 13      | 65 fl oz   | 1x  |
-| Blackberries     | 5 fl oz   | 13      | 65 fl oz   | 4x  |
-| Strawberries     | 4.5 oz    | 13      | 58.5 fl oz | 1x  |
-| Raspberries      | 4 oz      | 13      | 52 fl oz   | 5x  |
-| **Banana**       | 8 oz      | 13      | 104 fl oz  |     |
-| **Avocado**      | 6 oz      | 13      | 78 fl oz   |     |
-| **Lemon**        | 4 oz      | 13      | 52 fl oz   |     |
+| Ingredient                                                     | Per Batch | Batches | Total    | Qty |
+| -------------------------------------------------------------- | --------- | ------- | -------- | --- |
+| [_Apple Juice_](health/nutrition/ingredients/apple-juice.md)   | 8 fl oz   | 12      | 96 fl oz | 3x  |
+| [**Rainbow Kale**](health/nutrition/ingredients/kale.md)       | 2.5 fl oz | 12      | 30 fl oz | 1x  |
+| [**Mushrooms**](health/nutrition/ingredients/mushrooms.md)     | 3 fl oz   | 12      | 36 fl oz | 5x  |
+| [Blueberries](health/nutrition/ingredients/blueberries.md)     | 5 fl oz   | 12      | 60 fl oz | 1x  |
+| [Blackberries](health/nutrition/ingredients/blackberries.md)   | 5 fl oz   | 12      | 60 fl oz | 4x  |
+| [Strawberries](health/nutrition/ingredients/strawberries.md)   | 4.5 fl oz | 12      | 54 fl oz | 1x  |
+| [Raspberries](health/nutrition/ingredients/red-raspberries.md) | 4 fl oz   | 12      | 48 fl oz | 5x  |
+| [**Banana**](health/nutrition/ingredients/bananas.md)          | 8 fl oz   | 12      | 96 fl oz |     |
+| [**Avocado**](health/nutrition/ingredients/avocado.md)         | 6 fl oz   | 12      | 72 fl oz |     |
+| [**Lemon**](health/nutrition/ingredients/lemons.md)            | 4 fl oz   | 12      | 48 fl oz |     |
 
-Rainbow Kale, Mushrooms, and Lemon (123.5 fl oz total) are all ready to go as soon as purchased.
+Rainbow Kale, Mushrooms, and Lemon (114 fl oz total) are all ready to go as soon as purchased.
 
-Banana and Avocado (182 fl oz total) need to ripen.
+Banana and Avocado (168 fl oz total) need to ripen.
 
 [^1]: Why 52? Because 4 divides evenly into 52 but not into 50. I like to keep the math simple when possible.
 

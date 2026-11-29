@@ -1,2 +1,3 @@
 - Use Quartz built-in mechanisms for updates/upgrades rather than doing things manually when possible.
 - When moving files, make sure to add Quartz aliases if files have been published previously for more than 24 hours.
+- When making updates to content you should do so with minimal churn. Don't change prose for the fun of it. Don't change spacing in tables unless necessary, etc.
