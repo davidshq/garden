@@ -3,6 +3,8 @@ title: Parsley
 type: ingredient
 category: herb
 smoothie_status: candidate
+aip_status: allowed
+aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies

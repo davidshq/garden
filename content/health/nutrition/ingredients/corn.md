@@ -3,6 +3,9 @@ title: Corn
 type: ingredient
 category: vegetable
 smoothie_status: unconfirmed
+aip_status: reintroduction
+aip_stage: 4
+aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
 tags:
   - nutrition
   - smoothies

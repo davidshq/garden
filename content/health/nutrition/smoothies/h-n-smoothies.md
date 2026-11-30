@@ -33,15 +33,9 @@ linked snapshots. Nutrition calculation notes:
 
 ![[health/nutrition/smoothies/Recipes.base#Historical]]
 
-Month-only and undated records have an empty recipe date; their known dates remain
-in their titles and prose.
-
 ## Shared ingredient notes
 
-The [[health/nutrition/smoothies/h-n-ingredients|ingredient guide]] lists tried,
-candidate, deferred, and unconfirmed ingredients. Individual ingredient notes hold
-product prices, preparation observations, and open questions.
-See also [[health/nutrition/smoothies/h-n-smoothies-reducing-friction|reducing friction]].
+The [[health/nutrition/smoothies/h-n-ingredients|ingredient guide]] lists tried and potential ingredients. Individual ingredient notes hold roduct prices, preparation observations, and open questions.
 
 ## Maintaining this collection
 
@@ -52,9 +46,7 @@ ingredient table; keep shared product facts and measured conversions in ingredie
 notes. Preserve aliases when renaming notes. Select a new current recipe explicitly
 and mark the previous one historical when it is replaced.
 
-Native Bases show the same properties in Obsidian and Quartz. Website results
-update on rebuild. Nutrition totals, costs, and shopping lists remain manual until
-quantities and sources are consistent.
+Nutrition totals, costs, and shopping lists remain manual until quantities and sources are consistent.
 
 ## Notes
 

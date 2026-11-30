@@ -5,13 +5,46 @@ tags:
   - autoimmune
 ---
 
+# Ingredient AIP views
+
+These views cover existing ingredient notes. The full food list below also includes
+foods without ingredient notes.
+
+Ingredient properties record the classifications already in these notes; they have
+not been independently verified. `aip_source` links to the recorded assessment,
+not necessarily a primary source. A blank source means no assessment was recorded.
+Existing ingredient caveats still apply, including preparation and processing.
+
+- `allowed`: listed under Allowed Foods; included in the elimination view.
+- `reintroduction`: listed under Forbidden with a documented stage in `aip_stage`
+  (1–4); excluded during elimination.
+- `excluded`: listed under Forbidden without a documented reintroduction stage.
+- `unknown`: no recorded classification, or an explicitly uncertain assessment.
+  Absence from the food list does not establish that an ingredient is allowed.
+
+## Elimination phase
+
+![[health/nutrition/ingredients/Ingredients.base#AIP Elimination]]
+
+## Reintroductions
+
+![[health/nutrition/ingredients/Ingredients.base#AIP Reintroductions]]
+
+## Excluded without a recorded stage
+
+![[health/nutrition/ingredients/Ingredients.base#AIP Excluded]]
+
+## Unknown or uncertain
+
+![[health/nutrition/ingredients/Ingredients.base#AIP Unknown]]
+
 # Allowed Foods
 ## Protein
 - needs to be minimally processed.
 - Beef
 - Bison
 - Bone Broth
-- Collagen Powder
+- [[health/nutrition/ingredients/collagen-peptides|Collagen Powder]]
 	- Note: this is not a complete protein.
 - Gelatin Powder
 	- Note: this is not a complete protein.
@@ -31,65 +64,65 @@ tags:
 - Asparagus
 - Beets
 - Bok Choy
-- Broccoli
-- Brussel Sprouts
-- Cabbage
-- Carrots
+- [[health/nutrition/ingredients/broccoli|Broccoli]]
+- [[health/nutrition/ingredients/brussels-sprouts|Brussel Sprouts]]
+- [[health/nutrition/ingredients/cabbage|Cabbage]]
+- [[health/nutrition/ingredients/carrots|Carrots]]
 - Cassava
-- Cauliflower
-- Celery
+- [[health/nutrition/ingredients/cauliflower|Cauliflower]]
+- [[health/nutrition/ingredients/celery|Celery]]
 - Chard
 - Chicory
-- Cucumber
+- [[health/nutrition/ingredients/cucumber|Cucumber]]
 - Fennel
 - Jicama
-- Kale
+- [[health/nutrition/ingredients/kale|Kale]]
 - Kohlrabi
 - Leek
-- Lettuce
-- Mushrooms
+- [[health/nutrition/ingredients/lettuce|Lettuce]]
+- [[health/nutrition/ingredients/mushrooms|Mushrooms]]
 - Mustard Greens
 - Okra
 - Onion
-- Parsley
+- [[health/nutrition/ingredients/parsley|Parsley]]
 - Parsnip
 - Pumpkin
 - Radicchio
 - Radish
 - Rutabaga
 - Seaweed
-- Spinach
+- [[health/nutrition/ingredients/spinach|Spinach]]
 - Squash
-	- Butternut
+	- [[health/nutrition/ingredients/butternut-squash|Butternut]]
 	- Acorn
 	- Summer
 	- Spaghetti
 	- Winter
 - Turnips
 - Tubers
-	- Sweet Potatoes
+	- [[health/nutrition/ingredients/sweet-potatoes|Sweet Potatoes]]
 	- Taro
 	- Yams
 - Watercress
--  Zucchini
+-  [[health/nutrition/ingredients/zucchini|Zucchini]]
 ## Fruits
-- Apples
+- [[health/nutrition/ingredients/apples|Apples]]
 - Apricots
-- Avocados
-- Bananas
+- [[health/nutrition/ingredients/avocado|Avocados]]
+- [[health/nutrition/ingredients/bananas|Bananas]]
 - Berries
-	- Blackberries
-	- Blueberries
-	- Raspberries
-	- Strawberries
+	- [[health/nutrition/ingredients/blackberries|Blackberries]]
+	- [[health/nutrition/ingredients/blueberries|Blueberries]]
+	- [[health/nutrition/ingredients/red-raspberries|Raspberries]]
+	- [[health/nutrition/ingredients/strawberries|Strawberries]]
 - Cantaloupe
-- Cherries
+- [[health/nutrition/ingredients/cherries|Cherries]]
 - Citrus
 	- Limes
-	- Lemons
+	- [[health/nutrition/ingredients/lemons|Lemons]]
 	- Mandarins
-	- Oranges
-	- Pineapple
+	- [[health/nutrition/ingredients/oranges|Oranges]]
+	- [[health/nutrition/ingredients/pineapple|Pineapple]]
 - Coconut
 - Cranberries
 - Date
@@ -99,16 +132,16 @@ tags:
 - Guava
 - Kiwi
 - Lychee
-- Mango
+- [[health/nutrition/ingredients/mango|Mango]]
 - Melon
 - Nectarines
 - Olives
 - Papaya
 - Passion Fruit
-- Peach
-- Pears
+- [[health/nutrition/ingredients/peaches|Peach]]
+- [[health/nutrition/ingredients/pears|Pears]]
 - Persimmon
-- Pineapple
+- [[health/nutrition/ingredients/pineapple|Pineapple]]
 - Plaintains
 - Plum
 - Pomegranate
@@ -123,19 +156,19 @@ tags:
 - Bay Leaf
 - Chives
 - Cilantro
-- Cinnamon
+- [[health/nutrition/ingredients/cinnamon|Cinnamon]]
 - Dill
-- Garlic
-- Ginger
+- [[health/nutrition/ingredients/garlic|Garlic]]
+- [[health/nutrition/ingredients/ginger|Ginger]]
 - Mint
 - Oregano
-- Parsley
+- [[health/nutrition/ingredients/parsley|Parsley]]
 - Peppermint
 - Rosemary
 - Saffron
 - Sage
 - Thyme
-- Turmeric
+- [[health/nutrition/ingredients/turmeric|Turmeric]]
 ## Flours
 - Cassava
 - Tigernut
@@ -146,7 +179,7 @@ tags:
 - Coconut Milk
 - Coconut Yogurt
 ## Sweeteners
-- Honey
+- [[health/nutrition/ingredients/honey|Honey]]
 - Maple Syrup
 - Coconut Nectar
 ## Fermented / Pro-biotic Rich
@@ -176,7 +209,7 @@ One initially avoids eating any forbidden foods. After a period of time on the s
 - Barley
 - Buckwheat (S4)
 - Bulger
-- Corn (S4)
+- [[health/nutrition/ingredients/corn|Corn]] (S4)
 - Kamut (S4)
 - Millet (S4)
 - Oats (S4)
@@ -189,7 +222,7 @@ One initially avoids eating any forbidden foods. After a period of time on the s
 - Wheat
 ## Legumes
 - Beans
-	- Green (S1)
+	- [[health/nutrition/ingredients/green-beans|Green]] (S1)
 	- Black (S4)
 	- Fava (S4)
 	- Kidney (S4)
@@ -224,7 +257,7 @@ One initially avoids eating any forbidden foods. After a period of time on the s
 - Canola
 - Cashews
 - Chestnuts (S2)
-- Chia (S2)
+- [[health/nutrition/ingredients/chia-seeds|Chia]] (S2)
 - Cocoa (S1)
 - Coffee (S2)
 - Flax (S2)
@@ -258,7 +291,7 @@ One initially avoids eating any forbidden foods. After a period of time on the s
 - Emulsifiers
 - Thickeners
 ## Artificial Sweeteners
-- Stevia
+- [[health/nutrition/ingredients/stevia|Stevia]]
 - Mannitol
 - Xylitol
 ## Beverages

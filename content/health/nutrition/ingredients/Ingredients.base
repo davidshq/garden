@@ -9,6 +9,12 @@ properties:
     displayName: Category
   note.smoothie_status:
     displayName: Smoothie status
+  note.aip_status:
+    displayName: AIP status
+  note.aip_stage:
+    displayName: AIP stage
+  note.aip_source:
+    displayName: AIP recorded source
 views:
   - type: table
     name: Ingredients
@@ -16,6 +22,8 @@ views:
       - file.name
       - category
       - smoothie_status
+      - aip_status
+      - aip_stage
     sort:
       - property: file.name
         direction: ASC
@@ -76,6 +84,60 @@ views:
       - file.name
       - category
       - smoothie_status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: AIP Elimination
+    filters:
+      and:
+        - note.aip_status == "allowed"
+    order:
+      - file.name
+      - aip_status
+      - aip_stage
+      - aip_source
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: AIP Reintroductions
+    filters:
+      and:
+        - note.aip_status == "reintroduction"
+    order:
+      - file.name
+      - aip_status
+      - aip_stage
+      - aip_source
+    sort:
+      - property: aip_stage
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: AIP Excluded
+    filters:
+      and:
+        - note.aip_status == "excluded"
+    order:
+      - file.name
+      - aip_status
+      - aip_stage
+      - aip_source
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: AIP Unknown
+    filters:
+      and:
+        - note.aip_status == "unknown"
+    order:
+      - file.name
+      - aip_status
+      - aip_stage
+      - aip_source
     sort:
       - property: file.name
         direction: ASC

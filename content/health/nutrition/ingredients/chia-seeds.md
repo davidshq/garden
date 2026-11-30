@@ -3,6 +3,9 @@ title: Chia Seeds
 type: ingredient
 category: seed
 smoothie_status: excellent
+aip_status: reintroduction
+aip_stage: 2
+aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
 aliases:
   - Chia
 tags:

@@ -15,12 +15,15 @@ I've run into a number of friction points in my journey to create healthy smooth
 # Friction: Frequency
 
 While making smoothies isn't an unpleasant experience it also isn't a super exciting experience. If I had to do it frequently it would become a major friction point. Here are a few areas in particular that I find friction in:
+
 ## Dishes
 
 Yes, we have a dishwasher. I still don't like doing dishes. If I can avoid using dishes I will but dishes are inevitable when making smoothies.
+
 ## Cleaning
 
 My OCD may be showing a bit but I like to do a thorough cleaning of my work area. This includes wiping everything down with clorox wipes (counter tops, knobs on cabinets, handles for refrigerator, door knobs, deep freezer, phone, laptop, etc.).
+
 # Friction: Food Prep
 
 One is supposed to cook frozen vegetables. While I didn't do this for months and survived, I would be the person who ends up getting sick from doing so...and I want this to be a process others can do, and I don't want to recommend unsafe processes.
@@ -39,6 +42,7 @@ Instead of making a few smoothies at a time I make 50+ at a time. To be able to 
 4. Purchased a large blender (a 64 oz Vitamix 5200).
 
 This means that I only need to do dishes, do a deep clean, etc. every few weeks instead of every few days.
+
 # Solution 2: Batching Fresh Ingredients
 
 Up to this point I've been timing my creation of making smoothies to when the fresh ingredients are still fresh and those that need to ripen have ripened.

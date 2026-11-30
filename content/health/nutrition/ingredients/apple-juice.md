@@ -3,6 +3,7 @@ title: Apple Juice
 type: ingredient
 category: juice
 smoothie_status: excellent
+aip_status: unknown
 tags:
   - nutrition
   - smoothies
