@@ -1,0 +1,144 @@
+---
+title: Cantaloupe
+type: ingredient
+category: fruit
+aip_status: allowed
+aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+tags:
+  - nutrition
+nutrient_status: needs-review
+aip_review_status: reviewed
+aip_food_groups:
+  - Fruits
+nutrition_basis_g: 100
+nutrition_form: "Melons, cantaloupe, raw"
+nutrition_provider: USDA
+nutrition_record_id: "746770"
+nutrition_fdc_id: 746770
+nutrition_dataset: "Foundation; October 2026"
+nutrition_source: https://fdc.nal.usda.gov/food-details/746770/nutrients
+nutrition_checked_on: 2026-12-05
+nutrition_serving_g: 140.0
+nutrition_comparison_status: unresolved
+energy_kcal_100g: 34.0
+protein_g_100g: 0.82
+fiber_g_100g: 0.8
+fat_g_100g: 0.18
+nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_reviewed_on: 2026-12-05
+nutrition_evidence_status: reviewed-with-limitations
+nutrition_independence: "Component-level independence unverified"
+nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_acquisition_start: 2000-08-27
+nutrition_acquisition_end: 2001-08-13
+aip_protocol: "Core and Modified; separate assessments"
+aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
+aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
+aip_reviewed_on: 2026-12-05
+aip_core_status: allowed
+aip_modified_status: allowed
+---
+
+## Nutrients
+
+Reference profile: **Melons, cantaloupe, raw**. Raw cantaloupe flesh; rind and seeds excluded. UK cantaloupe-type melon may differ in cultivar.
+
+Source: [USDA FoodData Central 746770](https://fdc.nal.usda.gov/food-details/746770/nutrients), Foundation; October 2026; record published 12/16/2019; checked December 5, 2026. Publication is not measurement date; underlying sample/analysis dates remain unverified.
+
+Serving: USDA reference amount (USDA record), **140 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
+
+| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (140 g), calculated |
+| --- | --- | --- |
+| Energy (kcal) | 34 | 47.6 |
+| Protein (g) | 0.82 | 1.148 |
+| Total carbohydrate, by difference (g) | 8.16 | 11.42 |
+| Dietary fiber (g) | 0.8 | 1.12 |
+| Total sugars (g) | 7.88 | 11.03 |
+| Added sugars (g) | Not reported | Not reported |
+| Total fat (g) | 0.18 | 0.252 |
+| Saturated fat (g) | Not reported | Not reported |
+| Monounsaturated fat (g) | Not reported | Not reported |
+| Polyunsaturated fat (g) | Not reported | Not reported |
+| Cholesterol (mg) | Not reported | Not reported |
+| ALA (g) | Not reported | Not reported |
+| EPA (g) | Not reported | Not reported |
+| DHA (g) | Not reported | Not reported |
+| Vitamin A (µg RAE) | 232 | 324.8 |
+| Vitamin C (mg) | 10.9 | 15.26 |
+| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
+| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
+| Vitamin K, phylloquinone (µg) | 2.7 | 3.78 |
+| Thiamin/B1 (mg) | 0.049 | 0.0686 |
+| Riboflavin/B2 (mg) | 0.027 | 0.0378 |
+| Niacin/B3 (mg) | 0.694 | 0.9716 |
+| Pantothenic acid/B5 (mg) | 0.085 | 0.119 |
+| Vitamin B6 (mg) | 0.04 | 0.056 |
+| Folate (µg DFE) | Not reported | Not reported |
+| Vitamin B12 (µg) | Not reported | Not reported |
+| Choline (mg) | Not reported | Not reported |
+| Calcium (mg) | 9 | 12.6 |
+| Iron (mg) | 0.38 | 0.532 |
+| Magnesium (mg) | 13 | 18.2 |
+| Phosphorus (mg) | 17 | 23.8 |
+| Potassium (mg) | 157 | 219.8 |
+| Sodium (mg) | 30 | 42 |
+| Zinc (mg) | 0.44 | 0.616 |
+| Copper (mg) | 0.085 | 0.119 |
+| Manganese (mg) | 0.046 | 0.0644 |
+| Selenium (µg) | 1.7 | 2.38 |
+| Iodine (µg) | Not reported | Not reported |
+| Water (g) | 90.2 | 126.3 |
+| Folate, total (µg; not DFE) | 14 | 19.6 |
+
+## Source comparisons and disagreements
+
+[CoFID 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), **14-339: Melon, Canteloupe-type, flesh only**. Scope: 10 samples, Canteloupe, Charantais and Rock;. Listed provenance: Reviewed 2013. LGC, Nutritional composition of fresh fruit, 1985-1986; carotenoids from LGC 'Determination of cis carotenoids in foodstuffs' 1997. Original component-level independence has not yet been verified.
+
+Screened 17 compatible numeric measures: protein, fat/fatty-acid totals, sugars, fiber, B/C vitamins, minerals and water where both sources report them. The table flags differences above 20% relative to the primary value and zero-versus-positive results, with absolute and serving impact. This is not statistical significance. Energy/carbohydrate systems, vitamin A/E expressions and folate definitions are not assumed interchangeable; `Tr`, `N` and blanks are not zero. Food/variety differences described above also limit comparison.
+
+| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
+| --- | --- | --- | --- | --- | --- |
+| Protein (g) | 0.82 | 0.6 | -0.22 | -26.8% | -0.308 |
+| Dietary fiber (g) | 0.8 | 1.8 | 1 | +125.0% | 1.4 |
+| Total sugars (g) | 7.88 | 4.2 | -3.68 | -46.7% | -5.152 |
+| Total fat (g) | 0.18 | 0.1 | -0.08 | -44.4% | -0.112 |
+| Vitamin C (mg) | 10.9 | 26 | 15.1 | +138.5% | 21.14 |
+| Riboflavin/B2 (mg) | 0.027 | 0.02 | -0.007 | -25.9% | -0.0098 |
+| Vitamin B6 (mg) | 0.04 | 0.11 | 0.07 | +175.0% | 0.098 |
+| Calcium (mg) | 9 | 20 | 11 | +122.2% | 15.4 |
+| Iron (mg) | 0.38 | 0.3 | -0.08 | -21.1% | -0.112 |
+| Phosphorus (mg) | 17 | 13 | -4 | -23.5% | -5.6 |
+| Potassium (mg) | 157 | 210 | 53 | +33.8% | 74.2 |
+| Sodium (mg) | 30 | 8 | -22 | -73.3% | -30.8 |
+| Zinc (mg) | 0.44 | 0.1 | -0.34 | -77.3% | -0.476 |
+
+CoFID reports pantothenate on a calcium D-pantothenate basis, separately from USDA pantothenic acid. No percentage comparison or conversion is assumed.
+
+| Source measure | Per 100 g | Per reference serving, calculated |
+| --- | --- | --- |
+| CoFID 14-339, calcium D-pantothenate (mg) | 0.13 | 0.182 |
+
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.
+
+## Recorded AIP assessment
+
+The allowed status is copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+
+## Nutrition evidence review — December 5, 2026
+
+Checked the selected Foundation record and the [official October 2026 CSV metadata](https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2026-10-29.zip). Its 8 linked sample records lead to 25 market/agricultural acquisition records; 0 sample links have no matched acquisition entry in these tables. Known acquisition dates span **2000-08-27 to 2001-08-13**. These are collection dates, not assay dates for every nutrient or a claim that every component was measured in that interval. Reported nutrient derivations: Analytical: 55; Calculated: 5; Summed: 3. Analytical, calculated and imputed values are not one uniformly measured sample.
+
+CoFID provenance was checked for 14-339. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
+
+Reviewed **13 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+
+## Current protocol review — December 5, 2026
+
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) and [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/). These record the publishers' food-list rules, not clinical proof of safety, efficacy or personal tolerance.
+
+| Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
+| --- | --- | --- |
+| Core | allowed | Not assigned |
+| Modified | allowed | Not assigned |
+
+Assessment applies to the named plain food/form; added ingredients can change applicability.

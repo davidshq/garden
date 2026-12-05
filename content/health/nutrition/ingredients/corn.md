@@ -10,7 +10,7 @@ tags:
   - nutrition
   - smoothies
 nutrient_status: needs-review
-aip_review_status: pending
+aip_review_status: reviewed
 aip_food_groups:
   - Grains and Pseudo-Grains
 nutrition_basis_g: 100
@@ -28,6 +28,20 @@ protein_g_100g: 2.79
 fiber_g_100g: 2.43
 fat_g_100g: 1.63
 nutrition_energy_method: "Atwater specific factors"
+nutrition_reviewed_on: 2026-12-05
+nutrition_evidence_status: reviewed-with-limitations
+nutrition_independence: "Component-level independence unverified"
+nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_acquisition_start: 2024-05-13
+nutrition_acquisition_end: 2024-06-12
+aip_protocol: "Core and Modified; separate assessments"
+aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
+aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
+aip_reviewed_on: 2026-12-05
+aip_core_status: reintroduction
+aip_modified_status: reintroduction
+aip_core_stage: 4
+aip_modified_stage: 2
 ---
 
 ## Notes
@@ -116,3 +130,22 @@ B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA r
 | CoFID 13-622 | Calcium D-pantothenate (mg) | 0.73 | 0.6205 |
 
 **Profile decision and open research:** Use the Foundation fresh-kernel profile instead of Legacy for this reference. Variety, sampling, calculation methods, and older/partly calculated UK data may explain differences; causes remain unresolved. This reference does not cover canned corn or the specific form used in recipes.
+
+## Nutrition evidence review — December 5, 2026
+
+Checked the selected Foundation record and the [official October 2026 CSV metadata](https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2026-10-29.zip). Its 8 linked sample records lead to 8 market/agricultural acquisition records; 0 sample links have no matched acquisition entry in these tables. Known acquisition dates span **2024-05-13 to 2024-06-12**. These are collection dates, not assay dates for every nutrient or a claim that every component was measured in that interval. Reported nutrient derivations: Analytical: 25; Calculated: 4; Summed: 1. Analytical, calculated and imputed values are not one uniformly measured sample.
+
+CoFID provenance was checked for 13-622, 13-508. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
+
+Reviewed **12 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+
+## Current protocol review — December 5, 2026
+
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) and [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/). These record the publishers' food-list rules, not clinical proof of safety, efficacy or personal tolerance.
+
+| Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
+| --- | --- | --- |
+| Core | reintroduction | 4 |
+| Modified | reintroduction | 2 |
+
+Assessment applies to the named plain food/form; added ingredients can change applicability.

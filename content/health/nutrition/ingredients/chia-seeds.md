@@ -11,8 +11,8 @@ aliases:
 tags:
   - nutrition
   - smoothies
-nutrient_status: needs-review
-aip_review_status: pending
+nutrient_status: partial
+aip_review_status: reviewed
 aip_food_groups:
   - Nuts and Seeds
 nutrition_basis_g: 100
@@ -29,6 +29,19 @@ energy_kcal_100g: 490
 protein_g_100g: 17.0
 fat_g_100g: 32.9
 nutrition_energy_method: "Atwater specific factors"
+nutrition_reviewed_on: 2026-12-05
+nutrition_evidence_status: reviewed-with-limitations
+nutrition_independence: "No independent matched profile established"
+nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_acquisition_start: 2023-12-08
+nutrition_acquisition_end: 2023-12-17
+aip_protocol: "Core and Modified; separate assessments"
+aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
+aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
+aip_reviewed_on: 2026-12-05
+aip_core_status: reintroduction
+aip_modified_status: allowed
+aip_core_stage: 2
 ---
 
 ## Nutrition sources
@@ -112,3 +125,20 @@ No compatible CoFID comparison selected. Seek another national database, a match
 **Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows.
 
 The 45-g USDA reference amount is not a conversion of this vault’s recipe tablespoons. The original Mayorga serving information and unresolved measured conversions remain in the existing notes above.
+
+## Nutrition evidence review — December 5, 2026
+
+Checked the selected Foundation record and the [official October 2026 CSV metadata](https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2026-10-29.zip). Its 8 linked sample records lead to 8 market/agricultural acquisition records; 0 sample links have no matched acquisition entry in these tables. Known acquisition dates span **2023-12-08 to 2023-12-17**. These are collection dates, not assay dates for every nutrient or a claim that every component was measured in that interval. Reported nutrient derivations: Analytical: 18; Calculated: 4. Analytical, calculated and imputed values are not one uniformly measured sample.
+
+No screened difference is treated as proof of independent agreement. Missing nutrients and unmatched food forms remain evidence limits, not measured zeros.
+
+## Current protocol review — December 5, 2026
+
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) and [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/). These record the publishers' food-list rules, not clinical proof of safety, efficacy or personal tolerance.
+
+| Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
+| --- | --- | --- |
+| Core | reintroduction | 2 |
+| Modified | allowed | Not assigned |
+
+Assessment applies to the named plain food/form; added ingredients can change applicability.

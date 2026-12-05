@@ -6,8 +6,8 @@ aip_status: allowed
 aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
-nutrient_status: partial
-aip_review_status: pending
+nutrient_status: needs-review
+aip_review_status: reviewed
 aip_food_groups:
   - Fats
 nutrition_basis_g: 100
@@ -25,6 +25,16 @@ protein_g_100g: 0.0
 fiber_g_100g: 0.0
 fat_g_100g: 100
 nutrition_energy_method: "USDA reported; method unspecified"
+nutrition_reviewed_on: 2026-12-05
+nutrition_evidence_status: reviewed-with-limitations
+nutrition_independence: "Component-level independence unverified"
+nutrition_measurement_date: "Unknown; see evidence review"
+aip_protocol: "Core and Modified; separate assessments"
+aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
+aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
+aip_reviewed_on: 2026-12-05
+aip_core_status: allowed
+aip_modified_status: allowed
 ---
 
 ## Nutrients
@@ -103,3 +113,22 @@ B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA r
 ## Recorded AIP assessment
 
 Status and any stage are copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against Core or Modified guidance. AIP review remains pending.
+
+## Nutrition evidence review — December 5, 2026
+
+Reviewed the selected SR Legacy record and the current Foundation catalogue. Retention is provisional for the named form; a different preparation or variety is not a replacement. The downloaded Legacy record does not establish the underlying collection/assay dates. Those dates remain **unknown**, rather than being assigned the 2018 release or 2019 publication date.
+
+CoFID provenance was checked for 17-038. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
+
+Reviewed **3 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+
+## Current protocol review — December 5, 2026
+
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) and [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/). These record the publishers' food-list rules, not clinical proof of safety, efficacy or personal tolerance.
+
+| Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
+| --- | --- | --- |
+| Core | allowed | Not assigned |
+| Modified | allowed | Not assigned |
+
+Assessment applies to the named plain food/form; added ingredients can change applicability.

@@ -15,7 +15,7 @@ The ingredient expansion now uses USDA alongside government food-composition dat
 [UK CoFID](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid),
 [ANSES-Ciqual](https://ciqual.anses.fr/cms/en/2025-anses-ciqual-table), and
 [Australian AFCD](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd).
-The pilot compares the exact USDA and CoFID records in each ingredient note;
+The ingredient notes compare exact USDA and CoFID records where matched;
 other sources remain candidates for further research. A second database may
 borrow USDA data and is not automatically independent evidence.
 
@@ -66,8 +66,10 @@ does not identify which Atwater method produced that value.
 
 Blank nutrient-research properties mean research has not started. `partial`
 means a sourced profile still has missing standard measures; `needs-review`
-flags unresolved identity, source, or value questions. No pilot note is marked
-complete. Base comparison values represent the named primary profile, including
+flags unresolved identity, source, or value questions. A completed source review is recorded separately as
+`nutrition_evidence_status: reviewed-with-limitations`; missing nutrients keep the
+profile partial or in need of review. No profile is marked complete solely because
+a table exists. Base comparison values represent the named primary profile, including
 its energy method; use the note to assess comparability before ranking foods.
 
 # Abbreviations
@@ -83,3 +85,20 @@ Where values have been < than I've used the value, e.g. Sodium < 2.49 mg, I've u
 For new sourced profiles from December 5, 2026 onward, retain the original `<`
 qualifier instead of substituting the upper limit as an exact value. The rule
 above describes older recorded values, which have not been silently rewritten.
+
+## Reviewed dates and protocol fields
+
+`nutrition_acquisition_start` and `nutrition_acquisition_end` are known collection
+date ranges obtained by joining Foundation input-food IDs to sample/acquisition
+records. They are not assay dates for every nutrient. `nutrition_measurement_date`
+remains unknown when no suitable assay date is supplied. `nutrition_reviewed_on`
+records the review date, and `nutrition_independence` states whether a matching
+independent underlying source was established. A review can be finished while its
+evidence outcome remains unresolved.
+
+The current protocol views use `aip_core_status`, `aip_core_stage`,
+`aip_modified_status` and `aip_modified_stage`, with external references and
+`aip_reviewed_on`. Original `aip_status`, `aip_stage` and `aip_source` remain the
+historical assessment. A reviewed `unknown` is not allowance, and a missing stage
+is not inferred from a related food. Protocol publishers' food lists are guidance;
+they do not establish personal tolerance or clinical efficacy.

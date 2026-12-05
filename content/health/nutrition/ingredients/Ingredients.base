@@ -406,3 +406,93 @@ views:
     sort:
       - property: file.name
         direction: ASC
+  - type: table
+    name: Current Protocol Review
+    order:
+      - file.name
+      - aip_core_status
+      - aip_core_stage
+      - aip_modified_status
+      - aip_modified_stage
+      - aip_review_status
+      - aip_reviewed_on
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Core Elimination Reviewed
+    filters:
+      and:
+        - note.aip_core_status == "allowed"
+    order:
+      - file.name
+      - aip_core_status
+      - aip_core_stage
+      - aip_modified_status
+      - aip_modified_stage
+      - aip_review_status
+      - aip_reviewed_on
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Modified Elimination Reviewed
+    filters:
+      and:
+        - note.aip_modified_status == "allowed"
+    order:
+      - file.name
+      - aip_core_status
+      - aip_core_stage
+      - aip_modified_status
+      - aip_modified_stage
+      - aip_review_status
+      - aip_reviewed_on
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Core Reintroductions Reviewed
+    filters:
+      and:
+        - note.aip_core_status == "reintroduction"
+    order:
+      - file.name
+      - aip_core_status
+      - aip_core_stage
+      - aip_modified_status
+      - aip_modified_stage
+      - aip_review_status
+      - aip_reviewed_on
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Modified Reintroductions Reviewed
+    filters:
+      and:
+        - note.aip_modified_status == "reintroduction"
+    order:
+      - file.name
+      - aip_core_status
+      - aip_core_stage
+      - aip_modified_status
+      - aip_modified_stage
+      - aip_review_status
+      - aip_reviewed_on
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Nutrition Evidence Review
+    order:
+      - file.name
+      - nutrition_evidence_status
+      - nutrition_independence
+      - nutrition_acquisition_start
+      - nutrition_acquisition_end
+      - nutrition_measurement_date
+      - nutrition_reviewed_on
+    sort:
+      - property: file.name
+        direction: ASC

@@ -8,8 +8,8 @@ aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
-nutrient_status: needs-review
-aip_review_status: pending
+nutrient_status: partial
+aip_review_status: reviewed
 aip_food_groups:
   - Herbs & Spices
 nutrition_basis_g: 100
@@ -27,6 +27,16 @@ protein_g_100g: 1.82
 fiber_g_100g: 2.0
 fat_g_100g: 0.75
 nutrition_energy_method: "USDA reported; method unspecified"
+nutrition_reviewed_on: 2026-12-05
+nutrition_evidence_status: reviewed-with-limitations
+nutrition_independence: "USDA-derived comparison; not independent"
+nutrition_measurement_date: "Unknown; see evidence review"
+aip_protocol: "Core and Modified; separate assessments"
+aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
+aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
+aip_reviewed_on: 2026-12-05
+aip_core_status: allowed
+aip_modified_status: allowed
 ---
 
 ## Recorded nutrition
@@ -110,3 +120,22 @@ B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA r
 | CoFID 13-890 | Calcium D-pantothenate (mg) | 0.2 | 0.004 |
 
 **Profile decision and open research:** Retain SR Legacy provisionally because the downloaded Foundation release has no fresh-root entry. The alternative is USDA-derived. Independent corroboration remains outstanding; do not average the conflicting energy systems.
+
+## Nutrition evidence review — December 5, 2026
+
+Reviewed the selected SR Legacy record and the current Foundation catalogue. Retention is provisional for the named form; a different preparation or variety is not a replacement. The downloaded Legacy record does not establish the underlying collection/assay dates. Those dates remain **unknown**, rather than being assigned the 2018 release or 2019 publication date.
+
+CoFID provenance was checked for 13-890. At least one cited entry explicitly borrows USDA data, so it cannot independently confirm that profile. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
+
+No screened difference is treated as proof of independent agreement. Missing nutrients and unmatched food forms remain evidence limits, not measured zeros.
+
+## Current protocol review — December 5, 2026
+
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) and [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/). These record the publishers' food-list rules, not clinical proof of safety, efficacy or personal tolerance.
+
+| Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
+| --- | --- | --- |
+| Core | allowed | Not assigned |
+| Modified | allowed | Not assigned |
+
+Assessment applies to the named plain food/form; added ingredients can change applicability.

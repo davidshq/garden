@@ -8,8 +8,8 @@ aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
-nutrient_status: needs-review
-aip_review_status: pending
+nutrient_status: partial
+aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: Vital Proteins bovine collagen peptides unflavored label reference
 nutrition_provider: Vital Proteins
@@ -22,6 +22,16 @@ nutrition_comparison_status: single-source
 energy_kcal_100g: 350
 protein_g_100g: 90
 nutrition_energy_method: "Manufacturer label (rounded)"
+nutrition_reviewed_on: 2026-12-05
+nutrition_evidence_status: reviewed-with-limitations
+nutrition_independence: "No independent matched profile established"
+nutrition_measurement_date: "Unknown; see evidence review"
+aip_protocol: "Core and Modified; separate assessments"
+aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
+aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
+aip_reviewed_on: 2026-12-05
+aip_core_status: unknown
+aip_modified_status: unknown
 ---
 
 ## Product prices
@@ -94,3 +104,20 @@ The per-100-g column is calculated from the rounded label, not a laboratory assa
 ## Source comparisons and disagreements
 
 The manufacturer chart and archived product label report the same 70 kcal, 18 g protein, and 110 mg sodium for 20 g. They are two presentations of a manufacturer label, not independent chemical analyses. No independent matching full nutrient analysis was established. Confirm the actual product label before using this reference for recipe totals; a generic gelatin or different collagen formula is not substituted. Other micronutrients remain unknown.
+
+## Nutrition evidence review — December 5, 2026
+
+Reviewed the named label or CoFID reference recorded above. A publication, website access, label modification or database release date is not an underlying measurement date. The assay date is **unknown** unless specifically identified above; manufacturer panels are rounded label evidence, not independent full laboratory profiles.
+
+No screened difference is treated as proof of independent agreement. Missing nutrients and unmatched food forms remain evidence limits, not measured zeros.
+
+## Current protocol review — December 5, 2026
+
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) and [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/). These record the publishers' food-list rules, not clinical proof of safety, efficacy or personal tolerance.
+
+| Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
+| --- | --- | --- |
+| Core | unknown | Not assigned |
+| Modified | unknown | Not assigned |
+
+The selected guides do not specifically assess the recorded branded collagen formulations and additives; no blanket product allowance is inferred.

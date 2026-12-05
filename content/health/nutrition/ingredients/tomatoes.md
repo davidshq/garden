@@ -1,0 +1,142 @@
+---
+title: Tomatoes
+type: ingredient
+category: vegetable
+aip_status: reintroduction
+aip_stage: 4
+aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+tags:
+  - nutrition
+aip_food_groups:
+  - Nightshade Vegetables
+nutrient_status: needs-review
+aip_review_status: reviewed
+nutrition_basis_g: 100
+nutrition_form: "Tomatoes, grape, raw"
+nutrition_provider: USDA
+nutrition_record_id: "321360"
+nutrition_dataset: "Foundation; October 2026"
+nutrition_source: https://fdc.nal.usda.gov/food-details/321360/nutrients
+nutrition_checked_on: 2026-12-05
+nutrition_serving_g: 85.0
+nutrition_comparison_status: unresolved
+nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_fdc_id: 321360
+energy_kcal_100g: 27.0
+protein_g_100g: 0.83
+fiber_g_100g: 2.1
+fat_g_100g: 0.63
+nutrition_reviewed_on: 2026-12-05
+nutrition_evidence_status: reviewed-with-limitations
+nutrition_independence: "Component-level independence unverified"
+nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_acquisition_start: 2016-05-14
+nutrition_acquisition_end: 2016-05-22
+aip_protocol: "Core and Modified; separate assessments"
+aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
+aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
+aip_reviewed_on: 2026-12-05
+aip_core_status: reintroduction
+aip_modified_status: reintroduction
+aip_core_stage: 4
+aip_modified_stage: 2
+---
+
+## Nutrients
+
+Reference profile: **Tomatoes, grape, raw**. Raw grape tomatoes are the selected reference, compared with UK cherry tomatoes. Different small-fruited cultivars limit comparison; not canned tomatoes.
+
+Source: [USDA 321360](https://fdc.nal.usda.gov/food-details/321360/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 4/1/2019; this is not a measurement date. Underlying sample dates are recorded in the research review below where available; an unknown date remains unknown.
+
+Serving: USDA reference amount, **85 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
+
+| Nutrient | Per 100 g | Per USDA reference amount (85 g), calculated |
+| --- | --- | --- |
+| Energy (kcal) | 27 | 22.95 |
+| Protein (g) | 0.83 | 0.7055 |
+| Total carbohydrate, by difference (g) | 5.51 | 4.683 |
+| Dietary fiber (g) | 2.1 | 1.785 |
+| Total sugars (g) | Not reported | Not reported |
+| Added sugars (g) | Not reported | Not reported |
+| Total fat (g) | 0.63 | 0.5355 |
+| Saturated fat (g) | Not reported | Not reported |
+| Monounsaturated fat (g) | Not reported | Not reported |
+| Polyunsaturated fat (g) | Not reported | Not reported |
+| Cholesterol (mg) | Not reported | Not reported |
+| ALA (g) | Not reported | Not reported |
+| EPA (g) | Not reported | Not reported |
+| DHA (g) | Not reported | Not reported |
+| Vitamin A (µg RAE) | Not reported | Not reported |
+| Vitamin C (mg) | 27.2 | 23.12 |
+| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
+| Vitamin E, alpha-tocopherol (mg) | 0.98 | 0.833 |
+| Vitamin K, phylloquinone (µg) | 4.2 | 3.57 |
+| Thiamin/B1 (mg) | 0.075 | 0.06375 |
+| Riboflavin/B2 (mg) | 0.065 | 0.05525 |
+| Niacin/B3 (mg) | 0.805 | 0.6843 |
+| Pantothenic acid/B5 (mg) | Not reported | Not reported |
+| Vitamin B6 (mg) | 0.06 | 0.051 |
+| Folate (µg DFE) | Not reported | Not reported |
+| Vitamin B12 (µg) | Not reported | Not reported |
+| Choline (mg) | 9.8 | 8.33 |
+| Calcium (mg) | 11 | 9.35 |
+| Iron (mg) | 0.33 | 0.2805 |
+| Magnesium (mg) | 11.9 | 10.12 |
+| Phosphorus (mg) | 28 | 23.8 |
+| Potassium (mg) | 260 | 221 |
+| Sodium (mg) | 6 | 5.1 |
+| Zinc (mg) | 0.2 | 0.17 |
+| Copper (mg) | 0.058 | 0.0493 |
+| Manganese (mg) | 0.121 | 0.1028 |
+| Selenium (µg) | Not reported | Not reported |
+| Iodine (µg) | Not reported | Not reported |
+| Water (g) | 92.5 | 78.62 |
+| Folate, total (µg; not DFE) | 10 | 8.5 |
+
+## Source comparisons and disagreements
+
+[CoFID 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), **13-519: Tomatoes, cherry, raw**. Scope: 21 samples, autumn and winter, UK grown and imported, 'on the vine' and loose. Listed provenance: DH, Nutrient analysis of fruit and vegetables, 2013. Component-level independence is not established solely by the database name.
+
+Screened 18 compatible numeric measures; 8 cross the editorial screen (over 20% relative to the primary value, or zero versus positive). Differences are other minus primary and use the reference serving above; this is not statistical significance. Incompatible carbohydrate, energy, vitamin A/E, folate and B5 definitions, trace qualifiers and missing values are excluded.
+
+| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
+| --- | --- | --- | --- | --- | --- |
+| Protein (g) | 0.83 | 1.1 | 0.27 | +32.5% | 0.2295 |
+| Dietary fiber (g) | 2.1 | 1.3 | -0.8 | -38.1% | -0.68 |
+| Total fat (g) | 0.63 | 0.5 | -0.13 | -20.6% | -0.1105 |
+| Vitamin C (mg) | 27.2 | 15 | -12.2 | -44.9% | -10.37 |
+| Thiamin/B1 (mg) | 0.075 | 0.05 | -0.025 | -33.3% | -0.02125 |
+| Riboflavin/B2 (mg) | 0.065 | 0.02 | -0.045 | -69.2% | -0.03825 |
+| Niacin/B3 (mg) | 0.805 | 0.4 | -0.405 | -50.3% | -0.3443 |
+| Sodium (mg) | 6 | 4 | -2 | -33.3% | -1.7 |
+
+CoFID calcium D-pantothenate is separate from USDA pantothenic acid; no conversion or percentage difference is assumed.
+
+| Source measure | Per 100 g | Per reference serving, calculated |
+| --- | --- | --- |
+| CoFID 13-519, calcium D-pantothenate (mg) | 0.19 | 0.1615 |
+
+**Profile decision:** Use the Foundation profile for its explicitly named form; release date alone does not establish newer sampling or better representativeness. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+
+## Recorded AIP assessment
+
+Source placements: Tomatoes (S4) in Nightshade Vegetables. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+
+## Nutrition evidence review — December 5, 2026
+
+Checked the selected Foundation record and the [official October 2026 CSV metadata](https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2026-10-29.zip). Its 18 linked sample records lead to 45 market/agricultural acquisition records; 0 sample links have no matched acquisition entry in these tables. Known acquisition dates span **2016-05-14 to 2016-05-22**. These are collection dates, not assay dates for every nutrient or a claim that every component was measured in that interval. Reported nutrient derivations: Analytical: 48; Calculated: 4. Analytical, calculated and imputed values are not one uniformly measured sample.
+
+CoFID provenance was checked for 13-519. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
+
+Reviewed **8 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+
+## Current protocol review — December 5, 2026
+
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) and [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/). These record the publishers' food-list rules, not clinical proof of safety, efficacy or personal tolerance.
+
+| Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
+| --- | --- | --- |
+| Core | reintroduction | 4 |
+| Modified | reintroduction | 2 |
+
+Assessment applies to the named plain food/form; added ingredients can change applicability.
