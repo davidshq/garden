@@ -8,6 +8,25 @@ aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
+nutrient_status: needs-review
+aip_review_status: pending
+aip_food_groups:
+  - Fruits
+nutrition_basis_g: 100
+nutrition_form: "Peaches, yellow, raw"
+nutrition_provider: USDA
+nutrition_record_id: "325430"
+nutrition_fdc_id: 325430
+nutrition_dataset: "Foundation; October 2026"
+nutrition_source: https://fdc.nal.usda.gov/food-details/325430/nutrients
+nutrition_checked_on: 2026-12-05
+nutrition_serving_g: 140.0
+nutrition_comparison_status: unresolved
+energy_kcal_100g: 42.0
+protein_g_100g: 0.91
+fiber_g_100g: 1.5
+fat_g_100g: 0.27
+nutrition_energy_method: "USDA reported; method unspecified"
 ---
 
 ## Product prices
@@ -19,3 +38,83 @@ Package ounces are weight unless marked fl oz.
 | Great Value Frozen Sliced Peaches | 16 oz | $2.86 | $0.18 | 12/4/25 |
 
 - [FoodData](https://fdc.nal.usda.gov/food-details/325430/nutrients)
+
+## Nutrients
+
+Reference profile: **Peaches, yellow, raw**. Raw yellow-peach reference with edible skin; not canned fruit in syrup.
+
+Source: [USDA FoodData Central 325430](https://fdc.nal.usda.gov/food-details/325430/nutrients), Foundation; October 2026; record published 4/1/2019; checked December 5, 2026. Publication is not measurement date; underlying sample/analysis dates remain unverified.
+
+Serving: USDA reference amount (USDA record), **140 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
+
+| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (140 g), calculated |
+| --- | --- | --- |
+| Energy (kcal) | 42 | 58.8 |
+| Protein (g) | 0.91 | 1.274 |
+| Total carbohydrate, by difference (g) | 10.1 | 14.14 |
+| Dietary fiber (g) | 1.5 | 2.1 |
+| Total sugars (g) | 8.39 | 11.75 |
+| Added sugars (g) | Not reported | Not reported |
+| Total fat (g) | 0.27 | 0.378 |
+| Saturated fat (g) | Not reported | Not reported |
+| Monounsaturated fat (g) | Not reported | Not reported |
+| Polyunsaturated fat (g) | Not reported | Not reported |
+| Cholesterol (mg) | Not reported | Not reported |
+| ALA (g) | Not reported | Not reported |
+| EPA (g) | Not reported | Not reported |
+| DHA (g) | Not reported | Not reported |
+| Vitamin A (µg RAE) | 24 | 33.6 |
+| Vitamin C (mg) | 4.1 | 5.74 |
+| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
+| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
+| Vitamin K, phylloquinone (µg) | 3 | 4.2 |
+| Thiamin/B1 (mg) | 0.024 | 0.0336 |
+| Riboflavin/B2 (mg) | 0.031 | 0.0434 |
+| Niacin/B3 (mg) | 0.806 | 1.128 |
+| Pantothenic acid/B5 (mg) | 0.153 | 0.2142 |
+| Vitamin B6 (mg) | 0.025 | 0.035 |
+| Folate (µg DFE) | Not reported | Not reported |
+| Vitamin B12 (µg) | Not reported | Not reported |
+| Choline (mg) | Not reported | Not reported |
+| Calcium (mg) | 4 | 5.6 |
+| Iron (mg) | 0.34 | 0.476 |
+| Magnesium (mg) | 8 | 11.2 |
+| Phosphorus (mg) | 22 | 30.8 |
+| Potassium (mg) | 122 | 170.8 |
+| Sodium (mg) | 13 | 18.2 |
+| Zinc (mg) | 0.23 | 0.322 |
+| Copper (mg) | 0.078 | 0.1092 |
+| Manganese (mg) | 0.026 | 0.0364 |
+| Selenium (µg) | 2.1 | 2.94 |
+| Iodine (µg) | Not reported | Not reported |
+| Water (g) | 88.3 | 123.6 |
+| Folate, total (µg; not DFE) | 6 | 8.4 |
+
+## Source comparisons and disagreements
+
+[CoFID 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), **14-299: Peaches, raw, flesh and skin**. Scope: 10 samples; flesh and skin. Listed provenance: Reviewed 2013. LGC, Nutritional composition of fresh fruit, 1985-1986; carotenoid data from LGC 'Determination of cis carotenoids in foodstuffs' 1997. Vitamin K1 from Bolton-Smith et al, Br.J. Nutr 83, 2000. Original component-level independence has not yet been verified.
+
+Screened 19 compatible numeric measures: protein, fat/fatty-acid totals, sugars, fiber, B/C vitamins, minerals and water where both sources report them. The table flags differences above 20% relative to the primary value and zero-versus-positive results, with absolute and serving impact. This is not statistical significance. Energy/carbohydrate systems, vitamin A/E expressions and folate definitions are not assumed interchangeable; `Tr`, `N` and blanks are not zero. Food/variety differences described above also limit comparison.
+
+| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
+| --- | --- | --- | --- | --- | --- |
+| Total fat (g) | 0.27 | 0.1 | -0.17 | -63.0% | -0.238 |
+| Vitamin C (mg) | 4.1 | 31 | 26.9 | +656.1% | 37.66 |
+| Riboflavin/B2 (mg) | 0.031 | 0.04 | 0.009 | +29.0% | 0.0126 |
+| Niacin/B3 (mg) | 0.806 | 0.6 | -0.206 | -25.6% | -0.2884 |
+| Calcium (mg) | 4 | 7 | 3 | +75.0% | 4.2 |
+| Potassium (mg) | 122 | 160 | 38 | +31.1% | 53.2 |
+| Sodium (mg) | 13 | 1 | -12 | -92.3% | -16.8 |
+| Zinc (mg) | 0.23 | 0.1 | -0.13 | -56.5% | -0.182 |
+| Copper (mg) | 0.078 | 0.06 | -0.018 | -23.1% | -0.0252 |
+| Manganese (mg) | 0.026 | 0.1 | 0.074 | +284.6% | 0.1036 |
+| Selenium (µg) | 2.1 | 1 | -1.1 | -52.4% | -1.54 |
+
+B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA reports pantothenic acid. These values are excluded from the percentage screen and retained separately; no conversion is assumed. See [[health/nutrition/nutrition-methodology|nutrient definitions]].
+
+| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
+| --- | --- | --- | --- |
+| USDA 325430 | Pantothenic acid (mg) | 0.153 | 0.2142 |
+| CoFID 14-299 | Calcium D-pantothenate (mg) | 0.17 | 0.238 |
+
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.

@@ -8,4 +8,103 @@ aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
+nutrient_status: needs-review
+aip_review_status: pending
+aip_food_groups:
+  - Vegetables
+nutrition_basis_g: 100
+nutrition_form: "Squash, summer, green, zucchini, includes skin, raw"
+nutrition_provider: USDA
+nutrition_record_id: "2685568"
+nutrition_fdc_id: 2685568
+nutrition_dataset: "Foundation; October 2026"
+nutrition_source: https://fdc.nal.usda.gov/food-details/2685568/nutrients
+nutrition_checked_on: 2026-12-05
+nutrition_serving_g: 85.0
+nutrition_comparison_status: unresolved
+energy_kcal_100g: 16.0
+protein_g_100g: 0.984
+fiber_g_100g: 0.752
+fat_g_100g: 0.205
+nutrition_energy_method: "Atwater specific factors"
 ---
+
+## Nutrients
+
+Reference profile: **Squash, summer, green, zucchini, includes skin, raw**. Raw green zucchini with skin; not yellow squash or cooked/drained zucchini.
+
+Source: [USDA FoodData Central 2685568](https://fdc.nal.usda.gov/food-details/2685568/nutrients), Foundation; October 2026; record published 4/18/2024; checked December 5, 2026. Publication is not measurement date; underlying sample/analysis dates remain unverified.
+
+Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
+
+| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (85 g), calculated |
+| --- | --- | --- |
+| Energy, Atwater specific factors (kcal) | 16 | 13.6 |
+| Protein (g) | 0.984 | 0.8364 |
+| Total carbohydrate, by difference (g) | 3.27 | 2.78 |
+| Dietary fiber (g) | 0.752 | 0.6392 |
+| Total sugars (g) | Not reported | Not reported |
+| Added sugars (g) | Not reported | Not reported |
+| Total fat (g) | 0.205 | 0.1743 |
+| Saturated fat (g) | Not reported | Not reported |
+| Monounsaturated fat (g) | Not reported | Not reported |
+| Polyunsaturated fat (g) | Not reported | Not reported |
+| Cholesterol (mg) | Not reported | Not reported |
+| ALA (g) | Not reported | Not reported |
+| EPA (g) | Not reported | Not reported |
+| DHA (g) | Not reported | Not reported |
+| Vitamin A (µg RAE) | Not reported | Not reported |
+| Vitamin C (mg) | 15 | 12.75 |
+| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
+| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
+| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
+| Thiamin/B1 (mg) | Not reported | Not reported |
+| Riboflavin/B2 (mg) | Not reported | Not reported |
+| Niacin/B3 (mg) | Not reported | Not reported |
+| Pantothenic acid/B5 (mg) | Not reported | Not reported |
+| Vitamin B6 (mg) | Not reported | Not reported |
+| Folate (µg DFE) | Not reported | Not reported |
+| Vitamin B12 (µg) | Not reported | Not reported |
+| Choline (mg) | Not reported | Not reported |
+| Calcium (mg) | 20.8 | 17.68 |
+| Iron (mg) | 0.194 | 0.1649 |
+| Magnesium (mg) | 15.3 | 13.01 |
+| Phosphorus (mg) | 32.9 | 27.96 |
+| Potassium (mg) | 226 | 192.1 |
+| Sodium (mg) | 0 | 0 |
+| Zinc (mg) | 0.26 | 0.221 |
+| Copper (mg) | 0.064 | 0.0544 |
+| Manganese (mg) | 0.149 | 0.1266 |
+| Selenium (µg) | Not reported | Not reported |
+| Iodine (µg) | Not reported | Not reported |
+| Water (g) | 95 | 80.75 |
+| Folate, total (µg; not DFE) | 71 | 60.35 |
+| Energy, Atwater general factors (kcal; alternative) | 19 | 16.15 |
+
+## Source comparisons and disagreements
+
+[CoFID 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), **13-627: Courgette, raw**. Scope: 11 samples from UK and Spain, ends trimmed. Listed provenance: PHE, Nutrient analysis of fresh and processed fruit and vegetables with respect to fibre, 2017. Original component-level independence has not yet been verified.
+
+Screened 13 compatible numeric measures: protein, fat/fatty-acid totals, sugars, fiber, B/C vitamins, minerals and water where both sources report them. The table flags differences above 20% relative to the primary value and zero-versus-positive results, with absolute and serving impact. This is not statistical significance. Energy/carbohydrate systems, vitamin A/E expressions and folate definitions are not assumed interchangeable; `Tr`, `N` and blanks are not zero. Food/variety differences described above also limit comparison.
+
+| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
+| --- | --- | --- | --- | --- | --- |
+| Protein (g) | 0.984 | 1.3 | 0.316 | +32.1% | 0.2686 |
+| Dietary fiber (g) | 0.752 | 0.5 | -0.252 | -33.5% | -0.2142 |
+| Vitamin C (mg) | 15 | 5 | -10 | -66.7% | -8.5 |
+| Calcium (mg) | 20.8 | 27 | 6.2 | +29.8% | 5.27 |
+| Iron (mg) | 0.194 | 0.42 | 0.226 | +116.5% | 0.1921 |
+| Magnesium (mg) | 15.3 | 24 | 8.7 | +56.9% | 7.395 |
+| Phosphorus (mg) | 32.9 | 40 | 7.1 | +21.6% | 6.035 |
+| Potassium (mg) | 226 | 341 | 115 | +50.9% | 97.75 |
+| Copper (mg) | 0.064 | 0.08 | 0.016 | +25.0% | 0.0136 |
+| Manganese (mg) | 0.149 | 0.1 | -0.049 | -32.9% | -0.04165 |
+
+B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA reports pantothenic acid. These values are excluded from the percentage screen and retained separately; no conversion is assumed. See [[health/nutrition/nutrition-methodology|nutrient definitions]].
+
+| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
+| --- | --- | --- | --- |
+| USDA 2685568 | Pantothenic acid (mg) | Not reported | Not reported |
+| CoFID 13-627 | Calcium D-pantothenate (mg) | 0.18 | 0.153 |
+
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.

@@ -59,11 +59,11 @@ Existing ingredient caveats still apply, including preparation and processing.
 	- Shrimp
 - Venison
 ## Vegetables
-- Artichoke
-- Arugula
-- Asparagus
-- Beets
-- Bok Choy
+- [[health/nutrition/ingredients/artichoke|Artichoke]]
+- [[health/nutrition/ingredients/arugula|Arugula]]
+- [[health/nutrition/ingredients/asparagus|Asparagus]]
+- [[health/nutrition/ingredients/beets|Beets]]
+- [[health/nutrition/ingredients/bok-choy|Bok Choy]]
 - [[health/nutrition/ingredients/broccoli|Broccoli]]
 - [[health/nutrition/ingredients/brussels-sprouts|Brussel Sprouts]]
 - [[health/nutrition/ingredients/cabbage|Cabbage]]
@@ -71,39 +71,39 @@ Existing ingredient caveats still apply, including preparation and processing.
 - Cassava
 - [[health/nutrition/ingredients/cauliflower|Cauliflower]]
 - [[health/nutrition/ingredients/celery|Celery]]
-- Chard
+- [[health/nutrition/ingredients/chard|Chard]]
 - Chicory
 - [[health/nutrition/ingredients/cucumber|Cucumber]]
 - Fennel
 - Jicama
 - [[health/nutrition/ingredients/kale|Kale]]
 - Kohlrabi
-- Leek
+- [[health/nutrition/ingredients/leek|Leek]]
 - [[health/nutrition/ingredients/lettuce|Lettuce]]
 - [[health/nutrition/ingredients/mushrooms|Mushrooms]]
 - Mustard Greens
-- Okra
-- Onion
+- [[health/nutrition/ingredients/okra|Okra]]
+- [[health/nutrition/ingredients/onion|Onion]]
 - [[health/nutrition/ingredients/parsley|Parsley]]
-- Parsnip
-- Pumpkin
-- Radicchio
-- Radish
-- Rutabaga
+- [[health/nutrition/ingredients/parsnip|Parsnip]]
+- [[health/nutrition/ingredients/pumpkin|Pumpkin]]
+- [[health/nutrition/ingredients/radicchio|Radicchio]]
+- [[health/nutrition/ingredients/radish|Radish]]
+- [[health/nutrition/ingredients/rutabaga|Rutabaga]]
 - Seaweed
 - [[health/nutrition/ingredients/spinach|Spinach]]
 - Squash
 	- [[health/nutrition/ingredients/butternut-squash|Butternut]]
-	- Acorn
+	- [[health/nutrition/ingredients/acorn-squash|Acorn]]
 	- Summer
-	- Spaghetti
+	- [[health/nutrition/ingredients/spaghetti-squash|Spaghetti]]
 	- Winter
-- Turnips
+- [[health/nutrition/ingredients/turnips|Turnips]]
 - Tubers
 	- [[health/nutrition/ingredients/sweet-potatoes|Sweet Potatoes]]
 	- Taro
 	- Yams
-- Watercress
+- [[health/nutrition/ingredients/watercress|Watercress]]
 -  [[health/nutrition/ingredients/zucchini|Zucchini]]
 ## Fruits
 - [[health/nutrition/ingredients/apples|Apples]]
@@ -150,7 +150,7 @@ Existing ingredient caveats still apply, including preparation and processing.
 - Watermelon
 ## Fats
 - Coconut
-- Olive Oil
+- [[health/nutrition/ingredients/olive-oil|Olive Oil]]
 ## Herbs & Spices
 - Basil
 - Bay Leaf
@@ -176,7 +176,7 @@ Existing ingredient caveats still apply, including preparation and processing.
 - Arrowroot Starch
 - Plantain
 ## Non-Dairy
-- Coconut Milk
+- [[health/nutrition/ingredients/coconut-milk|Coconut Milk]]
 - Coconut Yogurt
 ## Sweeteners
 - [[health/nutrition/ingredients/honey|Honey]]
@@ -235,7 +235,7 @@ One initially avoids eating any forbidden foods. After a period of time on the s
 	- Sugar Snap (S1)
 	- Split (S3)
 - Peanut (S4)
-- Lentils (S3)
+- [[health/nutrition/ingredients/lentils|Lentils]] (S3)
 - Legume Sprouts (S1)
 ## Dairy
 - Butter (S2)
@@ -267,7 +267,7 @@ One initially avoids eating any forbidden foods. After a period of time on the s
 - Pecan (S2)
 - Pine nuts (S2)
 - Pistachios (S2)
-- Poppy Seeds (S2)
+- [[health/nutrition/ingredients/poppy-seeds|Poppy Seeds]] (S2)
 - Pumpkin Seeds
 - Safflower
 - Sesame (S2)
@@ -284,7 +284,7 @@ One initially avoids eating any forbidden foods. After a period of time on the s
 - Fenugreek (S1)
 - Mustard (S1)
 - Nutmeg (S1)
-- Poppy Seeds
+- [[health/nutrition/ingredients/poppy-seeds|Poppy Seeds]]
 ## Food Additives
 - Trans Fats
 - Food Coloring

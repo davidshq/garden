@@ -8,6 +8,25 @@ aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
+nutrient_status: needs-review
+aip_review_status: pending
+aip_food_groups:
+  - Herbs & Spices
+nutrition_basis_g: 100
+nutrition_form: "Spices, cinnamon, ground"
+nutrition_provider: USDA
+nutrition_record_id: "171320"
+nutrition_fdc_id: 171320
+nutrition_dataset: "SR Legacy; April 2018"
+nutrition_source: https://fdc.nal.usda.gov/food-details/171320/nutrients
+nutrition_checked_on: 2026-12-05
+nutrition_serving_g: 2.6
+nutrition_comparison_status: single-source
+energy_kcal_100g: 247
+protein_g_100g: 3.99
+fiber_g_100g: 53.1
+fat_g_100g: 1.24
+nutrition_energy_method: "USDA reported; method unspecified"
 ---
 
 ## Product prices
@@ -22,3 +41,70 @@ Package ounces are weight unless marked fl oz.
 | Great Value Ground Cinnamon         | 18 oz   | $11.18 | $0.62 | 12/4/25 |
 
 - I have not used either of the Kosher Ground Cinnamons or the Great Value Ground Cinnamon.
+
+## Nutrients
+
+Reference profile: **Spices, cinnamon, ground**. Ground spice reference; species and the exact purchased product are not established. Do not infer cassia-versus-Ceylon composition from this generic record.
+
+Source: [USDA FoodData Central 171320](https://fdc.nal.usda.gov/food-details/171320/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026. Publication is not measurement date; underlying sample/analysis dates remain unverified.
+
+Serving: 1  tsp (USDA record), **2.6 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
+
+| Nutrient | Per 100 g | Per 1  tsp (USDA record) (2.6 g), calculated |
+| --- | --- | --- |
+| Energy (kcal) | 247 | 6.422 |
+| Protein (g) | 3.99 | 0.1037 |
+| Total carbohydrate, by difference (g) | 80.6 | 2.096 |
+| Dietary fiber (g) | 53.1 | 1.381 |
+| Total sugars (g) | 2.17 | 0.05642 |
+| Added sugars (g) | Not reported | Not reported |
+| Total fat (g) | 1.24 | 0.03224 |
+| Saturated fat (g) | 0.345 | 0.00897 |
+| Monounsaturated fat (g) | 0.246 | 0.006396 |
+| Polyunsaturated fat (g) | 0.068 | 0.001768 |
+| Cholesterol (mg) | 0 | 0 |
+| ALA (g) | 0.011 | 0.000286 |
+| EPA (g) | 0 | 0 |
+| DHA (g) | 0 | 0 |
+| Vitamin A (µg RAE) | 15 | 0.39 |
+| Vitamin C (mg) | 3.8 | 0.0988 |
+| Vitamin D, D2 + D3 (µg) | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg) | 2.32 | 0.06032 |
+| Vitamin K, phylloquinone (µg) | 31.2 | 0.8112 |
+| Thiamin/B1 (mg) | 0.022 | 0.000572 |
+| Riboflavin/B2 (mg) | 0.041 | 0.001066 |
+| Niacin/B3 (mg) | 1.33 | 0.03458 |
+| Pantothenic acid/B5 (mg) | 0.358 | 0.009308 |
+| Vitamin B6 (mg) | 0.158 | 0.004108 |
+| Folate (µg DFE) | 6 | 0.156 |
+| Vitamin B12 (µg) | 0 | 0 |
+| Choline (mg) | 11 | 0.286 |
+| Calcium (mg) | 1000 | 26 |
+| Iron (mg) | 8.32 | 0.2163 |
+| Magnesium (mg) | 60 | 1.56 |
+| Phosphorus (mg) | 64 | 1.664 |
+| Potassium (mg) | 431 | 11.21 |
+| Sodium (mg) | 10 | 0.26 |
+| Zinc (mg) | 1.83 | 0.04758 |
+| Copper (mg) | 0.339 | 0.008814 |
+| Manganese (mg) | 17.5 | 0.455 |
+| Selenium (µg) | 3.1 | 0.0806 |
+| Iodine (µg) | Not reported | Not reported |
+| Water (g) | 10.6 | 0.2756 |
+
+## Source comparisons and disagreements
+
+[CoFID 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), **13-874: Cinnamon, ground**. Scope: Literature sources. Listed provenance: USDA SR26, 2013. This entry cites USDA, so it is **not independent confirmation**.
+
+Screened 24 compatible numeric measures: protein, fat/fatty-acid totals, sugars, fiber, B/C vitamins, minerals and water where both sources report them. The table flags differences above 20% relative to the primary value and zero-versus-positive results, with absolute and serving impact. This is not statistical significance. Energy/carbohydrate systems, vitamin A/E expressions and folate definitions are not assumed interchangeable; `Tr`, `N` and blanks are not zero. Food/variety differences described above also limit comparison.
+
+No differences crossed the editorial screen among the 25 compatible numeric measures checked. Missing measures and source independence remain open.
+
+B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA reports pantothenic acid. These values are excluded from the percentage screen and retained separately; no conversion is assumed. See [[health/nutrition/nutrition-methodology|nutrient definitions]].
+
+| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
+| --- | --- | --- | --- |
+| USDA 171320 | Pantothenic acid (mg) | 0.358 | 0.009308 |
+| CoFID 13-874 | Calcium D-pantothenate (mg) | 0.36 | 0.00936 |
+
+**Profile decision and remaining research:** Retain this Legacy reference provisionally: no appropriately matched Foundation entry was selected in the downloaded release. A different preparation, fortified juice, flour, or variety is not a direct replacement. The UK comparator is USDA-derived; seek an independent analytical match.

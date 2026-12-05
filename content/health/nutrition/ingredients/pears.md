@@ -8,4 +8,104 @@ aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
+nutrient_status: needs-review
+aip_review_status: pending
+aip_food_groups:
+  - Fruits
+nutrition_basis_g: 100
+nutrition_form: "Pears, raw, bartlett"
+nutrition_provider: USDA
+nutrition_record_id: "746773"
+nutrition_fdc_id: 746773
+nutrition_dataset: "Foundation; October 2026"
+nutrition_source: https://fdc.nal.usda.gov/food-details/746773/nutrients
+nutrition_checked_on: 2026-12-05
+nutrition_serving_g: 140.0
+nutrition_comparison_status: unresolved
+energy_kcal_100g: 57.0
+protein_g_100g: 0.38
+fiber_g_100g: 3.1
+fat_g_100g: 0.16
+nutrition_energy_method: "USDA reported; method unspecified"
 ---
+
+## Nutrients
+
+Reference profile: **Pears, raw, bartlett**. Bartlett pear reference. The UK entry averages pears; variety and peel details require checking before treating the profiles as an exact match.
+
+Source: [USDA FoodData Central 746773](https://fdc.nal.usda.gov/food-details/746773/nutrients), Foundation; October 2026; record published 12/16/2019; checked December 5, 2026. Publication is not measurement date; underlying sample/analysis dates remain unverified.
+
+Serving: USDA reference amount (USDA record), **140 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
+
+| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (140 g), calculated |
+| --- | --- | --- |
+| Energy (kcal) | 57 | 79.8 |
+| Protein (g) | 0.38 | 0.532 |
+| Total carbohydrate, by difference (g) | 15.1 | 21.14 |
+| Dietary fiber (g) | 3.1 | 4.34 |
+| Total sugars (g) | 9.69 | 13.57 |
+| Added sugars (g) | Not reported | Not reported |
+| Total fat (g) | 0.16 | 0.224 |
+| Saturated fat (g) | Not reported | Not reported |
+| Monounsaturated fat (g) | Not reported | Not reported |
+| Polyunsaturated fat (g) | Not reported | Not reported |
+| Cholesterol (mg) | Not reported | Not reported |
+| ALA (g) | Not reported | Not reported |
+| EPA (g) | Not reported | Not reported |
+| DHA (g) | Not reported | Not reported |
+| Vitamin A (µg RAE) | 1 | 1.4 |
+| Vitamin C (mg) | 4.4 | 6.16 |
+| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
+| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
+| Vitamin K, phylloquinone (µg) | 3.8 | 5.32 |
+| Thiamin/B1 (mg) | 0.012 | 0.0168 |
+| Riboflavin/B2 (mg) | 0.026 | 0.0364 |
+| Niacin/B3 (mg) | 0.164 | 0.2296 |
+| Pantothenic acid/B5 (mg) | 0.042 | 0.0588 |
+| Vitamin B6 (mg) | 0.026 | 0.0364 |
+| Folate (µg DFE) | Not reported | Not reported |
+| Vitamin B12 (µg) | Not reported | Not reported |
+| Choline (mg) | Not reported | Not reported |
+| Calcium (mg) | 8 | 11.2 |
+| Iron (mg) | 0.17 | 0.238 |
+| Magnesium (mg) | 5.7 | 7.98 |
+| Phosphorus (mg) | 10 | 14 |
+| Potassium (mg) | 87 | 121.8 |
+| Sodium (mg) | 7 | 9.8 |
+| Zinc (mg) | 0.07 | 0.098 |
+| Copper (mg) | 0.07 | 0.098 |
+| Manganese (mg) | 0.032 | 0.0448 |
+| Selenium (µg) | 0.2 | 0.28 |
+| Iodine (µg) | Not reported | Not reported |
+| Water (g) | 84.1 | 117.7 |
+| Folate, total (µg; not DFE) | 6 | 8.4 |
+
+## Source comparisons and disagreements
+
+[CoFID 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), **14-321: Pears, raw, flesh and skin**. Scope: 22 samples, autumn and winter, UK grown and imported, pre-packed and loose, including Conference, Comice, Concorde, Rocha and Green Williams. Listed provenance: DH, Nutrient analysis of fruit and vegetables, 2013. Original component-level independence has not yet been verified.
+
+Screened 19 compatible numeric measures: protein, fat/fatty-acid totals, sugars, fiber, B/C vitamins, minerals and water where both sources report them. The table flags differences above 20% relative to the primary value and zero-versus-positive results, with absolute and serving impact. This is not statistical significance. Energy/carbohydrate systems, vitamin A/E expressions and folate definitions are not assumed interchangeable; `Tr`, `N` and blanks are not zero. Food/variety differences described above also limit comparison.
+
+| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
+| --- | --- | --- | --- | --- | --- |
+| Protein (g) | 0.38 | 0.3 | -0.08 | -21.1% | -0.112 |
+| Total fat (g) | 0.16 | 0.1 | -0.06 | -37.5% | -0.084 |
+| Vitamin C (mg) | 4.4 | 3 | -1.4 | -31.8% | -1.96 |
+| Thiamin/B1 (mg) | 0.012 | 0.03 | 0.018 | +150.0% | 0.0252 |
+| Riboflavin/B2 (mg) | 0.026 | 0.04 | 0.014 | +53.8% | 0.0196 |
+| Niacin/B3 (mg) | 0.164 | 0.2 | 0.036 | +22.0% | 0.0504 |
+| Vitamin B6 (mg) | 0.026 | 0.04 | 0.014 | +53.8% | 0.0196 |
+| Potassium (mg) | 87 | 105 | 18 | +20.7% | 25.2 |
+| Sodium (mg) | 7 | 1 | -6 | -85.7% | -8.4 |
+| Zinc (mg) | 0.07 | 0.1 | 0.03 | +42.9% | 0.042 |
+| Copper (mg) | 0.07 | 0.05 | -0.02 | -28.6% | -0.028 |
+| Manganese (mg) | 0.032 | 0.05 | 0.018 | +56.2% | 0.0252 |
+
+B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA reports pantothenic acid. These values are excluded from the percentage screen and retained separately; no conversion is assumed. See [[health/nutrition/nutrition-methodology|nutrient definitions]].
+
+| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
+| --- | --- | --- | --- |
+| USDA 746773 | Pantothenic acid (mg) | 0.042 | 0.0588 |
+| CoFID 14-321 | Calcium D-pantothenate (mg) | 0.08 | 0.112 |
+
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.

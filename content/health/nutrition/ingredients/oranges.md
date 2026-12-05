@@ -8,4 +8,105 @@ aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
+nutrient_status: needs-review
+aip_review_status: pending
+aip_food_groups:
+  - Fruits
+nutrition_basis_g: 100
+nutrition_form: "Oranges, raw, navels"
+nutrition_provider: USDA
+nutrition_record_id: "746771"
+nutrition_fdc_id: 746771
+nutrition_dataset: "Foundation; October 2026"
+nutrition_source: https://fdc.nal.usda.gov/food-details/746771/nutrients
+nutrition_checked_on: 2026-12-05
+nutrition_serving_g: 140.0
+nutrition_comparison_status: unresolved
+energy_kcal_100g: 47.0
+protein_g_100g: 0.91
+fiber_g_100g: 2.0
+fat_g_100g: 0.15
+nutrition_energy_method: "USDA reported; method unspecified"
 ---
+
+## Nutrients
+
+Reference profile: **Oranges, raw, navels**. Raw navel-orange flesh. UK mixed oranges are a near-match; juice is a different ingredient.
+
+Source: [USDA FoodData Central 746771](https://fdc.nal.usda.gov/food-details/746771/nutrients), Foundation; October 2026; record published 12/16/2019; checked December 5, 2026. Publication is not measurement date; underlying sample/analysis dates remain unverified.
+
+Serving: USDA reference amount (USDA record), **140 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
+
+| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (140 g), calculated |
+| --- | --- | --- |
+| Energy (kcal) | 47 | 65.8 |
+| Protein (g) | 0.91 | 1.274 |
+| Total carbohydrate, by difference (g) | 11.8 | 16.52 |
+| Dietary fiber (g) | 2 | 2.8 |
+| Total sugars (g) | 8.57 | 12 |
+| Added sugars (g) | Not reported | Not reported |
+| Total fat (g) | 0.15 | 0.21 |
+| Saturated fat (g) | Not reported | Not reported |
+| Monounsaturated fat (g) | Not reported | Not reported |
+| Polyunsaturated fat (g) | Not reported | Not reported |
+| Cholesterol (mg) | Not reported | Not reported |
+| ALA (g) | Not reported | Not reported |
+| EPA (g) | Not reported | Not reported |
+| DHA (g) | Not reported | Not reported |
+| Vitamin A (µg RAE) | Not reported | Not reported |
+| Vitamin C (mg) | 59.1 | 82.74 |
+| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
+| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
+| Vitamin K, phylloquinone (µg) | 0 | 0 |
+| Thiamin/B1 (mg) | 0.068 | 0.0952 |
+| Riboflavin/B2 (mg) | 0.051 | 0.0714 |
+| Niacin/B3 (mg) | 0.425 | 0.595 |
+| Pantothenic acid/B5 (mg) | 0.261 | 0.3654 |
+| Vitamin B6 (mg) | 0.079 | 0.1106 |
+| Folate (µg DFE) | Not reported | Not reported |
+| Vitamin B12 (µg) | Not reported | Not reported |
+| Choline (mg) | Not reported | Not reported |
+| Calcium (mg) | 43 | 60.2 |
+| Iron (mg) | 0.33 | 0.462 |
+| Magnesium (mg) | 10.7 | 14.98 |
+| Phosphorus (mg) | 23 | 32.2 |
+| Potassium (mg) | 166 | 232.4 |
+| Sodium (mg) | 9 | 12.6 |
+| Zinc (mg) | 0.11 | 0.154 |
+| Copper (mg) | 0.064 | 0.0896 |
+| Manganese (mg) | 0.029 | 0.0406 |
+| Selenium (µg) | 0 | 0 |
+| Iodine (µg) | Not reported | Not reported |
+| Water (g) | 86.7 | 121.4 |
+| Folate, total (µg; not DFE) | 25 | 35 |
+
+## Source comparisons and disagreements
+
+[CoFID 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), **14-327: Oranges, flesh only**. Scope: 22 samples, early and late winter, including Navel and Valencia. Listed provenance: DH, Nutrient analysis of fruit and vegetables, 2013. Original component-level independence has not yet been verified.
+
+Screened 18 compatible numeric measures: protein, fat/fatty-acid totals, sugars, fiber, B/C vitamins, minerals and water where both sources report them. The table flags differences above 20% relative to the primary value and zero-versus-positive results, with absolute and serving impact. This is not statistical significance. Energy/carbohydrate systems, vitamin A/E expressions and folate definitions are not assumed interchangeable; `Tr`, `N` and blanks are not zero. Food/variety differences described above also limit comparison.
+
+| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
+| --- | --- | --- | --- | --- | --- |
+| Dietary fiber (g) | 2 | 1.2 | -0.8 | -40.0% | -1.12 |
+| Total fat (g) | 0.15 | 0.2 | 0.05 | +33.3% | 0.07 |
+| Thiamin/B1 (mg) | 0.068 | 0.22 | 0.152 | +223.5% | 0.2128 |
+| Riboflavin/B2 (mg) | 0.051 | 0.03 | -0.021 | -41.2% | -0.0294 |
+| Vitamin B6 (mg) | 0.079 | 0.05 | -0.029 | -36.7% | -0.0406 |
+| Calcium (mg) | 43 | 24 | -19 | -44.2% | -26.6 |
+| Iron (mg) | 0.33 | 0.11 | -0.22 | -66.7% | -0.308 |
+| Magnesium (mg) | 10.7 | 8 | -2.7 | -25.2% | -3.78 |
+| Phosphorus (mg) | 23 | 16 | -7 | -30.4% | -9.8 |
+| Potassium (mg) | 166 | 122 | -44 | -26.5% | -61.6 |
+| Sodium (mg) | 9 | 1 | -8 | -88.9% | -11.2 |
+| Copper (mg) | 0.064 | 0.03 | -0.034 | -53.1% | -0.0476 |
+| Manganese (mg) | 0.029 | 0.02 | -0.009 | -31.0% | -0.0126 |
+
+B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA reports pantothenic acid. These values are excluded from the percentage screen and retained separately; no conversion is assumed. See [[health/nutrition/nutrition-methodology|nutrient definitions]].
+
+| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
+| --- | --- | --- | --- |
+| USDA 746771 | Pantothenic acid (mg) | 0.261 | 0.3654 |
+| CoFID 14-327 | Calcium D-pantothenate (mg) | 0.27 | 0.378 |
+
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.

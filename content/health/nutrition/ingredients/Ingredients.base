@@ -15,6 +15,26 @@ properties:
     displayName: AIP stage
   note.aip_source:
     displayName: AIP recorded source
+  note.nutrient_status:
+    displayName: Nutrient research
+  note.nutrition_form:
+    displayName: Reference food / form
+  note.nutrition_checked_on:
+    displayName: Nutrients checked
+  note.nutrition_comparison_status:
+    displayName: Source comparison
+  note.aip_food_groups:
+    displayName: AIP source groups
+  note.energy_kcal_100g:
+    displayName: kcal / 100 g
+  note.nutrition_energy_method:
+    displayName: Energy basis
+  note.protein_g_100g:
+    displayName: Protein g / 100 g
+  note.fiber_g_100g:
+    displayName: Fiber g / 100 g
+  note.fat_g_100g:
+    displayName: Fat g / 100 g
 views:
   - type: table
     name: Ingredients
@@ -24,6 +44,18 @@ views:
       - smoothie_status
       - aip_status
       - aip_stage
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Excellent
+    filters:
+      and:
+        - note.smoothie_status == "excellent"
+    order:
+      - file.name
+      - category
+      - smoothie_status
     sort:
       - property: file.name
         direction: ASC
@@ -138,6 +170,239 @@ views:
       - aip_status
       - aip_stage
       - aip_source
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Nutrient Coverage
+    order:
+      - file.name
+      - nutrient_status
+      - nutrition_form
+      - nutrition_comparison_status
+      - nutrition_checked_on
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Nutrient Research Queue
+    filters:
+      and:
+        - note.nutrient_status != "complete"
+    order:
+      - file.name
+      - nutrient_status
+      - nutrition_comparison_status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Nutrient Comparison
+    filters:
+      and:
+        - note.nutrition_basis_g == 100
+    order:
+      - file.name
+      - nutrition_form
+      - nutrient_status
+      - energy_kcal_100g
+      - nutrition_energy_method
+      - protein_g_100g
+      - fiber_g_100g
+      - fat_g_100g
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Food Groups
+    filters:
+      and:
+        - '!list(note.aip_food_groups).isEmpty()'
+    order:
+      - file.name
+      - aip_food_groups
+      - aip_status
+      - aip_stage
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Spices
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Spices")
+    order:
+      - file.name
+      - aip_food_groups
+      - aip_status
+      - aip_stage
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Nuts and Seeds
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Nuts and Seeds")
+    order:
+      - file.name
+      - aip_food_groups
+      - aip_status
+      - aip_stage
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Vegetables
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Vegetables")
+    order:
+      - file.name
+      - aip_food_groups
+      - nutrient_status
+      - aip_status
+      - aip_stage
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Fruits
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Fruits")
+    order:
+      - file.name
+      - aip_food_groups
+      - nutrient_status
+      - aip_status
+      - aip_stage
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Fats
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Fats")
+    order:
+      - file.name
+      - aip_food_groups
+      - nutrient_status
+      - aip_status
+      - aip_stage
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Herbs & Spices
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Herbs & Spices")
+    order:
+      - file.name
+      - aip_food_groups
+      - nutrient_status
+      - aip_status
+      - aip_stage
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Non-Dairy
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Non-Dairy")
+    order:
+      - file.name
+      - aip_food_groups
+      - nutrient_status
+      - aip_status
+      - aip_stage
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Sweeteners
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Sweeteners")
+    order:
+      - file.name
+      - aip_food_groups
+      - nutrient_status
+      - aip_status
+      - aip_stage
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Vinegars
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Vinegars")
+    order:
+      - file.name
+      - aip_food_groups
+      - nutrient_status
+      - aip_status
+      - aip_stage
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Nightshade Vegetables
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Nightshade Vegetables")
+    order:
+      - file.name
+      - aip_food_groups
+      - nutrient_status
+      - aip_status
+      - aip_stage
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Grains and Pseudo-Grains
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Grains and Pseudo-Grains")
+    order:
+      - file.name
+      - aip_food_groups
+      - nutrient_status
+      - aip_status
+      - aip_stage
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Legumes
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Legumes")
+    order:
+      - file.name
+      - aip_food_groups
+      - nutrient_status
+      - aip_status
+      - aip_stage
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Artificial Sweeteners
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Artificial Sweeteners")
+    order:
+      - file.name
+      - aip_food_groups
+      - nutrient_status
+      - aip_status
+      - aip_stage
     sort:
       - property: file.name
         direction: ASC

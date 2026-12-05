@@ -8,8 +8,103 @@ aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
+nutrient_status: needs-review
+aip_review_status: pending
+aip_food_groups:
+  - Vegetables
+nutrition_basis_g: 100
+nutrition_form: "Cauliflower, raw"
+nutrition_provider: USDA
+nutrition_record_id: "2685573"
+nutrition_fdc_id: 2685573
+nutrition_dataset: "Foundation; October 2026"
+nutrition_source: https://fdc.nal.usda.gov/food-details/2685573/nutrients
+nutrition_checked_on: 2026-12-05
+nutrition_serving_g: 85.0
+nutrition_comparison_status: unresolved
+energy_kcal_100g: 22.9
+protein_g_100g: 1.64
+fiber_g_100g: 1.95
+fat_g_100g: 0.238
+nutrition_energy_method: "Atwater specific factors"
 ---
 
 ## Notes
 
 Cauliflower: Marketside, ready to eat.
+
+## Nutrients
+
+Reference profile: **Cauliflower, raw**. Raw cauliflower reference; not a branded ready-to-eat assay or cooked/frozen cauliflower.
+
+Source: [USDA FoodData Central 2685573](https://fdc.nal.usda.gov/food-details/2685573/nutrients), Foundation; October 2026; record published 4/18/2024; checked December 5, 2026. Publication is not measurement date; underlying sample/analysis dates remain unverified.
+
+Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
+
+| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (85 g), calculated |
+| --- | --- | --- |
+| Energy, Atwater specific factors (kcal) | 22.9 | 19.46 |
+| Protein (g) | 1.64 | 1.394 |
+| Total carbohydrate, by difference (g) | 4.72 | 4.012 |
+| Dietary fiber (g) | 1.95 | 1.657 |
+| Total sugars (g) | Not reported | Not reported |
+| Added sugars (g) | Not reported | Not reported |
+| Total fat (g) | 0.238 | 0.2023 |
+| Saturated fat (g) | Not reported | Not reported |
+| Monounsaturated fat (g) | Not reported | Not reported |
+| Polyunsaturated fat (g) | Not reported | Not reported |
+| Cholesterol (mg) | Not reported | Not reported |
+| ALA (g) | Not reported | Not reported |
+| EPA (g) | Not reported | Not reported |
+| DHA (g) | Not reported | Not reported |
+| Vitamin A (µg RAE) | Not reported | Not reported |
+| Vitamin C (mg) | 67.1 | 57.03 |
+| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
+| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
+| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
+| Thiamin/B1 (mg) | Not reported | Not reported |
+| Riboflavin/B2 (mg) | Not reported | Not reported |
+| Niacin/B3 (mg) | Not reported | Not reported |
+| Pantothenic acid/B5 (mg) | Not reported | Not reported |
+| Vitamin B6 (mg) | Not reported | Not reported |
+| Folate (µg DFE) | Not reported | Not reported |
+| Vitamin B12 (µg) | Not reported | Not reported |
+| Choline (mg) | Not reported | Not reported |
+| Calcium (mg) | 20.4 | 17.34 |
+| Iron (mg) | 0.334 | 0.2839 |
+| Magnesium (mg) | 14.2 | 12.07 |
+| Phosphorus (mg) | 39.7 | 33.75 |
+| Potassium (mg) | 274 | 232.9 |
+| Sodium (mg) | 20 | 17 |
+| Zinc (mg) | 0.234 | 0.1989 |
+| Copper (mg) | 0.024 | 0.0204 |
+| Manganese (mg) | 0.141 | 0.1198 |
+| Selenium (µg) | Not reported | Not reported |
+| Iodine (µg) | Not reported | Not reported |
+| Water (g) | 92.7 | 78.8 |
+| Folate, total (µg; not DFE) | 97 | 82.45 |
+| Energy, Atwater general factors (kcal; alternative) | 27.6 | 23.46 |
+
+## Source comparisons and disagreements
+
+[CoFID 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), **13-512: Cauliflower, raw**. Scope: 22 samples, autumn and winter, UK grown and imported, pre-packed and loose. Listed provenance: DH, Nutrient analysis of fruit and vegetables, 2013. Original component-level independence has not yet been verified.
+
+Screened 14 compatible numeric measures: protein, fat/fatty-acid totals, sugars, fiber, B/C vitamins, minerals and water where both sources report them. The table flags differences above 20% relative to the primary value and zero-versus-positive results, with absolute and serving impact. This is not statistical significance. Energy/carbohydrate systems, vitamin A/E expressions and folate definitions are not assumed interchangeable; `Tr`, `N` and blanks are not zero. Food/variety differences described above also limit comparison.
+
+| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
+| --- | --- | --- | --- | --- | --- |
+| Protein (g) | 1.64 | 2.5 | 0.86 | +52.4% | 0.731 |
+| Total fat (g) | 0.238 | 0.4 | 0.162 | +68.1% | 0.1377 |
+| Iron (mg) | 0.334 | 0.42 | 0.086 | +25.7% | 0.0731 |
+| Sodium (mg) | 20 | 7 | -13 | -65.0% | -11.05 |
+| Zinc (mg) | 0.234 | 0.3 | 0.066 | +28.2% | 0.0561 |
+| Copper (mg) | 0.024 | 0.03 | 0.006 | +25.0% | 0.0051 |
+
+B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA reports pantothenic acid. These values are excluded from the percentage screen and retained separately; no conversion is assumed. See [[health/nutrition/nutrition-methodology|nutrient definitions]].
+
+| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
+| --- | --- | --- | --- |
+| USDA 2685573 | Pantothenic acid (mg) | Not reported | Not reported |
+| CoFID 13-512 | Calcium D-pantothenate (mg) | 1.04 | 0.884 |
+
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.

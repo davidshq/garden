@@ -1,0 +1,89 @@
+---
+title: Radicchio
+type: ingredient
+category: vegetable
+aip_status: allowed
+aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+tags:
+  - nutrition
+nutrient_status: needs-review
+aip_review_status: pending
+aip_food_groups:
+  - Vegetables
+nutrition_basis_g: 100
+nutrition_form: "Radicchio, raw"
+nutrition_provider: USDA
+nutrition_record_id: "2747664"
+nutrition_fdc_id: 2747664
+nutrition_dataset: "Foundation; October 2026"
+nutrition_source: https://fdc.nal.usda.gov/food-details/2747664/nutrients
+nutrition_checked_on: 2026-12-05
+nutrition_serving_g: 100.0
+nutrition_comparison_status: single-source
+energy_kcal_100g: 26.4
+protein_g_100g: 1.31
+fiber_g_100g: 2.11
+fat_g_100g: 0.143
+nutrition_energy_method: "Atwater general factors"
+---
+
+## Nutrients
+
+Reference profile: **Radicchio, raw**. Raw radicchio; no suitable CoFID comparator was selected.
+
+Source: [USDA FoodData Central 2747664](https://fdc.nal.usda.gov/food-details/2747664/nutrients), Foundation; October 2026; record published 12/18/2025; checked December 5, 2026. Publication is not measurement date; underlying sample/analysis dates remain unverified.
+
+Serving: weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference), **100 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
+
+| Nutrient | Per 100 g | Per weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference) (100 g), calculated |
+| --- | --- | --- |
+| Energy, Atwater general factors (kcal) | 26.4 | 26.4 |
+| Protein (g) | 1.31 | 1.31 |
+| Total carbohydrate, by difference (g) | 4.96 | 4.96 |
+| Dietary fiber (g) | 2.11 | 2.11 |
+| Total sugars (g) | 2.25 | 2.25 |
+| Added sugars (g) | Not reported | Not reported |
+| Total fat (g) | 0.143 | 0.143 |
+| Saturated fat (g) | Not reported | Not reported |
+| Monounsaturated fat (g) | Not reported | Not reported |
+| Polyunsaturated fat (g) | Not reported | Not reported |
+| Cholesterol (mg) | Not reported | Not reported |
+| ALA (g) | Not reported | Not reported |
+| EPA (g) | Not reported | Not reported |
+| DHA (g) | Not reported | Not reported |
+| Vitamin A (µg RAE) | Not reported | Not reported |
+| Vitamin C (mg) | 6.18 | 6.18 |
+| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
+| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
+| Vitamin K, phylloquinone (µg) | 12.1 | 12.1 |
+| Thiamin/B1 (mg) | Not reported | Not reported |
+| Riboflavin/B2 (mg) | Not reported | Not reported |
+| Niacin/B3 (mg) | Not reported | Not reported |
+| Pantothenic acid/B5 (mg) | Not reported | Not reported |
+| Vitamin B6 (mg) | Not reported | Not reported |
+| Folate (µg DFE) | Not reported | Not reported |
+| Vitamin B12 (µg) | Not reported | Not reported |
+| Choline (mg) | Not reported | Not reported |
+| Calcium (mg) | 30.9 | 30.9 |
+| Iron (mg) | 0.401 | 0.401 |
+| Magnesium (mg) | 13 | 13 |
+| Phosphorus (mg) | 35.5 | 35.5 |
+| Potassium (mg) | 335 | 335 |
+| Sodium (mg) | 8.08 | 8.08 |
+| Zinc (mg) | 0.2 | 0.2 |
+| Copper (mg) | 0.059 | 0.059 |
+| Manganese (mg) | 0.301 | 0.301 |
+| Selenium (µg) | Not reported | Not reported |
+| Iodine (µg) | Not reported | Not reported |
+| Water (g) | 92.8 | 92.8 |
+| Folate, total (µg; not DFE) | 117 | 117 |
+
+## Source comparisons and disagreements
+
+No compatible CoFID comparison selected. Seek another national database, a matching product label, or an appropriate analytical study.
+
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows.
+
+## Recorded AIP assessment
+
+The allowed status is copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.

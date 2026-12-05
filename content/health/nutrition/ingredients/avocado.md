@@ -8,6 +8,24 @@ aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
+nutrient_status: needs-review
+aip_review_status: pending
+aip_food_groups:
+  - Fruits
+nutrition_basis_g: 100
+nutrition_form: "Avocado, Hass, peeled, raw"
+nutrition_provider: USDA
+nutrition_record_id: "2710824"
+nutrition_fdc_id: 2710824
+nutrition_dataset: "Foundation; October 2026"
+nutrition_source: https://fdc.nal.usda.gov/food-details/2710824/nutrients
+nutrition_checked_on: 2026-12-05
+nutrition_serving_g: 140.0
+nutrition_comparison_status: unresolved
+energy_kcal_100g: 206
+protein_g_100g: 1.81
+fat_g_100g: 20.3
+nutrition_energy_method: "Atwater specific factors"
 ---
 
 ## Product prices
@@ -32,3 +50,81 @@ or fluid volume before converting quantities.
 ## Weight estimate
 
 One avocado is roughly 150 grams. Source and measurement conditions were not recorded.
+
+## Nutrients
+
+Reference profile: **Avocado, Hass, peeled, raw**. Raw peeled Hass flesh, matched to a UK Hass reference. Other cultivars and prepared guacamole are different profiles.
+
+Source: [USDA FoodData Central 2710824](https://fdc.nal.usda.gov/food-details/2710824/nutrients), Foundation; October 2026; record published 10/31/2024; checked December 5, 2026. Publication is not measurement date; underlying sample/analysis dates remain unverified.
+
+Serving: USDA reference amount (USDA record), **140 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
+
+| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (140 g), calculated |
+| --- | --- | --- |
+| Energy, Atwater specific factors (kcal) | 206 | 288.4 |
+| Protein (g) | 1.81 | 2.534 |
+| Total carbohydrate, by difference (g) | 8.32 | 11.65 |
+| Dietary fiber (g) | Not reported | Not reported |
+| Total sugars (g) | Not reported | Not reported |
+| Added sugars (g) | Not reported | Not reported |
+| Total fat (g) | 20.3 | 28.42 |
+| Saturated fat (g) | 4.15 | 5.81 |
+| Monounsaturated fat (g) | 14.7 | 20.58 |
+| Polyunsaturated fat (g) | 2.8 | 3.92 |
+| Cholesterol (mg) | Not reported | Not reported |
+| ALA (g) | Not reported | Not reported |
+| EPA (g) | Not reported | Not reported |
+| DHA (g) | Not reported | Not reported |
+| Vitamin A (µg RAE) | Not reported | Not reported |
+| Vitamin C (mg) | 0 | 0 |
+| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
+| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
+| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
+| Thiamin/B1 (mg) | Not reported | Not reported |
+| Riboflavin/B2 (mg) | Not reported | Not reported |
+| Niacin/B3 (mg) | Not reported | Not reported |
+| Pantothenic acid/B5 (mg) | Not reported | Not reported |
+| Vitamin B6 (mg) | 0.167 | 0.2338 |
+| Folate (µg DFE) | Not reported | Not reported |
+| Vitamin B12 (µg) | Not reported | Not reported |
+| Choline (mg) | Not reported | Not reported |
+| Calcium (mg) | 14.5 | 20.3 |
+| Iron (mg) | 0.613 | 0.8582 |
+| Magnesium (mg) | 32.8 | 45.92 |
+| Phosphorus (mg) | 42.4 | 59.36 |
+| Potassium (mg) | 576 | 806.4 |
+| Sodium (mg) | 0 | 0 |
+| Zinc (mg) | 0.46 | 0.644 |
+| Copper (mg) | 0.285 | 0.399 |
+| Manganese (mg) | 0.197 | 0.2758 |
+| Selenium (µg) | Not reported | Not reported |
+| Iodine (µg) | Not reported | Not reported |
+| Water (g) | 67 | 93.8 |
+| Folate, total (µg; not DFE) | 129 | 180.6 |
+| Energy, Atwater general factors (kcal; alternative) | 223 | 312.2 |
+
+## Source comparisons and disagreements
+
+[CoFID 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), **14-386: Avocado, Hass, flesh only**. Scope: 11 samples, imported, Hass variety, ripe and ripen at home. Listed provenance: PHE, Nutrient analysis of fresh and processed fruit and vegetables with respect to fibre, 2017. Original component-level independence has not yet been verified.
+
+Screened 17 compatible numeric measures: protein, fat/fatty-acid totals, sugars, fiber, B/C vitamins, minerals and water where both sources report them. The table flags differences above 20% relative to the primary value and zero-versus-positive results, with absolute and serving impact. This is not statistical significance. Energy/carbohydrate systems, vitamin A/E expressions and folate definitions are not assumed interchangeable; `Tr`, `N` and blanks are not zero. Food/variety differences described above also limit comparison.
+
+| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
+| --- | --- | --- | --- | --- | --- |
+| Monounsaturated fat (g) | 14.7 | 9.98 | -4.72 | -32.1% | -6.608 |
+| Vitamin C (mg) | 0 | 1 | 1 | Zero vs positive | 1.4 |
+| Vitamin B6 (mg) | 0.167 | 0.3 | 0.133 | +79.6% | 0.1862 |
+| Calcium (mg) | 14.5 | 19 | 4.5 | +31.0% | 6.3 |
+| Phosphorus (mg) | 42.4 | 57 | 14.6 | +34.4% | 20.44 |
+| Sodium (mg) | 0 | 7 | 7 | Zero vs positive | 9.8 |
+| Zinc (mg) | 0.46 | 0.6 | 0.14 | +30.4% | 0.196 |
+| Manganese (mg) | 0.197 | 0.28 | 0.083 | +42.1% | 0.1162 |
+
+B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA reports pantothenic acid. These values are excluded from the percentage screen and retained separately; no conversion is assumed. See [[health/nutrition/nutrition-methodology|nutrient definitions]].
+
+| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
+| --- | --- | --- | --- |
+| USDA 2710824 | Pantothenic acid (mg) | Not reported | Not reported |
+| CoFID 14-386 | Calcium D-pantothenate (mg) | 1.34 | 1.876 |
+
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.

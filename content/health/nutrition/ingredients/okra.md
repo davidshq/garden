@@ -1,0 +1,110 @@
+---
+title: Okra
+type: ingredient
+category: vegetable
+aip_status: allowed
+aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+tags:
+  - nutrition
+nutrient_status: needs-review
+aip_review_status: pending
+aip_food_groups:
+  - Vegetables
+nutrition_basis_g: 100
+nutrition_form: "Okra, raw"
+nutrition_provider: USDA
+nutrition_record_id: "169260"
+nutrition_fdc_id: 169260
+nutrition_dataset: "SR Legacy; April 2018"
+nutrition_source: https://fdc.nal.usda.gov/food-details/169260/nutrients
+nutrition_checked_on: 2026-12-05
+nutrition_serving_g: 95.0
+nutrition_comparison_status: unresolved
+energy_kcal_100g: 33.0
+protein_g_100g: 1.93
+fiber_g_100g: 3.2
+fat_g_100g: 0.19
+nutrition_energy_method: "USDA reported; method unspecified"
+---
+
+## Nutrients
+
+Reference profile: **Okra, raw**. Raw okra; not fried, canned, or cooked okra.
+
+Source: [USDA FoodData Central 169260](https://fdc.nal.usda.gov/food-details/169260/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026. Publication is not measurement date; underlying sample/analysis dates remain unverified.
+
+Serving: 8  pods (3" long) (USDA record), **95 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
+
+| Nutrient | Per 100 g | Per 8  pods (3" long) (USDA record) (95 g), calculated |
+| --- | --- | --- |
+| Energy (kcal) | 33 | 31.35 |
+| Protein (g) | 1.93 | 1.833 |
+| Total carbohydrate, by difference (g) | 7.45 | 7.077 |
+| Dietary fiber (g) | 3.2 | 3.04 |
+| Total sugars (g) | 1.48 | 1.406 |
+| Added sugars (g) | Not reported | Not reported |
+| Total fat (g) | 0.19 | 0.1805 |
+| Saturated fat (g) | 0.026 | 0.0247 |
+| Monounsaturated fat (g) | 0.017 | 0.01615 |
+| Polyunsaturated fat (g) | 0.027 | 0.02565 |
+| Cholesterol (mg) | 0 | 0 |
+| ALA (g) | Not reported | Not reported |
+| EPA (g) | 0 | 0 |
+| DHA (g) | 0 | 0 |
+| Vitamin A (µg RAE) | 36 | 34.2 |
+| Vitamin C (mg) | 23 | 21.85 |
+| Vitamin D, D2 + D3 (µg) | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg) | 0.27 | 0.2565 |
+| Vitamin K, phylloquinone (µg) | 31.3 | 29.73 |
+| Thiamin/B1 (mg) | 0.2 | 0.19 |
+| Riboflavin/B2 (mg) | 0.06 | 0.057 |
+| Niacin/B3 (mg) | 1 | 0.95 |
+| Pantothenic acid/B5 (mg) | 0.245 | 0.2327 |
+| Vitamin B6 (mg) | 0.215 | 0.2043 |
+| Folate (µg DFE) | 60 | 57 |
+| Vitamin B12 (µg) | 0 | 0 |
+| Choline (mg) | 12.3 | 11.69 |
+| Calcium (mg) | 82 | 77.9 |
+| Iron (mg) | 0.62 | 0.589 |
+| Magnesium (mg) | 57 | 54.15 |
+| Phosphorus (mg) | 61 | 57.95 |
+| Potassium (mg) | 299 | 284.1 |
+| Sodium (mg) | 7 | 6.65 |
+| Zinc (mg) | 0.58 | 0.551 |
+| Copper (mg) | 0.109 | 0.1036 |
+| Manganese (mg) | 0.788 | 0.7486 |
+| Selenium (µg) | 0.7 | 0.665 |
+| Iodine (µg) | Not reported | Not reported |
+| Water (g) | 89.6 | 85.12 |
+
+## Source comparisons and disagreements
+
+[CoFID 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), **13-300: Okra, raw**. Scope: Analysis and literature sources. Ends trimmed. Listed provenance: Reviewed 2013. IFR, The nutritional composition of retail vegetables in the UK, 1984-1987. Original component-level independence has not yet been verified.
+
+Screened 22 compatible numeric measures: protein, fat/fatty-acid totals, sugars, fiber, B/C vitamins, minerals and water where both sources report them. The table flags differences above 20% relative to the primary value and zero-versus-positive results, with absolute and serving impact. This is not statistical significance. Energy/carbohydrate systems, vitamin A/E expressions and folate definitions are not assumed interchangeable; `Tr`, `N` and blanks are not zero. Food/variety differences described above also limit comparison.
+
+| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
+| --- | --- | --- | --- | --- | --- |
+| Protein (g) | 1.93 | 2.8 | 0.87 | +45.1% | 0.8265 |
+| Total sugars (g) | 1.48 | 2.5 | 1.02 | +68.9% | 0.969 |
+| Total fat (g) | 0.19 | 1 | 0.81 | +426.3% | 0.7695 |
+| Saturated fat (g) | 0.026 | 0.3 | 0.274 | +1053.8% | 0.2603 |
+| Monounsaturated fat (g) | 0.017 | 0.1 | 0.083 | +488.2% | 0.07885 |
+| Polyunsaturated fat (g) | 0.027 | 0.3 | 0.273 | +1011.1% | 0.2593 |
+| Calcium (mg) | 82 | 160 | 78 | +95.1% | 74.1 |
+| Iron (mg) | 0.62 | 1.1 | 0.48 | +77.4% | 0.456 |
+| Magnesium (mg) | 57 | 71 | 14 | +24.6% | 13.3 |
+| Selenium (µg) | 0.7 | 1 | 0.3 | +42.9% | 0.285 |
+
+B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA reports pantothenic acid. These values are excluded from the percentage screen and retained separately; no conversion is assumed. See [[health/nutrition/nutrition-methodology|nutrient definitions]].
+
+| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
+| --- | --- | --- | --- |
+| USDA 169260 | Pantothenic acid (mg) | 0.245 | 0.2327 |
+| CoFID 13-300 | Calcium D-pantothenate (mg) | 0.25 | 0.2375 |
+
+**Profile decision and remaining research:** Retain this Legacy reference provisionally: no appropriately matched Foundation entry was selected in the downloaded release. A different preparation, fortified juice, flour, or variety is not a direct replacement. Assess the alternative’s underlying age, sampling and nutrient methods before replacing individual values. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.
+
+## Recorded AIP assessment
+
+The allowed status is copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.

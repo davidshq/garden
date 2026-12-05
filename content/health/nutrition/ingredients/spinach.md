@@ -8,12 +8,32 @@ aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
+nutrient_status: needs-review
+aip_review_status: pending
+aip_food_groups:
+  - Vegetables
+nutrition_basis_g: 100
+nutrition_form: "Spinach, baby"
+nutrition_provider: USDA
+nutrition_record_id: "1999632"
+nutrition_fdc_id: 1999632
+nutrition_dataset: "Foundation; downloaded 2026-12-05"
+nutrition_source: https://fdc.nal.usda.gov/food-details/1999632/nutrients
+nutrition_checked_on: 2026-12-05
+nutrition_serving_g: 85
+nutrition_comparison_status: unresolved
+energy_kcal_100g: 20.7
+protein_g_100g: 2.85
+fiber_g_100g: 1.56
+fat_g_100g: 0.619
+nutrition_energy_method: "Atwater specific factors"
 ---
 
 ## Nutrition sources and open questions
 
 Open question: oxalates; no source or conclusion recorded. The [[health/nutrition/nutrition-methodology|nutrition source notes]]
-identify USDA FoodData Central generally, but no spinach-specific record was selected.
+identify USDA FoodData Central generally. The profile below now selects a baby-spinach
+record; the oxalate question remains open.
 
 ## Preparation and measured conversions
 
@@ -50,3 +70,84 @@ are weight unless marked fl oz; blank values were not recorded.
 | Marketside Fresh Baby Spinach                | 11 oz | $3.64 | $0.33 | 12/4/25 |
 | Great Value Chopped Spinach (Frozen)         | 12 oz | $1.26 | $0.11 | 12/4/25 |
 | Great Value Organic Chopped Spinach (Frozen) | 10 oz | $2.24 | $0.22 | 12/4/25 |
+
+## Nutrients
+
+Reference profile: **Spinach, baby**. This is a fresh/raw reference, not a cooked, frozen, or pre-blended recipe profile.
+
+Source: [USDA FoodData Central 1999632](https://fdc.nal.usda.gov/food-details/1999632/nutrients), Foundation, record published 10/28/2021; retrieved December 5, 2026. Dataset release: October 2026. Underlying sample/analysis dates have not yet been verified. Serving weight: USDA reference portion, 85 g, from this USDA record.
+
+Values refer to edible food. Serving values are calculated from the unrounded source amounts. `Not reported` is missing data; reported zero is retained and does not establish an analytical absence. No untyped 18:3 fatty acid is relabeled as ALA. See [[health/nutrition/nutrition-methodology|methodology]].
+
+| Nutrient | Per 100 g | Per USDA reference portion (85 g), calculated |
+| --- | --- | --- |
+| Energy, Atwater specific factors (kcal) | 20.7 | 17.59 |
+| Protein (g) | 2.85 | 2.422 |
+| Total carbohydrate, by difference (g) | 2.41 | 2.049 |
+| Dietary fiber (g) | 1.56 | 1.326 |
+| Total sugars (g) | Not reported | Not reported |
+| Added sugars (g) | Not reported | Not reported |
+| Total fat (g) | 0.619 | 0.5262 |
+| Saturated fat (g) | Not reported | Not reported |
+| Monounsaturated fat (g) | Not reported | Not reported |
+| Polyunsaturated fat (g) | Not reported | Not reported |
+| Cholesterol (mg) | Not reported | Not reported |
+| ALA (g) | Not reported | Not reported |
+| EPA (g) | Not reported | Not reported |
+| DHA (g) | Not reported | Not reported |
+| Vitamin A (µg RAE) | 283 | 240.6 |
+| Vitamin C (mg) | 26.5 | 22.52 |
+| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
+| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
+| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
+| Thiamin/B1 (mg) | 0.077 | 0.06545 |
+| Riboflavin/B2 (mg) | 0.194 | 0.1649 |
+| Niacin/B3 (mg) | 0.551 | 0.4683 |
+| Pantothenic acid/B5 (mg) | Not reported | Not reported |
+| Vitamin B6 (mg) | 0.195 | 0.1657 |
+| Folate (µg DFE) | Not reported | Not reported |
+| Vitamin B12 (µg) | Not reported | Not reported |
+| Choline (mg) | Not reported | Not reported |
+| Calcium (mg) | 68.4 | 58.14 |
+| Iron (mg) | 1.26 | 1.071 |
+| Magnesium (mg) | 92.9 | 78.97 |
+| Phosphorus (mg) | 39 | 33.15 |
+| Potassium (mg) | 582 | 494.7 |
+| Sodium (mg) | 111 | 94.35 |
+| Zinc (mg) | 0.447 | 0.3799 |
+| Copper (mg) | 0.082 | 0.0697 |
+| Manganese (mg) | 0.488 | 0.4148 |
+| Selenium (µg) | 0 | 0 |
+| Iodine (µg) | 0 | 0 |
+| Water (g) | 92.5 | 78.62 |
+| Folate, total (µg; not DFE) | 116 | 98.6 |
+| Energy, Atwater general factors (kcal; alternative) | 26.6 | 22.61 |
+
+## Source comparisons and disagreements
+
+Compared with [CoFID 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), food **13-521: Spinach, baby, raw**. CoFID lists this provenance: DH, Nutrient analysis of fruit and vegetables, 2013. These are database comparisons, not matched-sample experiments; individual nutrient provenance still needs checking.
+
+Screened protein, fat/fatty-acid totals, fiber, sugars, water, comparable B/C vitamins and minerals where both records supply numeric values. Carbohydrate, energy, vitamin A/E and folate definitions are not treated as interchangeable. The table shows differences over 20% relative to the USDA value, plus zero-versus-positive results. `Tr`, `N`, blank and unavailable CoFID values are not converted to zero. This is an editorial review screen, not statistical significance.
+
+| Nutrient | USDA /100 g | CoFID /100 g | CoFID − USDA /100 g | Relative difference | Difference per serving |
+| --- | --- | --- | --- | --- | --- |
+| Dietary fiber (g) | 1.56 | 1 | -0.56 | -35.9% | -0.476 |
+| Niacin/B3 (mg) | 0.551 | 1 | 0.449 | +81.5% | 0.3816 |
+| Vitamin B6 (mg) | 0.195 | 0.12 | -0.075 | -38.5% | -0.06375 |
+| Calcium (mg) | 68.4 | 119 | 50.6 | +74.0% | 43.01 |
+| Iron (mg) | 1.26 | 1.89 | 0.63 | +50.0% | 0.5355 |
+| Sodium (mg) | 111 | 30 | -81 | -73.0% | -68.85 |
+| Zinc (mg) | 0.447 | 0.9 | 0.453 | +101.3% | 0.3851 |
+| Copper (mg) | 0.082 | 0.16 | 0.078 | +95.1% | 0.0663 |
+| Manganese (mg) | 0.488 | 0.86 | 0.372 | +76.2% | 0.3162 |
+| Selenium (µg) | 0 | 5 | 5 | Zero vs positive | 4.25 |
+| Iodine (µg) | 0 | 4 | 4 | Zero vs positive | 3.4 |
+
+B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA reports pantothenic acid. These values are excluded from the percentage screen and retained separately; no conversion is assumed. See [[health/nutrition/nutrition-methodology|nutrient definitions]].
+
+| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
+| --- | --- | --- | --- |
+| USDA 1999632 | Pantothenic acid (mg) | Not reported | Not reported |
+| CoFID 13-521 | Calcium D-pantothenate (mg) | 0.28 | 0.238 |
+
+**Profile decision and open research:** Use the Foundation baby-spinach profile for the fresh reference; do not apply it to the frozen/microwaved blend. UK and US sampling, leaf maturity and water content may contribute to differences; the cause is unresolved. Foundation reports total folate but not DFE here. Its alternative energy calculation is shown separately.
