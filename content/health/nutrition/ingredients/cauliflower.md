@@ -8,7 +8,7 @@ aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
   - Vegetables
@@ -46,6 +46,8 @@ aip_modified_status: allowed
 nutrition_afcd_id: F002378
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Notes
@@ -66,29 +68,29 @@ Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible f
 | Protein (g) | 1.64 | 1.394 |
 | Total carbohydrate, by difference (g) | 4.72 | 4.012 |
 | Dietary fiber (g) | 1.95 | 1.657 |
-| Total sugars (g) | Not reported | Not reported |
-| Added sugars (g) | Not reported | Not reported |
+| Total sugars (g)[^nutrient-gap-usda-169986] | 1.91 | 1.623 |
+| Added sugars (g)[^nutrient-gap-afcd-F002378] | 0 | 0 |
 | Total fat (g) | 0.238 | 0.2023 |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
+| Saturated fat (g)[^nutrient-gap-usda-169986] | 0.13 | 0.1105 |
+| Monounsaturated fat (g)[^nutrient-gap-usda-169986] | 0.034 | 0.0289 |
+| Polyunsaturated fat (g)[^nutrient-gap-usda-169986] | 0.031 | 0.02635 |
+| Cholesterol (mg)[^nutrient-gap-usda-169986] | 0 | 0 |
+| ALA (g)[^nutrient-gap-usda-169986] | 0.015 | 0.01275 |
+| EPA (g)[^nutrient-gap-usda-169986] | 0 | 0 |
+| DHA (g)[^nutrient-gap-usda-169986] | 0 | 0 |
+| Vitamin A (µg RAE)[^nutrient-gap-usda-169986] | 0 | 0 |
 | Vitamin C (mg) | 67.1 | 57.03 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | Not reported | Not reported |
-| Riboflavin/B2 (mg) | Not reported | Not reported |
-| Niacin/B3 (mg) | Not reported | Not reported |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | Not reported | Not reported |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
-| Choline (mg) | Not reported | Not reported |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-169986] | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-169986] | 0.08 | 0.068 |
+| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-169986] | 15.5 | 13.18 |
+| Thiamin/B1 (mg)[^nutrient-gap-usda-169986] | 0.05 | 0.0425 |
+| Riboflavin/B2 (mg)[^nutrient-gap-usda-169986] | 0.06 | 0.051 |
+| Niacin/B3 (mg)[^nutrient-gap-usda-169986] | 0.507 | 0.4309 |
+| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-169986] | 0.667 | 0.5669 |
+| Vitamin B6 (mg)[^nutrient-gap-usda-169986] | 0.184 | 0.1564 |
+| Folate (µg DFE)[^nutrient-gap-usda-169986] | 57 | 48.45 |
+| Vitamin B12 (µg)[^nutrient-gap-usda-169986] | 0 | 0 |
+| Choline (mg)[^nutrient-gap-usda-169986] | 44.3 | 37.65 |
 | Calcium (mg) | 20.4 | 17.34 |
 | Iron (mg) | 0.334 | 0.2839 |
 | Magnesium (mg) | 14.2 | 12.07 |
@@ -98,11 +100,19 @@ Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible f
 | Zinc (mg) | 0.234 | 0.1989 |
 | Copper (mg) | 0.024 | 0.0204 |
 | Manganese (mg) | 0.141 | 0.1198 |
-| Selenium (µg) | Not reported | Not reported |
-| Iodine (µg) | Not reported | Not reported |
+| Selenium (µg)[^nutrient-gap-usda-169986] | 0.6 | 0.51 |
+| Iodine (µg)[^nutrient-gap-afcd-F002378] | 0 | 0 |
 | Water (g) | 92.7 | 78.8 |
 | Folate, total (µg; not DFE) | 97 | 82.45 |
 | Energy, Atwater general factors (kcal; alternative) | 27.6 | 23.46 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-usda-169986]: [USDA 169986](https://fdc.nal.usda.gov/food-details/169986/nutrients), Cauliflower, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-afcd-F002378]: [AFCD F002378](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Cauliflower, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -126,7 +136,7 @@ B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA r
 | USDA 2685573 | Pantothenic acid (mg) | Not reported | Not reported |
 | CoFID 13-512 | Calcium D-pantothenate (mg) | 1.04 | 0.884 |
 
-**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Previously missing rows now identify any compatible supplementary reference with a source footnote. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.
 
 ## Nutrition evidence review — December 5, 2026
 
@@ -134,7 +144,7 @@ Checked the selected Foundation record and the [official October 2026 CSV metada
 
 CoFID provenance was checked for 13-512. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **6 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **6 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 
@@ -161,7 +171,7 @@ Screened 14 compatible numeric pairs; 3 cross the existing editorial screen. Ene
 | Vitamin C (mg) | 67.1 | 42 | -25.1 | -37.41% | -21.335 | Sampling/method/food-match limits |
 | Sodium (mg) | 20 | 40 | 20 | +100.00% | 17 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

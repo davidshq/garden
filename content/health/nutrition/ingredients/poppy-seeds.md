@@ -7,7 +7,7 @@ aip_stage: 2
 aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
 tags:
   - nutrition
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
   - Nuts and Seeds
@@ -45,6 +45,8 @@ aip_core_stage: 2
 nutrition_afcd_id: F008211
 nutrition_afcd_derivation: Borrowed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -62,7 +64,7 @@ Values refer to edible food. Serving values are calculated from the unrounded so
 | Total carbohydrate, by difference (g) | 28.1 | 0.7868 |
 | Dietary fiber (g) | 19.5 | 0.546 |
 | Total sugars (g) | 2.99 | 0.08372 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F008211] | 0 | 0 |
 | Total fat (g) | 41.6 | 1.165 |
 | Saturated fat (g) | 4.52 | 0.1266 |
 | Monounsaturated fat (g) | 5.98 | 0.1674 |
@@ -94,8 +96,15 @@ Values refer to edible food. Serving values are calculated from the unrounded so
 | Copper (mg) | 1.63 | 0.04564 |
 | Manganese (mg) | 6.71 | 0.1879 |
 | Selenium (µg) | 13.5 | 0.378 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-afcd-F008211] | 0 | 0 |
 | Water (g) | 5.95 | 0.1666 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F008211]: [AFCD F008211](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Seed, poppy; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -130,7 +139,7 @@ Reviewed the selected SR Legacy record and the current Foundation catalogue. Ret
 
 CoFID provenance was checked for 13-849. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **5 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **5 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 
@@ -152,7 +161,7 @@ The food-details workbook identifies a borrowed, imputed or recipe-derived profi
 Screened 27 compatible numeric pairs; 0 cross the existing editorial screen. Energy systems, available versus by-difference carbohydrate, vitamin A equivalents, vitamin D equivalents and folate definitions are excluded. AFCD alpha-tocopherol mass is used rather than total vitamin E equivalents; pantothenic acid is kept distinct from CoFID calcium D-pantothenate. EPA/DHA in mg are converted to g. All differences are AFCD minus primary, using the primary reference serving (2.8 g).
 
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

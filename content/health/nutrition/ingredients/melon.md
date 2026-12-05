@@ -8,7 +8,7 @@ tags:
   - nutrition
 aip_food_groups:
   - Fruits
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: "Melons, honeydew, raw"
@@ -43,6 +43,10 @@ aip_modified_status: allowed
 nutrition_afcd_id: F005515
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
+fiber_g_100g: 0.8
+fiber_g_100g_source: "USDA 169911"
 ---
 
 ## Nutrients
@@ -58,30 +62,30 @@ Serving: USDA reference amount, **140 g**. This is a composition reference, not 
 | Energy, Atwater specific factors (kcal) | 32.9 | 46.06 |
 | Protein (g) | 0.531 | 0.7434 |
 | Total carbohydrate, by difference (g) | 8.15 | 11.41 |
-| Dietary fiber (g) | Not reported | Not reported |
+| Dietary fiber (g)[^nutrient-gap-usda-169911] | 0.8 | 1.12 |
 | Total sugars (g) | 7.03 | 9.842 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F005515] | 0 | 0 |
 | Total fat (g) | 0.216 | 0.3024 |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
+| Saturated fat (g)[^nutrient-gap-usda-169911] | 0.038 | 0.0532 |
+| Monounsaturated fat (g)[^nutrient-gap-usda-169911] | 0.003 | 0.0042 |
+| Polyunsaturated fat (g)[^nutrient-gap-usda-169911] | 0.059 | 0.0826 |
+| Cholesterol (mg)[^nutrient-gap-usda-169911] | 0 | 0 |
+| ALA (g)[^nutrient-gap-afcd-F005515] | 0 | 0 |
+| EPA (g)[^nutrient-gap-usda-169911] | 0 | 0 |
+| DHA (g)[^nutrient-gap-usda-169911] | 0 | 0 |
+| Vitamin A (µg RAE)[^nutrient-gap-usda-169911] | 3 | 4.2 |
 | Vitamin C (mg) | 15.7 | 21.98 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | Not reported | Not reported |
-| Riboflavin/B2 (mg) | Not reported | Not reported |
-| Niacin/B3 (mg) | Not reported | Not reported |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | Not reported | Not reported |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
-| Choline (mg) | Not reported | Not reported |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-169911] | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-169911] | 0.02 | 0.028 |
+| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-169911] | 2.9 | 4.06 |
+| Thiamin/B1 (mg)[^nutrient-gap-usda-169911] | 0.038 | 0.0532 |
+| Riboflavin/B2 (mg)[^nutrient-gap-usda-169911] | 0.012 | 0.0168 |
+| Niacin/B3 (mg)[^nutrient-gap-usda-169911] | 0.418 | 0.5852 |
+| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-169911] | 0.155 | 0.217 |
+| Vitamin B6 (mg)[^nutrient-gap-usda-169911] | 0.088 | 0.1232 |
+| Folate (µg DFE)[^nutrient-gap-usda-169911] | 19 | 26.6 |
+| Vitamin B12 (µg)[^nutrient-gap-usda-169911] | 0 | 0 |
+| Choline (mg)[^nutrient-gap-usda-169911] | 7.6 | 10.64 |
 | Calcium (mg) | 6.58 | 9.212 |
 | Iron (mg) | 0 | 0 |
 | Magnesium (mg) | 9.5 | 13.3 |
@@ -91,16 +95,24 @@ Serving: USDA reference amount, **140 g**. This is a composition reference, not 
 | Zinc (mg) | 0.06 | 0.084 |
 | Copper (mg) | 0.009 | 0.0126 |
 | Manganese (mg) | 0.035 | 0.049 |
-| Selenium (µg) | Not reported | Not reported |
-| Iodine (µg) | Not reported | Not reported |
+| Selenium (µg)[^nutrient-gap-usda-169911] | 0.7 | 0.98 |
+| Iodine (µg)[^nutrient-gap-afcd-F005515] | 0.1 | 0.14 |
 | Water (g) | 90.6 | 126.8 |
 | Energy, Atwater general factors (kcal; alternative) | 36.7 | 51.38 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-usda-169911]: [USDA 169911](https://fdc.nal.usda.gov/food-details/169911/nutrients), Melons, honeydew, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-afcd-F005515]: [AFCD F005515](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Melon, honey dew, peeled, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
 No suitably matched independent second profile was established in the reviewed USDA/CoFID records. Missing measures remain unavailable.
 
-**Profile decision:** Use the Foundation profile for its explicitly named form; release date alone does not establish newer sampling or better representativeness. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Use the Foundation profile for its explicitly named form; release date alone does not establish newer sampling or better representativeness. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -142,7 +154,7 @@ Screened 14 compatible numeric pairs; 8 cross the existing editorial screen. Ene
 | Potassium (mg) | 209 | 160 | -49 | -23.44% | -68.6 | Sampling/method/food-match limits |
 | Copper (mg) | 0.009 | 0.025 | 0.016 | +177.78% | 0.0224 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

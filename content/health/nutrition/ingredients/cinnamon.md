@@ -8,7 +8,7 @@ aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
   - Herbs & Spices
@@ -44,6 +44,8 @@ aip_modified_status: allowed
 nutrition_afcd_id: F002963
 nutrition_afcd_derivation: Borrowed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Product prices
@@ -74,7 +76,7 @@ Serving: 1  tsp (USDA record), **2.6 g**. Values refer to edible food; serving a
 | Total carbohydrate, by difference (g) | 80.6 | 2.096 |
 | Dietary fiber (g) | 53.1 | 1.381 |
 | Total sugars (g) | 2.17 | 0.05642 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F002963] | 0 | 0 |
 | Total fat (g) | 1.24 | 0.03224 |
 | Saturated fat (g) | 0.345 | 0.00897 |
 | Monounsaturated fat (g) | 0.246 | 0.006396 |
@@ -106,8 +108,15 @@ Serving: 1  tsp (USDA record), **2.6 g**. Values refer to edible food; serving a
 | Copper (mg) | 0.339 | 0.008814 |
 | Manganese (mg) | 17.5 | 0.455 |
 | Selenium (µg) | 3.1 | 0.0806 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-afcd-F002963] | 0.1 | 0.0026 |
 | Water (g) | 10.6 | 0.2756 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F002963]: [AFCD F002963](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Cinnamon, dried, ground; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -160,7 +169,7 @@ Screened 27 compatible numeric pairs; 4 cross the existing editorial screen. Ene
 | Polyunsaturated fat (g) | 0.068 | 0.12 | 0.052 | +76.47% | 0.001352 | Sampling/method/food-match limits |
 | ALA (g) | 0.011 | 0.02 | 0.009 | +81.82% | 0.000234 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

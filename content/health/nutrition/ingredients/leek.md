@@ -22,7 +22,7 @@ nutrition_serving_g: 85.0
 nutrition_comparison_status: unresolved
 protein_g_100g: 1.47
 fiber_g_100g: 3.0
-nutrition_energy_method: "Not reported"
+nutrition_energy_method: "Supplementary USDA 169246; USDA reported energy; calculation method not specified"
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
 nutrition_independence: "Component-level independence unverified"
@@ -35,6 +35,12 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
+energy_kcal_100g: 61.0
+energy_kcal_100g_source: "USDA 169246"
+fat_g_100g: 0.3
+fat_g_100g_source: "USDA 169246"
 ---
 
 ## Nutrients
@@ -47,33 +53,33 @@ Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible f
 
 | Nutrient | Per 100 g | Per USDA reference amount (USDA record) (85 g), calculated |
 | --- | --- | --- |
-| Energy (kcal) | Not reported | Not reported |
+| Energy (kcal)[^nutrient-gap-usda-169246] | 61 | 51.85 |
 | Protein (g) | 1.47 | 1.25 |
-| Total carbohydrate, by difference (g) | Not reported | Not reported |
+| Total carbohydrate, by difference (g)[^nutrient-gap-usda-169246] | 14.2 | 12.07 |
 | Dietary fiber (g) | 3 | 2.55 |
 | Total sugars (g) | 3.15 | 2.678 |
 | Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | Not reported | Not reported |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
+| Total fat (g)[^nutrient-gap-usda-169246] | 0.3 | 0.255 |
+| Saturated fat (g)[^nutrient-gap-usda-169246] | 0.04 | 0.034 |
+| Monounsaturated fat (g)[^nutrient-gap-usda-169246] | 0.004 | 0.0034 |
+| Polyunsaturated fat (g)[^nutrient-gap-usda-169246] | 0.166 | 0.1411 |
+| Cholesterol (mg)[^nutrient-gap-usda-169246] | 0 | 0 |
 | ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
-| Vitamin C (mg) | Not reported | Not reported |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | Not reported | Not reported |
-| Riboflavin/B2 (mg) | Not reported | Not reported |
-| Niacin/B3 (mg) | Not reported | Not reported |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
+| EPA (g)[^nutrient-gap-usda-169246] | 0 | 0 |
+| DHA (g)[^nutrient-gap-usda-169246] | 0 | 0 |
+| Vitamin A (µg RAE)[^nutrient-gap-usda-169246] | 83 | 70.55 |
+| Vitamin C (mg)[^nutrient-gap-usda-169246] | 12 | 10.2 |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-169246] | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-169246] | 0.92 | 0.782 |
+| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-169246] | 47 | 39.95 |
+| Thiamin/B1 (mg)[^nutrient-gap-usda-169246] | 0.06 | 0.051 |
+| Riboflavin/B2 (mg)[^nutrient-gap-usda-169246] | 0.03 | 0.0255 |
+| Niacin/B3 (mg)[^nutrient-gap-usda-169246] | 0.4 | 0.34 |
+| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-169246] | 0.14 | 0.119 |
 | Vitamin B6 (mg) | 0.208 | 0.1768 |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
-| Choline (mg) | Not reported | Not reported |
+| Folate (µg DFE)[^nutrient-gap-usda-169246] | 64 | 54.4 |
+| Vitamin B12 (µg)[^nutrient-gap-usda-169246] | 0 | 0 |
+| Choline (mg)[^nutrient-gap-usda-169246] | 9.5 | 8.075 |
 | Calcium (mg) | 51.4 | 43.69 |
 | Iron (mg) | 0.761 | 0.6469 |
 | Magnesium (mg) | 15.7 | 13.35 |
@@ -83,9 +89,17 @@ Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible f
 | Zinc (mg) | 0.293 | 0.249 |
 | Copper (mg) | 0.057 | 0.04845 |
 | Manganese (mg) | 0.124 | 0.1054 |
-| Selenium (µg) | Not reported | Not reported |
-| Iodine (µg) | Not reported | Not reported |
+| Selenium (µg)[^nutrient-gap-usda-169246] | 1 | 0.85 |
+| Iodine (µg)[^nutrient-gap-cofid-13-624] | 2 | 1.7 |
 | Water (g) | 87.4 | 74.29 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-usda-169246]: [USDA 169246](https://fdc.nal.usda.gov/food-details/169246/nutrients), Leeks, (bulb and lower leaf-portion), raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-cofid-13-624]: [COFID 13-624](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Leeks, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -109,7 +123,7 @@ B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA r
 | USDA 2727584 | Pantothenic acid (mg) | Not reported | Not reported |
 | CoFID 13-624 | Calcium D-pantothenate (mg) | 0.15 | 0.1275 |
 
-**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Previously missing rows now identify any compatible supplementary reference with a source footnote. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.
 
 ## Recorded AIP assessment
 
@@ -121,7 +135,7 @@ Checked the selected Foundation record and the [official October 2026 CSV metada
 
 CoFID provenance was checked for 13-624. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **6 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **6 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 

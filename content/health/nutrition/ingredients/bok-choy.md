@@ -6,7 +6,7 @@ aip_status: allowed
 aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
   - Vegetables
@@ -44,6 +44,8 @@ aip_modified_status: allowed
 nutrition_afcd_id: F001301
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -60,29 +62,29 @@ Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible f
 | Protein (g) | 1.02 | 0.867 |
 | Total carbohydrate, by difference (g) | 3.51 | 2.983 |
 | Dietary fiber (g) | 1.26 | 1.071 |
-| Total sugars (g) | Not reported | Not reported |
-| Added sugars (g) | Not reported | Not reported |
+| Total sugars (g)[^nutrient-gap-usda-170390] | 1.18 | 1.003 |
+| Added sugars (g)[^nutrient-gap-afcd-F001301] | 0 | 0 |
 | Total fat (g) | 0.234 | 0.1989 |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
+| Saturated fat (g)[^nutrient-gap-usda-170390] | 0.027 | 0.02295 |
+| Monounsaturated fat (g)[^nutrient-gap-usda-170390] | 0.015 | 0.01275 |
+| Polyunsaturated fat (g)[^nutrient-gap-usda-170390] | 0.096 | 0.0816 |
+| Cholesterol (mg)[^nutrient-gap-usda-170390] | 0 | 0 |
+| ALA (g)[^nutrient-gap-afcd-F001301] | 0 | 0 |
+| EPA (g)[^nutrient-gap-usda-170390] | 0 | 0 |
+| DHA (g)[^nutrient-gap-usda-170390] | 0 | 0 |
+| Vitamin A (µg RAE)[^nutrient-gap-usda-170390] | 223 | 189.6 |
 | Vitamin C (mg) | 30.3 | 25.75 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | Not reported | Not reported |
-| Riboflavin/B2 (mg) | Not reported | Not reported |
-| Niacin/B3 (mg) | Not reported | Not reported |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | Not reported | Not reported |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
-| Choline (mg) | Not reported | Not reported |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-170390] | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-170390] | 0.09 | 0.0765 |
+| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-170390] | 45.5 | 38.67 |
+| Thiamin/B1 (mg)[^nutrient-gap-usda-170390] | 0.04 | 0.034 |
+| Riboflavin/B2 (mg)[^nutrient-gap-usda-170390] | 0.07 | 0.0595 |
+| Niacin/B3 (mg)[^nutrient-gap-usda-170390] | 0.5 | 0.425 |
+| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-170390] | 0.088 | 0.0748 |
+| Vitamin B6 (mg)[^nutrient-gap-usda-170390] | 0.194 | 0.1649 |
+| Folate (µg DFE)[^nutrient-gap-usda-170390] | 66 | 56.1 |
+| Vitamin B12 (µg)[^nutrient-gap-usda-170390] | 0 | 0 |
+| Choline (mg)[^nutrient-gap-usda-170390] | 6.4 | 5.44 |
 | Calcium (mg) | 61.9 | 52.62 |
 | Iron (mg) | 0.439 | 0.3731 |
 | Magnesium (mg) | 13.6 | 11.56 |
@@ -92,17 +94,25 @@ Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible f
 | Zinc (mg) | 0.274 | 0.2329 |
 | Copper (mg) | 0.028 | 0.0238 |
 | Manganese (mg) | 0.196 | 0.1666 |
-| Selenium (µg) | Not reported | Not reported |
-| Iodine (µg) | Not reported | Not reported |
+| Selenium (µg)[^nutrient-gap-usda-170390] | 0.5 | 0.425 |
+| Iodine (µg)[^nutrient-gap-afcd-F001301] | 3.9 | 3.315 |
 | Water (g) | 94.5 | 80.33 |
 | Folate, total (µg; not DFE) | 68 | 57.8 |
 | Energy, Atwater general factors (kcal; alternative) | 20.3 | 17.25 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-usda-170390]: [USDA 170390](https://fdc.nal.usda.gov/food-details/170390/nutrients), Cabbage, chinese (pak-choi), raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-afcd-F001301]: [AFCD F001301](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Bok choy, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
 No compatible CoFID comparison selected. Seek another national database, a matching product label, or an appropriate analytical study.
 
-**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows.
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Previously missing rows now identify any compatible supplementary reference with a source footnote.
 
 ## Recorded AIP assessment
 
@@ -145,7 +155,7 @@ Screened 14 compatible numeric pairs; 9 cross the existing editorial screen. Ene
 | Copper (mg) | 0.028 | 0.041 | 0.013 | +46.43% | 0.01105 | Sampling/method/food-match limits |
 | Manganese (mg) | 0.196 | 0.265 | 0.069 | +35.20% | 0.05865 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

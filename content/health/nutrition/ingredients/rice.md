@@ -39,6 +39,8 @@ aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction
 aip_modified_status: allowed
 aip_core_stage: 4
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -55,29 +57,29 @@ Serving: USDA reference amount, **45 g**. This is a composition reference, not a
 | Protein (g) | 7.04 | 3.168 |
 | Total carbohydrate, by difference (g) | 80.3 | 36.13 |
 | Dietary fiber (g) | 0.149 | 0.06705 |
-| Total sugars (g) | Not reported | Not reported |
+| Total sugars (g)[^nutrient-gap-usda-169756] | 0.12 | 0.054 |
 | Added sugars (g) | Not reported | Not reported |
 | Total fat (g) | 1.03 | 0.4635 |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
+| Saturated fat (g)[^nutrient-gap-usda-169756] | 0.18 | 0.081 |
+| Monounsaturated fat (g)[^nutrient-gap-usda-169756] | 0.206 | 0.0927 |
+| Polyunsaturated fat (g)[^nutrient-gap-usda-169756] | 0.177 | 0.07965 |
+| Cholesterol (mg)[^nutrient-gap-usda-169756] | 0 | 0 |
 | ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
-| Vitamin C (mg) | Not reported | Not reported |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
+| EPA (g)[^nutrient-gap-usda-169756] | 0 | 0 |
+| DHA (g)[^nutrient-gap-usda-169756] | 0 | 0 |
+| Vitamin A (µg RAE)[^nutrient-gap-usda-169756] | 0 | 0 |
+| Vitamin C (mg)[^nutrient-gap-usda-169756] | 0 | 0 |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-169756] | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-169756] | 0.11 | 0.0495 |
+| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-169756] | 0.1 | 0.045 |
 | Thiamin/B1 (mg) | 0.065 | 0.02925 |
 | Riboflavin/B2 (mg) | 0.08 | 0.036 |
 | Niacin/B3 (mg) | 1.43 | 0.6435 |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
+| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-169756] | 1.01 | 0.4545 |
 | Vitamin B6 (mg) | 0.058 | 0.0261 |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
-| Choline (mg) | Not reported | Not reported |
+| Folate (µg DFE)[^nutrient-gap-usda-169756] | 8 | 3.6 |
+| Vitamin B12 (µg)[^nutrient-gap-usda-169756] | 0 | 0 |
+| Choline (mg)[^nutrient-gap-usda-169756] | 5.8 | 2.61 |
 | Calcium (mg) | 4.46 | 2.007 |
 | Iron (mg) | 0.14 | 0.063 |
 | Magnesium (mg) | 26.5 | 11.93 |
@@ -88,9 +90,17 @@ Serving: USDA reference amount, **45 g**. This is a composition reference, not a
 | Copper (mg) | 0.214 | 0.0963 |
 | Manganese (mg) | 0.981 | 0.4414 |
 | Selenium (µg) | 6.6 | 2.97 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-cofid-11-861] | Trace (CoFID) | Trace (CoFID) |
 | Water (g) | 11.2 | 5.04 |
 | Energy, Atwater general factors (kcal; alternative) | 359 | 161.6 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-usda-169756]: [USDA 169756](https://fdc.nal.usda.gov/food-details/169756/nutrients), Rice, white, long-grain, regular, raw, unenriched; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-cofid-11-861]: [COFID 11-861](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Rice, white, long grain, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -114,7 +124,7 @@ CoFID calcium D-pantothenate is separate from USDA pantothenic acid; no conversi
 | --- | --- | --- |
 | CoFID 11-861, calcium D-pantothenate (mg) | 0.41 | 0.1845 |
 
-**Profile decision:** Use the Foundation profile for its explicitly named form; release date alone does not establish newer sampling or better representativeness. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Use the Foundation profile for its explicitly named form; release date alone does not establish newer sampling or better representativeness. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -126,7 +136,7 @@ Checked the selected Foundation record and the [official October 2026 CSV metada
 
 CoFID provenance was checked for 11-861. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **7 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **7 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 

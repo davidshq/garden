@@ -44,6 +44,8 @@ aip_core_stage: 1
 nutrition_afcd_id: F003190
 nutrition_afcd_derivation: Borrowed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -60,26 +62,26 @@ Serving: 1 tbsp, **5 g**. This is a composition reference, not a conversion of a
 | Protein (g) | 12.4 | 0.62 |
 | Total carbohydrate, by difference (g) | 55 | 2.75 |
 | Dietary fiber (g) | 41.9 | 2.095 |
-| Total sugars (g) | Not reported | Not reported |
-| Added sugars (g) | Not reported | Not reported |
+| Total sugars (g)[^nutrient-gap-afcd-F003190] | 2.4 | 0.12 |
+| Added sugars (g)[^nutrient-gap-afcd-F003190] | 0 | 0 |
 | Total fat (g) | 17.8 | 0.89 |
 | Saturated fat (g) | 0.99 | 0.0495 |
 | Monounsaturated fat (g) | 13.6 | 0.68 |
 | Polyunsaturated fat (g) | 1.75 | 0.0875 |
 | Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
+| ALA (g)[^nutrient-gap-afcd-F003190] | 0 | 0 |
+| EPA (g)[^nutrient-gap-afcd-F003190] | 0 | 0 |
+| DHA (g)[^nutrient-gap-afcd-F003190] | 0 | 0 |
 | Vitamin A (µg RAE) | 0 | 0 |
 | Vitamin C (mg) | 21 | 1.05 |
 | Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-afcd-F003190] | 0.9 | 0.045 |
 | Vitamin K, phylloquinone (µg) | Not reported | Not reported |
 | Thiamin/B1 (mg) | 0.239 | 0.01195 |
 | Riboflavin/B2 (mg) | 0.29 | 0.0145 |
 | Niacin/B3 (mg) | 2.13 | 0.1065 |
 | Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | Not reported | Not reported |
+| Vitamin B6 (mg)[^nutrient-gap-afcd-F003190] | 0.04 | 0.002 |
 | Folate (µg DFE) | 0 | 0 |
 | Vitamin B12 (µg) | 0 | 0 |
 | Choline (mg) | Not reported | Not reported |
@@ -93,8 +95,15 @@ Serving: 1 tbsp, **5 g**. This is a composition reference, not a conversion of a
 | Copper (mg) | 0.975 | 0.04875 |
 | Manganese (mg) | 1.9 | 0.095 |
 | Selenium (µg) | 26.2 | 1.31 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-afcd-F003190] | 2.3 | 0.115 |
 | Water (g) | 8.86 | 0.443 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F003190]: [AFCD F003190](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Coriander seed, dried, ground; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -104,7 +113,7 @@ Screened 22 compatible numeric measures; 0 cross the editorial screen (over 20% 
 
 No differences crossed the editorial screen among the 22 compatible numeric measures checked. Missing measures and source independence remain open.
 
-**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -138,7 +147,7 @@ The food-details workbook identifies a borrowed, imputed or recipe-derived profi
 Screened 21 compatible numeric pairs; 0 cross the existing editorial screen. Energy systems, available versus by-difference carbohydrate, vitamin A equivalents, vitamin D equivalents and folate definitions are excluded. AFCD alpha-tocopherol mass is used rather than total vitamin E equivalents; pantothenic acid is kept distinct from CoFID calcium D-pantothenate. EPA/DHA in mg are converted to g. All differences are AFCD minus primary, using the primary reference serving (5 g).
 
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

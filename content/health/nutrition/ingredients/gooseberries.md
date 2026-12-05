@@ -39,11 +39,13 @@ aip_modified_status: allowed
 aip_recorded_status: unknown
 aip_recorded_source: "[[health/nutrition/h-n-aip#Forbidden]]"
 aip_reconciled_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
 
-Reference profile: **Gooseberries, raw**. Raw regular gooseberries (Ribes) are the primary reference. The nightshade-list label is ambiguous: Cape gooseberries (Physalis) are a distinct food, shown separately. No nightshade status is inferred for Ribes.
+Reference profile: **Gooseberries, raw**. Raw regular gooseberries (Ribes) are the primary reference. The original nightshade-list label was ambiguous; its corrected Cape Gooseberries entry now links to the distinct Physalis note. No nightshade status is inferred for Ribes.
 
 Source: [USDA 173030](https://fdc.nal.usda.gov/food-details/173030/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019; this is not a measurement date. Underlying sample dates are recorded in the research review below where available; an unknown date remains unknown.
 
@@ -55,7 +57,7 @@ Serving: 1 cup, **150 g**. This is a composition reference, not a conversion of 
 | Protein (g) | 0.88 | 1.32 |
 | Total carbohydrate, by difference (g) | 10.2 | 15.3 |
 | Dietary fiber (g) | 4.3 | 6.45 |
-| Total sugars (g) | Not reported | Not reported |
+| Total sugars (g)[^nutrient-gap-cofid-14-100] | 3 | 4.5 |
 | Added sugars (g) | Not reported | Not reported |
 | Total fat (g) | 0.58 | 0.87 |
 | Saturated fat (g) | 0.038 | 0.057 |
@@ -88,8 +90,15 @@ Serving: 1 cup, **150 g**. This is a composition reference, not a conversion of 
 | Copper (mg) | 0.07 | 0.105 |
 | Manganese (mg) | 0.144 | 0.216 |
 | Selenium (µg) | 0.6 | 0.9 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-cofid-14-100] | Trace (CoFID) | Trace (CoFID) |
 | Water (g) | 87.9 | 131.8 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-cofid-14-100]: [COFID 14-100](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Gooseberries, cooking, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -115,11 +124,11 @@ CoFID calcium D-pantothenate is separate from USDA pantothenic acid; no conversi
 | --- | --- | --- |
 | CoFID 14-100, calcium D-pantothenate (mg) | 0.29 | 0.435 |
 
-**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
-Source placements: Gooseberries (S4) in Nightshade Vegetables. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. The original ambiguous placement is retained as history; the reconciled source entry links to Cape gooseberries. See the protocol review below.
+Original source placement before correction: Gooseberries (S4) in Nightshade Vegetables. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. The original ambiguous placement is retained as history; the reconciled source entry links to Cape gooseberries. See the protocol review below.
 
 ## Nutrition evidence review — December 5, 2026
 
@@ -127,7 +136,7 @@ Reviewed the selected SR Legacy record and the current Foundation catalogue. Ret
 
 CoFID provenance was checked for 14-100. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **9 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **9 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 

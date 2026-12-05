@@ -9,7 +9,7 @@ tags:
   - nutrition
 aip_food_groups:
   - Legumes
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: "Lima beans, large, mature seeds, cooked, boiled, without salt"
@@ -44,6 +44,8 @@ aip_core_stage: 4
 nutrition_afcd_id: F000442
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -61,13 +63,13 @@ Serving: 1 cup, **188 g**. This is a composition reference, not a conversion of 
 | Total carbohydrate, by difference (g) | 20.9 | 39.29 |
 | Dietary fiber (g) | 7 | 13.16 |
 | Total sugars (g) | 2.9 | 5.452 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F000442] | 0 | 0 |
 | Total fat (g) | 0.38 | 0.7144 |
 | Saturated fat (g) | 0.089 | 0.1673 |
 | Monounsaturated fat (g) | 0.034 | 0.06392 |
 | Polyunsaturated fat (g) | 0.171 | 0.3215 |
 | Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
+| ALA (g)[^nutrient-gap-afcd-F000442] | 0.04 | 0.0752 |
 | EPA (g) | 0 | 0 |
 | DHA (g) | 0 | 0 |
 | Vitamin A (µg RAE) | 0 | 0 |
@@ -93,8 +95,16 @@ Serving: 1 cup, **188 g**. This is a composition reference, not a conversion of 
 | Copper (mg) | 0.235 | 0.4418 |
 | Manganese (mg) | 0.516 | 0.9701 |
 | Selenium (µg) | 4.5 | 8.46 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-cofid-13-663] | 1 | 1.88 |
 | Water (g) | 69.8 | 131.2 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F000442]: [AFCD F000442](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Bean, lima, dried, boiled, drained; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-cofid-13-663]: [COFID 13-663](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Beans, butter, dried, boiled in unsalted water; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -120,7 +130,7 @@ CoFID calcium D-pantothenate is separate from USDA pantothenic acid; no conversi
 | --- | --- | --- |
 | CoFID 13-663, calcium D-pantothenate (mg) | 0.42 | 0.7896 |
 
-**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -132,7 +142,7 @@ Reviewed the selected SR Legacy record and the current Foundation catalogue. Ret
 
 CoFID provenance was checked for 13-663. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **9 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **9 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 
@@ -172,7 +182,7 @@ Screened 29 compatible numeric pairs; 16 cross the existing editorial screen. En
 | Manganese (mg) | 0.516 | 0.39 | -0.126 | -24.42% | -0.23688 | Sampling/method/food-match limits |
 | Selenium (µg) | 4.5 | 1 | -3.5 | -77.78% | -6.58 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

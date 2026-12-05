@@ -6,7 +6,7 @@ aip_status: allowed
 aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
   - Fruits
@@ -44,6 +44,8 @@ aip_modified_status: allowed
 nutrition_afcd_id: F005519
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -61,28 +63,28 @@ Serving: USDA reference amount (USDA record), **140 g**. Values refer to edible 
 | Total carbohydrate, by difference (g) | 8.16 | 11.42 |
 | Dietary fiber (g) | 0.8 | 1.12 |
 | Total sugars (g) | 7.88 | 11.03 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F005519] | 0 | 0 |
 | Total fat (g) | 0.18 | 0.252 |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
+| Saturated fat (g)[^nutrient-gap-usda-169092] | 0.051 | 0.0714 |
+| Monounsaturated fat (g)[^nutrient-gap-usda-169092] | 0.003 | 0.0042 |
+| Polyunsaturated fat (g)[^nutrient-gap-usda-169092] | 0.081 | 0.1134 |
+| Cholesterol (mg)[^nutrient-gap-usda-169092] | 0 | 0 |
+| ALA (g)[^nutrient-gap-afcd-F005519] | 0 | 0 |
+| EPA (g)[^nutrient-gap-usda-169092] | 0 | 0 |
+| DHA (g)[^nutrient-gap-usda-169092] | 0 | 0 |
 | Vitamin A (µg RAE) | 232 | 324.8 |
 | Vitamin C (mg) | 10.9 | 15.26 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-169092] | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-169092] | 0.05 | 0.07 |
 | Vitamin K, phylloquinone (µg) | 2.7 | 3.78 |
 | Thiamin/B1 (mg) | 0.049 | 0.0686 |
 | Riboflavin/B2 (mg) | 0.027 | 0.0378 |
 | Niacin/B3 (mg) | 0.694 | 0.9716 |
 | Pantothenic acid/B5 (mg) | 0.085 | 0.119 |
 | Vitamin B6 (mg) | 0.04 | 0.056 |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
-| Choline (mg) | Not reported | Not reported |
+| Folate (µg DFE)[^nutrient-gap-usda-169092] | 21 | 29.4 |
+| Vitamin B12 (µg)[^nutrient-gap-usda-169092] | 0 | 0 |
+| Choline (mg)[^nutrient-gap-usda-169092] | 7.6 | 10.64 |
 | Calcium (mg) | 9 | 12.6 |
 | Iron (mg) | 0.38 | 0.532 |
 | Magnesium (mg) | 13 | 18.2 |
@@ -93,9 +95,18 @@ Serving: USDA reference amount (USDA record), **140 g**. Values refer to edible 
 | Copper (mg) | 0.085 | 0.119 |
 | Manganese (mg) | 0.046 | 0.0644 |
 | Selenium (µg) | 1.7 | 2.38 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-cofid-14-339] | 4 | 5.6 |
 | Water (g) | 90.2 | 126.3 |
 | Folate, total (µg; not DFE) | 14 | 19.6 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F005519]: [AFCD F005519](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Melon, rockmelon, peeled, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-usda-169092]: [USDA 169092](https://fdc.nal.usda.gov/food-details/169092/nutrients), Melons, cantaloupe, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-cofid-14-339]: [COFID 14-339](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Melon, Canteloupe-type, flesh only; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -125,7 +136,7 @@ CoFID reports pantothenate on a calcium D-pantothenate basis, separately from US
 | --- | --- | --- |
 | CoFID 14-339, calcium D-pantothenate (mg) | 0.13 | 0.182 |
 
-**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Previously missing rows now identify any compatible supplementary reference with a source footnote. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.
 
 ## Recorded AIP assessment
 
@@ -137,7 +148,7 @@ Checked the selected Foundation record and the [official October 2026 CSV metada
 
 CoFID provenance was checked for 14-339. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **13 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **13 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 
@@ -177,7 +188,7 @@ Screened 21 compatible numeric pairs; 16 cross the existing editorial screen. En
 | Copper (mg) | 0.085 | 0.027 | -0.058 | -68.24% | -0.0812 | Sampling/method/food-match limits |
 | Selenium (µg) | 1.7 | 0 | -1.7 | -100.00% | -2.38 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

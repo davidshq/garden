@@ -47,6 +47,8 @@ aip_modified_stage: 2
 nutrition_afcd_id: F005692
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -66,25 +68,25 @@ Serving: weighed reference portion (chosen for comparison), **100 g**. This is a
 | Total sugars (g) | Not reported | Not reported |
 | Added sugars (g) | Not reported | Not reported |
 | Total fat (g) | 4.19 | 4.19 |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
+| Saturated fat (g)[^nutrient-gap-usda-169702] | 0.723 | 0.723 |
+| Monounsaturated fat (g)[^nutrient-gap-usda-169702] | 0.773 | 0.773 |
+| Polyunsaturated fat (g)[^nutrient-gap-usda-169702] | 2.13 | 2.13 |
+| Cholesterol (mg)[^nutrient-gap-usda-169702] | 0 | 0 |
 | ALA (g) | Not reported | Not reported |
 | EPA (g) | Not reported | Not reported |
 | DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
-| Vitamin C (mg) | Not reported | Not reported |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
+| Vitamin A (µg RAE)[^nutrient-gap-usda-169702] | 0 | 0 |
+| Vitamin C (mg)[^nutrient-gap-usda-169702] | 0 | 0 |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-169702] | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-169702] | 0.05 | 0.05 |
+| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-169702] | 0.9 | 0.9 |
 | Thiamin/B1 (mg) | 0.411 | 0.411 |
 | Riboflavin/B2 (mg) | 0.136 | 0.136 |
 | Niacin/B3 (mg) | 4.86 | 4.86 |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
+| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-169702] | 0.848 | 0.848 |
 | Vitamin B6 (mg) | 0.192 | 0.192 |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
+| Folate (µg DFE)[^nutrient-gap-usda-169702] | 85 | 85 |
+| Vitamin B12 (µg)[^nutrient-gap-usda-169702] | 0 | 0 |
 | Choline (mg) | Not reported | Not reported |
 | Calcium (mg) | 9.1 | 9.1 |
 | Iron (mg) | 2.53 | 2.53 |
@@ -100,11 +102,18 @@ Serving: weighed reference portion (chosen for comparison), **100 g**. This is a
 | Water (g) | 10.2 | 10.2 |
 | Energy, Atwater general factors (kcal; alternative) | 376 | 376 |
 
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-usda-169702]: [USDA 169702](https://fdc.nal.usda.gov/food-details/169702/nutrients), Millet, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+
 ## Source comparisons and disagreements
 
 No suitably matched independent second profile was established in the reviewed USDA/CoFID records. Missing measures remain unavailable.
 
-**Profile decision:** Use the Foundation profile for its explicitly named form; release date alone does not establish newer sampling or better representativeness. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Use the Foundation profile for its explicitly named form; release date alone does not establish newer sampling or better representativeness. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -144,7 +153,7 @@ Screened 16 compatible numeric pairs; 6 cross the existing editorial screen. Ene
 | Sodium (mg) | 0 | 1 | 1 | Zero vs positive | 1 | Sampling/method/food-match limits |
 | Selenium (µg) | 23.1 | 13 | -10.1 | -43.72% | -10.1 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

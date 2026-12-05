@@ -46,6 +46,8 @@ aip_reconciled_on: 2026-12-05
 nutrition_afcd_id: F008745
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -63,18 +65,18 @@ Serving: 1 cup, **174 g**. This is a composition reference, not a conversion of 
 | Total carbohydrate, by difference (g) | 70.2 | 122.1 |
 | Dietary fiber (g) | 10.7 | 18.62 |
 | Total sugars (g) | 6.82 | 11.87 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F008745] | 0 | 0 |
 | Total fat (g) | 2.43 | 4.228 |
 | Saturated fat (g) | 0.406 | 0.7064 |
 | Monounsaturated fat (g) | 0.445 | 0.7743 |
 | Polyunsaturated fat (g) | 1.26 | 2.192 |
 | Cholesterol (mg) | 0 | 0 |
 | ALA (g) | 0.065 | 0.1131 |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
+| EPA (g)[^nutrient-gap-afcd-F008745] | 0 | 0 |
+| DHA (g)[^nutrient-gap-afcd-F008745] | 0 | 0 |
 | Vitamin A (µg RAE) | 0 | 0 |
 | Vitamin C (mg) | 0 | 0 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-afcd-F008745] | 0 | 0 |
 | Vitamin E, alpha-tocopherol (mg) | 0.79 | 1.375 |
 | Vitamin K, phylloquinone (µg) | 3.6 | 6.264 |
 | Thiamin/B1 (mg) | 0.364 | 0.6334 |
@@ -95,14 +97,21 @@ Serving: 1 cup, **174 g**. This is a composition reference, not a conversion of 
 | Copper (mg) | 0.511 | 0.8891 |
 | Manganese (mg) | 2.98 | 5.185 |
 | Selenium (µg) | 11.7 | 20.36 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-afcd-F008745] | 1.3 | 2.262 |
 | Water (g) | 11 | 19.14 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F008745]: [AFCD F008745](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Spelt, uncooked; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
 No suitably matched independent second profile was established in the reviewed USDA/CoFID records. Missing measures remain unavailable.
 
-**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -149,7 +158,7 @@ Screened 28 compatible numeric pairs; 11 cross the existing editorial screen. En
 | Copper (mg) | 0.511 | 0.65 | 0.139 | +27.20% | 0.24186 | Sampling/method/food-match limits |
 | Manganese (mg) | 2.98 | 3.7 | 0.72 | +24.16% | 1.2528 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

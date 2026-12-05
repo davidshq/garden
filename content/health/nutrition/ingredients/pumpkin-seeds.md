@@ -8,7 +8,7 @@ tags:
   - nutrition
 aip_food_groups:
   - Nuts and Seeds
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: "Seeds, pumpkin seeds (pepitas), raw"
@@ -49,6 +49,8 @@ aip_stage: 2
 nutrition_afcd_id: F008212
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -65,29 +67,29 @@ Serving: USDA reference amount, **30 g**. This is a composition reference, not a
 | Protein (g) | 29.9 | 8.97 |
 | Total carbohydrate, by difference (g) | 18.7 | 5.61 |
 | Dietary fiber (g) | 5.08 | 1.524 |
-| Total sugars (g) | Not reported | Not reported |
-| Added sugars (g) | Not reported | Not reported |
+| Total sugars (g)[^nutrient-gap-usda-170556] | 1.4 | 0.42 |
+| Added sugars (g)[^nutrient-gap-afcd-F008212] | 0 | 0 |
 | Total fat (g) | 40 | 12 |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
-| Vitamin C (mg) | Not reported | Not reported |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | Not reported | Not reported |
-| Riboflavin/B2 (mg) | Not reported | Not reported |
-| Niacin/B3 (mg) | Not reported | Not reported |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | Not reported | Not reported |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
-| Choline (mg) | Not reported | Not reported |
+| Saturated fat (g)[^nutrient-gap-usda-170556] | 8.66 | 2.598 |
+| Monounsaturated fat (g)[^nutrient-gap-usda-170556] | 16.2 | 4.86 |
+| Polyunsaturated fat (g)[^nutrient-gap-usda-170556] | 21 | 6.3 |
+| Cholesterol (mg)[^nutrient-gap-usda-170556] | 0 | 0 |
+| ALA (g)[^nutrient-gap-usda-170556] | 0.12 | 0.036 |
+| EPA (g)[^nutrient-gap-usda-170556] | 0 | 0 |
+| DHA (g)[^nutrient-gap-usda-170556] | 0 | 0 |
+| Vitamin A (µg RAE)[^nutrient-gap-usda-170556] | 1 | 0.3 |
+| Vitamin C (mg)[^nutrient-gap-usda-170556] | 1.9 | 0.57 |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-170556] | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-170556] | 2.18 | 0.654 |
+| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-170556] | 7.3 | 2.19 |
+| Thiamin/B1 (mg)[^nutrient-gap-usda-170556] | 0.273 | 0.0819 |
+| Riboflavin/B2 (mg)[^nutrient-gap-usda-170556] | 0.153 | 0.0459 |
+| Niacin/B3 (mg)[^nutrient-gap-usda-170556] | 4.99 | 1.497 |
+| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-170556] | 0.75 | 0.225 |
+| Vitamin B6 (mg)[^nutrient-gap-usda-170556] | 0.143 | 0.0429 |
+| Folate (µg DFE)[^nutrient-gap-usda-170556] | 58 | 17.4 |
+| Vitamin B12 (µg)[^nutrient-gap-usda-170556] | 0 | 0 |
+| Choline (mg)[^nutrient-gap-usda-170556] | 63 | 18.9 |
 | Calcium (mg) | 37.4 | 11.22 |
 | Iron (mg) | 8.36 | 2.508 |
 | Magnesium (mg) | 500 | 150 |
@@ -98,9 +100,17 @@ Serving: USDA reference amount, **30 g**. This is a composition reference, not a
 | Copper (mg) | 1.22 | 0.366 |
 | Manganese (mg) | 4.12 | 1.236 |
 | Selenium (µg) | 20.5 | 6.15 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-afcd-F008212] | 0 | 0 |
 | Water (g) | 6.62 | 1.986 |
 | Energy, Atwater general factors (kcal; alternative) | 555 | 166.5 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-usda-170556]: [USDA 170556](https://fdc.nal.usda.gov/food-details/170556/nutrients), Seeds, pumpkin and squash seed kernels, dried; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-afcd-F008212]: [AFCD F008212](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Seed, pumpkin, hulled & dried; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -116,7 +126,7 @@ Screened 12 compatible numeric measures; 5 cross the editorial screen (over 20% 
 | Copper (mg) | 1.22 | 1.57 | 0.35 | +28.7% | 0.105 |
 | Selenium (µg) | 20.5 | 6 | -14.5 | -70.7% | -4.35 |
 
-**Profile decision:** Use the Foundation profile for its explicitly named form; release date alone does not establish newer sampling or better representativeness. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Use the Foundation profile for its explicitly named form; release date alone does not establish newer sampling or better representativeness. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -128,7 +138,7 @@ Checked the selected Foundation record and the [official October 2026 CSV metada
 
 CoFID provenance was checked for 14-842. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **5 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **5 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 
@@ -156,7 +166,7 @@ Screened 14 compatible numeric pairs; 2 cross the existing editorial screen. Ene
 | Sodium (mg) | 0 | 1 | 1 | Zero vs positive | 0.3 | Sampling/method/food-match limits |
 | Selenium (µg) | 20.5 | 15 | -5.5 | -26.83% | -1.65 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

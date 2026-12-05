@@ -37,6 +37,8 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -56,25 +58,25 @@ Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible f
 | Total sugars (g) | Not reported | Not reported |
 | Added sugars (g) | Not reported | Not reported |
 | Total fat (g) | 0.182 | 0.1547 |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
+| Saturated fat (g)[^nutrient-gap-usda-168472] | 0.021 | 0.01785 |
+| Monounsaturated fat (g)[^nutrient-gap-usda-168472] | 0.007 | 0.00595 |
+| Polyunsaturated fat (g)[^nutrient-gap-usda-168472] | 0.042 | 0.0357 |
+| Cholesterol (mg)[^nutrient-gap-usda-168472] | 0 | 0 |
 | ALA (g) | Not reported | Not reported |
 | EPA (g) | Not reported | Not reported |
 | DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
+| Vitamin A (µg RAE)[^nutrient-gap-usda-168472] | 18 | 15.3 |
 | Vitamin C (mg) | 7 | 5.95 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-168472] | 0 | 0 |
 | Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
 | Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | Not reported | Not reported |
-| Riboflavin/B2 (mg) | Not reported | Not reported |
-| Niacin/B3 (mg) | Not reported | Not reported |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | Not reported | Not reported |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
+| Thiamin/B1 (mg)[^nutrient-gap-usda-168472] | 0.14 | 0.119 |
+| Riboflavin/B2 (mg)[^nutrient-gap-usda-168472] | 0.01 | 0.0085 |
+| Niacin/B3 (mg)[^nutrient-gap-usda-168472] | 0.7 | 0.595 |
+| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-168472] | 0.4 | 0.34 |
+| Vitamin B6 (mg)[^nutrient-gap-usda-168472] | 0.154 | 0.1309 |
+| Folate (µg DFE)[^nutrient-gap-usda-168472] | 17 | 14.45 |
+| Vitamin B12 (µg)[^nutrient-gap-usda-168472] | 0 | 0 |
 | Choline (mg) | Not reported | Not reported |
 | Calcium (mg) | 24.8 | 21.08 |
 | Iron (mg) | 0.308 | 0.2618 |
@@ -85,17 +87,24 @@ Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible f
 | Zinc (mg) | 0.294 | 0.2499 |
 | Copper (mg) | 0.087 | 0.07395 |
 | Manganese (mg) | 0.187 | 0.159 |
-| Selenium (µg) | Not reported | Not reported |
+| Selenium (µg)[^nutrient-gap-usda-168472] | 0.5 | 0.425 |
 | Iodine (µg) | Not reported | Not reported |
 | Water (g) | 87.2 | 74.12 |
 | Folate, total (µg; not DFE) | 50 | 42.5 |
 | Energy, Atwater general factors (kcal; alternative) | 48.6 | 41.31 |
 
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-usda-168472]: [USDA 168472](https://fdc.nal.usda.gov/food-details/168472/nutrients), Squash, winter, acorn, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+
 ## Source comparisons and disagreements
 
 No compatible CoFID comparison selected. Seek another national database, a matching product label, or an appropriate analytical study.
 
-**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows.
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Previously missing rows now identify any compatible supplementary reference with a source footnote.
 
 ## Recorded AIP assessment
 

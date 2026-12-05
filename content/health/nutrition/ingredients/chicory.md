@@ -35,6 +35,8 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -51,7 +53,7 @@ Serving: 0.5  cup (USDA record), **45 g**. Values refer to edible food; serving 
 | Protein (g) | 0.9 | 0.405 |
 | Total carbohydrate, by difference (g) | 4 | 1.8 |
 | Dietary fiber (g) | 3.1 | 1.395 |
-| Total sugars (g) | Not reported | Not reported |
+| Total sugars (g)[^nutrient-gap-cofid-13-225] | 0.7 | 0.315 |
 | Added sugars (g) | Not reported | Not reported |
 | Total fat (g) | 0.1 | 0.045 |
 | Saturated fat (g) | 0.024 | 0.0108 |
@@ -87,6 +89,13 @@ Serving: 0.5  cup (USDA record), **45 g**. Values refer to edible food; serving 
 | Iodine (µg) | Not reported | Not reported |
 | Water (g) | 94.5 | 42.52 |
 
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-cofid-13-225]: [COFID 13-225](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Chicory, pale variety, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+
 ## Source comparisons and disagreements
 
 [CoFID 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), **13-225: Chicory, pale variety, raw**. Scope: Cichorium intybus.Stem and inner leaves. Listed provenance: Reviewed 2013. IFR, The nutritional composition of retail vegetables in the UK, 1984-1987. Original component-level independence has not yet been verified.
@@ -121,7 +130,7 @@ Reviewed the selected SR Legacy record and the current Foundation catalogue. Ret
 
 CoFID provenance was checked for 13-225. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **13 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **13 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 

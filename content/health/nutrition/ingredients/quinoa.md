@@ -44,6 +44,8 @@ aip_core_stage: 4
 nutrition_afcd_id: F007599
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -60,7 +62,7 @@ Serving: 1 cup, **170 g**. This is a composition reference, not a conversion of 
 | Protein (g) | 14.1 | 23.97 |
 | Total carbohydrate, by difference (g) | 64.2 | 109.1 |
 | Dietary fiber (g) | 7 | 11.9 |
-| Total sugars (g) | Not reported | Not reported |
+| Total sugars (g)[^nutrient-gap-cofid-14-843] | 6.1 | 10.37 |
 | Added sugars (g) | Not reported | Not reported |
 | Total fat (g) | 6.07 | 10.32 |
 | Saturated fat (g) | 0.706 | 1.2 |
@@ -71,7 +73,7 @@ Serving: 1 cup, **170 g**. This is a composition reference, not a conversion of 
 | EPA (g) | 0 | 0 |
 | DHA (g) | 0.047 | 0.0799 |
 | Vitamin A (µg RAE) | 1 | 1.7 |
-| Vitamin C (mg) | Not reported | Not reported |
+| Vitamin C (mg)[^nutrient-gap-cofid-14-843] | 0 | 0 |
 | Vitamin D, D2 + D3 (µg) | 0 | 0 |
 | Vitamin E, alpha-tocopherol (mg) | 2.44 | 4.148 |
 | Vitamin K, phylloquinone (µg) | 0 | 0 |
@@ -96,6 +98,13 @@ Serving: 1 cup, **170 g**. This is a composition reference, not a conversion of 
 | Iodine (µg) | Not reported | Not reported |
 | Water (g) | 13.3 | 22.61 |
 
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-cofid-14-843]: [COFID 14-843](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Quinoa, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+
 ## Source comparisons and disagreements
 
 [CoFID 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), **14-843: Quinoa, raw**. Scope: Seeds from a species of goosefoot. Listed provenance: Literature sources, Fruit and Nuts Supplement, 1992. Component-level independence is not established solely by the database name.
@@ -116,7 +125,7 @@ Screened 19 compatible numeric measures; 11 cross the editorial screen (over 20%
 | Sodium (mg) | 5 | 61 | 56 | +1120.0% | 95.2 |
 | Copper (mg) | 0.59 | 0.82 | 0.23 | +39.0% | 0.391 |
 
-**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -128,7 +137,7 @@ Reviewed the selected SR Legacy record and the current Foundation catalogue. Ret
 
 CoFID provenance was checked for 14-843. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **11 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **11 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 
@@ -158,7 +167,7 @@ Screened 24 compatible numeric pairs; 6 cross the existing editorial screen. Ene
 | Iron (mg) | 4.57 | 3.6 | -0.97 | -21.23% | -1.649 | Sampling/method/food-match limits |
 | Sodium (mg) | 5 | 8 | 3 | +60.00% | 5.1 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

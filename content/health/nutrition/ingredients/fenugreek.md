@@ -37,6 +37,8 @@ aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction
 aip_modified_status: allowed
 aip_core_stage: 1
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -57,8 +59,8 @@ Serving: 1 tsp, **3.7 g**. This is a composition reference, not a conversion of 
 | Added sugars (g) | Not reported | Not reported |
 | Total fat (g) | 6.41 | 0.2372 |
 | Saturated fat (g) | 1.46 | 0.05402 |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
+| Monounsaturated fat (g)[^nutrient-gap-cofid-13-828] | 1.3 | 0.0481 |
+| Polyunsaturated fat (g)[^nutrient-gap-cofid-13-828] | 3.8 | 0.1406 |
 | Cholesterol (mg) | 0 | 0 |
 | ALA (g) | Not reported | Not reported |
 | EPA (g) | Not reported | Not reported |
@@ -89,6 +91,13 @@ Serving: 1 tsp, **3.7 g**. This is a composition reference, not a conversion of 
 | Iodine (µg) | Not reported | Not reported |
 | Water (g) | 8.84 | 0.3271 |
 
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-cofid-13-828]: [COFID 13-828](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Fenugreek seeds; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+
 ## Source comparisons and disagreements
 
 [CoFID 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), **13-828: Fenugreek seeds**. Scope: Literature sources. Listed provenance: Vegetables, Herbs and Spices Supplement, 1991. Component-level independence is not established solely by the database name.
@@ -105,7 +114,7 @@ Screened 17 compatible numeric measures; 7 cross the editorial screen (over 20% 
 | Zinc (mg) | 2.5 | 6.9 | 4.4 | +176.0% | 0.1628 |
 | Copper (mg) | 1.11 | 1.8 | 0.69 | +62.2% | 0.02553 |
 
-**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -117,7 +126,7 @@ Reviewed the selected SR Legacy record and the current Foundation catalogue. Ret
 
 CoFID provenance was checked for 13-828. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **7 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **7 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 

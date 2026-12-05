@@ -44,6 +44,8 @@ aip_core_stage: 1
 nutrition_afcd_id: F006118
 nutrition_afcd_derivation: Borrowed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -61,13 +63,13 @@ Serving: 1 tbsp, **7 g**. This is a composition reference, not a conversion of a
 | Total carbohydrate, by difference (g) | 49.3 | 3.451 |
 | Dietary fiber (g) | 20.8 | 1.456 |
 | Total sugars (g) | 2.99 | 0.2093 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F006118] | 0 | 0 |
 | Total fat (g) | 36.3 | 2.541 |
 | Saturated fat (g) | 25.9 | 1.813 |
 | Monounsaturated fat (g) | 3.22 | 0.2254 |
 | Polyunsaturated fat (g) | 0.35 | 0.0245 |
 | Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
+| ALA (g)[^nutrient-gap-afcd-F006118] | 0 | 0 |
 | EPA (g) | 0 | 0 |
 | DHA (g) | 0 | 0 |
 | Vitamin A (µg RAE) | 5 | 0.35 |
@@ -93,8 +95,15 @@ Serving: 1 tbsp, **7 g**. This is a composition reference, not a conversion of a
 | Copper (mg) | 1.03 | 0.0721 |
 | Manganese (mg) | 2.9 | 0.203 |
 | Selenium (µg) | 1.6 | 0.112 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-afcd-F006118] | 0 | 0 |
 | Water (g) | 6.23 | 0.4361 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F006118]: [AFCD F006118](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nutmeg, dried, ground; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -107,7 +116,7 @@ Screened 24 compatible numeric measures; 2 cross the editorial screen (over 20% 
 | Total sugars (g) | 2.99 | 28.5 | 25.51 | +853.2% | 1.786 |
 | Selenium (µg) | 1.6 | 2 | 0.4 | +25.0% | 0.028 |
 
-**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -119,7 +128,7 @@ Reviewed the selected SR Legacy record and the current Foundation catalogue. Ret
 
 CoFID provenance was checked for 13-877. At least one cited entry explicitly borrows USDA data, so it cannot independently confirm that profile. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **2 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **2 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 
@@ -141,7 +150,7 @@ The food-details workbook identifies a borrowed, imputed or recipe-derived profi
 Screened 26 compatible numeric pairs; 0 cross the existing editorial screen. Energy systems, available versus by-difference carbohydrate, vitamin A equivalents, vitamin D equivalents and folate definitions are excluded. AFCD alpha-tocopherol mass is used rather than total vitamin E equivalents; pantothenic acid is kept distinct from CoFID calcium D-pantothenate. EPA/DHA in mg are converted to g. All differences are AFCD minus primary, using the primary reference serving (7 g).
 
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

@@ -37,6 +37,8 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -59,13 +61,13 @@ Serving: USDA reference amount (USDA record), **140 g**. Values refer to edible 
 | Saturated fat (g) | 0 | 0 |
 | Monounsaturated fat (g) | 0 | 0 |
 | Polyunsaturated fat (g) | 0 | 0 |
-| Cholesterol (mg) | Not reported | Not reported |
+| Cholesterol (mg)[^nutrient-gap-usda-169914] | 0 | 0 |
 | ALA (g) | Not reported | Not reported |
 | EPA (g) | 0 | 0 |
 | DHA (g) | 0 | 0 |
 | Vitamin A (µg RAE) | 21 | 29.4 |
 | Vitamin C (mg) | 2.9 | 4.06 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-169914] | 0 | 0 |
 | Vitamin E, alpha-tocopherol (mg) | 0.61 | 0.854 |
 | Vitamin K, phylloquinone (µg) | 2 | 2.8 |
 | Thiamin/B1 (mg) | 0.034 | 0.0476 |
@@ -73,9 +75,9 @@ Serving: USDA reference amount (USDA record), **140 g**. Values refer to edible 
 | Niacin/B3 (mg) | 1.12 | 1.568 |
 | Pantothenic acid/B5 (mg) | 0.185 | 0.259 |
 | Vitamin B6 (mg) | 0.025 | 0.035 |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
-| Choline (mg) | Not reported | Not reported |
+| Folate (µg DFE)[^nutrient-gap-usda-169914] | 5 | 7 |
+| Vitamin B12 (µg)[^nutrient-gap-usda-169914] | 0 | 0 |
+| Choline (mg)[^nutrient-gap-usda-169914] | 6.2 | 8.68 |
 | Calcium (mg) | 2 | 2.8 |
 | Iron (mg) | 0.3 | 0.42 |
 | Magnesium (mg) | 8.8 | 12.32 |
@@ -86,9 +88,17 @@ Serving: USDA reference amount (USDA record), **140 g**. Values refer to edible 
 | Copper (mg) | 0.082 | 0.1148 |
 | Manganese (mg) | 0.047 | 0.0658 |
 | Selenium (µg) | 0 | 0 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-cofid-14-380] | 3 | 4.2 |
 | Water (g) | 89 | 124.6 |
 | Folate, total (µg; not DFE) | 6 | 8.4 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-usda-169914]: [USDA 169914](https://fdc.nal.usda.gov/food-details/169914/nutrients), Nectarines, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-cofid-14-380]: [COFID 14-380](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Nectarines, flesh and skin, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -118,7 +128,7 @@ CoFID reports pantothenate on a calcium D-pantothenate basis, separately from US
 | --- | --- | --- |
 | CoFID 14-380, calcium D-pantothenate (mg) | 0.39 | 0.546 |
 
-**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Previously missing rows now identify any compatible supplementary reference with a source footnote. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.
 
 ## Recorded AIP assessment
 
@@ -130,7 +140,7 @@ Checked the selected Foundation record and the [official October 2026 CSV metada
 
 CoFID provenance was checked for 14-380. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **13 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **13 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 

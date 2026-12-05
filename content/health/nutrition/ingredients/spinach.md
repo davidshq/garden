@@ -46,6 +46,8 @@ aip_modified_status: allowed
 nutrition_afcd_id: F008749
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrition sources and open questions
@@ -104,28 +106,28 @@ Values refer to edible food. Serving values are calculated from the unrounded so
 | Protein (g) | 2.85 | 2.422 |
 | Total carbohydrate, by difference (g) | 2.41 | 2.049 |
 | Dietary fiber (g) | 1.56 | 1.326 |
-| Total sugars (g) | Not reported | Not reported |
-| Added sugars (g) | Not reported | Not reported |
+| Total sugars (g)[^nutrient-gap-cofid-13-521] | Trace (CoFID) | Trace (CoFID) |
+| Added sugars (g)[^nutrient-gap-afcd-F008749] | 0 | 0 |
 | Total fat (g) | 0.619 | 0.5262 |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
+| Saturated fat (g)[^nutrient-gap-cofid-13-521] | 0.08 | 0.068 |
+| Monounsaturated fat (g)[^nutrient-gap-cofid-13-521] | 0.08 | 0.068 |
+| Polyunsaturated fat (g)[^nutrient-gap-cofid-13-521] | 0.38 | 0.323 |
+| Cholesterol (mg)[^nutrient-gap-cofid-13-521] | 0 | 0 |
+| ALA (g)[^nutrient-gap-afcd-F008749] | 0 | 0 |
+| EPA (g)[^nutrient-gap-afcd-F008749] | 0 | 0 |
+| DHA (g)[^nutrient-gap-afcd-F008749] | 0 | 0 |
 | Vitamin A (µg RAE) | 283 | 240.6 |
 | Vitamin C (mg) | 26.5 | 22.52 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-afcd-F008749] | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-afcd-F008749] | 1.9 | 1.615 |
 | Vitamin K, phylloquinone (µg) | Not reported | Not reported |
 | Thiamin/B1 (mg) | 0.077 | 0.06545 |
 | Riboflavin/B2 (mg) | 0.194 | 0.1649 |
 | Niacin/B3 (mg) | 0.551 | 0.4683 |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
+| Pantothenic acid/B5 (mg)[^nutrient-gap-afcd-F008749] | 0.1 | 0.085 |
 | Vitamin B6 (mg) | 0.195 | 0.1657 |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
+| Folate (µg DFE)[^nutrient-gap-afcd-F008749] | 158 | 134.3 |
+| Vitamin B12 (µg)[^nutrient-gap-cofid-13-521] | 0 | 0 |
 | Choline (mg) | Not reported | Not reported |
 | Calcium (mg) | 68.4 | 58.14 |
 | Iron (mg) | 1.26 | 1.071 |
@@ -141,6 +143,14 @@ Values refer to edible food. Serving values are calculated from the unrounded so
 | Water (g) | 92.5 | 78.62 |
 | Folate, total (µg; not DFE) | 116 | 98.6 |
 | Energy, Atwater general factors (kcal; alternative) | 26.6 | 22.61 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-cofid-13-521]: [COFID 13-521](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Spinach, baby, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-afcd-F008749]: [AFCD F008749](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Spinach, baby, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -177,7 +187,7 @@ Checked the selected Foundation record and the [official October 2026 CSV metada
 
 CoFID provenance was checked for 13-521. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **11 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **11 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 
@@ -213,7 +223,7 @@ Screened 20 compatible numeric pairs; 12 cross the existing editorial screen. En
 | Copper (mg) | 0.082 | 0.134 | 0.052 | +63.41% | 0.0442 | Sampling/method/food-match limits |
 | Iodine (µg) | 0 | 7.3 | 7.3 | Zero vs positive | 6.205 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

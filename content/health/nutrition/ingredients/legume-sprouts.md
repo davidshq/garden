@@ -9,7 +9,7 @@ tags:
   - nutrition
 aip_food_groups:
   - Legumes
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: "Mung beans, mature seeds, sprouted, raw"
@@ -43,6 +43,8 @@ aip_core_stage: 1
 nutrition_afcd_id: F008806
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -60,13 +62,13 @@ Serving: 1 cup, **104 g**. This is a composition reference, not a conversion of 
 | Total carbohydrate, by difference (g) | 5.94 | 6.178 |
 | Dietary fiber (g) | 1.8 | 1.872 |
 | Total sugars (g) | 4.13 | 4.295 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F008806] | 0 | 0 |
 | Total fat (g) | 0.18 | 0.1872 |
 | Saturated fat (g) | 0.046 | 0.04784 |
 | Monounsaturated fat (g) | 0.022 | 0.02288 |
 | Polyunsaturated fat (g) | 0.058 | 0.06032 |
 | Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
+| ALA (g)[^nutrient-gap-afcd-F008806] | 0 | 0 |
 | EPA (g) | 0 | 0 |
 | DHA (g) | 0 | 0 |
 | Vitamin A (µg RAE) | 1 | 1.04 |
@@ -92,8 +94,15 @@ Serving: 1 cup, **104 g**. This is a composition reference, not a conversion of 
 | Copper (mg) | 0.164 | 0.1706 |
 | Manganese (mg) | 0.188 | 0.1955 |
 | Selenium (µg) | 0.6 | 0.624 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-afcd-F008806] | 0 | 0 |
 | Water (g) | 90.4 | 94.02 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F008806]: [AFCD F008806](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Sprout, bean, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -126,7 +135,7 @@ CoFID calcium D-pantothenate is separate from USDA pantothenic acid; no conversi
 | --- | --- | --- |
 | CoFID 13-426, calcium D-pantothenate (mg) | 0.38 | 0.3952 |
 
-**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -138,7 +147,7 @@ Reviewed the selected SR Legacy record and the current Foundation catalogue. Ret
 
 CoFID provenance was checked for 13-426. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **16 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **16 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 
@@ -182,7 +191,7 @@ Screened 29 compatible numeric pairs; 20 cross the existing editorial screen. En
 | Manganese (mg) | 0.188 | 0.09 | -0.098 | -52.13% | -0.10192 | Sampling/method/food-match limits |
 | Selenium (µg) | 0.6 | 0 | -0.6 | -100.00% | -0.624 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

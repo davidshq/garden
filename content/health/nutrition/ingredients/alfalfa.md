@@ -7,7 +7,7 @@ aip_status: unknown
 tags:
   - nutrition
   - smoothies
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: "Alfalfa seeds, sprouted, raw"
@@ -41,6 +41,8 @@ aip_core_stage: 1
 nutrition_afcd_id: F008803
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Reason for deferring
@@ -66,13 +68,13 @@ Serving: 1  cup (USDA record), **33 g**. Values refer to edible food; serving am
 | Total carbohydrate, by difference (g) | 2.1 | 0.693 |
 | Dietary fiber (g) | 1.9 | 0.627 |
 | Total sugars (g) | 0.2 | 0.066 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F008803] | 0 | 0 |
 | Total fat (g) | 0.69 | 0.2277 |
 | Saturated fat (g) | 0.069 | 0.02277 |
 | Monounsaturated fat (g) | 0.056 | 0.01848 |
 | Polyunsaturated fat (g) | 0.409 | 0.135 |
 | Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
+| ALA (g)[^nutrient-gap-afcd-F008803] | 0 | 0 |
 | EPA (g) | 0 | 0 |
 | DHA (g) | 0 | 0 |
 | Vitamin A (µg RAE) | 8 | 2.64 |
@@ -98,8 +100,15 @@ Serving: 1  cup (USDA record), **33 g**. Values refer to edible food; serving am
 | Copper (mg) | 0.157 | 0.05181 |
 | Manganese (mg) | 0.188 | 0.06204 |
 | Selenium (µg) | 0.6 | 0.198 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-afcd-F008803] | 0 | 0 |
 | Water (g) | 92.8 | 30.62 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F008803]: [AFCD F008803](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Sprout, alfalfa, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -129,7 +138,7 @@ Reviewed the selected SR Legacy record and the current Foundation catalogue. Ret
 
 CoFID provenance was checked for 13-148. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **4 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **4 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 
@@ -171,7 +180,7 @@ Screened 29 compatible numeric pairs; 18 cross the existing editorial screen. En
 | Copper (mg) | 0.157 | 0.124 | -0.033 | -21.02% | -0.01089 | Sampling/method/food-match limits |
 | Selenium (µg) | 0.6 | 4.8 | 4.2 | +700.00% | 1.386 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

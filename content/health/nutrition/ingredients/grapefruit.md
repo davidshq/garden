@@ -21,7 +21,7 @@ nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 100.0
 nutrition_comparison_status: unresolved
 fiber_g_100g: 0.652
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: "Supplementary COFID 14-384; CoFID calculation"
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
 nutrition_independence: "Component-level independence unverified"
@@ -34,6 +34,14 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
+energy_kcal_100g: 34.077
+energy_kcal_100g_source: "COFID 14-384"
+protein_g_100g: 0.888
+protein_g_100g_source: "COFID 14-384"
+fat_g_100g: 0.5
+fat_g_100g_source: "COFID 14-384"
 ---
 
 ## Nutrients
@@ -46,17 +54,17 @@ Serving: weighed reference portion (chosen for comparison) (USDA record or expli
 
 | Nutrient | Per 100 g | Per weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference) (100 g), calculated |
 | --- | --- | --- |
-| Energy (kcal) | Not reported | Not reported |
-| Protein (g) | Not reported | Not reported |
+| Energy (kcal)[^nutrient-gap-cofid-14-384] | 34.08 | 34.08 |
+| Protein (g)[^nutrient-gap-cofid-14-384] | 0.888 | 0.888 |
 | Total carbohydrate, by difference (g) | Not reported | Not reported |
 | Dietary fiber (g) | 0.652 | 0.652 |
 | Total sugars (g) | 7.98 | 7.98 |
 | Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | Not reported | Not reported |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
+| Total fat (g)[^nutrient-gap-cofid-14-384] | 0.5 | 0.5 |
+| Saturated fat (g)[^nutrient-gap-cofid-14-384] | 0.07 | 0.07 |
+| Monounsaturated fat (g)[^nutrient-gap-cofid-14-384] | 0.07 | 0.07 |
+| Polyunsaturated fat (g)[^nutrient-gap-cofid-14-384] | 0.12 | 0.12 |
+| Cholesterol (mg)[^nutrient-gap-cofid-14-384] | 0 | 0 |
 | ALA (g) | Not reported | Not reported |
 | EPA (g) | Not reported | Not reported |
 | DHA (g) | Not reported | Not reported |
@@ -64,14 +72,14 @@ Serving: weighed reference portion (chosen for comparison) (USDA record or expli
 | Vitamin C (mg) | 38 | 38 |
 | Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
 | Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
+| Vitamin K, phylloquinone (µg)[^nutrient-gap-cofid-14-384] | 0.01 | 0.01 |
 | Thiamin/B1 (mg) | 0.062 | 0.062 |
 | Riboflavin/B2 (mg) | 0.1 | 0.1 |
 | Niacin/B3 (mg) | 0.257 | 0.257 |
 | Pantothenic acid/B5 (mg) | Not reported | Not reported |
 | Vitamin B6 (mg) | 0.06 | 0.06 |
 | Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
+| Vitamin B12 (µg)[^nutrient-gap-cofid-14-384] | 0 | 0 |
 | Choline (mg) | Not reported | Not reported |
 | Calcium (mg) | 21.4 | 21.4 |
 | Iron (mg) | 0 | 0 |
@@ -82,10 +90,17 @@ Serving: weighed reference portion (chosen for comparison) (USDA record or expli
 | Zinc (mg) | 0.029 | 0.029 |
 | Copper (mg) | 0.026 | 0.026 |
 | Manganese (mg) | 0.016 | 0.016 |
-| Selenium (µg) | Not reported | Not reported |
-| Iodine (µg) | Not reported | Not reported |
+| Selenium (µg)[^nutrient-gap-cofid-14-384] | Trace (CoFID) | Trace (CoFID) |
+| Iodine (µg)[^nutrient-gap-cofid-14-384] | Trace (CoFID) | Trace (CoFID) |
 | Water (g) | 87.1 | 87.1 |
 | Folate, total (µg; not DFE) | 22 | 22 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-cofid-14-384]: [COFID 14-384](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Grapefruit, flesh only, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -110,7 +125,7 @@ CoFID reports pantothenate on a calcium D-pantothenate basis, separately from US
 | --- | --- | --- |
 | CoFID 14-384, calcium D-pantothenate (mg) | 0.31 | 0.31 |
 
-**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Previously missing rows now identify any compatible supplementary reference with a source footnote. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.
 
 ## Recorded AIP assessment
 
@@ -122,7 +137,7 @@ Checked the selected Foundation record and the [official October 2026 CSV metada
 
 CoFID provenance was checked for 14-384. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **8 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **8 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 

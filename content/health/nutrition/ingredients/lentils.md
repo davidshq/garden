@@ -7,7 +7,7 @@ aip_stage: 3
 aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
 tags:
   - nutrition
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
   - Legumes
@@ -44,6 +44,8 @@ aip_core_stage: 3
 nutrition_afcd_id: F005177
 nutrition_afcd_derivation: Recipe
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -61,13 +63,13 @@ Values refer to edible food. Serving values are calculated from the unrounded so
 | Total carbohydrate, by difference (g) | 20.1 | 19.9 |
 | Dietary fiber (g) | 7.9 | 7.821 |
 | Total sugars (g) | 1.8 | 1.782 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F005177] | 0 | 0 |
 | Total fat (g) | 0.38 | 0.3762 |
 | Saturated fat (g) | 0.053 | 0.05247 |
 | Monounsaturated fat (g) | 0.064 | 0.06336 |
 | Polyunsaturated fat (g) | 0.175 | 0.1732 |
 | Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
+| ALA (g)[^nutrient-gap-afcd-F005177] | 0.05 | 0.0495 |
 | EPA (g) | 0 | 0 |
 | DHA (g) | 0 | 0 |
 | Vitamin A (µg RAE) | 0 | 0 |
@@ -93,8 +95,16 @@ Values refer to edible food. Serving values are calculated from the unrounded so
 | Copper (mg) | 0.251 | 0.2485 |
 | Manganese (mg) | 0.494 | 0.4891 |
 | Selenium (µg) | 2.8 | 2.772 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-cofid-13-661] | 1 | 0.99 |
 | Water (g) | 69.6 | 68.9 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F005177]: [AFCD F005177](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Lentil, dried, boiled, drained; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-cofid-13-661]: [COFID 13-661](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Lentils, green and brown, whole, dried, boiled in unsalted water; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -138,7 +148,7 @@ Reviewed the selected SR Legacy record and the current Foundation catalogue. Ret
 
 CoFID provenance was checked for 13-661. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **14 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **14 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 
@@ -181,7 +191,7 @@ Screened 26 compatible numeric pairs; 19 cross the existing editorial screen. En
 | Sodium (mg) | 2 | 1 | -1 | -50.00% | -0.99 | Sampling/method/food-match limits |
 | Zinc (mg) | 1.27 | 0.44 | -0.83 | -65.35% | -0.8217 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

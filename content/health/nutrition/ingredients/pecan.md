@@ -9,7 +9,7 @@ tags:
   - nutrition
 aip_food_groups:
   - Nuts and Seeds
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: "Nuts, pecans, halves, raw"
@@ -47,6 +47,8 @@ aip_modified_stage: 1
 nutrition_afcd_id: F006111
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -63,29 +65,29 @@ Serving: USDA reference amount, **30 g**. This is a composition reference, not a
 | Protein (g) | 9.96 | 2.988 |
 | Total carbohydrate, by difference (g) | 12.7 | 3.81 |
 | Dietary fiber (g) | 5.79 | 1.737 |
-| Total sugars (g) | Not reported | Not reported |
-| Added sugars (g) | Not reported | Not reported |
+| Total sugars (g)[^nutrient-gap-usda-170182] | 3.97 | 1.191 |
+| Added sugars (g)[^nutrient-gap-afcd-F006111] | 0 | 0 |
 | Total fat (g) | 73.3 | 21.99 |
 | Saturated fat (g) | 6.46 | 1.938 |
 | Monounsaturated fat (g) | 39.3 | 11.79 |
 | Polyunsaturated fat (g) | 22.9 | 6.87 |
-| Cholesterol (mg) | Not reported | Not reported |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
-| Vitamin C (mg) | Not reported | Not reported |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
+| Cholesterol (mg)[^nutrient-gap-usda-170182] | 0 | 0 |
+| ALA (g)[^nutrient-gap-afcd-F006111] | 0.62 | 0.186 |
+| EPA (g)[^nutrient-gap-usda-170182] | 0 | 0 |
+| DHA (g)[^nutrient-gap-usda-170182] | 0 | 0 |
+| Vitamin A (µg RAE)[^nutrient-gap-usda-170182] | 3 | 0.9 |
+| Vitamin C (mg)[^nutrient-gap-usda-170182] | 1.1 | 0.33 |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-170182] | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-170182] | 1.4 | 0.42 |
 | Vitamin K, phylloquinone (µg) | 4.1 | 1.23 |
 | Thiamin/B1 (mg) | 0.548 | 0.1644 |
-| Riboflavin/B2 (mg) | Not reported | Not reported |
+| Riboflavin/B2 (mg)[^nutrient-gap-usda-170182] | 0.13 | 0.039 |
 | Niacin/B3 (mg) | 0.946 | 0.2838 |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
+| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-170182] | 0.863 | 0.2589 |
 | Vitamin B6 (mg) | 0.171 | 0.0513 |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
-| Choline (mg) | Not reported | Not reported |
+| Folate (µg DFE)[^nutrient-gap-usda-170182] | 22 | 6.6 |
+| Vitamin B12 (µg)[^nutrient-gap-usda-170182] | 0 | 0 |
+| Choline (mg)[^nutrient-gap-usda-170182] | 40.5 | 12.15 |
 | Calcium (mg) | 54.8 | 16.44 |
 | Iron (mg) | 2.37 | 0.711 |
 | Magnesium (mg) | 103 | 30.9 |
@@ -95,10 +97,18 @@ Serving: USDA reference amount, **30 g**. This is a composition reference, not a
 | Zinc (mg) | 3.93 | 1.179 |
 | Copper (mg) | 0.906 | 0.2718 |
 | Manganese (mg) | 2.28 | 0.684 |
-| Selenium (µg) | Not reported | Not reported |
-| Iodine (µg) | Not reported | Not reported |
+| Selenium (µg)[^nutrient-gap-usda-170182] | 3.8 | 1.14 |
+| Iodine (µg)[^nutrient-gap-afcd-F006111] | 0 | 0 |
 | Water (g) | 2.62 | 0.786 |
 | Energy, Atwater general factors (kcal; alternative) | 750 | 225 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-usda-170182]: [USDA 170182](https://fdc.nal.usda.gov/food-details/170182/nutrients), Nuts, pecans; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-afcd-F006111]: [AFCD F006111](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, pecan, raw, unsalted; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -124,7 +134,7 @@ CoFID calcium D-pantothenate is separate from USDA pantothenic acid; no conversi
 | --- | --- | --- |
 | CoFID 14-837, calcium D-pantothenate (mg) | 1.71 | 0.513 |
 
-**Profile decision:** Use the Foundation profile for its explicitly named form; release date alone does not establish newer sampling or better representativeness. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Use the Foundation profile for its explicitly named form; release date alone does not establish newer sampling or better representativeness. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -136,7 +146,7 @@ Checked the selected Foundation record and the [official October 2026 CSV metada
 
 CoFID provenance was checked for 14-837. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **9 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **9 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 
@@ -170,7 +180,7 @@ Screened 19 compatible numeric pairs; 10 cross the existing editorial screen. En
 | Manganese (mg) | 2.28 | 5.1 | 2.82 | +123.68% | 0.846 | Sampling/method/food-match limits |
 | Water (g) | 2.62 | 3.5 | 0.88 | +33.59% | 0.264 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

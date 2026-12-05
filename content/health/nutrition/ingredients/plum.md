@@ -6,7 +6,7 @@ aip_status: allowed
 aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
   - Fruits
@@ -42,6 +42,8 @@ aip_modified_status: allowed
 nutrition_afcd_id: F006832
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -59,13 +61,13 @@ Serving: 1  NLEA serving (USDA record), **151 g**. Values refer to edible food; 
 | Total carbohydrate, by difference (g) | 11.4 | 17.21 |
 | Dietary fiber (g) | 1.4 | 2.114 |
 | Total sugars (g) | 9.92 | 14.98 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F006832] | 0 | 0 |
 | Total fat (g) | 0.28 | 0.4228 |
 | Saturated fat (g) | 0.017 | 0.02567 |
 | Monounsaturated fat (g) | 0.134 | 0.2023 |
 | Polyunsaturated fat (g) | 0.044 | 0.06644 |
 | Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
+| ALA (g)[^nutrient-gap-afcd-F006832] | 0 | 0 |
 | EPA (g) | 0 | 0 |
 | DHA (g) | 0 | 0 |
 | Vitamin A (µg RAE) | 17 | 25.67 |
@@ -91,8 +93,16 @@ Serving: 1  NLEA serving (USDA record), **151 g**. Values refer to edible food; 
 | Copper (mg) | 0.057 | 0.08607 |
 | Manganese (mg) | 0.052 | 0.07852 |
 | Selenium (µg) | 0 | 0 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-cofid-14-372] | Trace (CoFID) | Trace (CoFID) |
 | Water (g) | 87.2 | 131.7 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F006832]: [AFCD F006832](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Plum, unpeeled, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-cofid-14-372]: [COFID 14-372](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Plums, dessert, flesh and skin, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -127,7 +137,7 @@ Reviewed the selected SR Legacy record and the current Foundation catalogue. Ret
 
 CoFID provenance was checked for 14-372. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **6 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **6 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 
@@ -161,7 +171,7 @@ Screened 29 compatible numeric pairs; 10 cross the existing editorial screen. En
 | Sodium (mg) | 0 | 1 | 1 | Zero vs positive | 1.51 | Sampling/method/food-match limits |
 | Manganese (mg) | 0.052 | 0.081 | 0.029 | +55.77% | 0.04379 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

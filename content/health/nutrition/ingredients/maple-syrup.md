@@ -8,7 +8,7 @@ tags:
   - nutrition
 aip_food_groups:
   - Sweeteners
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: "Syrups, maple"
@@ -42,6 +42,8 @@ aip_modified_status: allowed
 nutrition_afcd_id: F009052
 nutrition_afcd_derivation: Borrowed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -59,13 +61,13 @@ Serving: 1 tbsp, **20 g**. This is a composition reference, not a conversion of 
 | Total carbohydrate, by difference (g) | 67 | 13.4 |
 | Dietary fiber (g) | 0 | 0 |
 | Total sugars (g) | 60.5 | 12.1 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F009052] | 60.4 | 12.08 |
 | Total fat (g) | 0.06 | 0.012 |
 | Saturated fat (g) | 0.007 | 0.0014 |
 | Monounsaturated fat (g) | 0.011 | 0.0022 |
 | Polyunsaturated fat (g) | 0.017 | 0.0034 |
 | Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
+| ALA (g)[^nutrient-gap-afcd-F009052] | 0 | 0 |
 | EPA (g) | 0 | 0 |
 | DHA (g) | 0 | 0 |
 | Vitamin A (µg RAE) | 0 | 0 |
@@ -91,14 +93,21 @@ Serving: 1 tbsp, **20 g**. This is a composition reference, not a conversion of 
 | Copper (mg) | 0.018 | 0.0036 |
 | Manganese (mg) | 2.91 | 0.582 |
 | Selenium (µg) | 0.6 | 0.12 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-afcd-F009052] | 0 | 0 |
 | Water (g) | 32.4 | 6.48 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F009052]: [AFCD F009052](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Syrup, maple, pure; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
 No suitably matched independent second profile was established in the reviewed USDA/CoFID records. Missing measures remain unavailable.
 
-**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -137,7 +146,7 @@ Screened 26 compatible numeric pairs; 5 cross the existing editorial screen. Ene
 | Monounsaturated fat (g) | 0.011 | 0.02 | 0.009 | +81.82% | 0.0018 | Sampling/method/food-match limits |
 | Vitamin B6 (mg) | 0.002 | 0 | -0.002 | -100.00% | -0.0004 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

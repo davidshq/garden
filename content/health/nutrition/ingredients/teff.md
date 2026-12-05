@@ -9,7 +9,7 @@ tags:
   - nutrition
 aip_food_groups:
   - Grains and Pseudo-Grains
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: "Teff, uncooked"
@@ -45,6 +45,8 @@ aip_modified_stage: 2
 nutrition_afcd_id: F009860
 nutrition_afcd_derivation: Borrowed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -62,18 +64,18 @@ Serving: 1 cup, **193 g**. This is a composition reference, not a conversion of 
 | Total carbohydrate, by difference (g) | 73.1 | 141.1 |
 | Dietary fiber (g) | 8 | 15.44 |
 | Total sugars (g) | 1.84 | 3.551 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F009860] | 0 | 0 |
 | Total fat (g) | 2.38 | 4.593 |
 | Saturated fat (g) | 0.449 | 0.8666 |
 | Monounsaturated fat (g) | 0.589 | 1.137 |
 | Polyunsaturated fat (g) | 1.07 | 2.065 |
-| Cholesterol (mg) | Not reported | Not reported |
+| Cholesterol (mg)[^nutrient-gap-afcd-F009860] | 0 | 0 |
 | ALA (g) | 0.135 | 0.2606 |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
+| EPA (g)[^nutrient-gap-afcd-F009860] | 0 | 0 |
+| DHA (g)[^nutrient-gap-afcd-F009860] | 0 | 0 |
 | Vitamin A (µg RAE) | 0 | 0 |
-| Vitamin C (mg) | Not reported | Not reported |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
+| Vitamin C (mg)[^nutrient-gap-afcd-F009860] | 0 | 0 |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-afcd-F009860] | 0 | 0 |
 | Vitamin E, alpha-tocopherol (mg) | 0.08 | 0.1544 |
 | Vitamin K, phylloquinone (µg) | 1.9 | 3.667 |
 | Thiamin/B1 (mg) | 0.39 | 0.7527 |
@@ -81,8 +83,8 @@ Serving: 1 cup, **193 g**. This is a composition reference, not a conversion of 
 | Niacin/B3 (mg) | 3.36 | 6.485 |
 | Pantothenic acid/B5 (mg) | 0.942 | 1.818 |
 | Vitamin B6 (mg) | 0.482 | 0.9303 |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
+| Folate (µg DFE)[^nutrient-gap-afcd-F009860] | 23 | 44.39 |
+| Vitamin B12 (µg)[^nutrient-gap-afcd-F009860] | 0 | 0 |
 | Choline (mg) | 13.1 | 25.28 |
 | Calcium (mg) | 180 | 347.4 |
 | Iron (mg) | 7.63 | 14.73 |
@@ -94,14 +96,21 @@ Serving: 1 cup, **193 g**. This is a composition reference, not a conversion of 
 | Copper (mg) | 0.81 | 1.563 |
 | Manganese (mg) | 9.24 | 17.83 |
 | Selenium (µg) | 4.4 | 8.492 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-afcd-F009860] | 0 | 0 |
 | Water (g) | 8.82 | 17.02 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F009860]: [AFCD F009860](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Teff, uncooked; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
 No suitably matched independent second profile was established in the reviewed USDA/CoFID records. Missing measures remain unavailable.
 
-**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -136,7 +145,7 @@ Screened 22 compatible numeric pairs; 1 cross the existing editorial screen. Ene
 | --- | --- | --- | --- | --- | --- | --- |
 | Vitamin E, alpha-tocopherol (mg) | 0.08 | 0.1 | 0.02 | +25.00% | 0.0386 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

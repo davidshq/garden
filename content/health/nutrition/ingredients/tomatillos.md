@@ -20,7 +20,7 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2727582/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 85.0
 nutrition_comparison_status: single-source
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: "Supplementary USDA 168566; USDA reported energy; calculation method not specified"
 nutrition_fdc_id: 2727582
 protein_g_100g: 1.06
 fiber_g_100g: 1.7
@@ -38,6 +38,12 @@ aip_core_status: reintroduction
 aip_modified_status: reintroduction
 aip_core_stage: 4
 aip_modified_stage: 2
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
+energy_kcal_100g: 32.0
+energy_kcal_100g_source: "USDA 168566"
+fat_g_100g: 1.02
+fat_g_100g_source: "USDA 168566"
 ---
 
 ## Nutrients
@@ -50,33 +56,33 @@ Serving: USDA reference amount, **85 g**. This is a composition reference, not a
 
 | Nutrient | Per 100 g | Per USDA reference amount (85 g), calculated |
 | --- | --- | --- |
-| Energy (kcal) | Not reported | Not reported |
+| Energy (kcal)[^nutrient-gap-usda-168566] | 32 | 27.2 |
 | Protein (g) | 1.06 | 0.901 |
-| Total carbohydrate, by difference (g) | Not reported | Not reported |
+| Total carbohydrate, by difference (g)[^nutrient-gap-usda-168566] | 5.84 | 4.964 |
 | Dietary fiber (g) | 1.7 | 1.445 |
 | Total sugars (g) | 2.87 | 2.44 |
 | Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | Not reported | Not reported |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
+| Total fat (g)[^nutrient-gap-usda-168566] | 1.02 | 0.867 |
+| Saturated fat (g)[^nutrient-gap-usda-168566] | 0.139 | 0.1182 |
+| Monounsaturated fat (g)[^nutrient-gap-usda-168566] | 0.155 | 0.1318 |
+| Polyunsaturated fat (g)[^nutrient-gap-usda-168566] | 0.417 | 0.3544 |
+| Cholesterol (mg)[^nutrient-gap-usda-168566] | 0 | 0 |
 | ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
+| EPA (g)[^nutrient-gap-usda-168566] | 0 | 0 |
+| DHA (g)[^nutrient-gap-usda-168566] | 0 | 0 |
+| Vitamin A (µg RAE)[^nutrient-gap-usda-168566] | 6 | 5.1 |
 | Vitamin C (mg) | 2.18 | 1.853 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | Not reported | Not reported |
-| Riboflavin/B2 (mg) | Not reported | Not reported |
-| Niacin/B3 (mg) | Not reported | Not reported |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | Not reported | Not reported |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
-| Choline (mg) | Not reported | Not reported |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-168566] | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-168566] | 0.38 | 0.323 |
+| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-168566] | 10.1 | 8.585 |
+| Thiamin/B1 (mg)[^nutrient-gap-usda-168566] | 0.044 | 0.0374 |
+| Riboflavin/B2 (mg)[^nutrient-gap-usda-168566] | 0.035 | 0.02975 |
+| Niacin/B3 (mg)[^nutrient-gap-usda-168566] | 1.85 | 1.573 |
+| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-168566] | 0.15 | 0.1275 |
+| Vitamin B6 (mg)[^nutrient-gap-usda-168566] | 0.056 | 0.0476 |
+| Folate (µg DFE)[^nutrient-gap-usda-168566] | 7 | 5.95 |
+| Vitamin B12 (µg)[^nutrient-gap-usda-168566] | 0 | 0 |
+| Choline (mg)[^nutrient-gap-usda-168566] | 7.6 | 6.46 |
 | Calcium (mg) | 7.14 | 6.069 |
 | Iron (mg) | 0.245 | 0.2082 |
 | Magnesium (mg) | 13.5 | 11.47 |
@@ -86,16 +92,23 @@ Serving: USDA reference amount, **85 g**. This is a composition reference, not a
 | Zinc (mg) | 0.159 | 0.1351 |
 | Copper (mg) | 0.052 | 0.0442 |
 | Manganese (mg) | 0.12 | 0.102 |
-| Selenium (µg) | Not reported | Not reported |
+| Selenium (µg)[^nutrient-gap-usda-168566] | 0.5 | 0.425 |
 | Iodine (µg) | Not reported | Not reported |
 | Water (g) | 92.6 | 78.71 |
 | Folate, total (µg; not DFE) | 16.4 | 13.94 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-usda-168566]: [USDA 168566](https://fdc.nal.usda.gov/food-details/168566/nutrients), Tomatillos, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
 No suitably matched independent second profile was established in the reviewed USDA/CoFID records. Missing measures remain unavailable.
 
-**Profile decision:** Use the Foundation profile for its explicitly named form; release date alone does not establish newer sampling or better representativeness. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Use the Foundation profile for its explicitly named form; release date alone does not establish newer sampling or better representativeness. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 

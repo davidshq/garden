@@ -44,6 +44,8 @@ aip_core_stage: 2
 nutrition_afcd_id: F009977
 nutrition_afcd_derivation: Borrowed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -61,18 +63,18 @@ Serving: 3 tbsp, **30 g**. This is a composition reference, not a conversion of 
 | Total carbohydrate, by difference (g) | 8.67 | 2.601 |
 | Dietary fiber (g) | 4 | 1.2 |
 | Total sugars (g) | 1.5 | 0.45 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F009977] | 0 | 0 |
 | Total fat (g) | 48.8 | 14.64 |
 | Saturated fat (g) | 4.6 | 1.38 |
 | Monounsaturated fat (g) | 5.4 | 1.62 |
 | Polyunsaturated fat (g) | 38.1 | 11.43 |
 | Cholesterol (mg) | 0 | 0 |
 | ALA (g) | 8.68 | 2.604 |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
+| EPA (g)[^nutrient-gap-afcd-F009977] | 0 | 0 |
+| DHA (g)[^nutrient-gap-afcd-F009977] | 0 | 0 |
 | Vitamin A (µg RAE) | 1 | 0.3 |
 | Vitamin C (mg) | 0.5 | 0.15 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-afcd-F009977] | 0 | 0 |
 | Vitamin E, alpha-tocopherol (mg) | 0.8 | 0.24 |
 | Vitamin K, phylloquinone (µg) | Not reported | Not reported |
 | Thiamin/B1 (mg) | 1.28 | 0.384 |
@@ -81,7 +83,7 @@ Serving: 3 tbsp, **30 g**. This is a composition reference, not a conversion of 
 | Pantothenic acid/B5 (mg) | Not reported | Not reported |
 | Vitamin B6 (mg) | 0.6 | 0.18 |
 | Folate (µg DFE) | 110 | 33 |
-| Vitamin B12 (µg) | Not reported | Not reported |
+| Vitamin B12 (µg)[^nutrient-gap-afcd-F009977] | 0 | 0 |
 | Choline (mg) | Not reported | Not reported |
 | Calcium (mg) | 70 | 21 |
 | Iron (mg) | 7.95 | 2.385 |
@@ -92,15 +94,22 @@ Serving: 3 tbsp, **30 g**. This is a composition reference, not a conversion of 
 | Zinc (mg) | 9.9 | 2.97 |
 | Copper (mg) | 1.6 | 0.48 |
 | Manganese (mg) | 7.6 | 2.28 |
-| Selenium (µg) | Not reported | Not reported |
-| Iodine (µg) | Not reported | Not reported |
+| Selenium (µg)[^nutrient-gap-afcd-F009977] | 36 | 10.8 |
+| Iodine (µg)[^nutrient-gap-afcd-F009977] | 2.9 | 0.87 |
 | Water (g) | 4.96 | 1.488 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F009977]: [AFCD F009977](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Seed, hemp, dried; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
 No suitably matched independent second profile was established in the reviewed USDA/CoFID records. Missing measures remain unavailable.
 
-**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -142,7 +151,7 @@ Screened 25 compatible numeric pairs; 8 cross the existing editorial screen. Ene
 | Sodium (mg) | 5 | 0 | -5 | -100.00% | -1.5 | Sampling/method/food-match limits |
 | Water (g) | 4.96 | 6.5 | 1.54 | +31.05% | 0.462 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

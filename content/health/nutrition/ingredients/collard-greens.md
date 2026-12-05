@@ -36,6 +36,8 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -52,29 +54,29 @@ Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible f
 | Protein (g) | 2.97 | 2.525 |
 | Total carbohydrate, by difference (g) | 7.02 | 5.967 |
 | Dietary fiber (g) | 3.82 | 3.247 |
-| Total sugars (g) | Not reported | Not reported |
+| Total sugars (g)[^nutrient-gap-usda-170406] | 0.46 | 0.391 |
 | Added sugars (g) | Not reported | Not reported |
 | Total fat (g) | 0.77 | 0.6545 |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
+| Saturated fat (g)[^nutrient-gap-usda-170406] | 0.055 | 0.04675 |
+| Monounsaturated fat (g)[^nutrient-gap-usda-170406] | 0.03 | 0.0255 |
+| Polyunsaturated fat (g)[^nutrient-gap-usda-170406] | 0.201 | 0.1709 |
+| Cholesterol (mg)[^nutrient-gap-usda-170406] | 0 | 0 |
 | ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
+| EPA (g)[^nutrient-gap-usda-170406] | 0 | 0 |
+| DHA (g)[^nutrient-gap-usda-170406] | 0 | 0 |
+| Vitamin A (µg RAE)[^nutrient-gap-usda-170406] | 251 | 213.3 |
 | Vitamin C (mg) | 89.4 | 75.99 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | Not reported | Not reported |
-| Riboflavin/B2 (mg) | Not reported | Not reported |
-| Niacin/B3 (mg) | Not reported | Not reported |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | Not reported | Not reported |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
-| Choline (mg) | Not reported | Not reported |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-170406] | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-170406] | 2.26 | 1.921 |
+| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-170406] | 437 | 371.4 |
+| Thiamin/B1 (mg)[^nutrient-gap-usda-170406] | 0.054 | 0.0459 |
+| Riboflavin/B2 (mg)[^nutrient-gap-usda-170406] | 0.13 | 0.1105 |
+| Niacin/B3 (mg)[^nutrient-gap-usda-170406] | 0.742 | 0.6307 |
+| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-170406] | 0.267 | 0.227 |
+| Vitamin B6 (mg)[^nutrient-gap-usda-170406] | 0.165 | 0.1403 |
+| Folate (µg DFE)[^nutrient-gap-usda-170406] | 129 | 109.7 |
+| Vitamin B12 (µg)[^nutrient-gap-usda-170406] | 0 | 0 |
+| Choline (mg)[^nutrient-gap-usda-170406] | 23.2 | 19.72 |
 | Calcium (mg) | 276 | 234.6 |
 | Iron (mg) | 0.75 | 0.6375 |
 | Magnesium (mg) | 49.5 | 42.08 |
@@ -84,17 +86,24 @@ Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible f
 | Zinc (mg) | 0.459 | 0.3901 |
 | Copper (mg) | 0.111 | 0.09435 |
 | Manganese (mg) | 0.872 | 0.7412 |
-| Selenium (µg) | Not reported | Not reported |
+| Selenium (µg)[^nutrient-gap-usda-170406] | 1.3 | 1.105 |
 | Iodine (µg) | Not reported | Not reported |
 | Water (g) | 87.5 | 74.38 |
 | Folate, total (µg; not DFE) | 168 | 142.8 |
 | Energy, Atwater general factors (kcal; alternative) | 46.9 | 39.87 |
 
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-usda-170406]: [USDA 170406](https://fdc.nal.usda.gov/food-details/170406/nutrients), Collards, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+
 ## Source comparisons and disagreements
 
 No compatible CoFID comparison selected. Seek another national database, a matching product label, or an appropriate analytical study.
 
-**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows.
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Previously missing rows now identify any compatible supplementary reference with a source footnote.
 
 ## Nutrition evidence review — December 5, 2026
 

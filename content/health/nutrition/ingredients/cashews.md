@@ -44,6 +44,8 @@ aip_modified_status: excluded
 nutrition_afcd_id: F006088
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -60,28 +62,28 @@ Serving: USDA reference amount, **30 g**. This is a composition reference, not a
 | Protein (g) | 17.4 | 5.22 |
 | Total carbohydrate, by difference (g) | 36.3 | 10.89 |
 | Dietary fiber (g) | 4.1 | 1.23 |
-| Total sugars (g) | Not reported | Not reported |
-| Added sugars (g) | Not reported | Not reported |
+| Total sugars (g)[^nutrient-gap-usda-170162] | 5.91 | 1.773 |
+| Added sugars (g)[^nutrient-gap-afcd-F006088] | 0 | 0 |
 | Total fat (g) | 38.9 | 11.67 |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
-| Vitamin C (mg) | Not reported | Not reported |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | Not reported | Not reported |
-| Riboflavin/B2 (mg) | Not reported | Not reported |
-| Niacin/B3 (mg) | Not reported | Not reported |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | Not reported | Not reported |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
+| Saturated fat (g)[^nutrient-gap-usda-170162] | 7.78 | 2.334 |
+| Monounsaturated fat (g)[^nutrient-gap-usda-170162] | 23.8 | 7.14 |
+| Polyunsaturated fat (g)[^nutrient-gap-usda-170162] | 7.84 | 2.352 |
+| Cholesterol (mg)[^nutrient-gap-usda-170162] | 0 | 0 |
+| ALA (g)[^nutrient-gap-afcd-F006088] | 0.07 | 0.021 |
+| EPA (g)[^nutrient-gap-usda-170162] | 0 | 0 |
+| DHA (g)[^nutrient-gap-usda-170162] | 0 | 0 |
+| Vitamin A (µg RAE)[^nutrient-gap-usda-170162] | 0 | 0 |
+| Vitamin C (mg)[^nutrient-gap-usda-170162] | 0.5 | 0.15 |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-170162] | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-170162] | 0.9 | 0.27 |
+| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-170162] | 34.1 | 10.23 |
+| Thiamin/B1 (mg)[^nutrient-gap-usda-170162] | 0.423 | 0.1269 |
+| Riboflavin/B2 (mg)[^nutrient-gap-usda-170162] | 0.058 | 0.0174 |
+| Niacin/B3 (mg)[^nutrient-gap-usda-170162] | 1.06 | 0.318 |
+| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-170162] | 0.864 | 0.2592 |
+| Vitamin B6 (mg)[^nutrient-gap-usda-170162] | 0.417 | 0.1251 |
+| Folate (µg DFE)[^nutrient-gap-usda-170162] | 25 | 7.5 |
+| Vitamin B12 (µg)[^nutrient-gap-usda-170162] | 0 | 0 |
 | Choline (mg) | Not reported | Not reported |
 | Calcium (mg) | 42 | 12.6 |
 | Iron (mg) | 5.99 | 1.797 |
@@ -93,9 +95,18 @@ Serving: USDA reference amount, **30 g**. This is a composition reference, not a
 | Copper (mg) | 2.22 | 0.666 |
 | Manganese (mg) | 1.95 | 0.585 |
 | Selenium (µg) | 20.7 | 6.21 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-cofid-14-811] | 11 | 3.3 |
 | Water (g) | 4.81 | 1.443 |
 | Energy, Atwater general factors (kcal; alternative) | 565 | 169.5 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-usda-170162]: [USDA 170162](https://fdc.nal.usda.gov/food-details/170162/nutrients), Nuts, cashew nuts, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-afcd-F006088]: [AFCD F006088](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, cashew, raw, unsalted; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-cofid-14-811]: [COFID 14-811](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Cashew nuts, kernel only, plain; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -116,7 +127,7 @@ CoFID calcium D-pantothenate is separate from USDA pantothenic acid; no conversi
 | --- | --- | --- |
 | CoFID 14-811, calcium D-pantothenate (mg) | 1.06 | 0.318 |
 
-**Profile decision:** Use the Foundation profile for its explicitly named form; release date alone does not establish newer sampling or better representativeness. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Use the Foundation profile for its explicitly named form; release date alone does not establish newer sampling or better representativeness. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -128,7 +139,7 @@ Checked the selected Foundation record and the [official October 2026 CSV metada
 
 CoFID provenance was checked for 14-811. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **4 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **4 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 
@@ -158,7 +169,7 @@ Screened 14 compatible numeric pairs; 6 cross the existing editorial screen. Ene
 | Selenium (µg) | 20.7 | 33 | 12.3 | +59.42% | 3.69 | Sampling/method/food-match limits |
 | Water (g) | 4.81 | 3.5 | -1.31 | -27.23% | -0.393 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

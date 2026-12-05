@@ -8,7 +8,7 @@ aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
   - Herbs & Spices
@@ -44,6 +44,8 @@ aip_modified_status: allowed
 nutrition_afcd_id: F004213
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Recorded nutrition
@@ -74,13 +76,13 @@ Values refer to edible food. Serving values are calculated from the unrounded so
 | Total carbohydrate, by difference (g) | 17.8 | 0.356 |
 | Dietary fiber (g) | 2 | 0.04 |
 | Total sugars (g) | 1.7 | 0.034 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F004213] | 0 | 0 |
 | Total fat (g) | 0.75 | 0.015 |
 | Saturated fat (g) | 0.203 | 0.00406 |
 | Monounsaturated fat (g) | 0.154 | 0.00308 |
 | Polyunsaturated fat (g) | 0.154 | 0.00308 |
 | Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
+| ALA (g)[^nutrient-gap-afcd-F004213] | 0 | 0 |
 | EPA (g) | 0 | 0 |
 | DHA (g) | 0 | 0 |
 | Vitamin A (µg RAE) | 0 | 0 |
@@ -106,8 +108,15 @@ Values refer to edible food. Serving values are calculated from the unrounded so
 | Copper (mg) | 0.226 | 0.00452 |
 | Manganese (mg) | 0.229 | 0.00458 |
 | Selenium (µg) | 0.7 | 0.014 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-afcd-F004213] | 0 | 0 |
 | Water (g) | 78.9 | 1.578 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F004213]: [AFCD F004213](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Ginger, peeled, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -168,7 +177,7 @@ Screened 26 compatible numeric pairs; 10 cross the existing editorial screen. En
 | Magnesium (mg) | 43 | 28 | -15 | -34.88% | -0.3 | Sampling/method/food-match limits |
 | Potassium (mg) | 415 | 240 | -175 | -42.17% | -3.5 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

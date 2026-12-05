@@ -22,7 +22,7 @@ nutrition_serving_g: 85.0
 nutrition_comparison_status: single-source
 protein_g_100g: 0.792
 fiber_g_100g: 1.4
-nutrition_energy_method: "Not reported"
+nutrition_energy_method: "Supplementary USDA 169298; USDA reported energy; calculation method not specified"
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
 nutrition_independence: "No independent matched profile established"
@@ -35,6 +35,12 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
+energy_kcal_100g: 31.0
+energy_kcal_100g_source: "USDA 169298"
+fat_g_100g: 0.57
+fat_g_100g_source: "USDA 169298"
 ---
 
 ## Nutrients
@@ -47,33 +53,33 @@ Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible f
 
 | Nutrient | Per 100 g | Per USDA reference amount (USDA record) (85 g), calculated |
 | --- | --- | --- |
-| Energy (kcal) | Not reported | Not reported |
+| Energy (kcal)[^nutrient-gap-usda-169298] | 31 | 26.35 |
 | Protein (g) | 0.792 | 0.6732 |
-| Total carbohydrate, by difference (g) | Not reported | Not reported |
+| Total carbohydrate, by difference (g)[^nutrient-gap-usda-169298] | 6.91 | 5.873 |
 | Dietary fiber (g) | 1.4 | 1.19 |
 | Total sugars (g) | 4.01 | 3.408 |
 | Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | Not reported | Not reported |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
+| Total fat (g)[^nutrient-gap-usda-169298] | 0.57 | 0.4845 |
+| Saturated fat (g)[^nutrient-gap-usda-169298] | 0.117 | 0.09945 |
+| Monounsaturated fat (g)[^nutrient-gap-usda-169298] | 0.042 | 0.0357 |
+| Polyunsaturated fat (g)[^nutrient-gap-usda-169298] | 0.239 | 0.2031 |
+| Cholesterol (mg)[^nutrient-gap-usda-169298] | 0 | 0 |
 | ALA (g) | Not reported | Not reported |
 | EPA (g) | Not reported | Not reported |
 | DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
+| Vitamin A (µg RAE)[^nutrient-gap-usda-169298] | 6 | 5.1 |
 | Vitamin C (mg) | 5.55 | 4.718 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | Not reported | Not reported |
-| Riboflavin/B2 (mg) | Not reported | Not reported |
-| Niacin/B3 (mg) | Not reported | Not reported |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-169298] | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-169298] | 0.13 | 0.1105 |
+| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-169298] | 0.9 | 0.765 |
+| Thiamin/B1 (mg)[^nutrient-gap-usda-169298] | 0.037 | 0.03145 |
+| Riboflavin/B2 (mg)[^nutrient-gap-usda-169298] | 0.018 | 0.0153 |
+| Niacin/B3 (mg)[^nutrient-gap-usda-169298] | 0.95 | 0.8075 |
+| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-169298] | 0.36 | 0.306 |
 | Vitamin B6 (mg) | 0.104 | 0.0884 |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
-| Choline (mg) | Not reported | Not reported |
+| Folate (µg DFE)[^nutrient-gap-usda-169298] | 12 | 10.2 |
+| Vitamin B12 (µg)[^nutrient-gap-usda-169298] | 0 | 0 |
+| Choline (mg)[^nutrient-gap-usda-169298] | 8.2 | 6.97 |
 | Calcium (mg) | 16.6 | 14.11 |
 | Iron (mg) | 0.031 | 0.02635 |
 | Magnesium (mg) | 13.3 | 11.3 |
@@ -83,16 +89,23 @@ Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible f
 | Zinc (mg) | 0.105 | 0.08925 |
 | Copper (mg) | 0.058 | 0.0493 |
 | Manganese (mg) | 0.091 | 0.07735 |
-| Selenium (µg) | Not reported | Not reported |
+| Selenium (µg)[^nutrient-gap-usda-169298] | 0.3 | 0.255 |
 | Iodine (µg) | Not reported | Not reported |
 | Water (g) | 92.8 | 78.88 |
 | Folate, total (µg; not DFE) | 12.7 | 10.79 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-usda-169298]: [USDA 169298](https://fdc.nal.usda.gov/food-details/169298/nutrients), Squash, winter, spaghetti, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
 No compatible CoFID comparison selected. Seek another national database, a matching product label, or an appropriate analytical study.
 
-**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows.
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Previously missing rows now identify any compatible supplementary reference with a source footnote.
 
 ## Recorded AIP assessment
 

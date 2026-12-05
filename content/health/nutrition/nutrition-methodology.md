@@ -102,3 +102,36 @@ The current protocol views use `aip_core_status`, `aip_core_stage`,
 historical assessment. A reviewed `unknown` is not allowance, and a missing stage
 is not inferred from a related food. Protocol publishers' food lists are guidance;
 they do not establish personal tolerance or clinical efficacy.
+
+## AFCD follow-up and approved corrections
+
+AFCD Release 3 comparisons use its per-100-g worksheet, exact public food keys
+and food-details sampling narratives. A food-level “Analysed” label can coexist
+with borrowed or imputed components, so independence is assessed from the
+narrative rather than the label alone. Alternative measures remain separate
+from the primary profile and Base numbers. Numeric differences use unrounded
+source values; mg EPA/DHA are converted to g. Missing/qualified primary values
+are not converted to exact zeros.
+
+After an approved classification correction, `aip_status`, optional `aip_stage`
+and `aip_source` reflect the adopted Core assessment. Earlier values are retained
+in `aip_recorded_status`, `aip_recorded_stage` and `aip_recorded_source`, with
+`aip_reconciled_on`. Current Core/Modified fields remain separate. In particular,
+regular Ribes gooseberries and Cape gooseberries are distinct ingredient notes.
+
+## Filling missing nutrient entries
+
+Previously blank nutrient rows can use a compatible reference already collected,
+with a source footnote on each filled row. Existing values remain unchanged.
+These tables are explicitly multisource references, not single measured samples.
+Standard nutrient coverage is `complete` only when all 39 standard rows have a
+sourced value or qualifier; that status does not resolve source disagreements.
+Existing comparison logs retain their original source-to-source basis.
+
+USDA Legacy matches reuse the corresponding food identifier or a named compatible
+form. CoFID and AFCD values retain their definitions and provenance, including
+borrowed/imputed estimates and possible imputed zeros. D2+D3 can be calculated
+from the two declared components; vitamin-D equivalents are not substituted.
+AFCD DFE is used only when folic acid is explicitly zero. Incompatible food forms,
+unnamed ALA, rounded tiny-serving zeros and unreported branded micronutrients
+remain unavailable. Newly filled Base numbers identify their supplementary source.

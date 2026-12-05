@@ -42,6 +42,8 @@ aip_modified_status: allowed
 nutrition_afcd_id: F003509
 nutrition_afcd_derivation: Borrowed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -58,20 +60,20 @@ Serving: 5  sprigs (USDA record), **1 g**. Values refer to edible food; serving 
 | Protein (g) | 3.46 | 0.0346 |
 | Total carbohydrate, by difference (g) | 7.02 | 0.0702 |
 | Dietary fiber (g) | 2.1 | 0.021 |
-| Total sugars (g) | Not reported | Not reported |
-| Added sugars (g) | Not reported | Not reported |
+| Total sugars (g)[^nutrient-gap-cofid-13-824] | 0.8 | 0.008 |
+| Added sugars (g)[^nutrient-gap-afcd-F003509] | 0 | 0 |
 | Total fat (g) | 1.12 | 0.0112 |
 | Saturated fat (g) | 0.06 | 0.0006 |
 | Monounsaturated fat (g) | 0.802 | 0.00802 |
 | Polyunsaturated fat (g) | 0.095 | 0.00095 |
 | Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
+| ALA (g)[^nutrient-gap-afcd-F003509] | 0.01 | 0.0001 |
+| EPA (g)[^nutrient-gap-afcd-F003509] | 0 | 0 |
+| DHA (g)[^nutrient-gap-afcd-F003509] | 0 | 0 |
 | Vitamin A (µg RAE) | 386 | 3.86 |
 | Vitamin C (mg) | 85 | 0.85 |
 | Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-afcd-F003509] | 0 | 0 |
 | Vitamin K, phylloquinone (µg) | Not reported | Not reported |
 | Thiamin/B1 (mg) | 0.058 | 0.00058 |
 | Riboflavin/B2 (mg) | 0.296 | 0.00296 |
@@ -90,9 +92,17 @@ Serving: 5  sprigs (USDA record), **1 g**. Values refer to edible food; serving 
 | Zinc (mg) | 0.91 | 0.0091 |
 | Copper (mg) | 0.146 | 0.00146 |
 | Manganese (mg) | 1.26 | 0.0126 |
-| Selenium (µg) | Not reported | Not reported |
-| Iodine (µg) | Not reported | Not reported |
+| Selenium (µg)[^nutrient-gap-cofid-13-824] | 2 | 0.02 |
+| Iodine (µg)[^nutrient-gap-afcd-F003509] | 6.6 | 0.066 |
 | Water (g) | 86 | 0.86 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-cofid-13-824]: [COFID 13-824](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Dill, fresh; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-afcd-F003509]: [AFCD F003509](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Dill, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -124,7 +134,7 @@ Reviewed the selected SR Legacy record and the current Foundation catalogue. Ret
 
 CoFID provenance was checked for 13-824. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **9 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **9 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 
@@ -158,7 +168,7 @@ Screened 23 compatible numeric pairs; 10 cross the existing editorial screen. En
 | Copper (mg) | 0.146 | 0.03 | -0.116 | -79.45% | -0.00116 | Sampling/method/food-match limits |
 | Manganese (mg) | 1.26 | 0.6 | -0.66 | -52.38% | -0.0066 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

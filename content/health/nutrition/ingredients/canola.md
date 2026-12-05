@@ -8,7 +8,7 @@ tags:
   - nutrition
 aip_food_groups:
   - Nuts and Seeds
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: "Oil, canola"
@@ -42,6 +42,8 @@ aip_modified_status: unknown
 nutrition_afcd_id: F006159
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -59,7 +61,7 @@ Serving: 1 tsp, **4.5 g**. This is a composition reference, not a conversion of 
 | Total carbohydrate, by difference (g) | 0 | 0 |
 | Dietary fiber (g) | 0 | 0 |
 | Total sugars (g) | 0 | 0 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F006159] | 0 | 0 |
 | Total fat (g) | 100 | 4.5 |
 | Saturated fat (g) | 7.36 | 0.3312 |
 | Monounsaturated fat (g) | 63.3 | 2.848 |
@@ -91,14 +93,21 @@ Serving: 1 tsp, **4.5 g**. This is a composition reference, not a conversion of 
 | Copper (mg) | 0 | 0 |
 | Manganese (mg) | 0 | 0 |
 | Selenium (µg) | 0 | 0 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-afcd-F006159] | 0 | 0 |
 | Water (g) | 0 | 0 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F006159]: [AFCD F006159](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Oil, canola; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
 No suitably matched independent second profile was established in the reviewed USDA/CoFID records. Missing measures remain unavailable.
 
-**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -134,7 +143,7 @@ Screened 30 compatible numeric pairs; 2 cross the existing editorial screen. Ene
 | Calcium (mg) | 0 | 1 | 1 | Zero vs positive | 0.045 | Sampling/method/food-match limits |
 | Zinc (mg) | 0 | 0.04 | 0.04 | Zero vs positive | 0.0018 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

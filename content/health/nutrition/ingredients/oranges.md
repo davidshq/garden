@@ -8,7 +8,7 @@ aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
   - Fruits
@@ -46,6 +46,8 @@ aip_modified_status: allowed
 nutrition_afcd_id: F006276
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -63,28 +65,28 @@ Serving: USDA reference amount (USDA record), **140 g**. Values refer to edible 
 | Total carbohydrate, by difference (g) | 11.8 | 16.52 |
 | Dietary fiber (g) | 2 | 2.8 |
 | Total sugars (g) | 8.57 | 12 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F006276] | 0 | 0 |
 | Total fat (g) | 0.15 | 0.21 |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
+| Saturated fat (g)[^nutrient-gap-usda-169917] | 0.017 | 0.0238 |
+| Monounsaturated fat (g)[^nutrient-gap-usda-169917] | 0.03 | 0.042 |
+| Polyunsaturated fat (g)[^nutrient-gap-usda-169917] | 0.031 | 0.0434 |
+| Cholesterol (mg)[^nutrient-gap-usda-169917] | 0 | 0 |
+| ALA (g)[^nutrient-gap-afcd-F006276] | 0 | 0 |
+| EPA (g)[^nutrient-gap-afcd-F006276] | 0 | 0 |
+| DHA (g)[^nutrient-gap-afcd-F006276] | 0 | 0 |
+| Vitamin A (µg RAE)[^nutrient-gap-usda-169917] | 12 | 16.8 |
 | Vitamin C (mg) | 59.1 | 82.74 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-169917] | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-169917] | 0.15 | 0.21 |
 | Vitamin K, phylloquinone (µg) | 0 | 0 |
 | Thiamin/B1 (mg) | 0.068 | 0.0952 |
 | Riboflavin/B2 (mg) | 0.051 | 0.0714 |
 | Niacin/B3 (mg) | 0.425 | 0.595 |
 | Pantothenic acid/B5 (mg) | 0.261 | 0.3654 |
 | Vitamin B6 (mg) | 0.079 | 0.1106 |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
-| Choline (mg) | Not reported | Not reported |
+| Folate (µg DFE)[^nutrient-gap-usda-169917] | 34 | 47.6 |
+| Vitamin B12 (µg)[^nutrient-gap-usda-169917] | 0 | 0 |
+| Choline (mg)[^nutrient-gap-usda-169917] | 8.4 | 11.76 |
 | Calcium (mg) | 43 | 60.2 |
 | Iron (mg) | 0.33 | 0.462 |
 | Magnesium (mg) | 10.7 | 14.98 |
@@ -95,9 +97,18 @@ Serving: USDA reference amount (USDA record), **140 g**. Values refer to edible 
 | Copper (mg) | 0.064 | 0.0896 |
 | Manganese (mg) | 0.029 | 0.0406 |
 | Selenium (µg) | 0 | 0 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-cofid-14-327] | 1 | 1.4 |
 | Water (g) | 86.7 | 121.4 |
 | Folate, total (µg; not DFE) | 25 | 35 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F006276]: [AFCD F006276](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Orange, navel, peeled, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-usda-169917]: [USDA 169917](https://fdc.nal.usda.gov/food-details/169917/nutrients), Oranges, raw, navels (Includes foods for USDA's Food Distribution Program); compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-cofid-14-327]: [COFID 14-327](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Oranges, flesh only; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -128,7 +139,7 @@ B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA r
 | USDA 746771 | Pantothenic acid (mg) | 0.261 | 0.3654 |
 | CoFID 14-327 | Calcium D-pantothenate (mg) | 0.27 | 0.378 |
 
-**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Do not splice other profiles into missing rows. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.
+**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Previously missing rows now identify any compatible supplementary reference with a source footnote. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.
 
 ## Nutrition evidence review — December 5, 2026
 
@@ -136,7 +147,7 @@ Checked the selected Foundation record and the [official October 2026 CSV metada
 
 CoFID provenance was checked for 14-327. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **13 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **13 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 
@@ -169,7 +180,7 @@ Screened 21 compatible numeric pairs; 9 cross the existing editorial screen. Ene
 | Zinc (mg) | 0.11 | 0.06 | -0.05 | -45.45% | -0.07 | Sampling/method/food-match limits |
 | Copper (mg) | 0.064 | 0.04 | -0.024 | -37.50% | -0.0336 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

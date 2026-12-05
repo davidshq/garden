@@ -6,7 +6,7 @@ aip_status: allowed
 aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
   - Vegetables
@@ -42,6 +42,8 @@ aip_modified_status: allowed
 nutrition_afcd_id: F000144
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -59,13 +61,13 @@ Serving: 1  artichoke, medium (USDA record), **128 g**. Values refer to edible f
 | Total carbohydrate, by difference (g) | 10.5 | 13.44 |
 | Dietary fiber (g) | 5.4 | 6.912 |
 | Total sugars (g) | 0.99 | 1.267 |
-| Added sugars (g) | Not reported | Not reported |
+| Added sugars (g)[^nutrient-gap-afcd-F000144] | 0 | 0 |
 | Total fat (g) | 0.15 | 0.192 |
 | Saturated fat (g) | 0.036 | 0.04608 |
 | Monounsaturated fat (g) | 0.005 | 0.0064 |
 | Polyunsaturated fat (g) | 0.064 | 0.08192 |
 | Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
+| ALA (g)[^nutrient-gap-afcd-F000144] | 0 | 0 |
 | EPA (g) | 0 | 0 |
 | DHA (g) | 0 | 0 |
 | Vitamin A (µg RAE) | 1 | 1.28 |
@@ -91,8 +93,15 @@ Serving: 1  artichoke, medium (USDA record), **128 g**. Values refer to edible f
 | Copper (mg) | 0.231 | 0.2957 |
 | Manganese (mg) | 0.256 | 0.3277 |
 | Selenium (µg) | 0.2 | 0.256 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-afcd-F000144] | 0 | 0 |
 | Water (g) | 84.9 | 108.7 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-afcd-F000144]: [AFCD F000144](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Artichoke, globe, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
@@ -135,7 +144,7 @@ Reviewed the selected SR Legacy record and the current Foundation catalogue. Ret
 
 CoFID provenance was checked for 13-153. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
-Reviewed **13 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
+Reviewed **13 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
 
 ## Current protocol review — December 5, 2026
 
@@ -172,7 +181,7 @@ Screened 26 compatible numeric pairs; 13 cross the existing editorial screen. En
 | Sodium (mg) | 94 | 6 | -88 | -93.62% | -112.64 | Sampling/method/food-match limits |
 | Zinc (mg) | 0.49 | 0.6 | 0.11 | +22.45% | 0.1408 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |

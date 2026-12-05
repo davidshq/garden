@@ -9,7 +9,7 @@ tags:
   - nutrition
 aip_food_groups:
   - Legumes
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: "Peanuts, raw"
@@ -46,6 +46,8 @@ aip_core_stage: 4
 nutrition_afcd_id: F006107
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
+nutrition_gap_filled_on: 2026-12-05
+nutrition_profile_type: multisource-reference
 ---
 
 ## Nutrients
@@ -62,29 +64,29 @@ Serving: USDA reference amount, **30 g**. This is a composition reference, not a
 | Protein (g) | 23.2 | 6.96 |
 | Total carbohydrate, by difference (g) | 26.5 | 7.95 |
 | Dietary fiber (g) | 8.01 | 2.403 |
-| Total sugars (g) | Not reported | Not reported |
-| Added sugars (g) | Not reported | Not reported |
+| Total sugars (g)[^nutrient-gap-usda-172430] | 4.72 | 1.416 |
+| Added sugars (g)[^nutrient-gap-afcd-F006107] | 0 | 0 |
 | Total fat (g) | 43.3 | 12.99 |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
-| Vitamin C (mg) | Not reported | Not reported |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | Not reported | Not reported |
-| Riboflavin/B2 (mg) | Not reported | Not reported |
-| Niacin/B3 (mg) | Not reported | Not reported |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | Not reported | Not reported |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
-| Choline (mg) | Not reported | Not reported |
+| Saturated fat (g)[^nutrient-gap-usda-172430] | 6.28 | 1.884 |
+| Monounsaturated fat (g)[^nutrient-gap-usda-172430] | 24.4 | 7.32 |
+| Polyunsaturated fat (g)[^nutrient-gap-usda-172430] | 15.6 | 4.68 |
+| Cholesterol (mg)[^nutrient-gap-usda-172430] | 0 | 0 |
+| ALA (g)[^nutrient-gap-afcd-F006107] | 0 | 0 |
+| EPA (g)[^nutrient-gap-usda-172430] | 0 | 0 |
+| DHA (g)[^nutrient-gap-usda-172430] | 0 | 0 |
+| Vitamin A (µg RAE)[^nutrient-gap-usda-172430] | 0 | 0 |
+| Vitamin C (mg)[^nutrient-gap-usda-172430] | 0 | 0 |
+| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-172430] | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-172430] | 8.33 | 2.499 |
+| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-172430] | 0 | 0 |
+| Thiamin/B1 (mg)[^nutrient-gap-usda-172430] | 0.64 | 0.192 |
+| Riboflavin/B2 (mg)[^nutrient-gap-usda-172430] | 0.135 | 0.0405 |
+| Niacin/B3 (mg)[^nutrient-gap-usda-172430] | 12.1 | 3.63 |
+| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-172430] | 1.77 | 0.531 |
+| Vitamin B6 (mg)[^nutrient-gap-usda-172430] | 0.348 | 0.1044 |
+| Folate (µg DFE)[^nutrient-gap-usda-172430] | 240 | 72 |
+| Vitamin B12 (µg)[^nutrient-gap-usda-172430] | 0 | 0 |
+| Choline (mg)[^nutrient-gap-usda-172430] | 52.5 | 15.75 |
 | Calcium (mg) | 49.1 | 14.73 |
 | Iron (mg) | 1.55 | 0.465 |
 | Magnesium (mg) | 180 | 54 |
@@ -95,15 +97,23 @@ Serving: USDA reference amount, **30 g**. This is a composition reference, not a
 | Copper (mg) | 0.46 | 0.138 |
 | Manganese (mg) | 1.68 | 0.504 |
 | Selenium (µg) | 17.8 | 5.34 |
-| Iodine (µg) | Not reported | Not reported |
+| Iodine (µg)[^nutrient-gap-afcd-F006107] | 0 | 0 |
 | Water (g) | 4.82 | 1.446 |
 | Energy, Atwater general factors (kcal; alternative) | 588 | 176.4 |
+
+
+Rows with source footnotes fill previously unavailable values from the named
+reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Unmarked values are unchanged.
+
+[^nutrient-gap-usda-172430]: [USDA 172430](https://fdc.nal.usda.gov/food-details/172430/nutrients), Peanuts, all types, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
+[^nutrient-gap-afcd-F006107]: [AFCD F006107](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, peanut, with skin, raw, unsalted; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 
 ## Source comparisons and disagreements
 
 No suitably matched independent second profile was established in the reviewed USDA/CoFID records. Missing measures remain unavailable.
 
-**Profile decision:** Use the Foundation profile for its explicitly named form; release date alone does not establish newer sampling or better representativeness. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
+**Profile decision:** Use the Foundation profile for its explicitly named form; release date alone does not establish newer sampling or better representativeness. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
 
 ## Recorded AIP assessment
 
@@ -141,7 +151,7 @@ Screened 14 compatible numeric pairs; 4 cross the existing editorial screen. Ene
 | Copper (mg) | 0.46 | 0.81 | 0.35 | +76.09% | 0.105 | Sampling/method/food-match limits |
 | Selenium (µg) | 17.8 | 12 | -5.8 | -32.58% | -1.74 | Sampling/method/food-match limits |
 
-These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+These AFCD measures were absent or qualified in the original primary source. The nutrient table now identifies any compatible values adopted from this alternative with source footnotes. The AFCD values and their borrowing/imputation limits remain visible here.
 
 | Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
 | --- | --- | --- |
