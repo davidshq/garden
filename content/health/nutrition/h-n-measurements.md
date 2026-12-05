@@ -1,4 +1,4 @@
-- 1 ounce = 28.35 grams
-- 1 ounce = 6 teaspoons
-- 1 ounce = 2 tablespoons
-- 1 cup = 8 ounces
+- 1 ounce (weight) = 28.35 grams
+- 1 US fluid ounce = 6 teaspoons
+- 1 US fluid ounce = 2 tablespoons
+- 1 US cup = 8 US fluid ounces

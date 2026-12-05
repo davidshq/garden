@@ -18,7 +18,7 @@ Package ounces are weight unless marked fl oz.
 | Product                          | Size | Cost  | Pr Lb | Updated |
 | -------------------------------- | ---- | ----- | ----- | ------- |
 | Fresh Banana                     | 1    | $0.21 | $0.54 | 12/4/25 |
-| Marketside Fresh Organic Bananas | x    | $180  | $0.28 | 12/4/25 |
+| [Marketside Fresh Organic Bananas ](https://www.walmart.com/ip/Marketside-Fresh-Organic-Bananas-Bunch/51259338)| 1 bunch | $1.74 (est.) | $0.74 | 12/5/26 |
 
 ## Preparation and measured conversions
 

@@ -13,6 +13,6 @@ tags:
 
 Package ounces are weight unless marked fl oz.
 
-| Product                      | Size     | Cost  | Pr Oz | Updated |
+| Product                      | Size     | Cost  | Pr fl oz | Updated |
 | ---------------------------- | -------- | ----- | ----- | ------- |
-| Great Value 100% Apple Juice | 96 fl oz | $3.24 | $0.3  | 12/4/25 |
+| Great Value 100% Apple Juice | 96 fl oz | $3.24 | $0.03 | 12/4/25 |

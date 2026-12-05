@@ -1,0 +1,1 @@
+- Use walmart.com for checking prices on foods and drinks.
