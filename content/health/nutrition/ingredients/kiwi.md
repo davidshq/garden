@@ -37,6 +37,13 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
+
+
+
+
+nutrition_afcd_id: F004816
+nutrition_afcd_derivation: Analysed
+nutrition_afcd_checked_on: 2026-12-05
 ---
 
 ## Nutrients
@@ -139,3 +146,42 @@ Reviewed **9 flagged comparison rows**. Outcome: **unresolved**. Named food-form
 | Modified | allowed | Not assigned |
 
 Assessment applies to the named plain food/form; added ingredients can change applicability.
+
+## AFCD follow-up — December 5, 2026
+
+[Australian Food Composition Database Release 3](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), public food key **F004816: Kiwifruit, green (hayward), peeled, raw**; per **100 g edible food**, not the separate per-100-mL worksheet. Record derivation: **Analysed**. The named food/state is a comparator; variety, origin, processing and edible-part differences still limit a matched-sample interpretation.
+
+The food-details workbook identifies a borrowed, imputed or recipe-derived profile, or a narrative that does not establish independent analytical components for this match. Years mentioned in its sampling/reference narrative: 1983, 2000, 2001. A citation year is not automatically an acquisition or assay year for every component. Some zeros are explicitly imputed, not measured absence. The linked food-details and nutrient-definitions workbooks remain the component-level provenance. Australian origin or an “Analysed” header alone does not establish independence of every number.
+
+Screened 15 compatible numeric pairs; 5 cross the existing editorial screen. Energy systems, available versus by-difference carbohydrate, vitamin A equivalents, vitamin D equivalents and folate definitions are excluded. AFCD alpha-tocopherol mass is used rather than total vitamin E equivalents; pantothenic acid is kept distinct from CoFID calcium D-pantothenate. EPA/DHA in mg are converted to g. All differences are AFCD minus primary, using the primary reference serving (140 g).
+
+| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving | Interpretation |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dietary fiber (g) | 2.13 | 3 | 0.87 | +40.85% | 1.218 | Sampling/method/food-match limits |
+| Vitamin C (mg) | 58.8 | 85 | 26.2 | +44.56% | 36.68 | Sampling/method/food-match limits |
+| Iron (mg) | 0.037 | 0.26 | 0.223 | +602.70% | 0.3122 | Sampling/method/food-match limits |
+| Zinc (mg) | 0.455 | 0.1 | -0.355 | -78.02% | -0.497 | Sampling/method/food-match limits |
+| Manganese (mg) | 0.068 | 0.13 | 0.062 | +91.18% | 0.0868 | Sampling/method/food-match limits |
+
+These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+
+| Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
+| --- | --- | --- |
+| Added sugars (g) | 0 | 0 |
+| Saturated fat (g) | 0.17 | 0.238 |
+| Monounsaturated fat (g) | 0.15 | 0.21 |
+| Polyunsaturated fat (g) | 0.22 | 0.308 |
+| Cholesterol (mg) | 0 | 0 |
+| ALA (g) | 0.14 | 0.196 |
+| EPA (g) | 0 | 0 |
+| DHA (g) | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg) | 1.1 | 1.54 |
+| Thiamin/B1 (mg) | 0 | 0 |
+| Riboflavin/B2 (mg) | 0.05 | 0.07 |
+| Niacin/B3 (mg) | 0 | 0 |
+| Vitamin B6 (mg) | 0.36 | 0.504 |
+| Vitamin B12 (µg) | 0 | 0 |
+| Selenium (µg) | 1.1 | 1.54 |
+| Iodine (µg) | 0 | 0 |
+
+**Decision:** This does not close the independent-source gap; borrowed/imputed values and recipe estimates remain distinct from a matched independent assay. The remaining numeric differences are unresolved: original samples and component-level methods do not establish a common cause. A third mean is not a deciding vote, and no values are averaged. Primary values are retained for their named food/form.

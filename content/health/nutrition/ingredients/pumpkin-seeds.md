@@ -2,14 +2,14 @@
 title: Pumpkin Seeds
 type: ingredient
 category: seed
-aip_status: excluded
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_status: reintroduction
+aip_source: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 tags:
   - nutrition
 aip_food_groups:
   - Nuts and Seeds
 nutrient_status: needs-review
-aip_review_status: conflict
+aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: "Seeds, pumpkin seeds (pepitas), raw"
 nutrition_provider: USDA
@@ -27,7 +27,7 @@ fiber_g_100g: 5.08
 fat_g_100g: 40.0
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
+nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
 nutrition_measurement_date: "Unknown; see evidence review"
 nutrition_acquisition_start: 2022-10-21
 nutrition_acquisition_end: 2022-10-28
@@ -38,6 +38,17 @@ aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction
 aip_modified_status: allowed
 aip_core_stage: 2
+aip_recorded_status: excluded
+aip_recorded_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_reconciled_on: 2026-12-05
+aip_stage: 2
+
+
+
+
+nutrition_afcd_id: F008212
+nutrition_afcd_derivation: Analysed
+nutrition_afcd_checked_on: 2026-12-05
 ---
 
 ## Nutrients
@@ -130,4 +141,42 @@ Reviewed **5 flagged comparison rows**. Outcome: **unresolved**. Named food-form
 
 Assessment applies to the named plain food/form; added ingredients can change applicability.
 
-The reviewed Core result differs from the recorded assessment. The original `aip_status` and `aip_stage` are preserved; current protocol views use the separate reviewed fields.
+The approved correction is applied to `aip_status` and `aip_stage` (Core stage 2). The earlier assessment is retained in `aip_recorded_status`, optional `aip_recorded_stage` and `aip_recorded_source`.
+
+## AFCD follow-up — December 5, 2026
+
+[Australian Food Composition Database Release 3](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), public food key **F008212: Seed, pumpkin, hulled & dried**; per **100 g edible food**, not the separate per-100-mL worksheet. Record derivation: **Analysed**. US raw hulled pepitas versus Australian hulled/dried kernels; water content may differ.
+
+The food-details workbook identifies Australian sample/analytical evidence for some components; it also contains borrowed or imputed values. Years mentioned in its sampling/reference narrative: 2018. A citation year is not automatically an acquisition or assay year for every component. Some zeros are explicitly imputed, not measured absence. The linked food-details and nutrient-definitions workbooks remain the component-level provenance. Australian origin or an “Analysed” header alone does not establish independence of every number.
+
+Screened 14 compatible numeric pairs; 2 cross the existing editorial screen. Energy systems, available versus by-difference carbohydrate, vitamin A equivalents, vitamin D equivalents and folate definitions are excluded. AFCD alpha-tocopherol mass is used rather than total vitamin E equivalents; pantothenic acid is kept distinct from CoFID calcium D-pantothenate. EPA/DHA in mg are converted to g. All differences are AFCD minus primary, using the primary reference serving (30 g).
+
+| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving | Interpretation |
+| --- | --- | --- | --- | --- | --- | --- |
+| Sodium (mg) | 0 | 1 | 1 | Zero vs positive | 0.3 | Sampling/method/food-match limits |
+| Selenium (µg) | 20.5 | 15 | -5.5 | -26.83% | -1.65 | Sampling/method/food-match limits |
+
+These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+
+| Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
+| --- | --- | --- |
+| Total sugars (g) | 1.3 | 0.39 |
+| Added sugars (g) | 0 | 0 |
+| Saturated fat (g) | 7.31 | 2.193 |
+| Monounsaturated fat (g) | 13.51 | 4.053 |
+| Polyunsaturated fat (g) | 21.68 | 6.504 |
+| Cholesterol (mg) | 0 | 0 |
+| ALA (g) | 0.13 | 0.039 |
+| EPA (g) | 0 | 0 |
+| DHA (g) | 0 | 0 |
+| Vitamin C (mg) | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg) | 1.3 | 0.39 |
+| Thiamin/B1 (mg) | 0.17 | 0.051 |
+| Riboflavin/B2 (mg) | 0.06 | 0.018 |
+| Niacin/B3 (mg) | 3.3 | 0.99 |
+| Pantothenic acid/B5 (mg) | 0.26 | 0.078 |
+| Vitamin B6 (mg) | 0 | 0 |
+| Vitamin B12 (µg) | 0 | 0 |
+| Iodine (µg) | 0 | 0 |
+
+**Decision:** This adds independently sampled Australian components to the evidence; it does not independently validate borrowed components or settle every cross-source difference. The remaining numeric differences are unresolved: original samples and component-level methods do not establish a common cause. A third mean is not a deciding vote, and no values are averaged. Primary values are retained for their named food/form.

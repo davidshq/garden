@@ -2,15 +2,14 @@
 title: Kamut
 type: ingredient
 category: grain
-aip_status: reintroduction
-aip_stage: 4
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_status: excluded
+aip_source: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 tags:
   - nutrition
 aip_food_groups:
   - Grains and Pseudo-Grains
 nutrient_status: partial
-aip_review_status: conflict
+aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: "Wheat, khorasan, uncooked"
 nutrition_provider: USDA
@@ -36,6 +35,10 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: excluded
 aip_modified_status: excluded
+aip_recorded_status: reintroduction
+aip_recorded_stage: 4
+aip_recorded_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_reconciled_on: 2026-12-05
 ---
 
 ## Nutrients
@@ -115,4 +118,8 @@ No screened difference is treated as proof of independent agreement. Missing nut
 
 Assessment applies to the named plain food/form; added ingredients can change applicability.
 
-The reviewed Core result differs from the recorded assessment. The original `aip_status` and `aip_stage` are preserved; current protocol views use the separate reviewed fields.
+The approved correction is applied to `aip_status`; no reintroduction stage is assigned. The earlier assessment is retained in `aip_recorded_status`, optional `aip_recorded_stage` and `aip_recorded_source`.
+
+## AFCD follow-up — December 5, 2026
+
+Screened the [Australian Food Composition Database Release 3 catalogue](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files). No sufficiently matched food/form or exact branded formulation was selected. A related species, different preparation or generic food is not independent confirmation of this reference. The source gap remains open; no AFCD value is imported into the primary profile.

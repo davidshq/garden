@@ -27,7 +27,7 @@ fat_g_100g: 0.19
 nutrition_energy_method: "USDA reported; method unspecified"
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
+nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
 nutrition_measurement_date: "Unknown; see evidence review"
 aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
@@ -35,6 +35,13 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
+
+
+
+
+nutrition_afcd_id: F006195
+nutrition_afcd_derivation: Analysed
+nutrition_afcd_checked_on: 2026-12-05
 ---
 
 ## Nutrients
@@ -137,3 +144,33 @@ Reviewed **10 flagged comparison rows**. Outcome: **unresolved**. Named food-for
 | Modified | allowed | Not assigned |
 
 Assessment applies to the named plain food/form; added ingredients can change applicability.
+
+## AFCD follow-up — December 5, 2026
+
+[Australian Food Composition Database Release 3](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), public food key **F006195: Okra, raw**; per **100 g edible food**, not the separate per-100-mL worksheet. Record derivation: **Analysed**. The named food/state is a comparator; variety, origin, processing and edible-part differences still limit a matched-sample interpretation.
+
+The food-details workbook identifies Australian sample/analytical evidence for some components; it also contains borrowed or imputed values. Years mentioned in its sampling/reference narrative: 1984. A citation year is not automatically an acquisition or assay year for every component. The narrative also cites USDA; those borrowed components are not independent corroboration. Some zeros are explicitly imputed, not measured absence. The linked food-details and nutrient-definitions workbooks remain the component-level provenance. Australian origin or an “Analysed” header alone does not establish independence of every number.
+
+Screened 26 compatible numeric pairs; 9 cross the existing editorial screen. Energy systems, available versus by-difference carbohydrate, vitamin A equivalents, vitamin D equivalents and folate definitions are excluded. AFCD alpha-tocopherol mass is used rather than total vitamin E equivalents; pantothenic acid is kept distinct from CoFID calcium D-pantothenate. EPA/DHA in mg are converted to g. All differences are AFCD minus primary, using the primary reference serving (95 g).
+
+| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving | Interpretation |
+| --- | --- | --- | --- | --- | --- | --- |
+| Protein (g) | 1.93 | 3.1 | 1.17 | +60.62% | 1.1115 | Sampling/method/food-match limits |
+| Saturated fat (g) | 0.026 | 0.06 | 0.034 | +130.77% | 0.0323 | Sampling/method/food-match limits |
+| Monounsaturated fat (g) | 0.017 | 0.04 | 0.023 | +135.29% | 0.02185 | Sampling/method/food-match limits |
+| Polyunsaturated fat (g) | 0.027 | 0.06 | 0.033 | +122.22% | 0.03135 | Sampling/method/food-match limits |
+| Vitamin C (mg) | 23 | 34 | 11 | +47.83% | 10.45 | Sampling/method/food-match limits |
+| Thiamin/B1 (mg) | 0.2 | 0.09 | -0.11 | -55.00% | -0.1045 | Sampling/method/food-match limits |
+| Riboflavin/B2 (mg) | 0.06 | 0.13 | 0.07 | +116.67% | 0.0665 | Sampling/method/food-match limits |
+| Iron (mg) | 0.62 | 1.1 | 0.48 | +77.42% | 0.456 | Sampling/method/food-match limits |
+| Sodium (mg) | 7 | 2 | -5 | -71.43% | -4.75 | Sampling/method/food-match limits |
+
+These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+
+| Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
+| --- | --- | --- |
+| Added sugars (g) | 0 | 0 |
+| ALA (g) | 0 | 0 |
+| Iodine (µg) | 0.6 | 0.57 |
+
+**Decision:** This adds independently sampled Australian components to the evidence; it does not independently validate borrowed components or settle every cross-source difference. The remaining numeric differences are unresolved: original samples and component-level methods do not establish a common cause. A third mean is not a deciding vote, and no values are averaged. Primary values are retained for their named food/form.

@@ -37,6 +37,13 @@ aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction
 aip_modified_status: allowed
 aip_core_stage: 3
+
+
+
+
+nutrition_afcd_id: F005177
+nutrition_afcd_derivation: Recipe
+nutrition_afcd_checked_on: 2026-12-05
 ---
 
 ## Nutrients
@@ -143,3 +150,43 @@ Reviewed **14 flagged comparison rows**. Outcome: **unresolved**. Named food-for
 | Modified | allowed | Not assigned |
 
 Assessment applies to the named plain food/form; added ingredients can change applicability.
+
+## AFCD follow-up — December 5, 2026
+
+[Australian Food Composition Database Release 3](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), public food key **F005177: Lentil, dried, boiled, drained**; per **100 g edible food**, not the separate per-100-mL worksheet. Record derivation: **Recipe**. The named food/state is a comparator; variety, origin, processing and edible-part differences still limit a matched-sample interpretation.
+
+The food-details workbook identifies a borrowed, imputed or recipe-derived profile, or a narrative that does not establish independent analytical components for this match. The linked food-details and nutrient-definitions workbooks remain the component-level provenance. Australian origin or an “Analysed” header alone does not establish independence of every number.
+
+Screened 26 compatible numeric pairs; 19 cross the existing editorial screen. Energy systems, available versus by-difference carbohydrate, vitamin A equivalents, vitamin D equivalents and folate definitions are excluded. AFCD alpha-tocopherol mass is used rather than total vitamin E equivalents; pantothenic acid is kept distinct from CoFID calcium D-pantothenate. EPA/DHA in mg are converted to g. All differences are AFCD minus primary, using the primary reference serving (99 g).
+
+| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving | Interpretation |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dietary fiber (g) | 7.9 | 4.1 | -3.8 | -48.10% | -3.762 | Sampling/method/food-match limits |
+| Total sugars (g) | 1.8 | 0.5 | -1.3 | -72.22% | -1.287 | Sampling/method/food-match limits |
+| Total fat (g) | 0.38 | 0.5 | 0.12 | +31.58% | 0.1188 | Sampling/method/food-match limits |
+| Saturated fat (g) | 0.053 | 0.07 | 0.017 | +32.08% | 0.01683 | Sampling/method/food-match limits |
+| Monounsaturated fat (g) | 0.064 | 0.1 | 0.036 | +56.25% | 0.03564 | Sampling/method/food-match limits |
+| Polyunsaturated fat (g) | 0.175 | 0.25 | 0.075 | +42.86% | 0.07425 | Sampling/method/food-match limits |
+| Vitamin C (mg) | 1.5 | 1 | -0.5 | -33.33% | -0.495 | Sampling/method/food-match limits |
+| Vitamin E, alpha-tocopherol (mg) | 0.11 | 0.2 | 0.09 | +81.82% | 0.0891 | Sampling/method/food-match limits |
+| Thiamin/B1 (mg) | 0.169 | 0.072 | -0.097 | -57.40% | -0.09603 | Sampling/method/food-match limits |
+| Riboflavin/B2 (mg) | 0.073 | 0.003 | -0.07 | -95.89% | -0.0693 | Sampling/method/food-match limits |
+| Niacin/B3 (mg) | 1.06 | 0.33 | -0.73 | -68.87% | -0.7227 | Sampling/method/food-match limits |
+| Vitamin B6 (mg) | 0.178 | 0.07 | -0.108 | -60.67% | -0.10692 | Sampling/method/food-match limits |
+| Calcium (mg) | 19 | 15 | -4 | -21.05% | -3.96 | Sampling/method/food-match limits |
+| Iron (mg) | 3.33 | 1.63 | -1.7 | -51.05% | -1.683 | Sampling/method/food-match limits |
+| Magnesium (mg) | 36 | 21 | -15 | -41.67% | -14.85 | Sampling/method/food-match limits |
+| Phosphorus (mg) | 180 | 66 | -114 | -63.33% | -112.86 | Sampling/method/food-match limits |
+| Potassium (mg) | 369 | 144 | -225 | -60.98% | -222.75 | Sampling/method/food-match limits |
+| Sodium (mg) | 2 | 1 | -1 | -50.00% | -0.99 | Sampling/method/food-match limits |
+| Zinc (mg) | 1.27 | 0.44 | -0.83 | -65.35% | -0.8217 | Sampling/method/food-match limits |
+
+These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+
+| Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
+| --- | --- | --- |
+| Added sugars (g) | 0 | 0 |
+| ALA (g) | 0.05 | 0.0495 |
+| Iodine (µg) | 0 | 0 |
+
+**Decision:** This does not close the independent-source gap; borrowed/imputed values and recipe estimates remain distinct from a matched independent assay. The remaining numeric differences are unresolved: original samples and component-level methods do not establish a common cause. A third mean is not a deciding vote, and no values are averaged. Primary values are retained for their named food/form.

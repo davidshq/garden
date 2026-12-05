@@ -132,3 +132,7 @@ Reviewed **10 flagged comparison rows**. Outcome: **unresolved**. Named food-for
 | Modified | allowed | Not assigned |
 
 Core guide distinguishes occasional coffee (stage 1) from daily coffee (stage 2); the structured stage uses daily frequency. Modified includes coffee among seeds.
+
+## AFCD follow-up — December 5, 2026
+
+Screened the [Australian Food Composition Database Release 3 catalogue](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files). No sufficiently matched food/form or exact branded formulation was selected. A related species, different preparation or generic food is not independent confirmation of this reference. The source gap remains open; no AFCD value is imported into the primary profile.

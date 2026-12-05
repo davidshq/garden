@@ -140,3 +140,7 @@ Reviewed **9 flagged comparison rows**. Outcome: **unresolved**. Named food-form
 | Modified | reintroduction | 1 |
 
 Stages shown apply to peeled potatoes (Core 3, Modified 1). The guides list other potato/nightshade forms at later stages (Core 4, Modified 2); preparation matters.
+
+## AFCD follow-up — December 5, 2026
+
+Screened the [Australian Food Composition Database Release 3 catalogue](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files). No sufficiently matched food/form or exact branded formulation was selected. A related species, different preparation or generic food is not independent confirmation of this reference. The source gap remains open; no AFCD value is imported into the primary profile.

@@ -21,7 +21,7 @@ nutrition_dataset: "SR Legacy; downloaded 2026-12-05"
 nutrition_source: https://fdc.nal.usda.gov/food-details/169640/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 21
-nutrition_comparison_status: compared
+nutrition_comparison_status: unresolved
 energy_kcal_100g: 304
 protein_g_100g: 0.3
 fiber_g_100g: 0.2
@@ -29,7 +29,7 @@ fat_g_100g: 0.0
 nutrition_energy_method: "USDA reported; method unspecified"
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
+nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
 nutrition_measurement_date: "Unknown; see evidence review"
 aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
@@ -37,6 +37,13 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
+
+
+
+
+nutrition_afcd_id: F004380
+nutrition_afcd_derivation: Analysed
+nutrition_afcd_checked_on: 2026-12-05
 ---
 
 ## Product prices
@@ -144,3 +151,36 @@ Reviewed **11 flagged comparison rows**. Outcome: **unresolved**. Named food-for
 | Modified | allowed | Not assigned |
 
 Assessment applies to the named plain food/form; added ingredients can change applicability.
+
+## AFCD follow-up — December 5, 2026
+
+[Australian Food Composition Database Release 3](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), public food key **F004380: Honey**; per **100 g edible food**, not the separate per-100-mL worksheet. Record derivation: **Analysed**. The named food/state is a comparator; variety, origin, processing and edible-part differences still limit a matched-sample interpretation.
+
+The food-details workbook identifies Australian sample/analytical evidence for some components; it also contains borrowed or imputed values. Years mentioned in its sampling/reference narrative: 1990, 2019. A citation year is not automatically an acquisition or assay year for every component. The narrative also cites USDA; those borrowed components are not independent corroboration. Some zeros are explicitly imputed, not measured absence. The linked food-details and nutrient-definitions workbooks remain the component-level provenance. Australian origin or an “Analysed” header alone does not establish independence of every number.
+
+Screened 28 compatible numeric pairs; 12 cross the existing editorial screen. Energy systems, available versus by-difference carbohydrate, vitamin A equivalents, vitamin D equivalents and folate definitions are excluded. AFCD alpha-tocopherol mass is used rather than total vitamin E equivalents; pantothenic acid is kept distinct from CoFID calcium D-pantothenate. EPA/DHA in mg are converted to g. All differences are AFCD minus primary, using the primary reference serving (21 g).
+
+| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving | Interpretation |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dietary fiber (g) | 0.2 | 0 | -0.2 | -100.00% | -0.042 | Sampling/method/food-match limits |
+| Vitamin C (mg) | 0.5 | 0 | -0.5 | -100.00% | -0.105 | Sampling/method/food-match limits |
+| Riboflavin/B2 (mg) | 0.038 | 0 | -0.038 | -100.00% | -0.00798 | Sampling/method/food-match limits |
+| Niacin/B3 (mg) | 0.121 | 0 | -0.121 | -100.00% | -0.02541 | Sampling/method/food-match limits |
+| Calcium (mg) | 6 | 8 | 2 | +33.33% | 0.42 | Sampling/method/food-match limits |
+| Iron (mg) | 0.42 | 0.12 | -0.3 | -71.43% | -0.063 | Sampling/method/food-match limits |
+| Potassium (mg) | 52 | 66 | 14 | +26.92% | 2.94 | Sampling/method/food-match limits |
+| Sodium (mg) | 4 | 8 | 4 | +100.00% | 0.84 | Sampling/method/food-match limits |
+| Zinc (mg) | 0.22 | 0.17 | -0.05 | -22.73% | -0.0105 | Sampling/method/food-match limits |
+| Copper (mg) | 0.036 | 0.013 | -0.023 | -63.89% | -0.00483 | Sampling/method/food-match limits |
+| Manganese (mg) | 0.08 | 0.37 | 0.29 | +362.50% | 0.0609 | Sampling/method/food-match limits |
+| Selenium (µg) | 0.8 | 0 | -0.8 | -100.00% | -0.168 | Sampling/method/food-match limits |
+
+These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+
+| Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
+| --- | --- | --- |
+| Added sugars (g) | 0 | 0 |
+| ALA (g) | 0 | 0 |
+| Iodine (µg) | 0 | 0 |
+
+**Decision:** This adds independently sampled Australian components to the evidence; it does not independently validate borrowed components or settle every cross-source difference. The remaining numeric differences are unresolved: original samples and component-level methods do not establish a common cause. A third mean is not a deciding vote, and no values are averaged. Primary values are retained for their named food/form.

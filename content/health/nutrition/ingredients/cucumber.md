@@ -28,7 +28,7 @@ fat_g_100g: 0.178
 nutrition_energy_method: "Atwater specific factors"
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
+nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
 nutrition_measurement_date: "Unknown; see evidence review"
 nutrition_acquisition_start: 2022-04-11
 nutrition_acquisition_end: 2022-05-02
@@ -38,6 +38,13 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
+
+
+
+
+nutrition_afcd_id: F003320
+nutrition_afcd_derivation: Analysed
+nutrition_afcd_checked_on: 2026-12-05
 ---
 
 ## Nutrients
@@ -134,3 +141,48 @@ Reviewed **7 flagged comparison rows**. Outcome: **unresolved**. Named food-form
 | Modified | allowed | Not assigned |
 
 Assessment applies to the named plain food/form; added ingredients can change applicability.
+
+## AFCD follow-up — December 5, 2026
+
+[Australian Food Composition Database Release 3](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), public food key **F003320: Cucumber, common, unpeeled, raw**; per **100 g edible food**, not the separate per-100-mL worksheet. Record derivation: **Analysed**. The named food/state is a comparator; variety, origin, processing and edible-part differences still limit a matched-sample interpretation.
+
+The food-details workbook identifies Australian sample/analytical evidence for some components; it also contains borrowed or imputed values. Years mentioned in its sampling/reference narrative: 1983, 1996, 2000, 2004. A citation year is not automatically an acquisition or assay year for every component. Some zeros are explicitly imputed, not measured absence. The linked food-details and nutrient-definitions workbooks remain the component-level provenance. Australian origin or an “Analysed” header alone does not establish independence of every number.
+
+Screened 12 compatible numeric pairs; 7 cross the existing editorial screen. Energy systems, available versus by-difference carbohydrate, vitamin A equivalents, vitamin D equivalents and folate definitions are excluded. AFCD alpha-tocopherol mass is used rather than total vitamin E equivalents; pantothenic acid is kept distinct from CoFID calcium D-pantothenate. EPA/DHA in mg are converted to g. All differences are AFCD minus primary, using the primary reference serving (85 g).
+
+| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving | Interpretation |
+| --- | --- | --- | --- | --- | --- | --- |
+| Protein (g) | 0.625 | 0.8 | 0.175 | +28.00% | 0.14875 | Sampling/method/food-match limits |
+| Total fat (g) | 0.178 | 0.1 | -0.078 | -43.82% | -0.0663 | Sampling/method/food-match limits |
+| Iron (mg) | 0 | 0.22 | 0.22 | Zero vs positive | 0.187 | Sampling/method/food-match limits |
+| Magnesium (mg) | 10.1 | 14 | 3.9 | +38.61% | 3.315 | Sampling/method/food-match limits |
+| Phosphorus (mg) | 23.2 | 18 | -5.2 | -22.41% | -4.42 | Sampling/method/food-match limits |
+| Sodium (mg) | 1.52 | 10 | 8.48 | +557.89% | 7.208 | Sampling/method/food-match limits |
+| Copper (mg) | 0.063 | 0.024 | -0.039 | -61.90% | -0.03315 | Sampling/method/food-match limits |
+
+These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+
+| Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
+| --- | --- | --- |
+| Dietary fiber (g) | 1.4 | 1.19 |
+| Total sugars (g) | 1.2 | 1.02 |
+| Added sugars (g) | 0 | 0 |
+| Saturated fat (g) | 0 | 0 |
+| Monounsaturated fat (g) | 0 | 0 |
+| Polyunsaturated fat (g) | 0 | 0 |
+| Cholesterol (mg) | 0 | 0 |
+| ALA (g) | 0 | 0 |
+| EPA (g) | 0 | 0 |
+| DHA (g) | 0 | 0 |
+| Vitamin C (mg) | 7 | 5.95 |
+| Vitamin E, alpha-tocopherol (mg) | 0 | 0 |
+| Thiamin/B1 (mg) | 0.02 | 0.017 |
+| Riboflavin/B2 (mg) | 0.02 | 0.017 |
+| Niacin/B3 (mg) | 0.2 | 0.17 |
+| Pantothenic acid/B5 (mg) | 0.14 | 0.119 |
+| Vitamin B6 (mg) | 0.1 | 0.085 |
+| Vitamin B12 (µg) | 0 | 0 |
+| Selenium (µg) | 0 | 0 |
+| Iodine (µg) | 0.1 | 0.085 |
+
+**Decision:** This adds independently sampled Australian components to the evidence; it does not independently validate borrowed components or settle every cross-source difference. The remaining numeric differences are unresolved: original samples and component-level methods do not establish a common cause. A third mean is not a deciding vote, and no values are averaged. Primary values are retained for their named food/form.

@@ -35,6 +35,13 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
+
+
+
+
+nutrition_afcd_id: F010466
+nutrition_afcd_derivation: Analysed
+nutrition_afcd_checked_on: 2026-12-05
 ---
 
 ## Nutrients
@@ -134,3 +141,39 @@ Reviewed **14 flagged comparison rows**. Outcome: **unresolved**. Named food-for
 | Modified | allowed | Not assigned |
 
 Assessment applies to the named plain food/form; added ingredients can change applicability.
+
+## AFCD follow-up — December 5, 2026
+
+[Australian Food Composition Database Release 3](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), public food key **F010466: Thyme, fresh, raw**; per **100 g edible food**, not the separate per-100-mL worksheet. Record derivation: **Analysed**. The named food/state is a comparator; variety, origin, processing and edible-part differences still limit a matched-sample interpretation.
+
+The food-details workbook identifies a borrowed, imputed or recipe-derived profile, or a narrative that does not establish independent analytical components for this match. The narrative also cites USDA; those borrowed components are not independent corroboration. Some zeros are explicitly imputed, not measured absence. The linked food-details and nutrient-definitions workbooks remain the component-level provenance. Australian origin or an “Analysed” header alone does not establish independence of every number.
+
+Screened 24 compatible numeric pairs; 10 cross the existing editorial screen. Energy systems, available versus by-difference carbohydrate, vitamin A equivalents, vitamin D equivalents and folate definitions are excluded. AFCD alpha-tocopherol mass is used rather than total vitamin E equivalents; pantothenic acid is kept distinct from CoFID calcium D-pantothenate. EPA/DHA in mg are converted to g. All differences are AFCD minus primary, using the primary reference serving (0.8 g).
+
+| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving | Interpretation |
+| --- | --- | --- | --- | --- | --- | --- |
+| Saturated fat (g) | 0.467 | 0 | -0.467 | -100.00% | -0.003736 | Sampling/method/food-match limits |
+| Monounsaturated fat (g) | 0.081 | 0 | -0.081 | -100.00% | -0.000648 | Sampling/method/food-match limits |
+| Polyunsaturated fat (g) | 0.532 | 0 | -0.532 | -100.00% | -0.004256 | Sampling/method/food-match limits |
+| Pantothenic acid/B5 (mg) | 0.409 | 0.3 | -0.109 | -26.65% | -0.000872 | Sampling/method/food-match limits |
+| Calcium (mg) | 405 | 120 | -285 | -70.37% | -2.28 | Sampling/method/food-match limits |
+| Iron (mg) | 17.4 | 3.9 | -13.5 | -77.59% | -0.108 | Sampling/method/food-match limits |
+| Magnesium (mg) | 160 | 43 | -117 | -73.12% | -0.936 | Sampling/method/food-match limits |
+| Sodium (mg) | 9 | 150 | 141 | +1566.67% | 1.128 | Sampling/method/food-match limits |
+| Zinc (mg) | 1.81 | 0.91 | -0.9 | -49.72% | -0.0072 | Sampling/method/food-match limits |
+| Manganese (mg) | 1.72 | 0.9 | -0.82 | -47.67% | -0.00656 | Sampling/method/food-match limits |
+
+These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+
+| Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
+| --- | --- | --- |
+| Total sugars (g) | 1 | 0.008 |
+| Added sugars (g) | 0 | 0 |
+| ALA (g) | 0 | 0 |
+| EPA (g) | 0 | 0 |
+| DHA (g) | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg) | 2.8 | 0.0224 |
+| Selenium (µg) | 0.1 | 0.0008 |
+| Iodine (µg) | 15.3 | 0.1224 |
+
+**Decision:** This does not close the independent-source gap; borrowed/imputed values and recipe estimates remain distinct from a matched independent assay. The remaining numeric differences are unresolved: original samples and component-level methods do not establish a common cause. A third mean is not a deciding vote, and no values are averaged. Primary values are retained for their named food/form.

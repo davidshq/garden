@@ -29,7 +29,7 @@ fat_g_100g: 0.205
 nutrition_energy_method: "Atwater specific factors"
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
+nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
 nutrition_measurement_date: "Unknown; see evidence review"
 nutrition_acquisition_start: 2022-02-22
 nutrition_acquisition_end: 2022-08-21
@@ -39,6 +39,13 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
+
+
+
+
+nutrition_afcd_id: F009775
+nutrition_afcd_derivation: Analysed
+nutrition_afcd_checked_on: 2026-12-05
 ---
 
 ## Nutrients
@@ -139,3 +146,42 @@ Reviewed **10 flagged comparison rows**. Outcome: **unresolved**. Named food-for
 | Modified | allowed | Not assigned |
 
 Assessment applies to the named plain food/form; added ingredients can change applicability.
+
+## AFCD follow-up — December 5, 2026
+
+[Australian Food Composition Database Release 3](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), public food key **F009775: Zucchini, green skin, fresh, unpeeled, raw**; per **100 g edible food**, not the separate per-100-mL worksheet. Record derivation: **Analysed**. The named food/state is a comparator; variety, origin, processing and edible-part differences still limit a matched-sample interpretation.
+
+The food-details workbook identifies Australian sample/analytical evidence for some components; it also contains borrowed or imputed values. Years mentioned in its sampling/reference narrative: 1984, 1998, 2000, 2021, 2022. A citation year is not automatically an acquisition or assay year for every component. Some zeros are explicitly imputed, not measured absence. The linked food-details and nutrient-definitions workbooks remain the component-level provenance. Australian origin or an “Analysed” header alone does not establish independence of every number.
+
+Screened 14 compatible numeric pairs; 3 cross the existing editorial screen. Energy systems, available versus by-difference carbohydrate, vitamin A equivalents, vitamin D equivalents and folate definitions are excluded. AFCD alpha-tocopherol mass is used rather than total vitamin E equivalents; pantothenic acid is kept distinct from CoFID calcium D-pantothenate. EPA/DHA in mg are converted to g. All differences are AFCD minus primary, using the primary reference serving (85 g).
+
+| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving | Interpretation |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dietary fiber (g) | 0.752 | 1 | 0.248 | +32.98% | 0.2108 | Sampling/method/food-match limits |
+| Iron (mg) | 0.194 | 0.43 | 0.236 | +121.65% | 0.2006 | Sampling/method/food-match limits |
+| Zinc (mg) | 0.26 | 0.32 | 0.06 | +23.08% | 0.051 | Sampling/method/food-match limits |
+
+These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+
+| Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
+| --- | --- | --- |
+| Total sugars (g) | 2.2 | 1.87 |
+| Added sugars (g) | 0 | 0 |
+| Saturated fat (g) | 0 | 0 |
+| Monounsaturated fat (g) | 0 | 0 |
+| Polyunsaturated fat (g) | 0 | 0 |
+| Cholesterol (mg) | 0 | 0 |
+| ALA (g) | 0 | 0 |
+| EPA (g) | 0 | 0 |
+| DHA (g) | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg) | 0.3 | 0.255 |
+| Thiamin/B1 (mg) | 0.035 | 0.02975 |
+| Riboflavin/B2 (mg) | 0.05 | 0.0425 |
+| Niacin/B3 (mg) | 0.3 | 0.255 |
+| Pantothenic acid/B5 (mg) | 0.14 | 0.119 |
+| Vitamin B6 (mg) | 0.06 | 0.051 |
+| Vitamin B12 (µg) | 0 | 0 |
+| Selenium (µg) | 0 | 0 |
+| Iodine (µg) | 0 | 0 |
+
+**Decision:** This adds independently sampled Australian components to the evidence; it does not independently validate borrowed components or settle every cross-source difference. The remaining numeric differences are unresolved: original samples and component-level methods do not establish a common cause. A third mean is not a deciding vote, and no values are averaged. Primary values are retained for their named food/form.

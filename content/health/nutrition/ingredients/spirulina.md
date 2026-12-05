@@ -180,3 +180,7 @@ No screened difference is treated as proof of independent agreement. Missing nut
 | Modified | unknown | Not assigned |
 
 This product/strain is not specifically assessed in the selected protocol guides; absence does not establish allowance.
+
+## AFCD follow-up — December 5, 2026
+
+Screened the [Australian Food Composition Database Release 3 catalogue](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files). No sufficiently matched food/form or exact branded formulation was selected. A related species, different preparation or generic food is not independent confirmation of this reference. The source gap remains open; no AFCD value is imported into the primary profile.

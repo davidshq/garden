@@ -11,9 +11,10 @@ The 13 expanded food sections now link every distinct mapped food to an
 ingredient note. Group headings remain navigation; other food-list sections are
 outside this expansion.
 
-The original AIP views below preserve the recorded classifications. Separate
-Core and Modified views show the current source-guidance review, including unknown
-identities and documented conflicts. `aip_source` links to the recorded assessment,
+The AIP views use the recorded assessments with the approved Core corrections
+for Kamut, spelt, pumpkin seeds and Cape gooseberries. Earlier values remain in
+the affected notes' recorded-history properties. Separate Core and Modified
+views show protocol-specific assessments. `aip_source` links to the recorded assessment,
 not necessarily a primary source. A blank source means no assessment was recorded.
 Existing ingredient caveats still apply, including preparation and processing.
 
@@ -45,7 +46,7 @@ Existing ingredient caveats still apply, including preparation and processing.
 
 The reviewed fields describe the named reference food or product. `unknown` is
 not an allowance, and a reintroduction stage is not evidence of personal tolerance.
-The original assessments above remain unchanged. Source details and conflicts
+Approved corrections are reflected above. Source details and earlier assessments
 are recorded in each ingredient note and the research ledger.
 
 ![[health/nutrition/ingredients/Ingredients.base#Current Protocol Review]]
@@ -217,7 +218,7 @@ One initially avoids eating any forbidden foods. After a period of time on the s
 ## Nightshade Vegetables
 - [[health/nutrition/ingredients/ashwagandha|Ashwaganda]] (S4)
 - [[health/nutrition/ingredients/eggplant|Eggplant]] (S4)
-- [[health/nutrition/ingredients/gooseberries|Gooseberries]] (S4)
+- [[health/nutrition/ingredients/cape-gooseberries|Cape Gooseberries]] (S4)
 - [[health/nutrition/ingredients/goji-berries|Goji Berries]] (S4)
 - [[health/nutrition/ingredients/paprika|Paprika]] (S3)
 - [[health/nutrition/ingredients/peppers|Peppers]] (S4)
@@ -230,14 +231,14 @@ One initially avoids eating any forbidden foods. After a period of time on the s
 - [[health/nutrition/ingredients/buckwheat|Buckwheat]] (S4)
 - [[health/nutrition/ingredients/bulgur|Bulger]]
 - [[health/nutrition/ingredients/corn|Corn]] (S4)
-- [[health/nutrition/ingredients/kamut|Kamut]] (S4)
+- [[health/nutrition/ingredients/kamut|Kamut]]
 - [[health/nutrition/ingredients/millet|Millet]] (S4)
 - [[health/nutrition/ingredients/oats|Oats]] (S4)
 - [[health/nutrition/ingredients/quinoa|Quinoa]] (S4)
 - [[health/nutrition/ingredients/rice|Rice]] (S4)
 - [[health/nutrition/ingredients/rye|Rye]]
 - [[health/nutrition/ingredients/sorghum|Sorghum]] (S4)
-- [[health/nutrition/ingredients/spelt|Spelt]] (S4)
+- [[health/nutrition/ingredients/spelt|Spelt]]
 - [[health/nutrition/ingredients/teff|Teff]] (S4)
 - [[health/nutrition/ingredients/wheat|Wheat]]
 ## Legumes
@@ -288,7 +289,7 @@ One initially avoids eating any forbidden foods. After a period of time on the s
 - [[health/nutrition/ingredients/pine-nuts|Pine nuts]] (S2)
 - [[health/nutrition/ingredients/pistachios|Pistachios]] (S2)
 - [[health/nutrition/ingredients/poppy-seeds|Poppy Seeds]] (S2)
-- [[health/nutrition/ingredients/pumpkin-seeds|Pumpkin Seeds]]
+- [[health/nutrition/ingredients/pumpkin-seeds|Pumpkin Seeds]] (S2)
 - [[health/nutrition/ingredients/safflower|Safflower]]
 - [[health/nutrition/ingredients/sesame|Sesame]] (S2)
 - [[health/nutrition/ingredients/sunflower-seeds|Sunflower Seeds]] (S2)

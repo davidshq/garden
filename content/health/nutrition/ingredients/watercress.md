@@ -26,7 +26,7 @@ fat_g_100g: 0.3
 nutrition_energy_method: "CoFID calculation"
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
+nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
 nutrition_measurement_date: "Unknown; see evidence review"
 aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
@@ -34,6 +34,13 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
+
+
+
+
+nutrition_afcd_id: F009532
+nutrition_afcd_derivation: Analysed
+nutrition_afcd_checked_on: 2026-12-05
 ---
 
 ## Nutrients
@@ -148,3 +155,47 @@ Reviewed **16 flagged comparison rows**. Outcome: **unresolved**. Named food-for
 | Modified | allowed | Not assigned |
 
 Assessment applies to the named plain food/form; added ingredients can change applicability.
+
+## AFCD follow-up — December 5, 2026
+
+[Australian Food Composition Database Release 3](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), public food key **F009532: Watercress, raw**; per **100 g edible food**, not the separate per-100-mL worksheet. Record derivation: **Analysed**. The named food/state is a comparator; variety, origin, processing and edible-part differences still limit a matched-sample interpretation.
+
+The food-details workbook identifies Australian sample/analytical evidence for some components; it also contains borrowed or imputed values. Years mentioned in its sampling/reference narrative: 1983, 1987, 2001, 2003. A citation year is not automatically an acquisition or assay year for every component. Some zeros are explicitly imputed, not measured absence. The linked food-details and nutrient-definitions workbooks remain the component-level provenance. Australian origin or an “Analysed” header alone does not establish independence of every number.
+
+Screened 23 compatible numeric pairs; 20 cross the existing editorial screen. Energy systems, available versus by-difference carbohydrate, vitamin A equivalents, vitamin D equivalents and folate definitions are excluded. AFCD alpha-tocopherol mass is used rather than total vitamin E equivalents; pantothenic acid is kept distinct from CoFID calcium D-pantothenate. EPA/DHA in mg are converted to g. All differences are AFCD minus primary, using the primary reference serving (30 g).
+
+| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving | Interpretation |
+| --- | --- | --- | --- | --- | --- | --- |
+| Protein (g) | 1.9 | 2.9 | 1 | +52.63% | 0.3 | Sampling/method/food-match limits |
+| Dietary fiber (g) | 1.5 | 3.8 | 2.3 | +153.33% | 0.69 | Sampling/method/food-match limits |
+| Total fat (g) | 0.3 | 0.4 | 0.1 | +33.33% | 0.03 | Sampling/method/food-match limits |
+| Saturated fat (g) | 0.09 | 0 | -0.09 | -100.00% | -0.027 | Sampling/method/food-match limits |
+| Monounsaturated fat (g) | 0.03 | 0 | -0.03 | -100.00% | -0.009 | Sampling/method/food-match limits |
+| Polyunsaturated fat (g) | 0.12 | 0 | -0.12 | -100.00% | -0.036 | Sampling/method/food-match limits |
+| Vitamin C (mg) | 62 | 101 | 39 | +62.90% | 11.7 | Sampling/method/food-match limits |
+| Thiamin/B1 (mg) | 0.16 | 0.02 | -0.14 | -87.50% | -0.042 | Sampling/method/food-match limits |
+| Riboflavin/B2 (mg) | 0.06 | 0.16 | 0.1 | +166.67% | 0.03 | Sampling/method/food-match limits |
+| Niacin/B3 (mg) | 0.3 | 0.8 | 0.5 | +166.67% | 0.15 | Sampling/method/food-match limits |
+| Vitamin B6 (mg) | 0.23 | 0.06 | -0.17 | -73.91% | -0.051 | Sampling/method/food-match limits |
+| Calcium (mg) | 138 | 85 | -53 | -38.41% | -15.9 | Sampling/method/food-match limits |
+| Iron (mg) | 0.72 | 3 | 2.28 | +316.67% | 0.684 | Sampling/method/food-match limits |
+| Magnesium (mg) | 16 | 23 | 7 | +43.75% | 2.1 | Sampling/method/food-match limits |
+| Phosphorus (mg) | 61 | 31 | -30 | -49.18% | -9 | Sampling/method/food-match limits |
+| Potassium (mg) | 300 | 570 | 270 | +90.00% | 81 | Sampling/method/food-match limits |
+| Sodium (mg) | 37 | 48 | 11 | +29.73% | 3.3 | Sampling/method/food-match limits |
+| Zinc (mg) | 0.5 | 0.7 | 0.2 | +40.00% | 0.06 | Sampling/method/food-match limits |
+| Selenium (µg) | 1 | 0.6 | -0.4 | -40.00% | -0.12 | Sampling/method/food-match limits |
+| Iodine (µg) | 7 | 0 | -7 | -100.00% | -2.1 | Sampling/method/food-match limits |
+
+These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+
+| Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
+| --- | --- | --- |
+| Total sugars (g) | 0.7 | 0.21 |
+| Added sugars (g) | 0 | 0 |
+| ALA (g) | 0 | 0 |
+| EPA (g) | 0 | 0 |
+| DHA (g) | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg) | 0.2 | 0.06 |
+
+**Decision:** This adds independently sampled Australian components to the evidence; it does not independently validate borrowed components or settle every cross-source difference. The remaining numeric differences are unresolved: original samples and component-level methods do not establish a common cause. A third mean is not a deciding vote, and no values are averaged. Primary values are retained for their named food/form.

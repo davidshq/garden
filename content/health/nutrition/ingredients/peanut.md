@@ -9,7 +9,7 @@ tags:
   - nutrition
 aip_food_groups:
   - Legumes
-nutrient_status: partial
+nutrient_status: needs-review
 aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: "Peanuts, raw"
@@ -19,7 +19,7 @@ nutrition_dataset: "Foundation; October 2026"
 nutrition_source: https://fdc.nal.usda.gov/food-details/2515376/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 30.0
-nutrition_comparison_status: single-source
+nutrition_comparison_status: unresolved
 nutrition_energy_method: "Atwater specific factors"
 nutrition_fdc_id: 2515376
 energy_kcal_100g: 551
@@ -28,7 +28,7 @@ fiber_g_100g: 8.01
 fat_g_100g: 43.3
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "No independent matched profile established"
+nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
 nutrition_measurement_date: "Unknown; see evidence review"
 nutrition_acquisition_start: 2022-10-06
 nutrition_acquisition_end: 2022-10-12
@@ -39,6 +39,13 @@ aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction
 aip_modified_status: allowed
 aip_core_stage: 4
+
+
+
+
+nutrition_afcd_id: F006107
+nutrition_afcd_derivation: Analysed
+nutrition_afcd_checked_on: 2026-12-05
 ---
 
 ## Nutrients
@@ -118,3 +125,43 @@ No screened difference is treated as proof of independent agreement. Missing nut
 | Modified | allowed | Not assigned |
 
 Assessment applies to the named plain food/form; added ingredients can change applicability.
+
+## AFCD follow-up — December 5, 2026
+
+[Australian Food Composition Database Release 3](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), public food key **F006107: Nut, peanut, with skin, raw, unsalted**; per **100 g edible food**, not the separate per-100-mL worksheet. Record derivation: **Analysed**. The named food/state is a comparator; variety, origin, processing and edible-part differences still limit a matched-sample interpretation.
+
+The food-details workbook identifies Australian sample/analytical evidence for some components; it also contains borrowed or imputed values. Years mentioned in its sampling/reference narrative: 1989. A citation year is not automatically an acquisition or assay year for every component. The narrative also cites USDA; those borrowed components are not independent corroboration. Some zeros are explicitly imputed, not measured absence. The linked food-details and nutrient-definitions workbooks remain the component-level provenance. Australian origin or an “Analysed” header alone does not establish independence of every number.
+
+Screened 14 compatible numeric pairs; 4 cross the existing editorial screen. Energy systems, available versus by-difference carbohydrate, vitamin A equivalents, vitamin D equivalents and folate definitions are excluded. AFCD alpha-tocopherol mass is used rather than total vitamin E equivalents; pantothenic acid is kept distinct from CoFID calcium D-pantothenate. EPA/DHA in mg are converted to g. All differences are AFCD minus primary, using the primary reference serving (30 g).
+
+| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving | Interpretation |
+| --- | --- | --- | --- | --- | --- | --- |
+| Iron (mg) | 1.55 | 2.3 | 0.75 | +48.39% | 0.225 | Sampling/method/food-match limits |
+| Sodium (mg) | 1.49 | 1 | -0.49 | -32.89% | -0.147 | Sampling/method/food-match limits |
+| Copper (mg) | 0.46 | 0.81 | 0.35 | +76.09% | 0.105 | Sampling/method/food-match limits |
+| Selenium (µg) | 17.8 | 12 | -5.8 | -32.58% | -1.74 | Sampling/method/food-match limits |
+
+These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+
+| Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
+| --- | --- | --- |
+| Total sugars (g) | 5.1 | 1.53 |
+| Added sugars (g) | 0 | 0 |
+| Saturated fat (g) | 8.19 | 2.457 |
+| Monounsaturated fat (g) | 32.67 | 9.801 |
+| Polyunsaturated fat (g) | 3.87 | 1.161 |
+| Cholesterol (mg) | 0 | 0 |
+| ALA (g) | 0 | 0 |
+| EPA (g) | 0 | 0 |
+| DHA (g) | 0 | 0 |
+| Vitamin C (mg) | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg) | 8.8 | 2.64 |
+| Thiamin/B1 (mg) | 0.79 | 0.237 |
+| Riboflavin/B2 (mg) | 0.12 | 0.036 |
+| Niacin/B3 (mg) | 15 | 4.5 |
+| Pantothenic acid/B5 (mg) | 3.6 | 1.08 |
+| Vitamin B6 (mg) | 0.65 | 0.195 |
+| Vitamin B12 (µg) | 0 | 0 |
+| Iodine (µg) | 0 | 0 |
+
+**Decision:** This adds independently sampled Australian components to the evidence; it does not independently validate borrowed components or settle every cross-source difference. The remaining numeric differences are unresolved: original samples and component-level methods do not establish a common cause. A third mean is not a deciding vote, and no values are averaged. Primary values are retained for their named food/form.

@@ -113,3 +113,7 @@ No screened difference is treated as proof of independent agreement. Missing nut
 | Modified | unknown | Not assigned |
 
 Plain acai appears in both fruit lists; the recorded reference includes guarana and cane sugar. The guide does not explicitly assess this formulation; plain-fruit status is not assigned to the blend.
+
+## AFCD follow-up — December 5, 2026
+
+Screened the [Australian Food Composition Database Release 3 catalogue](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files). No sufficiently matched food/form or exact branded formulation was selected. A related species, different preparation or generic food is not independent confirmation of this reference. The source gap remains open; no AFCD value is imported into the primary profile.

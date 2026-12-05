@@ -34,6 +34,13 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
+
+
+
+
+nutrition_afcd_id: F009499
+nutrition_afcd_derivation: Borrowed
+nutrition_afcd_checked_on: 2026-12-05
 ---
 
 ## Nutrients
@@ -112,3 +119,35 @@ No screened difference is treated as proof of independent agreement. Missing nut
 | Modified | allowed | Not assigned |
 
 Assessment applies to the named plain food/form; added ingredients can change applicability.
+
+## AFCD follow-up — December 5, 2026
+
+[Australian Food Composition Database Release 3](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), public food key **F009499: Vinegar, balsamic**; per **100 g edible food**, not the separate per-100-mL worksheet. Record derivation: **Borrowed**. The named food/state is a comparator; variety, origin, processing and edible-part differences still limit a matched-sample interpretation.
+
+The food-details workbook identifies a borrowed, imputed or recipe-derived profile, or a narrative that does not establish independent analytical components for this match. Years mentioned in its sampling/reference narrative: 2022. A citation year is not automatically an acquisition or assay year for every component. The narrative also cites USDA; those borrowed components are not independent corroboration. The linked food-details and nutrient-definitions workbooks remain the component-level provenance. Australian origin or an “Analysed” header alone does not establish independence of every number.
+
+Screened 15 compatible numeric pairs; 0 cross the existing editorial screen. Energy systems, available versus by-difference carbohydrate, vitamin A equivalents, vitamin D equivalents and folate definitions are excluded. AFCD alpha-tocopherol mass is used rather than total vitamin E equivalents; pantothenic acid is kept distinct from CoFID calcium D-pantothenate. EPA/DHA in mg are converted to g. All differences are AFCD minus primary, using the primary reference serving (16 g).
+
+
+These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+
+| Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
+| --- | --- | --- |
+| Dietary fiber (g) | 2.1 | 0.336 |
+| Added sugars (g) | 0 | 0 |
+| Monounsaturated fat (g) | 0 | 0 |
+| Polyunsaturated fat (g) | 0 | 0 |
+| Cholesterol (mg) | 0 | 0 |
+| ALA (g) | 0 | 0 |
+| EPA (g) | 0 | 0 |
+| DHA (g) | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg) | 0 | 0 |
+| Thiamin/B1 (mg) | 0 | 0 |
+| Riboflavin/B2 (mg) | 0 | 0 |
+| Niacin/B3 (mg) | 0 | 0 |
+| Vitamin B6 (mg) | 0 | 0 |
+| Vitamin B12 (µg) | 0 | 0 |
+| Selenium (µg) | 0 | 0 |
+| Iodine (µg) | 0.2 | 0.032 |
+
+**Decision:** This does not close the independent-source gap; borrowed/imputed values and recipe estimates remain distinct from a matched independent assay. No new value crossed the numeric screen; that is not proof of agreement for unavailable or incompatible measures. Primary values are retained for their named food/form.

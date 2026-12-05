@@ -129,3 +129,7 @@ Reviewed **3 flagged comparison rows**. Outcome: **unresolved**. Named food-form
 | Modified | unknown | Not assigned |
 
 The guides include named sea vegetables; this note uses Irish moss as a composition reference. The broad source name does not establish species or assess thickeners/carrageenan and other derived products.
+
+## AFCD follow-up — December 5, 2026
+
+Screened the [Australian Food Composition Database Release 3 catalogue](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files). No sufficiently matched food/form or exact branded formulation was selected. A related species, different preparation or generic food is not independent confirmation of this reference. The source gap remains open; no AFCD value is imported into the primary profile.

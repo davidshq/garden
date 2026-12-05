@@ -2,15 +2,14 @@
 title: Spelt
 type: ingredient
 category: grain
-aip_status: reintroduction
-aip_stage: 4
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_status: excluded
+aip_source: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 tags:
   - nutrition
 aip_food_groups:
   - Grains and Pseudo-Grains
-nutrient_status: partial
-aip_review_status: conflict
+nutrient_status: needs-review
+aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: "Spelt, uncooked"
 nutrition_provider: USDA
@@ -19,7 +18,7 @@ nutrition_dataset: "SR Legacy; April 2018"
 nutrition_source: https://fdc.nal.usda.gov/food-details/169745/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 174.0
-nutrition_comparison_status: single-source
+nutrition_comparison_status: unresolved
 nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
 nutrition_fdc_id: 169745
 energy_kcal_100g: 338
@@ -28,7 +27,7 @@ fiber_g_100g: 10.7
 fat_g_100g: 2.43
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "No independent matched profile established"
+nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
 nutrition_measurement_date: "Unknown; see evidence review"
 aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
@@ -36,6 +35,17 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: excluded
 aip_modified_status: excluded
+aip_recorded_status: reintroduction
+aip_recorded_stage: 4
+aip_recorded_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_reconciled_on: 2026-12-05
+
+
+
+
+nutrition_afcd_id: F008745
+nutrition_afcd_derivation: Analysed
+nutrition_afcd_checked_on: 2026-12-05
 ---
 
 ## Nutrients
@@ -115,4 +125,37 @@ No screened difference is treated as proof of independent agreement. Missing nut
 
 Assessment applies to the named plain food/form; added ingredients can change applicability.
 
-The reviewed Core result differs from the recorded assessment. The original `aip_status` and `aip_stage` are preserved; current protocol views use the separate reviewed fields.
+The approved correction is applied to `aip_status`; no reintroduction stage is assigned. The earlier assessment is retained in `aip_recorded_status`, optional `aip_recorded_stage` and `aip_recorded_source`.
+
+## AFCD follow-up — December 5, 2026
+
+[Australian Food Composition Database Release 3](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), public food key **F008745: Spelt, uncooked**; per **100 g edible food**, not the separate per-100-mL worksheet. Record derivation: **Analysed**. The named food/state is a comparator; variety, origin, processing and edible-part differences still limit a matched-sample interpretation.
+
+The food-details workbook identifies Australian sample/analytical evidence for some components; it also contains borrowed or imputed values. Years mentioned in its sampling/reference narrative: 2010, 2012, 2014. A citation year is not automatically an acquisition or assay year for every component. Some zeros are explicitly imputed, not measured absence. The linked food-details and nutrient-definitions workbooks remain the component-level provenance. Australian origin or an “Analysed” header alone does not establish independence of every number.
+
+Screened 28 compatible numeric pairs; 11 cross the existing editorial screen. Energy systems, available versus by-difference carbohydrate, vitamin A equivalents, vitamin D equivalents and folate definitions are excluded. AFCD alpha-tocopherol mass is used rather than total vitamin E equivalents; pantothenic acid is kept distinct from CoFID calcium D-pantothenate. EPA/DHA in mg are converted to g. All differences are AFCD minus primary, using the primary reference serving (174 g).
+
+| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving | Interpretation |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total sugars (g) | 6.82 | 1.4 | -5.42 | -79.47% | -9.4308 | Sampling/method/food-match limits |
+| Total fat (g) | 2.43 | 3 | 0.57 | +23.46% | 0.9918 | Sampling/method/food-match limits |
+| Monounsaturated fat (g) | 0.445 | 0.58 | 0.135 | +30.34% | 0.2349 | Sampling/method/food-match limits |
+| Riboflavin/B2 (mg) | 0.113 | 0.03 | -0.083 | -73.45% | -0.14442 | Sampling/method/food-match limits |
+| Pantothenic acid/B5 (mg) | 1.07 | 0.61 | -0.46 | -42.99% | -0.8004 | Sampling/method/food-match limits |
+| Calcium (mg) | 27 | 21 | -6 | -22.22% | -10.44 | Sampling/method/food-match limits |
+| Iron (mg) | 4.44 | 2.8 | -1.64 | -36.94% | -2.8536 | Sampling/method/food-match limits |
+| Sodium (mg) | 8 | 3 | -5 | -62.50% | -8.7 | Sampling/method/food-match limits |
+| Zinc (mg) | 3.28 | 1.9 | -1.38 | -42.07% | -2.4012 | Sampling/method/food-match limits |
+| Copper (mg) | 0.511 | 0.65 | 0.139 | +27.20% | 0.24186 | Sampling/method/food-match limits |
+| Manganese (mg) | 2.98 | 3.7 | 0.72 | +24.16% | 1.2528 | Sampling/method/food-match limits |
+
+These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+
+| Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
+| --- | --- | --- |
+| Added sugars (g) | 0 | 0 |
+| EPA (g) | 0 | 0 |
+| DHA (g) | 0 | 0 |
+| Iodine (µg) | 1.3 | 2.262 |
+
+**Decision:** This adds independently sampled Australian components to the evidence; it does not independently validate borrowed components or settle every cross-source difference. The remaining numeric differences are unresolved: original samples and component-level methods do not establish a common cause. A third mean is not a deciding vote, and no values are averaged. Primary values are retained for their named food/form.

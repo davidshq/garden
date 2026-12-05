@@ -21,14 +21,14 @@ nutrition_dataset: "Foundation; October 2026"
 nutrition_source: https://fdc.nal.usda.gov/food-details/2346404/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 110.0
-nutrition_comparison_status: single-source
+nutrition_comparison_status: unresolved
 energy_kcal_100g: 77.4
 protein_g_100g: 1.58
 fat_g_100g: 0.375
 nutrition_energy_method: "Atwater specific factors"
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "USDA-derived comparison; not independent"
+nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
 nutrition_measurement_date: "Unknown; see evidence review"
 nutrition_acquisition_start: 2022-02-24
 nutrition_acquisition_end: 2022-07-05
@@ -38,6 +38,13 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
+
+
+
+
+nutrition_afcd_id: F009035
+nutrition_afcd_derivation: Analysed
+nutrition_afcd_checked_on: 2026-12-05
 ---
 
 ## Nutrients
@@ -137,3 +144,43 @@ Reviewed **10 flagged comparison rows**. Outcome: **unresolved**. Named food-for
 | Modified | allowed | Not assigned |
 
 Assessment applies to the named plain food/form; added ingredients can change applicability.
+
+## AFCD follow-up — December 5, 2026
+
+[Australian Food Composition Database Release 3](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), public food key **F009035: Sweet potato, orange flesh, peeled, fresh, raw**; per **100 g edible food**, not the separate per-100-mL worksheet. Record derivation: **Analysed**. The named food/state is a comparator; variety, origin, processing and edible-part differences still limit a matched-sample interpretation.
+
+The food-details workbook identifies Australian sample/analytical evidence for some components; it also contains borrowed or imputed values. Years mentioned in its sampling/reference narrative: 1984, 2021, 2022. A citation year is not automatically an acquisition or assay year for every component. Some zeros are explicitly imputed, not measured absence. The linked food-details and nutrient-definitions workbooks remain the component-level provenance. Australian origin or an “Analysed” header alone does not establish independence of every number.
+
+Screened 18 compatible numeric pairs; 8 cross the existing editorial screen. Energy systems, available versus by-difference carbohydrate, vitamin A equivalents, vitamin D equivalents and folate definitions are excluded. AFCD alpha-tocopherol mass is used rather than total vitamin E equivalents; pantothenic acid is kept distinct from CoFID calcium D-pantothenate. EPA/DHA in mg are converted to g. All differences are AFCD minus primary, using the primary reference serving (110 g).
+
+| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving | Interpretation |
+| --- | --- | --- | --- | --- | --- | --- |
+| Total fat (g) | 0.375 | 0.2 | -0.175 | -46.67% | -0.1925 | Sampling/method/food-match limits |
+| Vitamin B6 (mg) | 0.124 | 0.17 | 0.046 | +37.10% | 0.0506 | Sampling/method/food-match limits |
+| Calcium (mg) | 22.3 | 27 | 4.7 | +21.08% | 5.17 | Sampling/method/food-match limits |
+| Phosphorus (mg) | 36.7 | 24 | -12.7 | -34.60% | -13.97 | Sampling/method/food-match limits |
+| Potassium (mg) | 486 | 245 | -241 | -49.59% | -265.1 | Sampling/method/food-match limits |
+| Sodium (mg) | 0 | 6 | 6 | Zero vs positive | 6.6 | Sampling/method/food-match limits |
+| Zinc (mg) | 0.337 | 0.5 | 0.163 | +48.37% | 0.1793 | Sampling/method/food-match limits |
+| Copper (mg) | 0.187 | 0.089 | -0.098 | -52.41% | -0.1078 | Sampling/method/food-match limits |
+
+These AFCD measures are absent or qualified in the primary table. They are retained as a **separate alternative profile**, not silently inserted into the primary food or its Base numbers. Borrowing/imputation in the AFCD record still applies.
+
+| Alternative AFCD measure | AFCD per 100 g | Per reference serving, calculated |
+| --- | --- | --- |
+| Dietary fiber (g) | 2.6 | 2.86 |
+| Added sugars (g) | 0 | 0 |
+| Saturated fat (g) | 0 | 0 |
+| Monounsaturated fat (g) | 0 | 0 |
+| Polyunsaturated fat (g) | 0 | 0 |
+| Cholesterol (mg) | 0 | 0 |
+| ALA (g) | 0 | 0 |
+| EPA (g) | 0 | 0 |
+| DHA (g) | 0 | 0 |
+| Vitamin E, alpha-tocopherol (mg) | 0 | 0 |
+| Riboflavin/B2 (mg) | 0.04 | 0.044 |
+| Pantothenic acid/B5 (mg) | 0.41 | 0.451 |
+| Vitamin B12 (µg) | 0 | 0 |
+| Iodine (µg) | 0 | 0 |
+
+**Decision:** This adds independently sampled Australian components to the evidence; it does not independently validate borrowed components or settle every cross-source difference. The remaining numeric differences are unresolved: original samples and component-level methods do not establish a common cause. A third mean is not a deciding vote, and no values are averaged. Primary values are retained for their named food/form.

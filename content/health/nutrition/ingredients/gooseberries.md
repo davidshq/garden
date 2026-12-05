@@ -1,16 +1,16 @@
 ---
 title: Gooseberries
 type: ingredient
-category: vegetable
-aip_status: unknown
+category: fruit
+aip_status: allowed
 aip_recorded_stage: 4
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 tags:
   - nutrition
 aip_food_groups:
-  - Nightshade Vegetables
+  - Fruits
 nutrient_status: needs-review
-aip_review_status: conflict
+aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: "Gooseberries, raw"
 nutrition_provider: USDA
@@ -34,8 +34,11 @@ aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
-aip_core_status: unknown
-aip_modified_status: unknown
+aip_core_status: allowed
+aip_modified_status: allowed
+aip_recorded_status: unknown
+aip_recorded_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_reconciled_on: 2026-12-05
 ---
 
 ## Nutrients
@@ -116,7 +119,7 @@ CoFID calcium D-pantothenate is separate from USDA pantothenic acid; no conversi
 
 ## Recorded AIP assessment
 
-Source placements: Gooseberries (S4) in Nightshade Vegetables. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. The ambiguous original identity is kept unknown; its source placement is retained above. See the protocol review below.
+Source placements: Gooseberries (S4) in Nightshade Vegetables. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. The original ambiguous placement is retained as history; the reconciled source entry links to Cape gooseberries. See the protocol review below.
 
 ## Nutrition evidence review — December 5, 2026
 
@@ -132,59 +135,11 @@ Reviewed **9 flagged comparison rows**. Outcome: **unresolved**. Named food-form
 
 | Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
 | --- | --- | --- |
-| Core | unknown | Not assigned |
-| Modified | unknown | Not assigned |
+| Core | allowed | Not assigned |
+| Modified | allowed | Not assigned |
 
-Regular Ribes gooseberries are included; Cape gooseberries/ground cherries (Physalis) are nightshades (Core stage 4, Modified stage 2). The original bullet does not identify which was meant; no single status is applied to both.
+Regular Ribes gooseberries are included; Cape gooseberries/ground cherries (Physalis) are nightshades (Core stage 4, Modified stage 2). The nightshade-list bullet now explicitly identifies Cape gooseberries and links to [[health/nutrition/ingredients/cape-gooseberries|their separate note]]. This note uses regular Ribes gooseberries; its approved category and recorded status correction are applied, with the earlier source placement retained in recorded-history properties.
 
-## Cape gooseberries / ground cherries (secondary)
+## AFCD follow-up — December 5, 2026
 
-Physalis is a distinct food from regular Ribes gooseberries. The current guide assigns Cape gooseberries Core stage 4 and Modified stage 2; this does not resolve the identity of the authored Gooseberries bullet.
-
-Reference: **Groundcherries, (cape-gooseberries or poha), raw**, [USDA SR Legacy 173043](https://fdc.nal.usda.gov/food-details/173043/nutrients), April 2018; published 4/1/2019; checked December 5, 2026. Collection/assay dates are unknown. Legacy supplies this named full reference; a different form or a sparse Foundation fatty-acid profile is not spliced into missing rows. Energy uses USDA reported kcal with an unspecified calculation method.
-
-Reference serving: **140 g**, explicit weighed comparison portion. It does not convert recipe volume. Serving values are calculated from source amounts.
-
-| Nutrient | Per 100 g | Per secondary reference serving (140 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 53 | 74.2 |
-| Protein (g) | 1.9 | 2.66 |
-| Total carbohydrate, by difference (g) | 11.2 | 15.68 |
-| Dietary fiber (g) | Not reported | Not reported |
-| Total sugars (g) | Not reported | Not reported |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.7 | 0.98 |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | 36 | 50.4 |
-| Vitamin C (mg) | 11 | 15.4 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | 0.11 | 0.154 |
-| Riboflavin/B2 (mg) | 0.04 | 0.056 |
-| Niacin/B3 (mg) | 2.8 | 3.92 |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | Not reported | Not reported |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 9 | 12.6 |
-| Iron (mg) | 1 | 1.4 |
-| Magnesium (mg) | Not reported | Not reported |
-| Phosphorus (mg) | 40 | 56 |
-| Potassium (mg) | Not reported | Not reported |
-| Sodium (mg) | Not reported | Not reported |
-| Zinc (mg) | Not reported | Not reported |
-| Copper (mg) | Not reported | Not reported |
-| Manganese (mg) | Not reported | Not reported |
-| Selenium (µg) | Not reported | Not reported |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 85.4 | 119.6 |
-
-No matched independent CoFID Cape-gooseberry profile was selected. Regular gooseberry values are not a comparator; species differences cannot be treated as nutrient disagreement.
+Screened the [Australian Food Composition Database Release 3 catalogue](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files). No sufficiently matched food/form or exact branded formulation was selected. A related species, different preparation or generic food is not independent confirmation of this reference. The source gap remains open; no AFCD value is imported into the primary profile.
