@@ -6,6 +6,22 @@ It looks like one can also easily acquire Fresh Whole Portabella Mushroom Caps (
 > TODO: Is there a difference between using whole vs sliced mushrooms?
 
 
+# Ingredient pages
+
+- [White button mushrooms](ingredients/mushrooms/white-button.md)
+- [Cremini mushrooms (baby bella)](ingredients/mushrooms/cremini.md)
+- [Portobello mushrooms](ingredients/mushrooms/portobello.md)
+- [Shiitake mushrooms](ingredients/mushrooms/shiitake.md)
+- [Oyster mushrooms](ingredients/mushrooms/oyster.md)
+- [Maitake mushrooms](ingredients/mushrooms/maitake.md)
+- [King oyster mushrooms](ingredients/mushrooms/king-oyster.md)
+- [Enoki mushrooms](ingredients/mushrooms/enoki.md)
+- [Lion’s mane mushrooms](ingredients/mushrooms/lions-mane.md)
+- [Chaga](ingredients/mushrooms/chaga.md)
+- [Reishi mushrooms](ingredients/mushrooms/reishi.md)
+- [Cordyceps](ingredients/mushrooms/cordyceps.md)
+
+
 # Commercial Products
 I often like to look at the ingredients/nutrition facts behind commercial products as well as their health claims to understand a bit more what I'm looking for in some ingredient.
 ## Mud\Wtr

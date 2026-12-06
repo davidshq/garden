@@ -1,0 +1,34 @@
+---
+title: "Cremini mushrooms (baby bella)"
+type: ingredient
+category: mushroom
+aip_status: unknown
+smoothie_status: unconfirmed
+nutrient_status: needs-research
+tags:
+  - nutrition
+aliases:
+  - "Baby bella mushrooms"
+  - "Cremini mushrooms"
+---
+
+Baby bella and cremini refer to the same mushroom variety, the young form of [[health/nutrition/ingredients/mushrooms/portobello|portobello]].
+
+## Recorded use and research
+
+Fresh Sliced Baby Bella Mushrooms are recorded in the [[health/nutrition/h-n-mushrooms#Options|mushroom options]]; historical prices remain in the [[health/nutrition/ingredients/mushrooms/mushrooms#Product prices|shared product table]].
+
+## Nutrients
+
+A nutrient profile for this variety and preparation has not yet been added.
+
+Research raw, cooked, dried, and UV-treated forms separately when applicable. The existing white-button values are not assigned to this ingredient.
+
+## Sources
+
+- [Mushrooms — The Nutrition Source, Harvard T.H. Chan School of Public Health](https://nutritionsource.hsph.harvard.edu/food-features/mushrooms/). Accessed December 6, 2026.
+
+## Related notes
+
+- [[health/nutrition/ingredients/mushrooms/mushrooms|Mushrooms — shared notes and varieties]]
+- [[health/nutrition/h-n-mushrooms|Mushroom options and commercial products]]
