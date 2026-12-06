@@ -47,16 +47,6 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 fiber_g_100g: 34.4
 fiber_g_100g_source: USDA 170554
-fuhrman_food: Chia seeds
-fuhrman_niq: 102.5
-fuhrman_serving: 5 Tbsp
-fuhrman_section: Largely Autoimmune Protocol (AIP) Compliant
-fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_alt_food: Chia, flax, or hemp seeds
-fuhrman_alt_niq: 41
-fuhrman_alt_serving: 2 Tbs
-fuhrman_alt_section: Not AIP Compliant
-fuhrman_alt_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 aip_list_details: Chia
 ---
 
@@ -212,3 +202,7 @@ These AFCD measures were absent or qualified in the original primary source. The
 ## Substitutions
 
 [[health/nutrition/substitutions/Substitutions.base|Chia, flax and hemp smoothie substitutions]]
+
+## Fuhrman NIQ
+
+![[health/nutrition/fuhrman-entries/Fuhrman.base#For Ingredient]]

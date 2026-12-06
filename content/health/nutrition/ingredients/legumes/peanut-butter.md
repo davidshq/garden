@@ -8,11 +8,6 @@ nutrient_status: "pending"
 nutrition_comparison_status: "pending"
 tags:
   - nutrition
-fuhrman_food: "Peanut butter"
-fuhrman_niq: 6
-fuhrman_serving: "1 Tbs"
-fuhrman_section: "Not AIP Compliant"
-fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 aip_core_status: excluded
 ---
 
@@ -25,3 +20,7 @@ An exact food/form and sourced nutrient profile have not yet been selected.
 ## Recorded AIP assessment
 
 Listed as not AIP compliant in the Fuhrman table. Core/Modified protocol review is pending.
+
+## Fuhrman NIQ
+
+![[health/nutrition/fuhrman-entries/Fuhrman.base#For Ingredient]]

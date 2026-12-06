@@ -1,0 +1,128 @@
+filters:
+  and:
+    - file.inFolder("health/nutrition/fuhrman-entries")
+    - note.type == "fuhrman-entry"
+formulas:
+  record: 'link(file.path, "Open record")'
+  core_aip: note.ingredient.asFile().properties.aip_core_status
+  modified_aip: note.ingredient.asFile().properties.aip_modified_status
+properties:
+  formula.record:
+    displayName: Fuhrman record
+  note.ingredient:
+    displayName: Ingredient
+  note.food:
+    displayName: Food as listed
+  note.form:
+    displayName: Form
+  note.serving:
+    displayName: Serving
+  note.niq:
+    displayName: NIQ
+  note.original_section:
+    displayName: Original section
+  note.source:
+    displayName: Source
+  note.notes:
+    displayName: Notes
+  formula.core_aip:
+    displayName: Core AIP
+  formula.modified_aip:
+    displayName: Modified AIP
+views:
+  - type: table
+    name: Fuhrman
+    order:
+      - ingredient
+      - food
+      - form
+      - serving
+      - niq
+      - formula.core_aip
+      - formula.modified_aip
+      - source
+      - original_section
+    sort:
+      - property: niq
+        direction: DESC
+      - property: food
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Fuhrman Largely AIP
+    filters:
+      and:
+        - note.original_section == "Largely Autoimmune Protocol (AIP) Compliant"
+    order:
+      - ingredient
+      - food
+      - form
+      - serving
+      - niq
+      - formula.core_aip
+      - formula.modified_aip
+      - source
+      - original_section
+    sort:
+      - property: niq
+        direction: DESC
+      - property: food
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Fuhrman Not AIP
+    filters:
+      and:
+        - note.original_section == "Not AIP Compliant"
+    order:
+      - ingredient
+      - food
+      - form
+      - serving
+      - niq
+      - formula.core_aip
+      - formula.modified_aip
+      - source
+      - original_section
+    sort:
+      - property: niq
+        direction: DESC
+      - property: food
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: For Ingredient
+    filters:
+      and:
+        - note.ingredient.linksTo(this.file)
+    order:
+      - food
+      - form
+      - serving
+      - niq
+      - source
+      - original_section
+      - formula.record
+    sort:
+      - property: niq
+        direction: DESC
+      - property: food
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: This Record
+    filters:
+      and:
+        - file.path == this.file.path
+    order:
+      - ingredient
+      - food
+      - form
+      - serving
+      - niq
+      - source
+      - original_section

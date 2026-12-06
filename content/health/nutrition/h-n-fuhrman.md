@@ -19,18 +19,14 @@ In Dr. Joel Fuhrman's book [Eat for Life](https://amzn.to/4lXdNEC) he provides "
 
 ## The Foods
 
-Scores are shown for the listed servings and forms. Grouped foods retain the
-original food label on each ingredient. Current protocol assessments are in the
+Scores are shown for the listed servings and forms. Each entry links to its ingredient and retains the original food label.
+Alternate forms and servings appear as separate rows. Current protocol assessments are in the
 ingredient notes.
 
 ### Largely Autoimmune Protocol (AIP) Compliant
 
-![[health/nutrition/ingredients/Ingredients.base#Fuhrman Largely AIP]]
+![[health/nutrition/fuhrman-entries/Fuhrman.base#Fuhrman Largely AIP]]
 
 ### Not AIP Compliant
 
-![[health/nutrition/ingredients/Ingredients.base#Fuhrman Not AIP]]
-
-### Additional food entries, servings and forms
-
-![[health/nutrition/ingredients/Ingredients.base#Additional Fuhrman Entries]]
+![[health/nutrition/fuhrman-entries/Fuhrman.base#Fuhrman Not AIP]]

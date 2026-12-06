@@ -23,11 +23,6 @@ protein_g_100g: 20.3
 fat_g_100g: 10.8
 tags:
   - nutrition
-fuhrman_food: "Tempeh"
-fuhrman_niq: 45
-fuhrman_serving: "1 cup"
-fuhrman_section: "Not AIP Compliant"
-fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 aip_core_status: excluded
 ---
 
@@ -88,3 +83,7 @@ Retained SR Legacy provisionally because no matching raw/product-form entry was 
 ## Recorded AIP assessment
 
 Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment; Core/Modified protocol review is pending.
+
+## Fuhrman NIQ
+
+![[health/nutrition/fuhrman-entries/Fuhrman.base#For Ingredient]]

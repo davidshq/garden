@@ -38,17 +38,6 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/collard-greens
-fuhrman_food: "Collard greens"
-fuhrman_niq: 79
-fuhrman_serving: "1 cup"
-fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
-fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_form: "Raw"
-fuhrman_alt_food: "Collard greens"
-fuhrman_alt_niq: 112
-fuhrman_alt_form: "Cooked"
-fuhrman_alt_section: "Largely Autoimmune Protocol (AIP) Compliant"
-fuhrman_alt_source: "[[health/nutrition/h-n-fuhrman#Notes|Eat for Life, cooked score recorded in notes]]"
 ---
 
 ## Nutrients
@@ -136,3 +125,7 @@ Assessment applies to the named plain food/form; added ingredients can change ap
 ## AFCD follow-up — December 5, 2026
 
 Screened the [Australian Food Composition Database Release 3 catalogue](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files). No sufficiently matched food/form or exact branded formulation was selected. A related species, different preparation or generic food is not independent confirmation of this reference. The source gap remains open; no AFCD value is imported into the primary profile.
+
+## Fuhrman NIQ
+
+![[health/nutrition/fuhrman-entries/Fuhrman.base#For Ingredient]]

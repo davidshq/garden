@@ -42,11 +42,6 @@ nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
 aliases:
   - health/nutrition/ingredients/tomatoes
-fuhrman_food: Tomatoes
-fuhrman_niq: 60
-fuhrman_serving: 1 cup
-fuhrman_section: Not AIP Compliant
-fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 
 ## Nutrients
@@ -186,3 +181,7 @@ These AFCD measures are absent or qualified in the primary table. They are retai
 | Iodine (µg) | 0 | 0 |
 
 **Decision:** This adds independently sampled Australian components to the evidence; it does not independently validate borrowed components or settle every cross-source difference. The remaining numeric differences are unresolved: original samples and component-level methods do not establish a common cause. A third mean is not a deciding vote, and no values are averaged. Primary values are retained for their named food/form.
+
+## Fuhrman NIQ
+
+![[health/nutrition/fuhrman-entries/Fuhrman.base#For Ingredient]]

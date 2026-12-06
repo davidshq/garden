@@ -44,16 +44,6 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/peppers
-fuhrman_food: Green pepper
-fuhrman_niq: 64
-fuhrman_serving: 1 cup
-fuhrman_section: Not AIP Compliant
-fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_alt_food: Red pepper
-fuhrman_alt_niq: 60
-fuhrman_alt_serving: 1 cup
-fuhrman_alt_section: Not AIP Compliant
-fuhrman_alt_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 
 ## Nutrients
@@ -208,3 +198,7 @@ These AFCD measures were absent or qualified in the original primary source. The
 | Iodine (µg) | 0 | 0 |
 
 **Decision:** This adds independently sampled Australian components to the evidence; it does not independently validate borrowed components or settle every cross-source difference. The remaining numeric differences are unresolved: original samples and component-level methods do not establish a common cause. A third mean is not a deciding vote, and no values are averaged. Primary values are retained for their named food/form.
+
+## Fuhrman NIQ
+
+![[health/nutrition/fuhrman-entries/Fuhrman.base#For Ingredient]]

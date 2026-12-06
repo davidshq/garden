@@ -18,18 +18,6 @@ protein_g_100g: 12.5
 fat_g_100g: 46
 tags:
   - nutrition
-fuhrman_food: "Dark chocolate, 85-100% cocoa"
-fuhrman_niq: 7
-fuhrman_serving: "1.5 oz"
-fuhrman_section: "Not AIP Compliant"
-fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_form: "85-100% cocoa"
-fuhrman_alt_food: "Dark chocolate, 65-80% cocoa"
-fuhrman_alt_niq: 6
-fuhrman_alt_serving: "1.5 oz"
-fuhrman_alt_section: "Not AIP Compliant"
-fuhrman_alt_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_alt_form: "65-80% cocoa"
 aip_core_status: excluded
 ---
 
@@ -144,3 +132,7 @@ The 70% and 85% labels describe different formulations, not conflicting analyses
 ## Recorded AIP assessment
 
 Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment; Core/Modified protocol review is pending.
+
+## Fuhrman NIQ
+
+![[health/nutrition/fuhrman-entries/Fuhrman.base#For Ingredient]]

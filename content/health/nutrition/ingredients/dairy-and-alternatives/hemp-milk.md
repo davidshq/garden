@@ -15,12 +15,6 @@ nutrition_energy_method: "Rounded manufacturer label"
 nutrition_serving_ml: 240
 tags:
   - nutrition
-fuhrman_food: "Soy, hemp, or almond milk (unsweetened)"
-fuhrman_niq: 15
-fuhrman_serving: "1 cup"
-fuhrman_section: "Not AIP Compliant"
-fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_form: "Unsweetened"
 aliases:
   - "health/nutrition/ingredients/hemp-milk"
 aip_core_status: excluded
@@ -83,3 +77,7 @@ The [Whole Foods retailer listing](https://www.wholefoodsmarket.com/grocery/prod
 ## Recorded AIP assessment
 
 Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment; Core/Modified protocol review is pending.
+
+## Fuhrman NIQ
+
+![[health/nutrition/fuhrman-entries/Fuhrman.base#For Ingredient]]

@@ -32,7 +32,7 @@ aip_core_status: unknown
 aip_modified_status: unknown
 aip_food_groups:
   - Protein
-aip_list_details: Collagen Powder; not a complete protein.
+aip_list_details: Collagen Powder
 ---
 
 ## Product prices

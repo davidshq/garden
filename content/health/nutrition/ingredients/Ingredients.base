@@ -17,14 +17,12 @@ properties:
     displayName: Smoothie Status
   note.aip_core_status:
     displayName: Core AIP
-  note.aip_list_details:
-    displayName: Food-list detail
+  note.aip_modified_status:
+    displayName: Modified AIP
   note.aip_core_stage:
     displayName: Core stage
   note.aip_modified_stage:
     displayName: Modified stage
-  note.aip_source:
-    displayName: AIP recorded source
   note.nutrient_status:
     displayName: Nutrient research
   note.nutrition_form:
@@ -45,32 +43,6 @@ properties:
     displayName: Fiber g / 100 g
   note.fat_g_100g:
     displayName: Fat g / 100 g
-  note.fuhrman_food:
-    displayName: Food as listed
-  note.fuhrman_niq:
-    displayName: NIQ
-  note.fuhrman_serving:
-    displayName: Serving
-  note.fuhrman_form:
-    displayName: Form
-  note.fuhrman_section:
-    displayName: Original section
-  note.fuhrman_source:
-    displayName: NIQ source
-  note.fuhrman_alt_food:
-    displayName: Additional food as listed
-  note.fuhrman_alt_niq:
-    displayName: Additional NIQ
-  note.fuhrman_alt_serving:
-    displayName: Additional serving
-  note.fuhrman_alt_form:
-    displayName: Additional form
-  note.fuhrman_alt_section:
-    displayName: Additional original section
-  note.fuhrman_alt_source:
-    displayName: Additional NIQ source
-  note.fuhrman_alt_notes:
-    displayName: Additional entry info
 views:
   - type: table
     name: Ingredients
@@ -80,7 +52,6 @@ views:
       - smoothie_status
       - aip_core_status
       - aip_core_stage
-      - aip_list_details
       - aip_food_groups
       - aip_modified_stage
       - aip_modified_status
@@ -88,25 +59,12 @@ views:
       - aip_reintroduction_reference
       - aip_review_status
       - aip_reviewed_on
-      - aip_source
       - energy_kcal_100g
       - energy_kcal_100g_source
       - fat_g_100g
       - fat_g_100g_source
       - fiber_g_100g
       - fiber_g_100g_source
-      - fuhrman_alt_food
-      - fuhrman_alt_form
-      - fuhrman_alt_niq
-      - fuhrman_alt_section
-      - fuhrman_alt_serving
-      - fuhrman_alt_source
-      - fuhrman_food
-      - fuhrman_form
-      - fuhrman_niq
-      - fuhrman_section
-      - fuhrman_serving
-      - fuhrman_source
       - nutrient_status
       - nutrition_acquisition_end
       - nutrition_acquisition_start
@@ -138,15 +96,17 @@ views:
       - title
       - type
     sort:
-      - property: aip_list_details
+      - property: energy_kcal_100g_source
+        direction: ASC
+      - property: aip_modified_status
+        direction: ASC
+      - property: aip_modified_stage
+        direction: ASC
+      - property: aip_core_stage
         direction: ASC
       - property: aip_core_status
         direction: ASC
       - property: smoothie_status
-        direction: ASC
-      - property: fuhrman_alt_source
-        direction: ASC
-      - property: fuhrman_alt_food
         direction: ASC
       - property: file.name
         direction: ASC
@@ -235,7 +195,6 @@ views:
       - aip_core_status
       - aip_core_stage
       - aip_review_status
-      - aip_source
     sort:
       - property: file.name
         direction: ASC
@@ -249,7 +208,6 @@ views:
       - aip_core_status
       - aip_core_stage
       - aip_review_status
-      - aip_source
     sort:
       - property: aip_core_stage
         direction: ASC
@@ -265,7 +223,6 @@ views:
       - aip_core_status
       - aip_core_stage
       - aip_review_status
-      - aip_source
     sort:
       - property: file.name
         direction: ASC
@@ -279,7 +236,6 @@ views:
       - aip_core_status
       - aip_core_stage
       - aip_review_status
-      - aip_source
     sort:
       - property: file.name
         direction: ASC
@@ -344,7 +300,6 @@ views:
     order:
       - formula.ingredient
       - aip_food_groups
-      - aip_list_details
       - aip_core_status
       - aip_core_stage
       - aip_modified_stage
@@ -361,7 +316,6 @@ views:
     order:
       - formula.ingredient
       - aip_food_groups
-      - aip_list_details
       - aip_core_status
       - aip_core_stage
       - aip_modified_stage
@@ -379,7 +333,6 @@ views:
       - formula.ingredient
       - aip_food_groups
       - nutrient_status
-      - aip_list_details
       - aip_core_status
       - aip_core_stage
       - aip_modified_stage
@@ -397,7 +350,6 @@ views:
       - formula.ingredient
       - aip_food_groups
       - nutrient_status
-      - aip_list_details
       - aip_core_status
       - aip_core_stage
       - aip_modified_stage
@@ -415,7 +367,6 @@ views:
       - formula.ingredient
       - aip_food_groups
       - nutrient_status
-      - aip_list_details
       - aip_core_status
       - aip_core_stage
       - aip_modified_stage
@@ -433,7 +384,6 @@ views:
       - formula.ingredient
       - aip_food_groups
       - nutrient_status
-      - aip_list_details
       - aip_core_status
       - aip_core_stage
       - aip_modified_stage
@@ -451,7 +401,6 @@ views:
       - formula.ingredient
       - aip_food_groups
       - nutrient_status
-      - aip_list_details
       - aip_core_status
       - aip_core_stage
       - aip_modified_stage
@@ -469,7 +418,6 @@ views:
       - formula.ingredient
       - aip_food_groups
       - nutrient_status
-      - aip_list_details
       - aip_core_status
       - aip_core_stage
       - aip_modified_stage
@@ -487,7 +435,6 @@ views:
       - formula.ingredient
       - aip_food_groups
       - nutrient_status
-      - aip_list_details
       - aip_core_status
       - aip_core_stage
       - aip_modified_stage
@@ -505,7 +452,6 @@ views:
       - formula.ingredient
       - aip_food_groups
       - nutrient_status
-      - aip_list_details
       - aip_core_status
       - aip_core_stage
       - aip_modified_stage
@@ -523,7 +469,6 @@ views:
       - formula.ingredient
       - aip_food_groups
       - nutrient_status
-      - aip_list_details
       - aip_core_status
       - aip_core_stage
       - aip_modified_stage
@@ -541,7 +486,6 @@ views:
       - formula.ingredient
       - aip_food_groups
       - nutrient_status
-      - aip_list_details
       - aip_core_status
       - aip_core_stage
       - aip_modified_stage
@@ -559,7 +503,6 @@ views:
       - formula.ingredient
       - aip_food_groups
       - nutrient_status
-      - aip_list_details
       - aip_core_status
       - aip_core_stage
       - aip_modified_stage
@@ -663,85 +606,12 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: Fuhrman
-    filters:
-      and:
-        - note.fuhrman_niq != null
-    order:
-      - file.name
-      - fuhrman_niq
-      - fuhrman_serving
-      - fuhrman_form
-      - fuhrman_alt_niq
-      - fuhrman_alt_serving
-      - fuhrman_alt_form
-      - aip_core_status
-      - fuhrman_food
-      - fuhrman_source
-    sort:
-      - property: fuhrman_niq
-        direction: DESC
-      - property: file.name
-        direction: ASC
-  - type: table
-    name: Fuhrman Largely AIP
-    filters:
-      and:
-        - note.fuhrman_niq != null
-        - note.fuhrman_section == "Largely Autoimmune Protocol (AIP) Compliant"
-    order:
-      - file.name
-      - fuhrman_food
-      - fuhrman_serving
-      - fuhrman_niq
-      - fuhrman_form
-    sort:
-      - property: fuhrman_niq
-        direction: DESC
-      - property: file.name
-        direction: ASC
-  - type: table
-    name: Fuhrman Not AIP
-    filters:
-      and:
-        - note.fuhrman_niq != null
-        - note.fuhrman_section == "Not AIP Compliant"
-    order:
-      - file.name
-      - fuhrman_food
-      - fuhrman_serving
-      - fuhrman_niq
-      - fuhrman_form
-    sort:
-      - property: fuhrman_niq
-        direction: DESC
-      - property: file.name
-        direction: ASC
-  - type: table
-    name: Additional Fuhrman Entries
-    filters:
-      and:
-        - note.fuhrman_alt_niq != null
-    order:
-      - file.name
-      - fuhrman_alt_food
-      - fuhrman_alt_serving
-      - fuhrman_alt_niq
-      - fuhrman_alt_form
-      - fuhrman_alt_section
-    sort:
-      - property: fuhrman_alt_niq
-        direction: DESC
-      - property: file.name
-        direction: ASC
-  - type: table
     name: Protein
     filters:
       and:
         - list(note.aip_food_groups).contains("Protein")
     order:
       - formula.ingredient
-      - aip_list_details
       - aip_core_status
       - aip_core_stage
       - aip_modified_stage
@@ -757,7 +627,6 @@ views:
         - list(note.aip_food_groups).contains("Dairy")
     order:
       - formula.ingredient
-      - aip_list_details
       - aip_core_status
       - aip_core_stage
       - aip_modified_stage
@@ -773,7 +642,6 @@ views:
         - list(note.aip_food_groups).contains("Eggs")
     order:
       - formula.ingredient
-      - aip_list_details
       - aip_core_status
       - aip_core_stage
       - aip_modified_stage

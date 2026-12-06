@@ -45,12 +45,6 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/lettuce
   - health/nutrition/ingredients/vegetables/lettuce
-fuhrman_food: Romaine or other lettuces
-fuhrman_niq: 32
-fuhrman_serving: 1 cup
-fuhrman_section: Largely Autoimmune Protocol (AIP) Compliant
-fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_form: Romaine or other lettuces
 ---
 
 ## Product prices
@@ -218,3 +212,7 @@ These AFCD measures were absent or qualified in the original primary source. The
 ## Related ingredients
 
 - [[health/nutrition/ingredients/vegetables/iceberg-lettuce|Iceberg lettuce]]
+
+## Fuhrman NIQ
+
+![[health/nutrition/fuhrman-entries/Fuhrman.base#For Ingredient]]

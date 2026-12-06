@@ -41,11 +41,6 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/flax
-fuhrman_food: Chia, flax, or hemp seeds
-fuhrman_niq: 41
-fuhrman_serving: 2 Tbs
-fuhrman_section: Not AIP Compliant
-fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 
 ## Nutrients
@@ -172,3 +167,7 @@ These AFCD measures were absent or qualified in the original primary source. The
 ## Substitutions
 
 [[health/nutrition/substitutions/Substitutions.base|Chia, flax and hemp smoothie substitutions]]
+
+## Fuhrman NIQ
+
+![[health/nutrition/fuhrman-entries/Fuhrman.base#For Ingredient]]

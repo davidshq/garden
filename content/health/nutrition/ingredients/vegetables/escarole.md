@@ -24,11 +24,6 @@ fiber_g_100g: 3.1
 fat_g_100g: 0.2
 tags:
   - nutrition
-fuhrman_food: "Escarole"
-fuhrman_niq: 32
-fuhrman_serving: "1 cup"
-fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
-fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 aip_core_status: allowed
 ---
 
@@ -90,3 +85,7 @@ The CNF name mapping supports use of a shared reference, but it is USDA-derived 
 ## Recorded AIP assessment
 
 Listed as AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment; Core/Modified protocol review is pending.
+
+## Fuhrman NIQ
+
+![[health/nutrition/fuhrman-entries/Fuhrman.base#For Ingredient]]
