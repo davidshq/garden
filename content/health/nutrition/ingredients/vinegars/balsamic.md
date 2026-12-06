@@ -39,6 +39,7 @@ fiber_g_100g_source: AFCD F009499
 aliases:
   - health/nutrition/ingredients/balsamic
 aip_list_details: Balsamic
+smoothie_status: candidate
 ---
 
 ## Nutrients

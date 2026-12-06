@@ -39,6 +39,7 @@ fat_g_100g_source: USDA 169298
 aliases:
   - health/nutrition/ingredients/spaghetti-squash
 aip_list_details: "Squash: Spaghetti"
+smoothie_status: candidate
 ---
 
 ## Nutrients

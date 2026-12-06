@@ -41,6 +41,7 @@ fat_g_100g: 0.16
 fat_g_100g_source: USDA 168454
 aliases:
   - health/nutrition/ingredients/rutabaga
+smoothie_status: candidate
 ---
 
 ## Nutrients

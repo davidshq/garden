@@ -40,6 +40,7 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/mandarins
 aip_list_details: "Citrus: Mandarins"
+smoothie_status: candidate
 ---
 
 ## Nutrients

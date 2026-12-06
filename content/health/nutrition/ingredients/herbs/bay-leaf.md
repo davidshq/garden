@@ -32,6 +32,7 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/bay-leaf
+smoothie_status: candidate
 ---
 
 ## Nutrients

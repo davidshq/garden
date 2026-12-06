@@ -24,6 +24,7 @@ fat_g_100g: 0.2
 tags:
   - nutrition
 aip_core_status: allowed
+smoothie_status: candidate
 ---
 
 Raw endive reference. USDA lists ½ cup chopped as 25 g; the 1-cup column doubles that weight. This is separate from [[health/nutrition/ingredients/vegetables/chicory|chicory]].

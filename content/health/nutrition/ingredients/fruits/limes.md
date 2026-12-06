@@ -38,6 +38,7 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/limes
 aip_list_details: "Citrus: Limes"
+smoothie_status: candidate
 ---
 
 ## Nutrients

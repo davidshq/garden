@@ -38,6 +38,7 @@ fiber_g_100g: 0.4
 fiber_g_100g_source: COFID 14-889
 aliases:
   - health/nutrition/ingredients/coconut-milk
+smoothie_status: candidate
 ---
 
 ## Nutrients

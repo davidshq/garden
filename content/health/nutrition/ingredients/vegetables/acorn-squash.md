@@ -37,6 +37,7 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/acorn-squash
 aip_list_details: "Squash: Acorn"
+smoothie_status: candidate
 ---
 
 ## Nutrients

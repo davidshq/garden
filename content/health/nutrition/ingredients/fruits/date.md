@@ -35,6 +35,7 @@ nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
 aliases:
   - health/nutrition/ingredients/date
+smoothie_status: candidate
 ---
 
 ## Nutrients

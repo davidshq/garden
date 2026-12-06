@@ -40,6 +40,7 @@ fiber_g_100g: 0.8
 fiber_g_100g_source: USDA 169911
 aliases:
   - health/nutrition/ingredients/melon
+smoothie_status: candidate
 ---
 
 ## Nutrients

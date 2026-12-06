@@ -33,6 +33,7 @@ aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/winter-squash
 aip_list_details: "Squash: Winter"
+smoothie_status: candidate
 ---
 
 ## Nutrients

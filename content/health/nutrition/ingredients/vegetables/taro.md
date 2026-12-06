@@ -38,6 +38,7 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/taro
 aip_list_details: "Tubers: Taro"
+smoothie_status: candidate
 ---
 
 ## Nutrients

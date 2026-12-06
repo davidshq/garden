@@ -1,1 +1,2 @@
 - Use walmart.com for checking prices on foods and drinks.
+- When creating or updating ingredient notes, set `smoothie_status: candidate` if `aip_core_status: allowed` and `smoothie_status` is missing or empty. Preserve any existing nonempty smoothie status.

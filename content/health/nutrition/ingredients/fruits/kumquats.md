@@ -24,6 +24,7 @@ fat_g_100g: 0.86
 tags:
   - nutrition
 aip_core_status: allowed
+smoothie_status: candidate
 ---
 
 Raw edible fruit; USDA’s serving excludes refuse.

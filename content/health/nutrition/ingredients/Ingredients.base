@@ -38,7 +38,7 @@ properties:
   note.aip_food_groups:
     displayName: AIP source groups
   note.energy_kcal_100g:
-    displayName: kcal / 100 g
+    displayName: Calories / 100 g
   note.nutrition_energy_method:
     displayName: Energy basis
   note.protein_g_100g:

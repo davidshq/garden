@@ -42,6 +42,7 @@ fat_g_100g: 0.2
 fat_g_100g_source: USDA 167758
 aliases:
   - health/nutrition/ingredients/rhubarb
+smoothie_status: candidate
 ---
 
 ## Nutrients

@@ -33,6 +33,7 @@ aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/apple-cider
 aip_list_details: Apple Cider
+smoothie_status: candidate
 ---
 
 ## Nutrients

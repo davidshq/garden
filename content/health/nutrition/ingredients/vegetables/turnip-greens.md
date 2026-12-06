@@ -24,6 +24,7 @@ fat_g_100g: 0.3
 tags:
   - nutrition
 aip_core_status: allowed
+smoothie_status: candidate
 ---
 
 The edible leaves are separate from [[health/nutrition/ingredients/vegetables/turnips|turnip roots]].

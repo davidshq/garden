@@ -33,6 +33,7 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/grapes
+smoothie_status: candidate
 ---
 
 ## Nutrients

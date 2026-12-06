@@ -24,6 +24,7 @@ fat_g_100g: 0.2
 tags:
   - nutrition
 aip_core_status: allowed
+smoothie_status: candidate
 ---
 
 Shared raw-endive reference, rather than a cultivar-specific escarole analysis. [Health Canada groups raw escarole and endive together](https://aliments-nutrition.canada.ca/cnf-fce/serving-portion?id=2090) as Cichorium endivia (CNF food 2090); the downloaded CNF record maps it to USDA NDB 11213, the same raw-endive record used here. The serving weight is doubled from USDA’s ½ cup chopped (25 g), not from Health Canada’s 250 mL measure. [[health/nutrition/ingredients/vegetables/endive|Endive]] remains a separate note. A distinct raw-escarole profile remains a research gap; the USDA cooked-escarole record is not substituted.

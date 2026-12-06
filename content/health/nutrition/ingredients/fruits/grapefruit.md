@@ -39,6 +39,7 @@ fat_g_100g: 0.5
 fat_g_100g_source: COFID 14-384
 aliases:
   - health/nutrition/ingredients/grapefruit
+smoothie_status: candidate
 ---
 
 ## Nutrients

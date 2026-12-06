@@ -42,6 +42,7 @@ fat_g_100g: 0.3
 fat_g_100g_source: COFID 14-296
 aliases:
   - health/nutrition/ingredients/watermelon
+smoothie_status: candidate
 ---
 
 ## Nutrients

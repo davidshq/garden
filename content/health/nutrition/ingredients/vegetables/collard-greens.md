@@ -9,20 +9,20 @@ tags:
 nutrient_status: partial
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Collards, raw"
+nutrition_form: Collards, raw
 nutrition_provider: USDA
 nutrition_record_id: "2685574"
 nutrition_fdc_id: 2685574
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2685574/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 85.0
+nutrition_serving_g: 85
 nutrition_comparison_status: single-source
 energy_kcal_100g: 38.8
 protein_g_100g: 2.97
 fiber_g_100g: 3.82
 fat_g_100g: 0.77
-nutrition_energy_method: "Atwater specific factors"
+nutrition_energy_method: Atwater specific factors
 nutrition_reviewed_on: 2026-12-05
 nutrition_acquisition_start: 2023-10-30
 nutrition_acquisition_end: 2024-01-02
@@ -35,6 +35,8 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/collard-greens
+aip_food_groups:
+  - Vegetables
 ---
 
 ## Nutrients

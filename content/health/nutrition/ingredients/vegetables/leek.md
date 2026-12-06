@@ -38,6 +38,7 @@ fat_g_100g: 0.3
 fat_g_100g_source: USDA 169246
 aliases:
   - health/nutrition/ingredients/leek
+smoothie_status: candidate
 ---
 
 ## Nutrients

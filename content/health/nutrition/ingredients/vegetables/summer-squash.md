@@ -35,6 +35,7 @@ aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/summer-squash
 aip_list_details: "Squash: Summer"
+smoothie_status: candidate
 ---
 
 ## Nutrients
