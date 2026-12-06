@@ -50,6 +50,19 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/kale
+fuhrman_food: "Kale"
+fuhrman_niq: 79
+fuhrman_serving: "1 cup"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+fuhrman_form: "Raw"
+fuhrman_emphasis: ["Kale"]
+fuhrman_alt_food: "Kale"
+fuhrman_alt_niq: 112
+fuhrman_alt_form: "Cooked"
+fuhrman_alt_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_alt_source: "[[health/nutrition/h-n-fuhrman#Notes|Eat for Life, cooked score recorded in notes]]"
 ---
 
 ## Product prices

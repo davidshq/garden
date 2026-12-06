@@ -39,6 +39,12 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/pumpkin
+fuhrman_food: "Pumpkin"
+fuhrman_niq: 45
+fuhrman_serving: "1 cup"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 
 ## Nutrients

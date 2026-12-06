@@ -51,6 +51,18 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/peppers
+fuhrman_food: "Green pepper"
+fuhrman_niq: 64
+fuhrman_serving: "1 cup"
+fuhrman_aip: "N"
+fuhrman_section: "Not AIP Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+fuhrman_alt_food: "Red pepper"
+fuhrman_alt_niq: 60
+fuhrman_alt_serving: "1 cup"
+fuhrman_alt_aip: "N"
+fuhrman_alt_section: "Not AIP Compliant"
+fuhrman_alt_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 
 ## Nutrients

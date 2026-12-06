@@ -51,6 +51,12 @@ fiber_g_100g: 2.5
 fiber_g_100g_source: "USDA 169975"
 aliases:
   - health/nutrition/ingredients/cabbage
+fuhrman_food: "Cabbage"
+fuhrman_niq: 90
+fuhrman_serving: "1 cup"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 
 ## Nutrients

@@ -51,6 +51,13 @@ fiber_g_100g: 2.6
 fiber_g_100g_source: "AFCD F009035"
 aliases:
   - health/nutrition/ingredients/sweet-potatoes
+fuhrman_food: "Sweet potato"
+fuhrman_niq: 45
+fuhrman_serving: "1 cup"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+fuhrman_emphasis: ["Sweet potato"]
 ---
 
 ## Nutrients

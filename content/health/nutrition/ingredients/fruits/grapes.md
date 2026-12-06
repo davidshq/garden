@@ -38,6 +38,13 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/grapes
+fuhrman_food: "Grapes"
+fuhrman_niq: 19
+fuhrman_serving: "1 cup"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+fuhrman_emphasis: ["Grapes"]
 ---
 
 ## Nutrients

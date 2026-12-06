@@ -51,6 +51,13 @@ fiber_g_100g: 2.4
 fiber_g_100g_source: "USDA 171711"
 aliases:
   - health/nutrition/ingredients/blueberries
+fuhrman_food: "Blueberries"
+fuhrman_niq: 90
+fuhrman_serving: "1 cup"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+fuhrman_emphasis: ["Blueberries"]
 ---
 
 ## Nutrition sources

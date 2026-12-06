@@ -50,6 +50,12 @@ fat_g_100g: 0.16
 fat_g_100g_source: "USDA 168454"
 aliases:
   - health/nutrition/ingredients/rutabaga
+fuhrman_food: "Rutabaga"
+fuhrman_niq: 45
+fuhrman_serving: "1 cup"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 
 ## Nutrients

@@ -48,6 +48,13 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/cantaloupe
+fuhrman_food: "Melons (watermelon, honeydew, cantaloupe)"
+fuhrman_niq: 19
+fuhrman_serving: "1 cup"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+fuhrman_emphasis: ["Melons (watermelon, honeydew, cantaloupe)"]
 ---
 
 ## Nutrients

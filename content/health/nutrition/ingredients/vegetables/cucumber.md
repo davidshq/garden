@@ -51,6 +51,13 @@ fiber_g_100g: 0.5
 fiber_g_100g_source: "USDA 168409"
 aliases:
   - health/nutrition/ingredients/cucumber
+fuhrman_food: "Cucumber"
+fuhrman_niq: 64
+fuhrman_serving: "1 cup"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+fuhrman_emphasis: ["Cucumber"]
 ---
 
 ## Nutrients

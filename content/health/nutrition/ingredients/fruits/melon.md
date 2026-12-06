@@ -49,6 +49,13 @@ fiber_g_100g: 0.8
 fiber_g_100g_source: "USDA 169911"
 aliases:
   - health/nutrition/ingredients/melon
+fuhrman_food: "Melons (watermelon, honeydew, cantaloupe)"
+fuhrman_niq: 19
+fuhrman_serving: "1 cup"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+fuhrman_emphasis: ["Melons (watermelon, honeydew, cantaloupe)"]
 ---
 
 ## Nutrients

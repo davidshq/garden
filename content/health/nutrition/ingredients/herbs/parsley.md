@@ -40,6 +40,13 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/parsley
+fuhrman_food: "Parsley (fresh)"
+fuhrman_niq: 10
+fuhrman_serving: "2 Tbs"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+fuhrman_form: "Fresh"
 ---
 
 ## Recorded nutrition

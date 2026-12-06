@@ -51,6 +51,13 @@ fiber_g_100g: 3.1
 fiber_g_100g_source: "COFID 14-386"
 aliases:
   - health/nutrition/ingredients/avocado
+fuhrman_food: "Avocado"
+fuhrman_niq: 92
+fuhrman_serving: "1 cup"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+fuhrman_emphasis: ["Avocado"]
 ---
 
 ## Product prices

@@ -2,7 +2,11 @@ filters:
   and:
     - file.inFolder("health/nutrition/ingredients")
     - note.type == "ingredient"
+formulas:
+  fuhrman_info: 'if(note.fuhrman_info_url, link(note.fuhrman_info_url, note.fuhrman_info_label), note.fuhrman_notes)'
 properties:
+  formula.fuhrman_info:
+    displayName: Additional info
   file.name:
     displayName: Ingredient
   note.category:
@@ -35,6 +39,42 @@ properties:
     displayName: Fiber g / 100 g
   note.fat_g_100g:
     displayName: Fat g / 100 g
+  note.fuhrman_food:
+    displayName: Food as listed
+  note.fuhrman_niq:
+    displayName: NIQ
+  note.fuhrman_serving:
+    displayName: Serving
+  note.fuhrman_form:
+    displayName: Form
+  note.fuhrman_aip:
+    displayName: Recorded AIP
+  note.fuhrman_section:
+    displayName: Original section
+  note.fuhrman_source:
+    displayName: NIQ source
+  note.fuhrman_notes:
+    displayName: Additional info
+  note.fuhrman_emphasis:
+    displayName: Emphasized text
+  note.fuhrman_alt_food:
+    displayName: Alternative Food as listed
+  note.fuhrman_alt_niq:
+    displayName: Alternative NIQ
+  note.fuhrman_alt_serving:
+    displayName: Alternative Serving
+  note.fuhrman_alt_form:
+    displayName: Alternative Form
+  note.fuhrman_alt_aip:
+    displayName: Alternative Recorded AIP
+  note.fuhrman_alt_section:
+    displayName: Alternative Original section
+  note.fuhrman_alt_source:
+    displayName: Alternative NIQ source
+  note.fuhrman_alt_notes:
+    displayName: Alternative Additional info
+  note.fuhrman_alt_emphasis:
+    displayName: Alternative Emphasized text
 views:
   - type: table
     name: Ingredients
@@ -494,5 +534,90 @@ views:
       - nutrition_measurement_date
       - nutrition_reviewed_on
     sort:
+      - property: file.name
+        direction: ASC
+
+  - type: table
+    name: Fuhrman
+    filters:
+      and:
+        - note.fuhrman_niq != null
+    order:
+      - file.name
+      - fuhrman_niq
+      - fuhrman_serving
+      - fuhrman_form
+      - fuhrman_alt_niq
+      - fuhrman_alt_serving
+      - fuhrman_alt_form
+      - aip_status
+      - fuhrman_aip
+      - fuhrman_food
+      - fuhrman_source
+    sort:
+      - property: fuhrman_niq
+        direction: DESC
+      - property: file.name
+        direction: ASC
+
+  - type: table
+    name: Fuhrman Largely AIP
+    filters:
+      and:
+        - note.fuhrman_niq != null
+        - note.fuhrman_section == "Largely Autoimmune Protocol (AIP) Compliant"
+    order:
+      - file.name
+      - fuhrman_food
+      - fuhrman_serving
+      - fuhrman_niq
+      - fuhrman_form
+      - fuhrman_aip
+      - formula.fuhrman_info
+      - fuhrman_emphasis
+    sort:
+      - property: fuhrman_niq
+        direction: DESC
+      - property: file.name
+        direction: ASC
+
+  - type: table
+    name: Fuhrman Not AIP
+    filters:
+      and:
+        - note.fuhrman_niq != null
+        - note.fuhrman_section == "Not AIP Compliant"
+    order:
+      - file.name
+      - fuhrman_food
+      - fuhrman_serving
+      - fuhrman_niq
+      - fuhrman_form
+      - fuhrman_aip
+      - formula.fuhrman_info
+      - fuhrman_emphasis
+    sort:
+      - property: fuhrman_niq
+        direction: DESC
+      - property: file.name
+        direction: ASC
+
+  - type: table
+    name: Fuhrman Alternatives
+    filters:
+      and:
+        - note.fuhrman_alt_niq != null
+    order:
+      - file.name
+      - fuhrman_alt_food
+      - fuhrman_alt_serving
+      - fuhrman_alt_niq
+      - fuhrman_alt_form
+      - fuhrman_alt_aip
+      - fuhrman_alt_section
+      - fuhrman_alt_emphasis
+    sort:
+      - property: fuhrman_alt_niq
+        direction: DESC
       - property: file.name
         direction: ASC

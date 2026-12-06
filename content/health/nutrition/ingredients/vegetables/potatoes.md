@@ -45,6 +45,12 @@ fiber_g_100g: 2.0
 fiber_g_100g_source: "COFID 13-489"
 aliases:
   - health/nutrition/ingredients/potatoes
+fuhrman_food: "White potatoes"
+fuhrman_niq: 12
+fuhrman_serving: "1 cup"
+fuhrman_aip: "N"
+fuhrman_section: "Not AIP Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 
 ## Nutrients

@@ -39,6 +39,14 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/turmeric
+fuhrman_food: "Turmeric, ground"
+fuhrman_niq: 25
+fuhrman_serving: "1 tsp"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+fuhrman_form: "Ground"
+fuhrman_emphasis: ["Turmeric, ground"]
 ---
 
 ## Product prices

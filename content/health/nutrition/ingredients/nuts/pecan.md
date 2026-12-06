@@ -51,6 +51,12 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/pecan
+fuhrman_food: "Cashews, almonds, pistachios, pecans, hazelnuts, or Brazil nuts"
+fuhrman_niq: 104
+fuhrman_serving: "1 cup"
+fuhrman_aip: "N"
+fuhrman_section: "Not AIP Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 
 ## Nutrients

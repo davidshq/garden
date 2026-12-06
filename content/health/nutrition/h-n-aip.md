@@ -197,8 +197,8 @@ are recorded in each ingredient note and the research ledger.
 - Arrowroot Starch
 - Plantain
 ## Non-Dairy
-- [[health/nutrition/ingredients/coconut-milk|Coconut Milk]]
-- [[health/nutrition/ingredients/coconut-yogurt|Coconut Yogurt]]
+- [[health/nutrition/ingredients/dairy-and-alternatives/coconut-milk|Coconut Milk]]
+- [[health/nutrition/ingredients/dairy-and-alternatives/coconut-yogurt|Coconut Yogurt]]
 ## Sweeteners
 - [[health/nutrition/ingredients/sweeteners/honey|Honey]]
 - [[health/nutrition/ingredients/sweeteners/maple-syrup|Maple Syrup]]
@@ -216,7 +216,7 @@ are recorded in each ingredient note and the research ledger.
 # Forbidden
 One initially avoids eating any forbidden foods. After a period of time on the strict elimination AIP one can begin to introduce foods one by one. There are four stages that one is meant to introduce - starting with Stage 1 and moving on up through Stage 4. The idea being that the items in Stage 1 are less likely to be the cause of issues than those in higher stages.
 ## Nightshade Vegetables
-- [[health/nutrition/ingredients/ashwagandha|Ashwaganda]] (S4)
+- [[health/nutrition/ingredients/herbs/ashwagandha|Ashwaganda]] (S4)
 - [[health/nutrition/ingredients/vegetables/eggplant|Eggplant]] (S4)
 - [[health/nutrition/ingredients/fruits/cape-gooseberries|Cape Gooseberries]] (S4)
 - [[health/nutrition/ingredients/fruits/goji-berries|Goji Berries]] (S4)

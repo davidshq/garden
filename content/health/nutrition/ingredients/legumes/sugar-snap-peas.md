@@ -37,6 +37,12 @@ aip_modified_status: allowed
 aip_core_stage: 1
 aliases:
   - health/nutrition/ingredients/sugar-snap-peas
+fuhrman_food: "Snap peas"
+fuhrman_niq: 64
+fuhrman_serving: "1 cup"
+fuhrman_aip: "N"
+fuhrman_section: "Not AIP Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 
 ## Nutrients

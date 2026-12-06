@@ -51,6 +51,13 @@ fiber_g_100g: 2.1
 fiber_g_100g_source: "USDA 171719"
 aliases:
   - health/nutrition/ingredients/cherries
+fuhrman_food: "Cherries"
+fuhrman_niq: 61.5
+fuhrman_serving: "1 cup"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+fuhrman_emphasis: ["Cherries"]
 ---
 
 ## Product prices

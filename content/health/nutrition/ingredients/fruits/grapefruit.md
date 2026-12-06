@@ -44,6 +44,12 @@ fat_g_100g: 0.5
 fat_g_100g_source: "COFID 14-384"
 aliases:
   - health/nutrition/ingredients/grapefruit
+fuhrman_food: "Grapefruit"
+fuhrman_niq: 19
+fuhrman_serving: "1 cup"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 
 ## Nutrients

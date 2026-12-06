@@ -39,6 +39,15 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/summer-squash
+fuhrman_food: "Yellow squash"
+fuhrman_niq: 60
+fuhrman_serving: "1 cup"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+fuhrman_notes: "[FoodData](https://fdc.nal.usda.gov/food-details/2685569/nutrients)"
+fuhrman_info_url: "https://fdc.nal.usda.gov/food-details/2685569/nutrients"
+fuhrman_info_label: "FoodData"
 ---
 
 ## Nutrients

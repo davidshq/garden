@@ -43,6 +43,13 @@ fat_g_100g: 0.57
 fat_g_100g_source: "USDA 169298"
 aliases:
   - health/nutrition/ingredients/spaghetti-squash
+fuhrman_food: "Winter squash (butternet, acorn, spaghetti)"
+fuhrman_niq: 45
+fuhrman_serving: "1 cup"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+fuhrman_emphasis: ["Winter squash (butternet, acorn, spaghetti)"]
 ---
 
 ## Nutrients

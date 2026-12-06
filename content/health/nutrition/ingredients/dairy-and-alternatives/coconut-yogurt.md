@@ -1,27 +1,28 @@
 ---
-title: Ashwagandha
+title: Coconut Yogurt
 type: ingredient
-category: supplement
-aip_status: reintroduction
-aip_stage: 4
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+category: non-dairy
+aip_status: allowed
+aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
 aip_food_groups:
-  - Nightshade Vegetables
+  - Non-Dairy
 tags:
   - nutrition
 nutrient_status: needs-review
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Frontier Co-op ashwagandha root powder, Withania somnifera"
-nutrition_provider: "Frontier Co-op / HerbsPro label transcription"
-nutrition_record_id: "SKU 1329; UPC 089836013293"
+nutrition_form: "So Delicious unsweetened plain coconutmilk yogurt alternative"
+nutrition_provider: "So Delicious"
+nutrition_record_id: "manufacturer US unsweetened plain; 170-g serving"
 nutrition_dataset: "Named product label; checked December 2026"
-nutrition_source: https://wholesale.frontiercoop.com/products/frontier-co-op-ashwagandha-root-powder-1-lb
+nutrition_source: https://www.sodeliciousdairyfree.com/dairy-free-foods/dairy-free-yogurt-alternatives/coconutmilk-yogurt/unsweetened-plain/
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 2.1
+nutrition_serving_g: 170
 nutrition_energy_method: "Rounded manufacturer label"
 nutrition_comparison_status: single-source
-energy_kcal_100g: 238.09523809523807
+energy_kcal_100g: 52.94117647058823
+fiber_g_100g: 1.1764705882352942
+fat_g_100g: 3.5294117647058822
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
 nutrition_independence: "No independent matched profile established"
@@ -30,39 +31,39 @@ aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
-aip_core_status: reintroduction
-aip_modified_status: reintroduction
-aip_core_stage: 4
-aip_modified_stage: 2
+aip_core_status: unknown
+aip_modified_status: unknown
+aliases:
+  - "health/nutrition/ingredients/coconut-yogurt"
 ---
 
 ## Nutrients
 
-Reference product: **Frontier Co-op ashwagandha root powder, Withania somnifera**. Manufacturer confirms identity, root powder form and SKU; the limited nutrition panel is a matching retailer transcription, not a manufacturer assay or a current label image. The reported tablespoon weight is retained as a label reference, not a conversion rule. Confirm the panel before using it for precise totals. The authored source spelling Ashwaganda is preserved in the AIP list.
+Reference product: **So Delicious unsweetened plain coconutmilk yogurt alternative**. Named US fortified reference product, not every coconut yogurt. The page headline says <1 g sugar while its detailed panel says 1 g; the table preserves the detailed panel and records this unresolved internal discrepancy. Ingredients include rice starch, pectin and locust bean gum; the broad allowed source-list entry does not certify this formulation for either protocol. Label revision and underlying assay dates are unknown.
 
-Source: [Frontier Co-op / HerbsPro label transcription](https://wholesale.frontiercoop.com/products/frontier-co-op-ashwagandha-root-powder-1-lb), SKU 1329; UPC 089836013293; checked December 5, 2026. [Label image or transcription](https://www.herbspro.com/products/ashwagandha-root-powder-251684).
+Source: [So Delicious](https://www.sodeliciousdairyfree.com/dairy-free-foods/dairy-free-yogurt-alternatives/coconutmilk-yogurt/unsweetened-plain/), manufacturer US unsweetened plain; 170-g serving; checked December 5, 2026.
 
-Serving mass: **2.1 g**, as declared in this reference. Label zeros and qualifiers are retained. Per-100-g values are calculated from rounded label amounts and are not an analytical assay; `Not reported` is not zero. Carbohydrate is shown as declared on the label without assuming a by-difference definition. The reference serving is not a recommendation to consume it.
+Serving mass: **170 g**, as declared in this reference. Label zeros and qualifiers are retained. Per-100-g values are calculated from rounded label amounts and are not an analytical assay; `Not reported` is not zero. Carbohydrate is shown as declared on the label without assuming a by-difference definition. The reference serving is not a recommendation to consume it.
 
-| Nutrient | Per 100 g, calculated from label | Per reference serving (2.1 g), label unless specified |
+| Nutrient | Per 100 g, calculated from label | Per reference serving (170 g), label unless specified |
 | --- | --- | --- |
-| Energy (kcal) | 238.1 | 5 |
-| Protein (g) | Not reported | Not reported |
-| Total carbohydrate, label (g) | 95.24 | 2 |
-| Dietary fiber (g) | <47.62 | <1 |
-| Total sugars (g) | Not reported | Not reported |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | Not reported | Not reported |
-| Saturated fat (g) | Not reported | Not reported |
+| Energy (kcal) | 52.94 | 90 |
+| Protein (g) | <0.5882 | <1 |
+| Total carbohydrate, label (g) | 5.294 | 9 |
+| Dietary fiber (g) | 1.176 | 2 |
+| Total sugars (g) | 0.5882 | 1 |
+| Added sugars (g) | 0 | 0 |
+| Total fat (g) | 3.529 | 6 |
+| Saturated fat (g) | 2.941 | 5 |
 | Monounsaturated fat (g) | Not reported | Not reported |
 | Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
+| Cholesterol (mg) | 0 | 0 |
 | ALA (g) | Not reported | Not reported |
 | EPA (g) | Not reported | Not reported |
 | DHA (g) | Not reported | Not reported |
 | Vitamin A (µg RAE) | Not reported | Not reported |
 | Vitamin C (mg) | Not reported | Not reported |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
+| Vitamin D, D2 + D3 (µg) | 1.706 | 2.9 |
 | Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
 | Vitamin K, phylloquinone (µg) | Not reported | Not reported |
 | Thiamin/B1 (mg) | Not reported | Not reported |
@@ -71,14 +72,14 @@ Serving mass: **2.1 g**, as declared in this reference. Label zeros and qualifie
 | Pantothenic acid/B5 (mg) | Not reported | Not reported |
 | Vitamin B6 (mg) | Not reported | Not reported |
 | Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
+| Vitamin B12 (µg) | 1.176 | 2 |
 | Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | Not reported | Not reported |
-| Iron (mg) | Not reported | Not reported |
+| Calcium (mg) | 247.1 | 420 |
+| Iron (mg) | 0.1765 | 0.3 |
 | Magnesium (mg) | Not reported | Not reported |
 | Phosphorus (mg) | Not reported | Not reported |
-| Potassium (mg) | Not reported | Not reported |
-| Sodium (mg) | Not reported | Not reported |
+| Potassium (mg) | 0 | 0 |
+| Sodium (mg) | 20.59 | 35 |
 | Zinc (mg) | Not reported | Not reported |
 | Copper (mg) | Not reported | Not reported |
 | Manganese (mg) | Not reported | Not reported |
@@ -88,7 +89,7 @@ Serving mass: **2.1 g**, as declared in this reference. Label zeros and qualifie
 
 ## Source comparisons and disagreements
 
-No independent matching laboratory profile was established. Manufacturer pages, archived labels and retailer copies of the same panel are one underlying source; generic-food micronutrients are not added to the label profile. The exact purchased lot, formulation currency and missing micronutrients remain unverified.
+No independent matching laboratory profile was established. Manufacturer pages, archived labels and retailer copies of the same panel are one underlying source; generic-food micronutrients are not added to the label profile. The page headline and detailed sugar panel disagree; this remains unresolved. The exact purchased lot, formulation currency and missing micronutrients remain unverified.
 
 ## Recorded AIP assessment
 
@@ -106,10 +107,10 @@ No screened difference is treated as proof of independent agreement. Missing nut
 
 | Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
 | --- | --- | --- |
-| Core | reintroduction | 4 |
-| Modified | reintroduction | 2 |
+| Core | unknown | Not assigned |
+| Modified | unknown | Not assigned |
 
-Assessment applies to the named plain food/form; added ingredients can change applicability.
+Plain non-dairy fermented food and a branded fortified yogurt are not interchangeable. The selected reference contains rice starch and locust bean gum; a broad source-list allowance does not verify this product.
 
 ## AFCD follow-up — December 5, 2026
 

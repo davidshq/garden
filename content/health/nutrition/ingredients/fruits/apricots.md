@@ -48,6 +48,13 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/apricots
+fuhrman_food: "Apricots (fresh)"
+fuhrman_niq: 9.5
+fuhrman_serving: "1 items"
+fuhrman_aip: "Y"
+fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+fuhrman_form: "Fresh"
 ---
 
 ## Nutrients
