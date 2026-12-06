@@ -26,9 +26,6 @@ nutrition_serving_g: 140
 nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
 nutrition_comparison_status: single-source
 nutrition_reviewed_on: 2026-12-05
-nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "No independent matched profile established"
-nutrition_measurement_date: "Unknown; not supplied in the selected Legacy record"
 energy_kcal_100g: 53
 protein_g_100g: 1.9
 fat_g_100g: 0.7

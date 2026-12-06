@@ -66,9 +66,9 @@ does not identify which Atwater method produced that value.
 
 Blank nutrient-research properties mean research has not started. `partial`
 means a sourced profile still has missing standard measures; `needs-review`
-flags unresolved identity, source, or value questions. A completed source review is recorded separately as
-`nutrition_evidence_status: reviewed-with-limitations`; missing nutrients keep the
-profile partial or in need of review. No profile is marked complete solely because
+flags unresolved identity, source, or value questions. `nutrition_reviewed_on`
+records a completed source review; missing nutrients keep the profile partial or
+in need of review. No profile is marked complete solely because
 a table exists. Base comparison values represent the named primary profile, including
 its energy method; use the note to assess comparability before ranking foods.
 
@@ -90,11 +90,26 @@ above describes older recorded values, which have not been silently rewritten.
 
 `nutrition_acquisition_start` and `nutrition_acquisition_end` are known collection
 date ranges obtained by joining Foundation input-food IDs to sample/acquisition
-records. They are not assay dates for every nutrient. `nutrition_measurement_date`
-remains unknown when no suitable assay date is supplied. `nutrition_reviewed_on`
-records the review date, and `nutrition_independence` states whether a matching
-independent underlying source was established. A review can be finished while its
-evidence outcome remains unresolved.
+records. They are not assay dates for every nutrient. Underlying measurement dates
+are unknown unless a source establishes them; publication, database release,
+website access and label modification dates are not measurement dates. Known
+measurement dates and their evidence belong in the ingredient's research section.
+`nutrition_reviewed_on` records the review date. A completed review can still have
+missing nutrients, unresolved comparisons or limited evidence.
+
+Independence is assessed for the matched food and individual nutrient components.
+Two databases may reuse the same measurements. USDA-derived comparisons do not
+independently confirm USDA values; AFCD analytical components can coexist with
+borrowed or imputed components. A database name or an “Analysed” food-level label
+does not establish independence of every value. Ingredient research sections retain
+the specific provenance, matching limits and independent-source findings.
+Manufacturer labels are rounded evidence, not independent full laboratory profiles.
+Screened differences do not prove independent agreement; missing nutrients and
+unmatched food forms remain evidence limits, not measured zeros.
+
+The Nutrition Evidence Review view shows the reference food, comparison status,
+source, collection dates and review date. Shared evidence rules live here;
+ingredient-specific findings remain in each ingredient note.
 
 The current protocol views use `aip_core_status` and `aip_modified_status`,
 with external references and `aip_reviewed_on`. Where no Core assessment existed,

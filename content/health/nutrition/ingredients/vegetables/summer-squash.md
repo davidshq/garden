@@ -25,9 +25,6 @@ protein_g_100g: 0.891
 fiber_g_100g: 0.956
 fat_g_100g: 0.135
 nutrition_reviewed_on: 2026-12-05
-nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: No independent matched profile established
-nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2022-02-22
 nutrition_acquisition_end: 2022-08-21
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/

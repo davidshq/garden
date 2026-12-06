@@ -25,9 +25,6 @@ fiber_g_100g: 2.13
 fat_g_100g: 0.64
 nutrition_energy_method: Atwater specific factors
 nutrition_reviewed_on: 2026-12-05
-nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: Component-level independence unverified
-nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2024-03-17
 nutrition_acquisition_end: 2024-04-08
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/

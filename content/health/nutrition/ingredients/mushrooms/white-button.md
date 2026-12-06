@@ -20,9 +20,6 @@ fiber_g_100g: 1.72
 fat_g_100g: 0.371
 nutrition_energy_method: "Atwater specific factors"
 nutrition_reviewed_on: 2026-12-05
-nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
-nutrition_measurement_date: "Unknown; see evidence review"
 nutrition_acquisition_start: 2021-01-05
 nutrition_acquisition_end: 2021-01-19
 nutrition_afcd_id: F005946

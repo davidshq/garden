@@ -27,9 +27,6 @@ fiber_g_100g: 0.752
 fat_g_100g: 0.205
 nutrition_energy_method: Atwater specific factors
 nutrition_reviewed_on: 2026-12-05
-nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: AFCD provides Australian analytical components; mixed component provenance
-nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2022-02-22
 nutrition_acquisition_end: 2022-08-21
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/

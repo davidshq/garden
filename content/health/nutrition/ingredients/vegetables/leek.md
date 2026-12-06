@@ -23,9 +23,6 @@ protein_g_100g: 1.47
 fiber_g_100g: 3
 nutrition_energy_method: Supplementary USDA 169246; USDA reported energy; calculation method not specified
 nutrition_reviewed_on: 2026-12-05
-nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: Component-level independence unverified
-nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2024-11-08
 nutrition_acquisition_end: 2025-01-13
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/

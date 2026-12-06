@@ -22,9 +22,6 @@ nutrition_comparison_status: unresolved
 fiber_g_100g: 0.652
 nutrition_energy_method: Supplementary COFID 14-384; CoFID calculation
 nutrition_reviewed_on: 2026-12-05
-nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: Component-level independence unverified
-nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2025-06-16
 nutrition_acquisition_end: 2025-06-16
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/

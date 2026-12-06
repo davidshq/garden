@@ -27,6 +27,14 @@ properties:
     displayName: Nutrients checked
   note.nutrition_comparison_status:
     displayName: Source comparison
+  note.nutrition_source:
+    displayName: Nutrition source
+  note.nutrition_acquisition_start:
+    displayName: Samples collected from
+  note.nutrition_acquisition_end:
+    displayName: Samples collected through
+  note.nutrition_reviewed_on:
+    displayName: Nutrition reviewed
   note.aip_food_groups:
     displayName: AIP source groups
   note.energy_kcal_100g:
@@ -70,12 +78,9 @@ views:
       - nutrition_comparison_status
       - nutrition_dataset
       - nutrition_energy_method
-      - nutrition_evidence_status
       - nutrition_fdc_id
       - nutrition_form
       - nutrition_gap_filled_on
-      - nutrition_independence
-      - nutrition_measurement_date
       - nutrition_profile_type
       - nutrition_provider
       - nutrition_publication_date
@@ -558,11 +563,11 @@ views:
     name: Nutrition Evidence Review
     order:
       - file.name
-      - nutrition_evidence_status
-      - nutrition_independence
+      - nutrition_form
+      - nutrition_comparison_status
+      - nutrition_source
       - nutrition_acquisition_start
       - nutrition_acquisition_end
-      - nutrition_measurement_date
       - nutrition_reviewed_on
     sort:
       - property: file.name

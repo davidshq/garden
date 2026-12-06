@@ -13,7 +13,6 @@ nutrition_record_id: "170061"
 nutrition_fdc_id: 170061
 nutrition_dataset: "SR Legacy; April 2018"
 nutrition_publication_date: "4/1/2019"
-nutrition_measurement_date: "unknown"
 nutrition_source: "https://fdc.nal.usda.gov/food-details/170061/nutrients"
 nutrition_checked_on: "2026-12-06"
 nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"

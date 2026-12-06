@@ -13,7 +13,6 @@ nutrition_record_id: "1999631"
 nutrition_fdc_id: 1999631
 nutrition_dataset: "Foundation; October 2026"
 nutrition_publication_date: "10/28/2021"
-nutrition_measurement_date: "unknown"
 nutrition_source: "https://fdc.nal.usda.gov/food-details/1999631/nutrients"
 nutrition_checked_on: "2026-12-06"
 nutrition_energy_method: "Atwater specific factors"

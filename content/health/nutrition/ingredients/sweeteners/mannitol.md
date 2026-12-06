@@ -21,9 +21,6 @@ nutrition_energy_method: FDA mannitol factor, 1.6 kcal/g; calculated
 nutrition_comparison_status: single-source
 energy_kcal_100g: 160
 nutrition_reviewed_on: 2026-12-05
-nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: No independent matched profile established
-nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05

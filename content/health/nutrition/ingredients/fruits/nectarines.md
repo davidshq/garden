@@ -25,9 +25,6 @@ fiber_g_100g: 1.5
 fat_g_100g: 0.28
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_reviewed_on: 2026-12-05
-nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: Component-level independence unverified
-nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2000-07-15
 nutrition_acquisition_end: 2001-07-30
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/

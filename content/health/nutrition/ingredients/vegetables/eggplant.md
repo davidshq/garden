@@ -25,9 +25,6 @@ protein_g_100g: 0.852
 fiber_g_100g: 2.45
 fat_g_100g: 0.12
 nutrition_reviewed_on: 2026-12-05
-nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: AFCD provides Australian analytical components; mixed component provenance
-nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2023-12-05
 nutrition_acquisition_end: 2024-01-02
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
