@@ -54,6 +54,7 @@ fuhrman_serving: "1 item"
 fuhrman_aip: "Y"
 fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+aip_list_details: "Citrus: Mandarins"
 ---
 
 ## Nutrients

@@ -48,6 +48,7 @@ fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portion
 fuhrman_notes: "[FoodData](https://fdc.nal.usda.gov/food-details/2685569/nutrients)"
 fuhrman_info_url: "https://fdc.nal.usda.gov/food-details/2685569/nutrients"
 fuhrman_info_label: "FoodData"
+aip_list_details: "Squash: Summer"
 ---
 
 ## Nutrients

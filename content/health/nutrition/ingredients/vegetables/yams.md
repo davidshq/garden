@@ -37,6 +37,7 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/yams
+aip_list_details: "Tubers: Yams"
 ---
 
 ## Nutrients

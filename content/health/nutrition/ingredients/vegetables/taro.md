@@ -46,6 +46,7 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/taro
+aip_list_details: "Tubers: Taro"
 ---
 
 ## Nutrients

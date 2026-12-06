@@ -47,6 +47,7 @@ fiber_g_100g: 2.1
 fiber_g_100g_source: "AFCD F009499"
 aliases:
   - health/nutrition/ingredients/balsamic
+aip_list_details: "Balsamic"
 ---
 
 ## Nutrients

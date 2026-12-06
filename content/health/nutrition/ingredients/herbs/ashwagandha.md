@@ -36,6 +36,7 @@ aip_core_stage: 4
 aip_modified_stage: 2
 aliases:
   - health/nutrition/ingredients/ashwagandha
+aip_list_details: "Ashwaganda"
 ---
 
 ## Nutrients

@@ -38,6 +38,7 @@ aip_modified_status: allowed
 aip_core_stage: 1
 aliases:
   - health/nutrition/ingredients/runner-beans
+aip_list_details: "Beans: Runner"
 ---
 
 ## Nutrients

@@ -32,6 +32,8 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: unknown
 aip_modified_status: unknown
+aip_food_groups: ["Protein"]
+aip_list_details: "Collagen Powder; not a complete protein."
 ---
 
 ## Product prices

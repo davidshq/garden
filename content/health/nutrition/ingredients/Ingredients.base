@@ -3,8 +3,11 @@ filters:
     - file.inFolder("health/nutrition/ingredients")
     - note.type == "ingredient"
 formulas:
+  ingredient: 'link(file.path, if(note.title, note.title, file.name))'
   fuhrman_info: 'if(note.fuhrman_info_url, link(note.fuhrman_info_url, note.fuhrman_info_label), note.fuhrman_notes)'
 properties:
+  formula.ingredient:
+    displayName: Ingredient
   formula.fuhrman_info:
     displayName: Additional info
   file.name:
@@ -16,7 +19,13 @@ properties:
   note.aip_status:
     displayName: AIP status
   note.aip_stage:
-    displayName: AIP stage
+    displayName: Reintroduction stage (S1–S4)
+  note.aip_list_details:
+    displayName: Food-list detail
+  note.aip_core_stage:
+    displayName: Core stage
+  note.aip_modified_stage:
+    displayName: Modified stage
   note.aip_source:
     displayName: AIP recorded source
   note.nutrient_status:
@@ -272,11 +281,16 @@ views:
       and:
         - list(note.aip_food_groups).contains("Spices")
     order:
-      - file.name
+      - formula.ingredient
       - aip_food_groups
+      - aip_list_details
       - aip_status
       - aip_stage
+      - aip_core_stage
+      - aip_modified_stage
     sort:
+      - property: aip_stage
+        direction: ASC
       - property: file.name
         direction: ASC
   - type: table
@@ -285,11 +299,16 @@ views:
       and:
         - list(note.aip_food_groups).contains("Nuts and Seeds")
     order:
-      - file.name
+      - formula.ingredient
       - aip_food_groups
+      - aip_list_details
       - aip_status
       - aip_stage
+      - aip_core_stage
+      - aip_modified_stage
     sort:
+      - property: aip_stage
+        direction: ASC
       - property: file.name
         direction: ASC
   - type: table
@@ -298,12 +317,17 @@ views:
       and:
         - list(note.aip_food_groups).contains("Vegetables")
     order:
-      - file.name
+      - formula.ingredient
       - aip_food_groups
       - nutrient_status
+      - aip_list_details
       - aip_status
       - aip_stage
+      - aip_core_stage
+      - aip_modified_stage
     sort:
+      - property: aip_stage
+        direction: ASC
       - property: file.name
         direction: ASC
   - type: table
@@ -312,12 +336,17 @@ views:
       and:
         - list(note.aip_food_groups).contains("Fruits")
     order:
-      - file.name
+      - formula.ingredient
       - aip_food_groups
       - nutrient_status
+      - aip_list_details
       - aip_status
       - aip_stage
+      - aip_core_stage
+      - aip_modified_stage
     sort:
+      - property: aip_stage
+        direction: ASC
       - property: file.name
         direction: ASC
   - type: table
@@ -326,12 +355,17 @@ views:
       and:
         - list(note.aip_food_groups).contains("Fats")
     order:
-      - file.name
+      - formula.ingredient
       - aip_food_groups
       - nutrient_status
+      - aip_list_details
       - aip_status
       - aip_stage
+      - aip_core_stage
+      - aip_modified_stage
     sort:
+      - property: aip_stage
+        direction: ASC
       - property: file.name
         direction: ASC
   - type: table
@@ -340,12 +374,17 @@ views:
       and:
         - list(note.aip_food_groups).contains("Herbs & Spices")
     order:
-      - file.name
+      - formula.ingredient
       - aip_food_groups
       - nutrient_status
+      - aip_list_details
       - aip_status
       - aip_stage
+      - aip_core_stage
+      - aip_modified_stage
     sort:
+      - property: aip_stage
+        direction: ASC
       - property: file.name
         direction: ASC
   - type: table
@@ -354,12 +393,17 @@ views:
       and:
         - list(note.aip_food_groups).contains("Non-Dairy")
     order:
-      - file.name
+      - formula.ingredient
       - aip_food_groups
       - nutrient_status
+      - aip_list_details
       - aip_status
       - aip_stage
+      - aip_core_stage
+      - aip_modified_stage
     sort:
+      - property: aip_stage
+        direction: ASC
       - property: file.name
         direction: ASC
   - type: table
@@ -368,12 +412,17 @@ views:
       and:
         - list(note.aip_food_groups).contains("Sweeteners")
     order:
-      - file.name
+      - formula.ingredient
       - aip_food_groups
       - nutrient_status
+      - aip_list_details
       - aip_status
       - aip_stage
+      - aip_core_stage
+      - aip_modified_stage
     sort:
+      - property: aip_stage
+        direction: ASC
       - property: file.name
         direction: ASC
   - type: table
@@ -382,12 +431,17 @@ views:
       and:
         - list(note.aip_food_groups).contains("Vinegars")
     order:
-      - file.name
+      - formula.ingredient
       - aip_food_groups
       - nutrient_status
+      - aip_list_details
       - aip_status
       - aip_stage
+      - aip_core_stage
+      - aip_modified_stage
     sort:
+      - property: aip_stage
+        direction: ASC
       - property: file.name
         direction: ASC
   - type: table
@@ -396,12 +450,17 @@ views:
       and:
         - list(note.aip_food_groups).contains("Nightshade Vegetables")
     order:
-      - file.name
+      - formula.ingredient
       - aip_food_groups
       - nutrient_status
+      - aip_list_details
       - aip_status
       - aip_stage
+      - aip_core_stage
+      - aip_modified_stage
     sort:
+      - property: aip_stage
+        direction: ASC
       - property: file.name
         direction: ASC
   - type: table
@@ -410,12 +469,17 @@ views:
       and:
         - list(note.aip_food_groups).contains("Grains and Pseudo-Grains")
     order:
-      - file.name
+      - formula.ingredient
       - aip_food_groups
       - nutrient_status
+      - aip_list_details
       - aip_status
       - aip_stage
+      - aip_core_stage
+      - aip_modified_stage
     sort:
+      - property: aip_stage
+        direction: ASC
       - property: file.name
         direction: ASC
   - type: table
@@ -424,12 +488,17 @@ views:
       and:
         - list(note.aip_food_groups).contains("Legumes")
     order:
-      - file.name
+      - formula.ingredient
       - aip_food_groups
       - nutrient_status
+      - aip_list_details
       - aip_status
       - aip_stage
+      - aip_core_stage
+      - aip_modified_stage
     sort:
+      - property: aip_stage
+        direction: ASC
       - property: file.name
         direction: ASC
   - type: table
@@ -438,12 +507,17 @@ views:
       and:
         - list(note.aip_food_groups).contains("Artificial Sweeteners")
     order:
-      - file.name
+      - formula.ingredient
       - aip_food_groups
       - nutrient_status
+      - aip_list_details
       - aip_status
       - aip_stage
+      - aip_core_stage
+      - aip_modified_stage
     sort:
+      - property: aip_stage
+        direction: ASC
       - property: file.name
         direction: ASC
   - type: table
@@ -619,5 +693,59 @@ views:
     sort:
       - property: fuhrman_alt_niq
         direction: DESC
+      - property: file.name
+        direction: ASC
+
+  - type: table
+    name: Protein
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Protein")
+    order:
+      - formula.ingredient
+      - aip_list_details
+      - aip_status
+      - aip_stage
+      - aip_core_stage
+      - aip_modified_stage
+    sort:
+      - property: aip_stage
+        direction: ASC
+      - property: file.name
+        direction: ASC
+
+  - type: table
+    name: Dairy
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Dairy")
+    order:
+      - formula.ingredient
+      - aip_list_details
+      - aip_status
+      - aip_stage
+      - aip_core_stage
+      - aip_modified_stage
+    sort:
+      - property: aip_stage
+        direction: ASC
+      - property: file.name
+        direction: ASC
+
+  - type: table
+    name: Eggs
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Eggs")
+    order:
+      - formula.ingredient
+      - aip_list_details
+      - aip_status
+      - aip_stage
+      - aip_core_stage
+      - aip_modified_stage
+    sort:
+      - property: aip_stage
+        direction: ASC
       - property: file.name
         direction: ASC

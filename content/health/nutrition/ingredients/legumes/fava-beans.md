@@ -39,6 +39,7 @@ aip_modified_status: allowed
 aip_core_stage: 4
 aliases:
   - health/nutrition/ingredients/fava-beans
+aip_list_details: "Beans: Fava"
 ---
 
 ## Nutrients
