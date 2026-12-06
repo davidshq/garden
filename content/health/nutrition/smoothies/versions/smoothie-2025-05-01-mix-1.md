@@ -17,17 +17,17 @@ This mix was quite good, probably one of my favorites thus far
 ##### Simple Ingredient List:
 
 - [[health/nutrition/ingredients/apple-juice|Apple Juice]]: 3 cups
-- [[health/nutrition/ingredients/blueberries|Blueberries]]: 1 cup
-- [[health/nutrition/ingredients/pineapple|Pineapple]]: 1 cup
-- [[health/nutrition/ingredients/blackberries|Blackberries]]: 1 cup
-- [[health/nutrition/ingredients/strawberries|Strawberries]]: 1 cup
-- [[health/nutrition/ingredients/bananas|Banana]]: 1
-- [[health/nutrition/ingredients/avocado|Avocado]]: 1
-- [[health/nutrition/ingredients/kale|Rainbow Kale]]: 1 cup
-- [[health/nutrition/ingredients/chia-seeds|Chia Seeds]]: 5 tablespoons
-- [[health/nutrition/ingredients/honey|Honey]]: 2 tablespoons
-- [[health/nutrition/ingredients/cinnamon|Cinnamon]]: 3 teaspoons
-- [[health/nutrition/ingredients/lemons|Lemon]]: 1/3rd
+- [[health/nutrition/ingredients/fruits/blueberries|Blueberries]]: 1 cup
+- [[health/nutrition/ingredients/fruits/pineapple|Pineapple]]: 1 cup
+- [[health/nutrition/ingredients/fruits/blackberries|Blackberries]]: 1 cup
+- [[health/nutrition/ingredients/fruits/strawberries|Strawberries]]: 1 cup
+- [[health/nutrition/ingredients/fruits/bananas|Banana]]: 1
+- [[health/nutrition/ingredients/fruits/avocado|Avocado]]: 1
+- [[health/nutrition/ingredients/vegetables/kale|Rainbow Kale]]: 1 cup
+- [[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]: 5 tablespoons
+- [[health/nutrition/ingredients/sweeteners/honey|Honey]]: 2 tablespoons
+- [[health/nutrition/ingredients/spices/cinnamon|Cinnamon]]: 3 teaspoons
+- [[health/nutrition/ingredients/fruits/lemons|Lemon]]: 1/3rd
 - Pear: 1
 
 ##### Nutritional List:
@@ -256,95 +256,95 @@ This mix was quite good, probably one of my favorites thus far
 - Magnesium: 39.75mg
 - Zinc: 0.758mg
 - Biotin: 3.7 to 10.4 / 4 = 2.6 mcg
-  - [[health/nutrition/ingredients/avocado|Avocado]]: 2 to 6 mcg
-  - [[health/nutrition/ingredients/strawberries|Strawberries]]: 1 to 3 mcg
-  - [[health/nutrition/ingredients/bananas|Bananas]]: 0.2 - 0.4 mcg
-  - [[health/nutrition/ingredients/kale|Rainbow Kale]]: 0.5 - 1.0 mcg
+  - [[health/nutrition/ingredients/fruits/avocado|Avocado]]: 2 to 6 mcg
+  - [[health/nutrition/ingredients/fruits/strawberries|Strawberries]]: 1 to 3 mcg
+  - [[health/nutrition/ingredients/fruits/bananas|Bananas]]: 0.2 - 0.4 mcg
+  - [[health/nutrition/ingredients/vegetables/kale|Rainbow Kale]]: 0.5 - 1.0 mcg
 - Choline: 134 mg / 4 = 33.5 mg
-  - [[health/nutrition/ingredients/avocado|Avocado]]: 28 mg
+  - [[health/nutrition/ingredients/fruits/avocado|Avocado]]: 28 mg
   - [[health/nutrition/ingredients/apple-juice|Apple Juice]]: 18 mg
-  - [[health/nutrition/ingredients/blueberries|Blueberries]]: 9 mg
-  - [[health/nutrition/ingredients/pineapple|Pineapple]]: 11 mg
-  - [[health/nutrition/ingredients/blackberries|Blackberries]]: 10 mg
-  - [[health/nutrition/ingredients/strawberries|Strawberries]]: 6 mg
-  - [[health/nutrition/ingredients/bananas|Bananas]]: 12 mg
-  - [[health/nutrition/ingredients/kale|Rainbow Kale]]: 1 mg
-  - [[health/nutrition/ingredients/chia-seeds|Chia Seeds]]: 25 mg
-  - [[health/nutrition/ingredients/lemons|Lemon]]: 6 mg
+  - [[health/nutrition/ingredients/fruits/blueberries|Blueberries]]: 9 mg
+  - [[health/nutrition/ingredients/fruits/pineapple|Pineapple]]: 11 mg
+  - [[health/nutrition/ingredients/fruits/blackberries|Blackberries]]: 10 mg
+  - [[health/nutrition/ingredients/fruits/strawberries|Strawberries]]: 6 mg
+  - [[health/nutrition/ingredients/fruits/bananas|Bananas]]: 12 mg
+  - [[health/nutrition/ingredients/vegetables/kale|Rainbow Kale]]: 1 mg
+  - [[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]: 25 mg
+  - [[health/nutrition/ingredients/fruits/lemons|Lemon]]: 6 mg
   - Pear: 8 mg
 - Folate: 338 mcg / 4 = 84.5 mcg
-  - [[health/nutrition/ingredients/avocado|Avocado]]: 90 mcg
+  - [[health/nutrition/ingredients/fruits/avocado|Avocado]]: 90 mcg
   - [[health/nutrition/ingredients/apple-juice|Apple Juice]]: 3 mcg
-  - [[health/nutrition/ingredients/blueberries|Blueberries]]: 9 mcg
-  - [[health/nutrition/ingredients/pineapple|Pineapple]]: 30 mcg
-  - [[health/nutrition/ingredients/blackberries|Blackberries]]: 25 mcg
-  - [[health/nutrition/ingredients/strawberries|Strawberries]]: 35 mcg
-  - [[health/nutrition/ingredients/bananas|Bananas]]: 24 mcg
-  - [[health/nutrition/ingredients/kale|Rainbow Kale]]: 40 mcg
-  - [[health/nutrition/ingredients/chia-seeds|Chia Seeds]]: 50 mcg
-  - [[health/nutrition/ingredients/lemons|Lemon]]: 20 mcg
+  - [[health/nutrition/ingredients/fruits/blueberries|Blueberries]]: 9 mcg
+  - [[health/nutrition/ingredients/fruits/pineapple|Pineapple]]: 30 mcg
+  - [[health/nutrition/ingredients/fruits/blackberries|Blackberries]]: 25 mcg
+  - [[health/nutrition/ingredients/fruits/strawberries|Strawberries]]: 35 mcg
+  - [[health/nutrition/ingredients/fruits/bananas|Bananas]]: 24 mcg
+  - [[health/nutrition/ingredients/vegetables/kale|Rainbow Kale]]: 40 mcg
+  - [[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]: 50 mcg
+  - [[health/nutrition/ingredients/fruits/lemons|Lemon]]: 20 mcg
   - Pear: 12 mcg
 - Niacin: 14.05 mg / 4 = 3.5125 mg
-  - [[health/nutrition/ingredients/avocado|Avocado]]: 2.1 mg
+  - [[health/nutrition/ingredients/fruits/avocado|Avocado]]: 2.1 mg
   - [[health/nutrition/ingredients/apple-juice|Apple Juice]]: 0.6 mg
-  - [[health/nutrition/ingredients/blueberries|Blueberries]]: 0.6 mg
-  - [[health/nutrition/ingredients/pineapple|Pineapple]]: 0.8 mg
-  - [[health/nutrition/ingredients/blackberries|Blackberries]]: 0.9 mg
-  - [[health/nutrition/ingredients/strawberries|Strawberries]]: 0.6 mg
-  - [[health/nutrition/ingredients/bananas|Bananas]]: 0.8 mg
-  - [[health/nutrition/ingredients/kale|Rainbow Kale]]: 1 mg
-  - [[health/nutrition/ingredients/chia-seeds|Chia Seeds]]: 6.25 mg
-  - [[health/nutrition/ingredients/lemons|Lemon]]: 0.2 mg
+  - [[health/nutrition/ingredients/fruits/blueberries|Blueberries]]: 0.6 mg
+  - [[health/nutrition/ingredients/fruits/pineapple|Pineapple]]: 0.8 mg
+  - [[health/nutrition/ingredients/fruits/blackberries|Blackberries]]: 0.9 mg
+  - [[health/nutrition/ingredients/fruits/strawberries|Strawberries]]: 0.6 mg
+  - [[health/nutrition/ingredients/fruits/bananas|Bananas]]: 0.8 mg
+  - [[health/nutrition/ingredients/vegetables/kale|Rainbow Kale]]: 1 mg
+  - [[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]: 6.25 mg
+  - [[health/nutrition/ingredients/fruits/lemons|Lemon]]: 0.2 mg
   - Pear: 0.2 mg
 - Pantothenic Acid: 5.5 mg / 4 = 1.375 mg
-  - [[health/nutrition/ingredients/avocado|Avocado]]: 2 mg
+  - [[health/nutrition/ingredients/fruits/avocado|Avocado]]: 2 mg
   - [[health/nutrition/ingredients/apple-juice|Apple Juice]]: 0.3 mg
-  - [[health/nutrition/ingredients/blueberries|Blueberries]]: 0.2mg
-  - [[health/nutrition/ingredients/pineapple|Pineapple]]: 0.3 mg
-  - [[health/nutrition/ingredients/blackberries|Blackberries]]: 0.3 mg
-  - [[health/nutrition/ingredients/strawberries|Strawberries]]: 0.3 mg
-  - [[health/nutrition/ingredients/bananas|Bananas]]: 0.4 mg
-  - [[health/nutrition/ingredients/kale|Rainbow Kale]]: 0.3 mg
-  - [[health/nutrition/ingredients/chia-seeds|Chia Seeds]]: 1 mg
-  - [[health/nutrition/ingredients/lemons|Lemon]]: 0.2 mg
+  - [[health/nutrition/ingredients/fruits/blueberries|Blueberries]]: 0.2mg
+  - [[health/nutrition/ingredients/fruits/pineapple|Pineapple]]: 0.3 mg
+  - [[health/nutrition/ingredients/fruits/blackberries|Blackberries]]: 0.3 mg
+  - [[health/nutrition/ingredients/fruits/strawberries|Strawberries]]: 0.3 mg
+  - [[health/nutrition/ingredients/fruits/bananas|Bananas]]: 0.4 mg
+  - [[health/nutrition/ingredients/vegetables/kale|Rainbow Kale]]: 0.3 mg
+  - [[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]: 1 mg
+  - [[health/nutrition/ingredients/fruits/lemons|Lemon]]: 0.2 mg
   - Pear: 0.2 mg
 - Riboflavin: 1.42 mg / 4 = 0.355 mg
-  - [[health/nutrition/ingredients/avocado|Avocado]]: 0.2 mg
+  - [[health/nutrition/ingredients/fruits/avocado|Avocado]]: 0.2 mg
   - [[health/nutrition/ingredients/apple-juice|Apple Juice]]: 0.06 mg
-  - [[health/nutrition/ingredients/blueberries|Blueberries]]: 0.1 mg
-  - [[health/nutrition/ingredients/pineapple|Pineapple]]: 0.1 mg
-  - [[health/nutrition/ingredients/blackberries|Blackberries]]: 0.1 mg
-  - [[health/nutrition/ingredients/strawberries|Strawberries]]: 0.05 mg
-  - [[health/nutrition/ingredients/bananas|Bananas]]: 0.1 mg
-  - [[health/nutrition/ingredients/kale|Rainbow Kale]]: 0.15 mg
-  - [[health/nutrition/ingredients/chia-seeds|Chia Seeds]]: 0.5 mg
-  - [[health/nutrition/ingredients/lemons|Lemon]]: 0.02 mg
+  - [[health/nutrition/ingredients/fruits/blueberries|Blueberries]]: 0.1 mg
+  - [[health/nutrition/ingredients/fruits/pineapple|Pineapple]]: 0.1 mg
+  - [[health/nutrition/ingredients/fruits/blackberries|Blackberries]]: 0.1 mg
+  - [[health/nutrition/ingredients/fruits/strawberries|Strawberries]]: 0.05 mg
+  - [[health/nutrition/ingredients/fruits/bananas|Bananas]]: 0.1 mg
+  - [[health/nutrition/ingredients/vegetables/kale|Rainbow Kale]]: 0.15 mg
+  - [[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]: 0.5 mg
+  - [[health/nutrition/ingredients/fruits/lemons|Lemon]]: 0.02 mg
   - Pear: 0.04 mg
 - Thiamin: 0.78 / 4 = 0.195 mg
-  - [[health/nutrition/ingredients/avocado|Avocado]]: 0.1 mg
+  - [[health/nutrition/ingredients/fruits/avocado|Avocado]]: 0.1 mg
   - [[health/nutrition/ingredients/apple-juice|Apple Juice]]: 0.06 mg
-  - [[health/nutrition/ingredients/blueberries|Blueberries]]: 0.05 mg
-  - [[health/nutrition/ingredients/pineapple|Pineapple]]: 0.1 mg
-  - [[health/nutrition/ingredients/blackberries|Blackberries]]: 0.04 mg
-  - [[health/nutrition/ingredients/strawberries|Strawberries]]: 0.04 mg
-  - [[health/nutrition/ingredients/bananas|Bananas]]: 0.04 mg
-  - [[health/nutrition/ingredients/kale|Kale]]: 0.04 mg
+  - [[health/nutrition/ingredients/fruits/blueberries|Blueberries]]: 0.05 mg
+  - [[health/nutrition/ingredients/fruits/pineapple|Pineapple]]: 0.1 mg
+  - [[health/nutrition/ingredients/fruits/blackberries|Blackberries]]: 0.04 mg
+  - [[health/nutrition/ingredients/fruits/strawberries|Strawberries]]: 0.04 mg
+  - [[health/nutrition/ingredients/fruits/bananas|Bananas]]: 0.04 mg
+  - [[health/nutrition/ingredients/vegetables/kale|Kale]]: 0.04 mg
   - Chia: 0.25 mg
-  - [[health/nutrition/ingredients/lemons|Lemon]]: 0.03 mg
+  - [[health/nutrition/ingredients/fruits/lemons|Lemon]]: 0.03 mg
   - Pear: 0.03 mg
 - Manganese: 5.35 / 4 = 1.338
-  - [[health/nutrition/ingredients/avocado|Avocado]]: 0.1 mg
-  - [[health/nutrition/ingredients/bananas|Banana]]: 0.3 mg
+  - [[health/nutrition/ingredients/fruits/avocado|Avocado]]: 0.1 mg
+  - [[health/nutrition/ingredients/fruits/bananas|Banana]]: 0.3 mg
   - Strawberry: 0.4 mg
   - Blueberry: 0.5 mg
-  - [[health/nutrition/ingredients/pineapple|Pineapple]]: 1.3 mg
+  - [[health/nutrition/ingredients/fruits/pineapple|Pineapple]]: 1.3 mg
   - Blackberry: 0.9 mg
   - Pear: 0.1mg 
-  - [[health/nutrition/ingredients/lemons|Lemon]]: 0.05 mg
-  - [[health/nutrition/ingredients/kale|Rainbow Kale]]: 0.5 mg
-  - [[health/nutrition/ingredients/chia-seeds|Chia Seeds]]: 0.7 mg
-  - [[health/nutrition/ingredients/cinnamon|Cinnamon]]: 0.5 mg
+  - [[health/nutrition/ingredients/fruits/lemons|Lemon]]: 0.05 mg
+  - [[health/nutrition/ingredients/vegetables/kale|Rainbow Kale]]: 0.5 mg
+  - [[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]: 0.7 mg
+  - [[health/nutrition/ingredients/spices/cinnamon|Cinnamon]]: 0.5 mg
 - Molybdenum: 50 / 4 = 12.5
-  - [[health/nutrition/ingredients/chia-seeds|Chia Seeds]]: 50 mcg
+  - [[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]: 50 mcg
   - Selenium: 40 / 4 = 10 mcg
-  - [[health/nutrition/ingredients/chia-seeds|Chia Seeds]]: 40 mcg
+  - [[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]: 40 mcg

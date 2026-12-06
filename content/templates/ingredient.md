@@ -13,8 +13,7 @@ tags:
 ## Nutrients
 
 Select an exact food/form and source before adding numeric properties.
-Use the standard nutrient list and rules in
-[[health/nutrition/aip-ingredient-expansion-proposal|the ingredient proposal]] and
+Use the standard nutrient list below and the rules in
 [[health/nutrition/nutrition-methodology|nutrition methodology]].
 
 Record provider, record ID, dataset/version, publication date, underlying

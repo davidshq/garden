@@ -1,7 +1,7 @@
 ---
 title: Coffee
 type: ingredient
-category: seed
+category: beverage
 aip_status: reintroduction
 aip_stage: 2
 aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"

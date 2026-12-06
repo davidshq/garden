@@ -1,7 +1,7 @@
 ---
 title: Ashwagandha
 type: ingredient
-category: herb
+category: supplement
 aip_status: reintroduction
 aip_stage: 4
 aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"

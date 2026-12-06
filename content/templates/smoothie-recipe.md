@@ -18,7 +18,7 @@ Use a descriptive or dated filename. Keep historical versions as snapshots.
 
 | Ingredient                                               | Quantity | Preparation state / measurement notes                                                     |
 | -------------------------------------------------------- | -------- | ----------------------------------------------------------------------------------------- |
-| [Chia Seeds](health/nutrition/ingredients/chia-seeds.md) |          | Raw / cooked / frozen / pre-blended; specify which                                        |
+| [Chia Seeds](health/nutrition/ingredients/seeds/chia-seeds.md) |          | Raw / cooked / frozen / pre-blended; specify which                                        |
 | Water                                                    |          | Added water in cups or fl oz; include water already in pre-blended ingredients separately |
 
 Record weights in g or oz by weight; record fluid volume in mL, cups, or fl oz.

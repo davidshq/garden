@@ -35,18 +35,18 @@ Second time around I reduced the values of some rather haphazardly in an attempt
 
 - [[health/nutrition/ingredients/apple-juice|Apple Juice]] - 1 cup
 - (Thrive diluted) Stevia - 2 grams
-- [[health/nutrition/ingredients/turmeric|Turmeric]] - 1 tsp
-- [[health/nutrition/ingredients/cinnamon|Cinnamon]] - 2 tsp
+- [[health/nutrition/ingredients/spices/turmeric|Turmeric]] - 1 tsp
+- [[health/nutrition/ingredients/spices/cinnamon|Cinnamon]] - 2 tsp
 - [[health/nutrition/ingredients/collagen-peptides|Collagen Peptides]] - 20 grams
-- [[health/nutrition/ingredients/chia-seeds|Chia Seeds]]- 5 tbsp
-- [[health/nutrition/ingredients/spinach|Spinach]] - 1 cup
-- [[health/nutrition/ingredients/mushrooms|Mushrooms]] - .5 cup
-- [[health/nutrition/ingredients/blueberries|Blueberries]] - .5 cup
-- [[health/nutrition/ingredients/strawberries|Strawberries]] - 1 cup
-- [[health/nutrition/ingredients/red-raspberries|Raspberries]] - .5 cup
-- [[health/nutrition/ingredients/bananas|Bananas]] - 2 cups
-- [[health/nutrition/ingredients/avocado|Avocado]] - .5 cups
-- [[health/nutrition/ingredients/lemons|Lemon]] - .5 cups
-- [[health/nutrition/ingredients/honey|Honey]] - 1 tbsp
+- [[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]- 5 tbsp
+- [[health/nutrition/ingredients/vegetables/spinach|Spinach]] - 1 cup
+- [[health/nutrition/ingredients/mushrooms/mushrooms|Mushrooms]] - .5 cup
+- [[health/nutrition/ingredients/fruits/blueberries|Blueberries]] - .5 cup
+- [[health/nutrition/ingredients/fruits/strawberries|Strawberries]] - 1 cup
+- [[health/nutrition/ingredients/fruits/red-raspberries|Raspberries]] - .5 cup
+- [[health/nutrition/ingredients/fruits/bananas|Bananas]] - 2 cups
+- [[health/nutrition/ingredients/fruits/avocado|Avocado]] - .5 cups
+- [[health/nutrition/ingredients/fruits/lemons|Lemon]] - .5 cups
+- [[health/nutrition/ingredients/sweeteners/honey|Honey]] - 1 tbsp
 
 I left out Blackberries. This tasted fine but surprisingly was a little watery.

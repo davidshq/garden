@@ -80,116 +80,116 @@ are recorded in each ingredient note and the research ledger.
 	- Shrimp
 - Venison
 ## Vegetables
-- [[health/nutrition/ingredients/artichoke|Artichoke]]
-- [[health/nutrition/ingredients/arugula|Arugula]]
-- [[health/nutrition/ingredients/asparagus|Asparagus]]
-- [[health/nutrition/ingredients/beets|Beets]]
-- [[health/nutrition/ingredients/bok-choy|Bok Choy]]
-- [[health/nutrition/ingredients/broccoli|Broccoli]]
-- [[health/nutrition/ingredients/brussels-sprouts|Brussel Sprouts]]
-- [[health/nutrition/ingredients/cabbage|Cabbage]]
-- [[health/nutrition/ingredients/carrots|Carrots]]
-- [[health/nutrition/ingredients/cassava|Cassava]]
-- [[health/nutrition/ingredients/cauliflower|Cauliflower]]
-- [[health/nutrition/ingredients/celery|Celery]]
-- [[health/nutrition/ingredients/chard|Chard]]
-- [[health/nutrition/ingredients/chicory|Chicory]]
-- [[health/nutrition/ingredients/cucumber|Cucumber]]
-- [[health/nutrition/ingredients/fennel|Fennel]]
-- [[health/nutrition/ingredients/jicama|Jicama]]
-- [[health/nutrition/ingredients/kale|Kale]]
-- [[health/nutrition/ingredients/kohlrabi|Kohlrabi]]
-- [[health/nutrition/ingredients/leek|Leek]]
-- [[health/nutrition/ingredients/lettuce|Lettuce]]
-- [[health/nutrition/ingredients/mushrooms|Mushrooms]]
-- [[health/nutrition/ingredients/mustard-greens|Mustard Greens]]
-- [[health/nutrition/ingredients/okra|Okra]]
-- [[health/nutrition/ingredients/onion|Onion]]
-- [[health/nutrition/ingredients/parsley|Parsley]]
-- [[health/nutrition/ingredients/parsnip|Parsnip]]
-- [[health/nutrition/ingredients/pumpkin|Pumpkin]]
-- [[health/nutrition/ingredients/radicchio|Radicchio]]
-- [[health/nutrition/ingredients/radish|Radish]]
-- [[health/nutrition/ingredients/rutabaga|Rutabaga]]
-- [[health/nutrition/ingredients/seaweed|Seaweed]]
-- [[health/nutrition/ingredients/spinach|Spinach]]
+- [[health/nutrition/ingredients/vegetables/artichoke|Artichoke]]
+- [[health/nutrition/ingredients/vegetables/arugula|Arugula]]
+- [[health/nutrition/ingredients/vegetables/asparagus|Asparagus]]
+- [[health/nutrition/ingredients/vegetables/beets|Beets]]
+- [[health/nutrition/ingredients/vegetables/bok-choy|Bok Choy]]
+- [[health/nutrition/ingredients/vegetables/broccoli|Broccoli]]
+- [[health/nutrition/ingredients/vegetables/brussels-sprouts|Brussel Sprouts]]
+- [[health/nutrition/ingredients/vegetables/cabbage|Cabbage]]
+- [[health/nutrition/ingredients/vegetables/carrots|Carrots]]
+- [[health/nutrition/ingredients/vegetables/cassava|Cassava]]
+- [[health/nutrition/ingredients/vegetables/cauliflower|Cauliflower]]
+- [[health/nutrition/ingredients/vegetables/celery|Celery]]
+- [[health/nutrition/ingredients/vegetables/chard|Chard]]
+- [[health/nutrition/ingredients/vegetables/chicory|Chicory]]
+- [[health/nutrition/ingredients/vegetables/cucumber|Cucumber]]
+- [[health/nutrition/ingredients/vegetables/fennel|Fennel]]
+- [[health/nutrition/ingredients/vegetables/jicama|Jicama]]
+- [[health/nutrition/ingredients/vegetables/kale|Kale]]
+- [[health/nutrition/ingredients/vegetables/kohlrabi|Kohlrabi]]
+- [[health/nutrition/ingredients/vegetables/leek|Leek]]
+- [[health/nutrition/ingredients/vegetables/lettuce|Lettuce]]
+- [[health/nutrition/ingredients/mushrooms/mushrooms|Mushrooms]]
+- [[health/nutrition/ingredients/vegetables/mustard-greens|Mustard Greens]]
+- [[health/nutrition/ingredients/vegetables/okra|Okra]]
+- [[health/nutrition/ingredients/vegetables/onion|Onion]]
+- [[health/nutrition/ingredients/herbs/parsley|Parsley]]
+- [[health/nutrition/ingredients/vegetables/parsnip|Parsnip]]
+- [[health/nutrition/ingredients/vegetables/pumpkin|Pumpkin]]
+- [[health/nutrition/ingredients/vegetables/radicchio|Radicchio]]
+- [[health/nutrition/ingredients/vegetables/radish|Radish]]
+- [[health/nutrition/ingredients/vegetables/rutabaga|Rutabaga]]
+- [[health/nutrition/ingredients/vegetables/seaweed|Seaweed]]
+- [[health/nutrition/ingredients/vegetables/spinach|Spinach]]
 - Squash
-	- [[health/nutrition/ingredients/butternut-squash|Butternut]]
-	- [[health/nutrition/ingredients/acorn-squash|Acorn]]
-	- [[health/nutrition/ingredients/summer-squash|Summer]]
-	- [[health/nutrition/ingredients/spaghetti-squash|Spaghetti]]
-	- [[health/nutrition/ingredients/winter-squash|Winter]]
-- [[health/nutrition/ingredients/turnips|Turnips]]
+	- [[health/nutrition/ingredients/vegetables/butternut-squash|Butternut]]
+	- [[health/nutrition/ingredients/vegetables/acorn-squash|Acorn]]
+	- [[health/nutrition/ingredients/vegetables/summer-squash|Summer]]
+	- [[health/nutrition/ingredients/vegetables/spaghetti-squash|Spaghetti]]
+	- [[health/nutrition/ingredients/vegetables/winter-squash|Winter]]
+- [[health/nutrition/ingredients/vegetables/turnips|Turnips]]
 - Tubers
-	- [[health/nutrition/ingredients/sweet-potatoes|Sweet Potatoes]]
-	- [[health/nutrition/ingredients/taro|Taro]]
-	- [[health/nutrition/ingredients/yams|Yams]]
-- [[health/nutrition/ingredients/watercress|Watercress]]
--  [[health/nutrition/ingredients/zucchini|Zucchini]]
+	- [[health/nutrition/ingredients/vegetables/sweet-potatoes|Sweet Potatoes]]
+	- [[health/nutrition/ingredients/vegetables/taro|Taro]]
+	- [[health/nutrition/ingredients/vegetables/yams|Yams]]
+- [[health/nutrition/ingredients/vegetables/watercress|Watercress]]
+-  [[health/nutrition/ingredients/vegetables/zucchini|Zucchini]]
 ## Fruits
-- [[health/nutrition/ingredients/apples|Apples]]
-- [[health/nutrition/ingredients/apricots|Apricots]]
-- [[health/nutrition/ingredients/avocado|Avocados]]
-- [[health/nutrition/ingredients/bananas|Bananas]]
+- [[health/nutrition/ingredients/fruits/apples|Apples]]
+- [[health/nutrition/ingredients/fruits/apricots|Apricots]]
+- [[health/nutrition/ingredients/fruits/avocado|Avocados]]
+- [[health/nutrition/ingredients/fruits/bananas|Bananas]]
 - Berries
-	- [[health/nutrition/ingredients/blackberries|Blackberries]]
-	- [[health/nutrition/ingredients/blueberries|Blueberries]]
-	- [[health/nutrition/ingredients/red-raspberries|Raspberries]]
-	- [[health/nutrition/ingredients/strawberries|Strawberries]]
-- [[health/nutrition/ingredients/cantaloupe|Cantaloupe]]
-- [[health/nutrition/ingredients/cherries|Cherries]]
+	- [[health/nutrition/ingredients/fruits/blackberries|Blackberries]]
+	- [[health/nutrition/ingredients/fruits/blueberries|Blueberries]]
+	- [[health/nutrition/ingredients/fruits/red-raspberries|Raspberries]]
+	- [[health/nutrition/ingredients/fruits/strawberries|Strawberries]]
+- [[health/nutrition/ingredients/fruits/cantaloupe|Cantaloupe]]
+- [[health/nutrition/ingredients/fruits/cherries|Cherries]]
 - Citrus
-	- [[health/nutrition/ingredients/limes|Limes]]
-	- [[health/nutrition/ingredients/lemons|Lemons]]
-	- [[health/nutrition/ingredients/mandarins|Mandarins]]
-	- [[health/nutrition/ingredients/oranges|Oranges]]
-	- [[health/nutrition/ingredients/pineapple|Pineapple]]
-- [[health/nutrition/ingredients/coconut|Coconut]]
-- [[health/nutrition/ingredients/cranberries|Cranberries]]
-- [[health/nutrition/ingredients/date|Date]]
-- [[health/nutrition/ingredients/fig|Fig]]
-- [[health/nutrition/ingredients/grapes|Grapes]]
-- [[health/nutrition/ingredients/grapefruit|Grapefruit]]
-- [[health/nutrition/ingredients/guava|Guava]]
-- [[health/nutrition/ingredients/kiwi|Kiwi]]
-- [[health/nutrition/ingredients/lychee|Lychee]]
-- [[health/nutrition/ingredients/mango|Mango]]
-- [[health/nutrition/ingredients/melon|Melon]]
-- [[health/nutrition/ingredients/nectarines|Nectarines]]
-- [[health/nutrition/ingredients/olives|Olives]]
-- [[health/nutrition/ingredients/papaya|Papaya]]
-- [[health/nutrition/ingredients/passion-fruit|Passion Fruit]]
-- [[health/nutrition/ingredients/peaches|Peach]]
-- [[health/nutrition/ingredients/pears|Pears]]
-- [[health/nutrition/ingredients/persimmon|Persimmon]]
-- [[health/nutrition/ingredients/pineapple|Pineapple]]
-- [[health/nutrition/ingredients/plantains|Plaintains]]
-- [[health/nutrition/ingredients/plum|Plum]]
-- [[health/nutrition/ingredients/pomegranate|Pomegranate]]
-- [[health/nutrition/ingredients/rhubarb|Rhubarb]]
-- [[health/nutrition/ingredients/star-fruit|Star Fruit]]
-- [[health/nutrition/ingredients/watermelon|Watermelon]]
+	- [[health/nutrition/ingredients/fruits/limes|Limes]]
+	- [[health/nutrition/ingredients/fruits/lemons|Lemons]]
+	- [[health/nutrition/ingredients/fruits/mandarins|Mandarins]]
+	- [[health/nutrition/ingredients/fruits/oranges|Oranges]]
+	- [[health/nutrition/ingredients/fruits/pineapple|Pineapple]]
+- [[health/nutrition/ingredients/fruits/coconut|Coconut]]
+- [[health/nutrition/ingredients/fruits/cranberries|Cranberries]]
+- [[health/nutrition/ingredients/fruits/date|Date]]
+- [[health/nutrition/ingredients/fruits/fig|Fig]]
+- [[health/nutrition/ingredients/fruits/grapes|Grapes]]
+- [[health/nutrition/ingredients/fruits/grapefruit|Grapefruit]]
+- [[health/nutrition/ingredients/fruits/guava|Guava]]
+- [[health/nutrition/ingredients/fruits/kiwi|Kiwi]]
+- [[health/nutrition/ingredients/fruits/lychee|Lychee]]
+- [[health/nutrition/ingredients/fruits/mango|Mango]]
+- [[health/nutrition/ingredients/fruits/melon|Melon]]
+- [[health/nutrition/ingredients/fruits/nectarines|Nectarines]]
+- [[health/nutrition/ingredients/fruits/olives|Olives]]
+- [[health/nutrition/ingredients/fruits/papaya|Papaya]]
+- [[health/nutrition/ingredients/fruits/passion-fruit|Passion Fruit]]
+- [[health/nutrition/ingredients/fruits/peaches|Peach]]
+- [[health/nutrition/ingredients/fruits/pears|Pears]]
+- [[health/nutrition/ingredients/fruits/persimmon|Persimmon]]
+- [[health/nutrition/ingredients/fruits/pineapple|Pineapple]]
+- [[health/nutrition/ingredients/fruits/plantains|Plaintains]]
+- [[health/nutrition/ingredients/fruits/plum|Plum]]
+- [[health/nutrition/ingredients/fruits/pomegranate|Pomegranate]]
+- [[health/nutrition/ingredients/fruits/rhubarb|Rhubarb]]
+- [[health/nutrition/ingredients/fruits/star-fruit|Star Fruit]]
+- [[health/nutrition/ingredients/fruits/watermelon|Watermelon]]
 ## Fats
-- [[health/nutrition/ingredients/coconut|Coconut]]
-- [[health/nutrition/ingredients/olive-oil|Olive Oil]]
+- [[health/nutrition/ingredients/fruits/coconut|Coconut]]
+- [[health/nutrition/ingredients/fats-and-oils/olive-oil|Olive Oil]]
 ## Herbs & Spices
-- [[health/nutrition/ingredients/basil|Basil]]
-- [[health/nutrition/ingredients/bay-leaf|Bay Leaf]]
-- [[health/nutrition/ingredients/chives|Chives]]
-- [[health/nutrition/ingredients/cilantro|Cilantro]]
-- [[health/nutrition/ingredients/cinnamon|Cinnamon]]
-- [[health/nutrition/ingredients/dill|Dill]]
-- [[health/nutrition/ingredients/garlic|Garlic]]
-- [[health/nutrition/ingredients/ginger|Ginger]]
-- [[health/nutrition/ingredients/mint|Mint]]
-- [[health/nutrition/ingredients/oregano|Oregano]]
-- [[health/nutrition/ingredients/parsley|Parsley]]
-- [[health/nutrition/ingredients/peppermint|Peppermint]]
-- [[health/nutrition/ingredients/rosemary|Rosemary]]
-- [[health/nutrition/ingredients/saffron|Saffron]]
-- [[health/nutrition/ingredients/sage|Sage]]
-- [[health/nutrition/ingredients/thyme|Thyme]]
-- [[health/nutrition/ingredients/turmeric|Turmeric]]
+- [[health/nutrition/ingredients/herbs/basil|Basil]]
+- [[health/nutrition/ingredients/herbs/bay-leaf|Bay Leaf]]
+- [[health/nutrition/ingredients/herbs/chives|Chives]]
+- [[health/nutrition/ingredients/herbs/cilantro|Cilantro]]
+- [[health/nutrition/ingredients/spices/cinnamon|Cinnamon]]
+- [[health/nutrition/ingredients/herbs/dill|Dill]]
+- [[health/nutrition/ingredients/herbs/garlic|Garlic]]
+- [[health/nutrition/ingredients/spices/ginger|Ginger]]
+- [[health/nutrition/ingredients/herbs/mint|Mint]]
+- [[health/nutrition/ingredients/herbs/oregano|Oregano]]
+- [[health/nutrition/ingredients/herbs/parsley|Parsley]]
+- [[health/nutrition/ingredients/herbs/peppermint|Peppermint]]
+- [[health/nutrition/ingredients/herbs/rosemary|Rosemary]]
+- [[health/nutrition/ingredients/herbs/saffron|Saffron]]
+- [[health/nutrition/ingredients/herbs/sage|Sage]]
+- [[health/nutrition/ingredients/herbs/thyme|Thyme]]
+- [[health/nutrition/ingredients/spices/turmeric|Turmeric]]
 ## Flours
 - Cassava
 - Tigernut
@@ -200,9 +200,9 @@ are recorded in each ingredient note and the research ledger.
 - [[health/nutrition/ingredients/coconut-milk|Coconut Milk]]
 - [[health/nutrition/ingredients/coconut-yogurt|Coconut Yogurt]]
 ## Sweeteners
-- [[health/nutrition/ingredients/honey|Honey]]
-- [[health/nutrition/ingredients/maple-syrup|Maple Syrup]]
-- [[health/nutrition/ingredients/coconut-nectar|Coconut Nectar]]
+- [[health/nutrition/ingredients/sweeteners/honey|Honey]]
+- [[health/nutrition/ingredients/sweeteners/maple-syrup|Maple Syrup]]
+- [[health/nutrition/ingredients/sweeteners/coconut-nectar|Coconut Nectar]]
 ## Fermented / Pro-biotic Rich
 - Kombucha
 - Sauerkraut
@@ -210,54 +210,54 @@ are recorded in each ingredient note and the research ledger.
 - Coconut Kefir
 - Probiotic Supplements
 ## Vinegars
-- [[health/nutrition/ingredients/balsamic|Balsamic]]
-- [[health/nutrition/ingredients/apple-cider|Apple Cider]]
-- [[health/nutrition/ingredients/red-wine-vinegar|Red Wine Vinegar]]
+- [[health/nutrition/ingredients/vinegars/balsamic|Balsamic]]
+- [[health/nutrition/ingredients/vinegars/apple-cider|Apple Cider]]
+- [[health/nutrition/ingredients/vinegars/red-wine-vinegar|Red Wine Vinegar]]
 # Forbidden
 One initially avoids eating any forbidden foods. After a period of time on the strict elimination AIP one can begin to introduce foods one by one. There are four stages that one is meant to introduce - starting with Stage 1 and moving on up through Stage 4. The idea being that the items in Stage 1 are less likely to be the cause of issues than those in higher stages.
 ## Nightshade Vegetables
 - [[health/nutrition/ingredients/ashwagandha|Ashwaganda]] (S4)
-- [[health/nutrition/ingredients/eggplant|Eggplant]] (S4)
-- [[health/nutrition/ingredients/cape-gooseberries|Cape Gooseberries]] (S4)
-- [[health/nutrition/ingredients/goji-berries|Goji Berries]] (S4)
-- [[health/nutrition/ingredients/paprika|Paprika]] (S3)
-- [[health/nutrition/ingredients/peppers|Peppers]] (S4)
-- [[health/nutrition/ingredients/potatoes|Potatoes]] (S3)
-- [[health/nutrition/ingredients/tomatillos|Tomatillos]] (S4)
-- [[health/nutrition/ingredients/tomatoes|Tomatoes]] (S4)
+- [[health/nutrition/ingredients/vegetables/eggplant|Eggplant]] (S4)
+- [[health/nutrition/ingredients/fruits/cape-gooseberries|Cape Gooseberries]] (S4)
+- [[health/nutrition/ingredients/fruits/goji-berries|Goji Berries]] (S4)
+- [[health/nutrition/ingredients/spices/paprika|Paprika]] (S3)
+- [[health/nutrition/ingredients/vegetables/peppers|Peppers]] (S4)
+- [[health/nutrition/ingredients/vegetables/potatoes|Potatoes]] (S3)
+- [[health/nutrition/ingredients/vegetables/tomatillos|Tomatillos]] (S4)
+- [[health/nutrition/ingredients/vegetables/tomatoes|Tomatoes]] (S4)
 ## Grains and Pseudo-Grains
-- [[health/nutrition/ingredients/amaranth|Amaranth]] (S4)
-- [[health/nutrition/ingredients/barley|Barley]]
-- [[health/nutrition/ingredients/buckwheat|Buckwheat]] (S4)
-- [[health/nutrition/ingredients/bulgur|Bulger]]
-- [[health/nutrition/ingredients/corn|Corn]] (S4)
-- [[health/nutrition/ingredients/kamut|Kamut]]
-- [[health/nutrition/ingredients/millet|Millet]] (S4)
-- [[health/nutrition/ingredients/oats|Oats]] (S4)
-- [[health/nutrition/ingredients/quinoa|Quinoa]] (S4)
-- [[health/nutrition/ingredients/rice|Rice]] (S4)
-- [[health/nutrition/ingredients/rye|Rye]]
-- [[health/nutrition/ingredients/sorghum|Sorghum]] (S4)
-- [[health/nutrition/ingredients/spelt|Spelt]]
-- [[health/nutrition/ingredients/teff|Teff]] (S4)
-- [[health/nutrition/ingredients/wheat|Wheat]]
+- [[health/nutrition/ingredients/grains/amaranth|Amaranth]] (S4)
+- [[health/nutrition/ingredients/grains/barley|Barley]]
+- [[health/nutrition/ingredients/grains/buckwheat|Buckwheat]] (S4)
+- [[health/nutrition/ingredients/grains/bulgur|Bulger]]
+- [[health/nutrition/ingredients/vegetables/corn|Corn]] (S4)
+- [[health/nutrition/ingredients/grains/kamut|Kamut]]
+- [[health/nutrition/ingredients/grains/millet|Millet]] (S4)
+- [[health/nutrition/ingredients/grains/oats|Oats]] (S4)
+- [[health/nutrition/ingredients/grains/quinoa|Quinoa]] (S4)
+- [[health/nutrition/ingredients/grains/rice|Rice]] (S4)
+- [[health/nutrition/ingredients/grains/rye|Rye]]
+- [[health/nutrition/ingredients/grains/sorghum|Sorghum]] (S4)
+- [[health/nutrition/ingredients/grains/spelt|Spelt]]
+- [[health/nutrition/ingredients/grains/teff|Teff]] (S4)
+- [[health/nutrition/ingredients/grains/wheat|Wheat]]
 ## Legumes
 - Beans
-	- [[health/nutrition/ingredients/green-beans|Green]] (S1)
-	- [[health/nutrition/ingredients/black-beans|Black]] (S4)
-	- [[health/nutrition/ingredients/fava-beans|Fava]] (S4)
-	- [[health/nutrition/ingredients/kidney-beans|Kidney]] (S4)
-	- [[health/nutrition/ingredients/lima-beans|Lima]] (S4)
-	- [[health/nutrition/ingredients/runner-beans|Runner]] (S1)
-	- [[health/nutrition/ingredients/soy-beans|Soy]]
-- [[health/nutrition/ingredients/peas|Peas]] (S1)
-	- [[health/nutrition/ingredients/chickpeas|Chickpeas]] (S3)
-	- [[health/nutrition/ingredients/snow-peas|Snow]] (S1)
-	- [[health/nutrition/ingredients/sugar-snap-peas|Sugar Snap]] (S1)
-	- [[health/nutrition/ingredients/split-peas|Split]] (S3)
-- [[health/nutrition/ingredients/peanut|Peanut]] (S4)
-- [[health/nutrition/ingredients/lentils|Lentils]] (S3)
-- [[health/nutrition/ingredients/legume-sprouts|Legume Sprouts]] (S1)
+	- [[health/nutrition/ingredients/vegetables/green-beans|Green]] (S1)
+	- [[health/nutrition/ingredients/legumes/black-beans|Black]] (S4)
+	- [[health/nutrition/ingredients/legumes/fava-beans|Fava]] (S4)
+	- [[health/nutrition/ingredients/legumes/kidney-beans|Kidney]] (S4)
+	- [[health/nutrition/ingredients/legumes/lima-beans|Lima]] (S4)
+	- [[health/nutrition/ingredients/legumes/runner-beans|Runner]] (S1)
+	- [[health/nutrition/ingredients/legumes/soy-beans|Soy]]
+- [[health/nutrition/ingredients/legumes/peas|Peas]] (S1)
+	- [[health/nutrition/ingredients/legumes/chickpeas|Chickpeas]] (S3)
+	- [[health/nutrition/ingredients/legumes/snow-peas|Snow]] (S1)
+	- [[health/nutrition/ingredients/legumes/sugar-snap-peas|Sugar Snap]] (S1)
+	- [[health/nutrition/ingredients/legumes/split-peas|Split]] (S3)
+- [[health/nutrition/ingredients/legumes/peanut|Peanut]] (S4)
+- [[health/nutrition/ingredients/legumes/lentils|Lentils]] (S3)
+- [[health/nutrition/ingredients/legumes/legume-sprouts|Legume Sprouts]] (S1)
 ## Dairy
 - Butter (S2)
 - Cheese (S3)
@@ -273,48 +273,48 @@ One initially avoids eating any forbidden foods. After a period of time on the s
 ## Refined Vegetable Oils
 ## Nuts and Seeds
 - Due to lectins and phytic acid
-- [[health/nutrition/ingredients/almonds|Almonds]] (S2)
-- [[health/nutrition/ingredients/brazil-nut|Brazil Nut]] (S2)
-- [[health/nutrition/ingredients/canola|Canola]]
-- [[health/nutrition/ingredients/cashews|Cashews]]
-- [[health/nutrition/ingredients/chestnuts|Chestnuts]] (S2)
-- [[health/nutrition/ingredients/chia-seeds|Chia]] (S2)
-- [[health/nutrition/ingredients/cocoa|Cocoa]] (S1)
+- [[health/nutrition/ingredients/nuts/almonds|Almonds]] (S2)
+- [[health/nutrition/ingredients/nuts/brazil-nut|Brazil Nut]] (S2)
+- [[health/nutrition/ingredients/seeds/canola|Canola]]
+- [[health/nutrition/ingredients/nuts/cashews|Cashews]]
+- [[health/nutrition/ingredients/nuts/chestnuts|Chestnuts]] (S2)
+- [[health/nutrition/ingredients/seeds/chia-seeds|Chia]] (S2)
+- [[health/nutrition/ingredients/seeds/cocoa|Cocoa]] (S1)
 - [[health/nutrition/ingredients/coffee|Coffee]] (S2)
-- [[health/nutrition/ingredients/flax|Flax]] (S2)
-- [[health/nutrition/ingredients/hazelnut|Hazelnut]] (S2)
-- [[health/nutrition/ingredients/hemp|Hemp]] (S2)
-- [[health/nutrition/ingredients/macadamia-nuts|Macademia Nuts]] (S2)
-- [[health/nutrition/ingredients/pecan|Pecan]] (S2)
-- [[health/nutrition/ingredients/pine-nuts|Pine nuts]] (S2)
-- [[health/nutrition/ingredients/pistachios|Pistachios]] (S2)
-- [[health/nutrition/ingredients/poppy-seeds|Poppy Seeds]] (S2)
-- [[health/nutrition/ingredients/pumpkin-seeds|Pumpkin Seeds]] (S2)
-- [[health/nutrition/ingredients/safflower|Safflower]]
-- [[health/nutrition/ingredients/sesame|Sesame]] (S2)
-- [[health/nutrition/ingredients/sunflower-seeds|Sunflower Seeds]] (S2)
-- [[health/nutrition/ingredients/walnuts|Walnuts]] (S2)
+- [[health/nutrition/ingredients/seeds/flax|Flax]] (S2)
+- [[health/nutrition/ingredients/nuts/hazelnut|Hazelnut]] (S2)
+- [[health/nutrition/ingredients/seeds/hemp|Hemp]] (S2)
+- [[health/nutrition/ingredients/nuts/macadamia-nuts|Macademia Nuts]] (S2)
+- [[health/nutrition/ingredients/nuts/pecan|Pecan]] (S2)
+- [[health/nutrition/ingredients/nuts/pine-nuts|Pine nuts]] (S2)
+- [[health/nutrition/ingredients/nuts/pistachios|Pistachios]] (S2)
+- [[health/nutrition/ingredients/seeds/poppy-seeds|Poppy Seeds]] (S2)
+- [[health/nutrition/ingredients/seeds/pumpkin-seeds|Pumpkin Seeds]] (S2)
+- [[health/nutrition/ingredients/seeds/safflower|Safflower]]
+- [[health/nutrition/ingredients/seeds/sesame|Sesame]] (S2)
+- [[health/nutrition/ingredients/seeds/sunflower-seeds|Sunflower Seeds]] (S2)
+- [[health/nutrition/ingredients/nuts/walnuts|Walnuts]] (S2)
 ## Spices
-- [[health/nutrition/ingredients/allspice|Allspice]] (S1)
-- [[health/nutrition/ingredients/anise|Anise]] (S1)
-- [[health/nutrition/ingredients/caraway|Caraway]] (S1)
-- [[health/nutrition/ingredients/celery-seed|Celery Seed]] (S1)
-- [[health/nutrition/ingredients/coriander|Coriander]] (S1)
-- [[health/nutrition/ingredients/cumin|Cumin]] (S1)
-- [[health/nutrition/ingredients/fennel-seed|Fennel Seed]] (S1)
-- [[health/nutrition/ingredients/fenugreek|Fenugreek]] (S1)
-- [[health/nutrition/ingredients/mustard|Mustard]] (S1)
-- [[health/nutrition/ingredients/nutmeg|Nutmeg]] (S1)
-- [[health/nutrition/ingredients/poppy-seeds|Poppy Seeds]]
+- [[health/nutrition/ingredients/spices/allspice|Allspice]] (S1)
+- [[health/nutrition/ingredients/spices/anise|Anise]] (S1)
+- [[health/nutrition/ingredients/spices/caraway|Caraway]] (S1)
+- [[health/nutrition/ingredients/spices/celery-seed|Celery Seed]] (S1)
+- [[health/nutrition/ingredients/spices/coriander|Coriander]] (S1)
+- [[health/nutrition/ingredients/spices/cumin|Cumin]] (S1)
+- [[health/nutrition/ingredients/spices/fennel-seed|Fennel Seed]] (S1)
+- [[health/nutrition/ingredients/spices/fenugreek|Fenugreek]] (S1)
+- [[health/nutrition/ingredients/spices/mustard|Mustard]] (S1)
+- [[health/nutrition/ingredients/spices/nutmeg|Nutmeg]] (S1)
+- [[health/nutrition/ingredients/seeds/poppy-seeds|Poppy Seeds]]
 ## Food Additives
 - Trans Fats
 - Food Coloring
 - Emulsifiers
 - Thickeners
 ## Artificial Sweeteners
-- [[health/nutrition/ingredients/stevia|Stevia]]
-- [[health/nutrition/ingredients/mannitol|Mannitol]]
-- [[health/nutrition/ingredients/xylitol|Xylitol]]
+- [[health/nutrition/ingredients/sweeteners/stevia|Stevia]]
+- [[health/nutrition/ingredients/sweeteners/mannitol|Mannitol]]
+- [[health/nutrition/ingredients/sweeteners/xylitol|Xylitol]]
 ## Beverages
 - Alcohol
 - Caffeine

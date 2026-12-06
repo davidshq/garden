@@ -21,23 +21,23 @@ supersede it until a new current recipe is explicitly selected.
 
 | Ingredient                                                  | Quantity                    | Preparation state / measurement notes                        |
 | ----------------------------------------------------------- | --------------------------- | ------------------------------------------------------------ |
-| [Apple Juice](health/nutrition/ingredients/apple-juice.md)             | 2 cups                      | Added liquid; cups (fluid volume); cup standard not recorded |
+| [Apple Juice](../ingredients/apple-juice.md)             | 2 cups                      | Added liquid; cups (fluid volume); cup standard not recorded |
 | Water                                                       | 1 cups                      | Added liquid; cups (fluid volume); cup standard not recorded |
 | Stevia                                                      | 2 grams                     | Weight                                                       |
-| [Turmeric](health/nutrition/ingredients/turmeric.md)                     | 1 tsp                       | |
-| [Cinnamon](health/nutrition/ingredients/cinnamon.md)                     | 2 tsp                       | |
-| [Collagen Peptides](health/nutrition/ingredients/collagen-peptides.md) | 20 grams                    | Weight                                                       |
-| [Chia Seeds](health/nutrition/ingredients/chia-seeds.md)    | 5 tbsp                      | |
-| [Spinach](health/nutrition/ingredients/spinach.md)          | 1 cup                       | |
-| [Mushrooms](health/nutrition/ingredients/mushrooms.md)                   | 1 cup                       | |
-| [Blueberries](health/nutrition/ingredients/blueberries.md)  | 1 cup                       | |
-| [Blackberries](health/nutrition/ingredients/blackberries.md)             | 1 cup                       | |
-| [Strawberries](health/nutrition/ingredients/strawberries.md)             | 1 cup                       | |
-| [Raspberries](health/nutrition/ingredients/red-raspberries.md)         | 1 cup                       | |
-| [Banana](health/nutrition/ingredients/bananas.md)                        | 2                           | Whole items; size not recorded                               |
-| [Avocado](health/nutrition/ingredients/avocado.md)                       | 1                           | Whole items; size not recorded                               |
-| [Lemon](health/nutrition/ingredients/lemons.md)                          | .5 or 1 (1/3 cup or 5 tbsp) | Unresolved: whole or prepared lemon; alternatives retained   |
-| [Honey](health/nutrition/ingredients/honey.md)                           | 1 tbsp                      | |
+| [Turmeric](../ingredients/spices/turmeric.md)                     | 1 tsp                       | |
+| [Cinnamon](../ingredients/spices/cinnamon.md)                     | 2 tsp                       | |
+| [Collagen Peptides](../ingredients/collagen-peptides.md) | 20 grams                    | Weight                                                       |
+| [Chia Seeds](../ingredients/seeds/chia-seeds.md)    | 5 tbsp                      | |
+| [Spinach](../ingredients/vegetables/spinach.md)          | 1 cup                       | |
+| [Mushrooms](../ingredients/mushrooms/mushrooms.md)                   | 1 cup                       | |
+| [Blueberries](../ingredients/fruits/blueberries.md)  | 1 cup                       | |
+| [Blackberries](../ingredients/fruits/blackberries.md)             | 1 cup                       | |
+| [Strawberries](../ingredients/fruits/strawberries.md)             | 1 cup                       | |
+| [Raspberries](../ingredients/fruits/red-raspberries.md)         | 1 cup                       | |
+| [Banana](../ingredients/fruits/bananas.md)                        | 2                           | Whole items; size not recorded                               |
+| [Avocado](../ingredients/fruits/avocado.md)                       | 1                           | Whole items; size not recorded                               |
+| [Lemon](../ingredients/fruits/lemons.md)                          | .5 or 1 (1/3 cup or 5 tbsp) | Unresolved: whole or prepared lemon; alternatives retained   |
+| [Honey](../ingredients/sweeteners/honey.md)                           | 1 tbsp                      | |
 
 The lemon alternatives and unspecified preparation states are unresolved. Cups
 of whole, frozen, cooked, and pre-blended ingredients are not interchangeable.

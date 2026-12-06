@@ -32,7 +32,7 @@ I've given my blenders a good beating by attempting to blend too many leafy gree
 
 In addition, the leafy greens need to be added in small batches to the blender and it is safer to do less, dump it into the storage container and do another round rather than trying to fill the blender.
 
-See [[health/nutrition/ingredients/spinach#Preparation and measured conversions|the spinach preparation observations]] for the recorded blender load and added water.
+See [[health/nutrition/ingredients/vegetables/spinach#Preparation and measured conversions|the spinach preparation observations]] for the recorded blender load and added water.
 
 Please keep this in mind when viewing leafy veggies. While I'm giving total amount I'm blending, this is being blended across multiple "runs" and the water is likewise being divided evenly between the runs.
 
@@ -46,23 +46,23 @@ Please keep this in mind when viewing leafy veggies. While I'm giving total amou
 
 ## Bananas
 
-![[health/nutrition/ingredients/bananas#Preparation and measured conversions]]
+![[health/nutrition/ingredients/fruits/bananas#Preparation and measured conversions]]
 
 ## Lemons
 
-![[health/nutrition/ingredients/lemons#Preparation and measured conversions]]
+![[health/nutrition/ingredients/fruits/lemons#Preparation and measured conversions]]
 
 ## Avocados
 
-![[health/nutrition/ingredients/avocado#Preparation and measured conversions]]
+![[health/nutrition/ingredients/fruits/avocado#Preparation and measured conversions]]
 
 ## Kale
 
-![[health/nutrition/ingredients/kale#Preparation and measured conversions]]
+![[health/nutrition/ingredients/vegetables/kale#Preparation and measured conversions]]
 
 ## Spinach
 
-See [[health/nutrition/ingredients/spinach#Preparation and measured conversions|spinach preparation and measured conversions]].
+See [[health/nutrition/ingredients/vegetables/spinach#Preparation and measured conversions|spinach preparation and measured conversions]].
 
 ## Cauliflower
 
@@ -70,23 +70,23 @@ See [[health/nutrition/ingredients/spinach#Preparation and measured conversions|
 
 ## Blackberries
 
-![[health/nutrition/ingredients/blackberries#Preparation and measured conversions]]
+![[health/nutrition/ingredients/fruits/blackberries#Preparation and measured conversions]]
 
 ## Mushrooms
 
-![[health/nutrition/ingredients/mushrooms#Preparation and measured conversions]]
+![[health/nutrition/ingredients/mushrooms/mushrooms#Preparation and measured conversions]]
 
 ## Strawberries
 
-![[health/nutrition/ingredients/strawberries#Preparation and measured conversions]]
+![[health/nutrition/ingredients/fruits/strawberries#Preparation and measured conversions]]
 
 ## Raspberries
 
-![[health/nutrition/ingredients/red-raspberries#Preparation and measured conversions]]
+![[health/nutrition/ingredients/fruits/red-raspberries#Preparation and measured conversions]]
 
 ## Blueberries
 
-See [[health/nutrition/ingredients/blueberries#Preparation and measured conversions|blueberry preparation and measured conversions]].
+See [[health/nutrition/ingredients/fruits/blueberries#Preparation and measured conversions|blueberry preparation and measured conversions]].
 
 # What You Actually Get Making a Smoothie Batch
 
@@ -105,12 +105,12 @@ The ingredient table below uses 12 runs, for an estimated yield of 51–57 jars.
 
 Certain ingredients can be excluded from our equations because they have a negligible impact on the total ounces being blended. This includes:
 
-1. [Stevia](health/nutrition/ingredients/stevia.md) - 2g
-2. [Tumeric](health/nutrition/ingredients/turmeric.md) - 1 tsp
-3. [Cinnamon](health/nutrition/ingredients/cinnamon.md) - 2 tsp
-4. [Collagen Peptides](health/nutrition/ingredients/collagen-peptides.md) - 20g
-5. [Honey](health/nutrition/ingredients/honey.md) - 1 tbsp
-6. [Chia Seeds](health/nutrition/ingredients/chia-seeds.md) - 5 tbsp
+1. [Stevia](../ingredients/sweeteners/stevia.md) - 2g
+2. [Tumeric](../ingredients/spices/turmeric.md) - 1 tsp
+3. [Cinnamon](../ingredients/spices/cinnamon.md) - 2 tsp
+4. [Collagen Peptides](../ingredients/collagen-peptides.md) - 20g
+5. [Honey](../ingredients/sweeteners/honey.md) - 1 tbsp
+6. [Chia Seeds](../ingredients/seeds/chia-seeds.md) - 5 tbsp
 
 # Impactful Quantity Ingredients
 
@@ -121,16 +121,16 @@ I've bolded the fresh ingredients that could be prepped and italicized liquid in
 
 | Ingredient                                                     | Per Batch | Batches | Total    | Qty |
 | -------------------------------------------------------------- | --------- | ------- | -------- | --- |
-| [_Apple Juice_](health/nutrition/ingredients/apple-juice.md)   | 8 fl oz   | 12      | 96 fl oz | 3x  |
-| [**Rainbow Kale**](health/nutrition/ingredients/kale.md)       | 2.5 fl oz | 12      | 30 fl oz | 1x  |
-| [**Mushrooms**](health/nutrition/ingredients/mushrooms.md)     | 3 fl oz   | 12      | 36 fl oz | 5x  |
-| [Blueberries](health/nutrition/ingredients/blueberries.md)     | 5 fl oz   | 12      | 60 fl oz | 1x  |
-| [Blackberries](health/nutrition/ingredients/blackberries.md)   | 5 fl oz   | 12      | 60 fl oz | 4x  |
-| [Strawberries](health/nutrition/ingredients/strawberries.md)   | 4.5 fl oz | 12      | 54 fl oz | 1x  |
-| [Raspberries](health/nutrition/ingredients/red-raspberries.md) | 4 fl oz   | 12      | 48 fl oz | 5x  |
-| [**Banana**](health/nutrition/ingredients/bananas.md)          | 8 fl oz   | 12      | 96 fl oz |     |
-| [**Avocado**](health/nutrition/ingredients/avocado.md)         | 6 fl oz   | 12      | 72 fl oz |     |
-| [**Lemon**](health/nutrition/ingredients/lemons.md)            | 4 fl oz   | 12      | 48 fl oz |     |
+| [_Apple Juice_](../ingredients/apple-juice.md)   | 8 fl oz   | 12      | 96 fl oz | 3x  |
+| [**Rainbow Kale**](../ingredients/vegetables/kale.md)       | 2.5 fl oz | 12      | 30 fl oz | 1x  |
+| [**Mushrooms**](../ingredients/mushrooms/mushrooms.md)     | 3 fl oz   | 12      | 36 fl oz | 5x  |
+| [Blueberries](../ingredients/fruits/blueberries.md)     | 5 fl oz   | 12      | 60 fl oz | 1x  |
+| [Blackberries](../ingredients/fruits/blackberries.md)   | 5 fl oz   | 12      | 60 fl oz | 4x  |
+| [Strawberries](../ingredients/fruits/strawberries.md)   | 4.5 fl oz | 12      | 54 fl oz | 1x  |
+| [Raspberries](../ingredients/fruits/red-raspberries.md) | 4 fl oz   | 12      | 48 fl oz | 5x  |
+| [**Banana**](../ingredients/fruits/bananas.md)          | 8 fl oz   | 12      | 96 fl oz |     |
+| [**Avocado**](../ingredients/fruits/avocado.md)         | 6 fl oz   | 12      | 72 fl oz |     |
+| [**Lemon**](../ingredients/fruits/lemons.md)            | 4 fl oz   | 12      | 48 fl oz |     |
 
 Rainbow Kale, Mushrooms, and Lemon (114 fl oz total) are all ready to go as soon as purchased.
 

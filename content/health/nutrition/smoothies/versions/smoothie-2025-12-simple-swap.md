@@ -31,17 +31,17 @@ Here is what ended up being in that mix:
 
 - [[health/nutrition/ingredients/apple-juice|Apple Juice]] - 2 cups
 - (Thrive diluted) Stevia - 2 grams
-- [[health/nutrition/ingredients/turmeric|Turmeric]] - 1 tsp
-- [[health/nutrition/ingredients/cinnamon|Cinnamon]] - 2 tsp
+- [[health/nutrition/ingredients/spices/turmeric|Turmeric]] - 1 tsp
+- [[health/nutrition/ingredients/spices/cinnamon|Cinnamon]] - 2 tsp
 - [[health/nutrition/ingredients/collagen-peptides|Collagen Peptides]] - 20 grams
-- [[health/nutrition/ingredients/chia-seeds|Chia Seeds]] - 5 tbsp
-- [[health/nutrition/ingredients/spinach|Spinach]] - 1 cup
-- [[health/nutrition/ingredients/mushrooms|Mushrooms]] - 1 cup
-- [[health/nutrition/ingredients/blackberries|Blackberries]] - 1 cup
-- [[health/nutrition/ingredients/strawberries|Strawberries]] - 1 cup
-- [[health/nutrition/ingredients/bananas|Bananas]] - 2 cups
-- [[health/nutrition/ingredients/lemons|Lemons]] - 1 cup
-- [[health/nutrition/ingredients/honey|Honey]] 1 tbsp
+- [[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]] - 5 tbsp
+- [[health/nutrition/ingredients/vegetables/spinach|Spinach]] - 1 cup
+- [[health/nutrition/ingredients/mushrooms/mushrooms|Mushrooms]] - 1 cup
+- [[health/nutrition/ingredients/fruits/blackberries|Blackberries]] - 1 cup
+- [[health/nutrition/ingredients/fruits/strawberries|Strawberries]] - 1 cup
+- [[health/nutrition/ingredients/fruits/bananas|Bananas]] - 2 cups
+- [[health/nutrition/ingredients/fruits/lemons|Lemons]] - 1 cup
+- [[health/nutrition/ingredients/sweeteners/honey|Honey]] 1 tbsp
 
 As one can see I didn't have any room for blueberries, raspberries, or avocado.
 
