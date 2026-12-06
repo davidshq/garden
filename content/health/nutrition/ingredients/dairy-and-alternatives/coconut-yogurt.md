@@ -2,7 +2,6 @@
 title: Coconut Yogurt
 type: ingredient
 category: non-dairy
-aip_source: "[[h-n-aip#Allowed Foods]]"
 aip_food_groups:
   - Non-Dairy
 tags:

@@ -2,7 +2,6 @@
 title: Lentils
 type: ingredient
 category: legume
-aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 nutrient_status: complete

@@ -115,7 +115,7 @@ The current protocol views use `aip_core_status` and `aip_modified_status`,
 with external references and `aip_reviewed_on`. Where no Core assessment existed,
 the earlier classification
 and stage were carried into the Core status with `aip_review_status: pending`.
-These entries retain their recorded `aip_source` and are excluded from reviewed-only
+These entries are excluded from reviewed-only
 views. Reintroduction stages are stored in the status values, for example
 `reintroduction - 2`; `reintroduction` without a number leaves the stage unspecified.
 The assessments and recorded stage numbers are preserved.

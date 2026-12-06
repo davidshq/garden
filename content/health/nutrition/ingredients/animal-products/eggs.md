@@ -2,7 +2,6 @@
 title: Eggs
 type: ingredient
 category: animal-product
-aip_source: "[[h-n-aip#Forbidden]]"
 aip_review_status: pending
 nutrient_status: pending
 nutrition_comparison_status: pending
@@ -10,7 +9,6 @@ tags:
   - nutrition
 aip_food_groups:
   - Eggs
-aip_list_details: Whites or Whole
 aip_core_status: reintroduction - 2
 ---
 

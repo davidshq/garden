@@ -2,7 +2,6 @@
 title: Radicchio
 type: ingredient
 category: vegetable
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: partial

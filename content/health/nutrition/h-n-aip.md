@@ -17,7 +17,8 @@ remain marked `aip_review_status: pending` until reviewed against Core guidance;
 they are not included in the reviewed-only views. Modified assessments remain
 separate and are not inferred from Core classifications.
 
-`aip_source` links to the recorded assessment, not necessarily a primary source.
+`aip_reference` identifies the external elimination guidance;
+`aip_reintroduction_reference` identifies the external reintroduction guidance.
 Existing ingredient caveats still apply, including preparation and processing.
 A `reintroduction` value without a stage number means none was recorded.
 

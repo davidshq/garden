@@ -2,7 +2,6 @@
 title: Cape Gooseberries
 type: ingredient
 category: fruit
-aip_source: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_food_groups:
   - Nightshade Vegetables
 aip_review_status: reviewed

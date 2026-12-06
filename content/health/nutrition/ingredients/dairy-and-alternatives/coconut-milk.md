@@ -2,7 +2,6 @@
 title: Coconut Milk
 type: ingredient
 category: non-dairy
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: needs-review

@@ -2,7 +2,6 @@
 title: Summer Squash
 type: ingredient
 category: vegetable
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -34,7 +33,6 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/summer-squash
-aip_list_details: "Squash: Summer"
 smoothie_status: candidate
 ---
 

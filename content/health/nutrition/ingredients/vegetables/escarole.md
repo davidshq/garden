@@ -2,7 +2,6 @@
 title: "Escarole"
 type: "ingredient"
 category: "vegetable"
-aip_source: "[[health/nutrition/h-n-fuhrman#Largely Autoimmune Protocol (AIP) Compliant]]"
 aip_review_status: "pending"
 nutrient_status: "needs-review"
 nutrition_comparison_status: "pending"

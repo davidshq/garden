@@ -2,7 +2,6 @@
 title: Spaghetti Squash
 type: ingredient
 category: vegetable
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: partial
@@ -38,7 +37,6 @@ fat_g_100g: 0.57
 fat_g_100g_source: USDA 169298
 aliases:
   - health/nutrition/ingredients/spaghetti-squash
-aip_list_details: "Squash: Spaghetti"
 smoothie_status: candidate
 ---
 

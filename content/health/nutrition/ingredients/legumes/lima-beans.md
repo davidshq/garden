@@ -2,7 +2,6 @@
 title: Lima Beans
 type: ingredient
 category: legume
-aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -37,7 +36,7 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/lima-beans
-aip_list_details: "Beans: Lima"
+
 ---
 
 ## Nutrients

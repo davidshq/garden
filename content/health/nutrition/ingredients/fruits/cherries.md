@@ -3,7 +3,6 @@ title: Cherries
 type: ingredient
 category: fruit
 smoothie_status: good
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies

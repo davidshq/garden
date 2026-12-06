@@ -3,7 +3,6 @@ title: Spirulina
 type: ingredient
 category: algae
 smoothie_status: candidate
-aip_source: "[[health/nutrition/ingredients/spirulina#Recorded nutrition]]"
 tags:
   - nutrition
   - smoothies

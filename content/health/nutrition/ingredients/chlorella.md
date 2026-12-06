@@ -3,7 +3,6 @@ title: Chlorella
 type: ingredient
 category: algae
 smoothie_status: candidate
-aip_source: "[[health/nutrition/ingredients/chlorella#Consideration notes]]"
 tags:
   - nutrition
   - smoothies

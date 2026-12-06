@@ -2,7 +2,6 @@
 title: Cheese
 type: ingredient
 category: dairy
-aip_source: "[[h-n-aip#Forbidden]]"
 aip_review_status: pending
 nutrient_status: pending
 nutrition_comparison_status: pending

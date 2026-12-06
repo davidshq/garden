@@ -2,7 +2,6 @@
 title: Maple Syrup
 type: ingredient
 category: sweetener
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 aip_food_groups:

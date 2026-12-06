@@ -2,7 +2,6 @@
 title: Mannitol
 type: ingredient
 category: sweetener
-aip_source: "[[h-n-aip#Forbidden]]"
 aip_food_groups:
   - Artificial Sweeteners
 tags:

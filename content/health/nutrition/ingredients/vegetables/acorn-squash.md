@@ -2,7 +2,6 @@
 title: Acorn Squash
 type: ingredient
 category: vegetable
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: partial
@@ -36,7 +35,6 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/acorn-squash
-aip_list_details: "Squash: Acorn"
 smoothie_status: candidate
 ---
 

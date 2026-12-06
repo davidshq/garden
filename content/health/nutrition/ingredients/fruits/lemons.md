@@ -3,7 +3,6 @@ title: Lemons
 type: ingredient
 category: fruit
 smoothie_status: excellent
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
@@ -39,7 +38,7 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/lemons
-aip_list_details: "Citrus: Lemons"
+
 ---
 
 ## Product prices

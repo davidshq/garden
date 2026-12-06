@@ -2,7 +2,6 @@
 title: Poppy Seeds
 type: ingredient
 category: seed
-aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 nutrient_status: complete

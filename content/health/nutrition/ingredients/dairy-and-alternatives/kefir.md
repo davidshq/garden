@@ -2,7 +2,6 @@
 title: Kefir
 type: ingredient
 category: dairy
-aip_source: "[[h-n-aip#Forbidden]]"
 aip_food_groups:
   - Dairy
 aip_review_status: pending

@@ -2,7 +2,6 @@
 title: Goji Berries
 type: ingredient
 category: fruit
-aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:

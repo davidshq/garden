@@ -3,7 +3,6 @@ title: Spinach
 type: ingredient
 category: vegetable
 smoothie_status: excellent
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies

@@ -3,7 +3,6 @@ title: Bananas
 type: ingredient
 category: fruit
 smoothie_status: excellent
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies

@@ -2,7 +2,6 @@
 title: Cashews
 type: ingredient
 category: nut
-aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:

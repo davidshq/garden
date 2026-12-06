@@ -2,7 +2,6 @@
 title: Runner Beans
 type: ingredient
 category: legume
-aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -31,7 +30,7 @@ aip_core_status: reintroduction - 1
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/runner-beans
-aip_list_details: "Beans: Runner"
+
 ---
 
 ## Nutrients

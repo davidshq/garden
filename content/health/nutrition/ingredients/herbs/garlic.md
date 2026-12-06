@@ -3,7 +3,6 @@ title: Garlic
 type: ingredient
 category: herb
 smoothie_status: deferred
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies

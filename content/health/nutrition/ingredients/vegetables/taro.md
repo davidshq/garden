@@ -2,7 +2,6 @@
 title: Taro
 type: ingredient
 category: vegetable
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: complete
@@ -37,7 +36,6 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/taro
-aip_list_details: "Tubers: Taro"
 smoothie_status: candidate
 ---
 

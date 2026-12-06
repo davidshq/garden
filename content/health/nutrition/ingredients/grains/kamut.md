@@ -2,7 +2,6 @@
 title: Kamut
 type: ingredient
 category: grain
-aip_source: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 tags:
   - nutrition
 aip_food_groups:

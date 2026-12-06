@@ -2,7 +2,6 @@
 title: Melon
 type: ingredient
 category: fruit
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 aip_food_groups:

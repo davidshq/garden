@@ -3,7 +3,6 @@ title: Blueberries
 type: ingredient
 category: fruit
 smoothie_status: excellent
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
@@ -42,7 +41,7 @@ fiber_g_100g: 2.4
 fiber_g_100g_source: USDA 171711
 aliases:
   - health/nutrition/ingredients/blueberries
-aip_list_details: "Berries: Blueberries"
+
 ---
 
 ## Nutrition sources

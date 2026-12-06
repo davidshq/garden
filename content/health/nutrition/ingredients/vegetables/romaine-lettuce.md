@@ -3,7 +3,6 @@ title: Romaine Lettuce
 type: ingredient
 category: vegetable
 smoothie_status: good
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies

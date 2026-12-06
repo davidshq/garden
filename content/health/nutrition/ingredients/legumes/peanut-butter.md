@@ -2,7 +2,6 @@
 title: "Peanut Butter"
 type: "ingredient"
 category: "legume"
-aip_source: "[[health/nutrition/h-n-fuhrman#Not AIP Compliant]]"
 aip_review_status: "pending"
 nutrient_status: "pending"
 nutrition_comparison_status: "pending"

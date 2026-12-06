@@ -3,7 +3,6 @@ title: Butternut Squash
 type: ingredient
 category: vegetable
 smoothie_status: good
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
@@ -41,7 +40,7 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/butternut-squash
-aip_list_details: "Squash: Butternut"
+
 ---
 
 ## Nutrients

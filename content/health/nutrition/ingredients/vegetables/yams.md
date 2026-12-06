@@ -2,7 +2,6 @@
 title: Yams
 type: ingredient
 category: vegetable
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: needs-review
@@ -32,7 +31,6 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/yams
-aip_list_details: "Tubers: Yams"
 smoothie_status: candidate
 ---
 

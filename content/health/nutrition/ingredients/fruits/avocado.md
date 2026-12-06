@@ -3,7 +3,6 @@ title: Avocado
 type: ingredient
 category: fruit
 smoothie_status: excellent
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
@@ -42,7 +41,7 @@ fiber_g_100g: 3.1
 fiber_g_100g_source: COFID 14-386
 aliases:
   - health/nutrition/ingredients/avocado
-aip_list_details: Avocados
+
 ---
 
 ## Product prices

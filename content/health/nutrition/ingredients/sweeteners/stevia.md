@@ -3,7 +3,6 @@ title: Stevia
 type: ingredient
 category: sweetener
 smoothie_status: good
-aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
   - smoothies

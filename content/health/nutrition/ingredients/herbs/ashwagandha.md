@@ -2,7 +2,6 @@
 title: Ashwagandha
 type: ingredient
 category: supplement
-aip_source: "[[h-n-aip#Forbidden]]"
 aip_food_groups:
   - Nightshade Vegetables
 tags:
@@ -28,7 +27,7 @@ aip_core_status: reintroduction - 4
 aip_modified_status: reintroduction - 2
 aliases:
   - health/nutrition/ingredients/ashwagandha
-aip_list_details: Ashwaganda
+
 ---
 
 ## Nutrients

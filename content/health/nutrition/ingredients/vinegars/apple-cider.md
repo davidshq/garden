@@ -2,7 +2,6 @@
 title: Apple Cider Vinegar
 type: ingredient
 category: vinegar
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -32,7 +31,6 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/apple-cider
-aip_list_details: Apple Cider
 smoothie_status: candidate
 ---
 

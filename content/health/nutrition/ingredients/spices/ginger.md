@@ -3,7 +3,6 @@ title: Ginger
 type: ingredient
 category: spice
 smoothie_status: candidate
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies

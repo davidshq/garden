@@ -2,7 +2,6 @@
 title: Plantains
 type: ingredient
 category: fruit
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -36,7 +35,6 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/plantains
-aip_list_details: Plaintains
 smoothie_status: candidate
 ---
 

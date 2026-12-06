@@ -3,7 +3,6 @@ title: Green Beans
 type: ingredient
 category: vegetable
 smoothie_status: unconfirmed
-aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
   - smoothies
@@ -41,7 +40,7 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/green-beans
-aip_list_details: "Beans: Green"
+
 ---
 
 ## Notes

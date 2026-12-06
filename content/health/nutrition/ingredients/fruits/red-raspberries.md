@@ -3,7 +3,6 @@ title: Red Raspberries
 type: ingredient
 category: fruit
 smoothie_status: good
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
@@ -42,7 +41,7 @@ fiber_g_100g: 6.5
 fiber_g_100g_source: USDA 167755
 aliases:
   - health/nutrition/ingredients/red-raspberries
-aip_list_details: "Berries: Raspberries"
+
 ---
 
 ## Product prices

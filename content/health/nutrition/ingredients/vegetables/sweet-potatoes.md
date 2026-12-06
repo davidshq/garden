@@ -3,7 +3,6 @@ title: Sweet Potatoes
 type: ingredient
 category: vegetable
 smoothie_status: good
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
@@ -42,7 +41,7 @@ fiber_g_100g: 2.6
 fiber_g_100g_source: AFCD F009035
 aliases:
   - health/nutrition/ingredients/sweet-potatoes
-aip_list_details: "Tubers: Sweet Potatoes"
+
 ---
 
 ## Nutrients

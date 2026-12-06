@@ -2,7 +2,6 @@
 title: Apricots
 type: ingredient
 category: fruit
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: complete

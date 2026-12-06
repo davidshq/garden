@@ -3,7 +3,6 @@ title: Honey
 type: ingredient
 category: sweetener
 smoothie_status: good
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies

@@ -2,7 +2,6 @@
 title: "Kumquats"
 type: "ingredient"
 category: "fruit"
-aip_source: "[[health/nutrition/h-n-fuhrman#Largely Autoimmune Protocol (AIP) Compliant]]"
 aip_review_status: "pending"
 nutrient_status: "partial"
 nutrition_comparison_status: "pending"

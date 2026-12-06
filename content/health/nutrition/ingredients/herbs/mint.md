@@ -2,7 +2,6 @@
 title: Mint
 type: ingredient
 category: herb
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 aip_food_groups:

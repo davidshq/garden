@@ -2,7 +2,6 @@
 title: Coffee
 type: ingredient
 category: beverage
-aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:

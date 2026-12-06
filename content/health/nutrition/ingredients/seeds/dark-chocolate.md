@@ -2,7 +2,6 @@
 title: "Dark Chocolate"
 type: "ingredient"
 category: "seed"
-aip_source: "[[health/nutrition/h-n-fuhrman#Not AIP Compliant]]"
 aip_review_status: "pending"
 nutrient_status: "partial"
 nutrition_comparison_status: "pending"

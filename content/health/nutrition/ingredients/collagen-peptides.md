@@ -3,7 +3,6 @@ title: Collagen Peptides
 type: ingredient
 category: protein
 smoothie_status: excellent
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
@@ -29,7 +28,7 @@ aip_core_status: unknown
 aip_modified_status: unknown
 aip_food_groups:
   - Protein
-aip_list_details: Collagen Powder
+
 ---
 
 ## Product prices

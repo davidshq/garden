@@ -3,7 +3,6 @@ title: Chia Seeds
 type: ingredient
 category: seed
 smoothie_status: excellent
-aip_source: "[[h-n-aip#Forbidden]]"
 aliases:
   - health/nutrition/ingredients/chia-seeds
   - Chia
@@ -43,7 +42,7 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 fiber_g_100g: 34.4
 fiber_g_100g_source: USDA 170554
-aip_list_details: Chia
+
 ---
 
 ## Nutrition sources

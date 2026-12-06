@@ -3,7 +3,6 @@ title: Blackberries
 type: ingredient
 category: fruit
 smoothie_status: good
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
@@ -43,7 +42,7 @@ fat_g_100g: 0.49
 fat_g_100g_source: USDA 173946
 aliases:
   - health/nutrition/ingredients/blackberries
-aip_list_details: "Berries: Blackberries"
+
 ---
 
 ## Product prices

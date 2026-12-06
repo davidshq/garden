@@ -2,7 +2,6 @@
 title: Red Wine Vinegar
 type: ingredient
 category: vinegar
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 aip_food_groups:

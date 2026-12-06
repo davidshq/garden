@@ -2,7 +2,6 @@
 title: Gooseberries
 type: ingredient
 category: fruit
-aip_source: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 tags:
   - nutrition
 aip_food_groups:

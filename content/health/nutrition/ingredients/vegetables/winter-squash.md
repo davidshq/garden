@@ -2,7 +2,6 @@
 title: Winter Squash
 type: ingredient
 category: vegetable
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -32,7 +31,6 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/winter-squash
-aip_list_details: "Squash: Winter"
 smoothie_status: candidate
 ---
 

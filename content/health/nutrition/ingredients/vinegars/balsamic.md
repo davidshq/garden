@@ -2,7 +2,6 @@
 title: Balsamic Vinegar
 type: ingredient
 category: vinegar
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -38,7 +37,6 @@ fiber_g_100g: 2.1
 fiber_g_100g_source: AFCD F009499
 aliases:
   - health/nutrition/ingredients/balsamic
-aip_list_details: Balsamic
 smoothie_status: candidate
 ---
 

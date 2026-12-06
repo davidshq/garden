@@ -3,7 +3,6 @@ title: Strawberries
 type: ingredient
 category: fruit
 smoothie_status: excellent
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
@@ -42,7 +41,7 @@ fiber_g_100g: 2
 fiber_g_100g_source: USDA 167762
 aliases:
   - health/nutrition/ingredients/strawberries
-aip_list_details: "Berries: Strawberries"
+
 ---
 
 ## Product prices

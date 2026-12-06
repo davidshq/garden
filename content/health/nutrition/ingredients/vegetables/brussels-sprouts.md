@@ -3,7 +3,6 @@ title: Brussel Sprouts
 type: ingredient
 category: vegetable
 smoothie_status: candidate
-aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
