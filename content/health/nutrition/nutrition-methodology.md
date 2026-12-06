@@ -153,3 +153,5 @@ from the two declared components; vitamin-D equivalents are not substituted.
 AFCD DFE is used only when folic acid is explicitly zero. Incompatible food forms,
 unnamed ALA, rounded tiny-serving zeros and unreported branded micronutrients
 remain unavailable. Newly filled Base numbers identify their supplementary source.
+The Ingredients Base keeps these in the Nutrient Sources view as source overrides;
+a populated nutrient value with no override uses the note's main Nutrition source.

@@ -47,6 +47,14 @@ properties:
     displayName: Fiber g / 100 g
   note.fat_g_100g:
     displayName: Fat g / 100 g
+  note.energy_kcal_100g_source:
+    displayName: Energy source override
+  note.protein_g_100g_source:
+    displayName: Protein source override
+  note.fiber_g_100g_source:
+    displayName: Fiber source override
+  note.fat_g_100g_source:
+    displayName: Fat source override
 views:
   - type: table
     name: Ingredients
@@ -57,46 +65,12 @@ views:
       - aip_core_status
       - aip_modified_status
       - aip_food_groups
-      - aip_reference
-      - aip_reintroduction_reference
-      - aip_review_status
-      - aip_reviewed_on
-      - energy_kcal_100g
-      - energy_kcal_100g_source
-      - fat_g_100g
-      - fat_g_100g_source
-      - fiber_g_100g
-      - fiber_g_100g_source
       - nutrient_status
-      - nutrition_acquisition_end
-      - nutrition_acquisition_start
-      - nutrition_afcd_checked_on
-      - nutrition_afcd_derivation
-      - nutrition_afcd_id
-      - nutrition_basis_g
-      - nutrition_checked_on
-      - nutrition_comparison_status
-      - nutrition_dataset
-      - nutrition_energy_method
-      - nutrition_fdc_id
-      - nutrition_form
-      - nutrition_gap_filled_on
-      - nutrition_profile_type
-      - nutrition_provider
-      - nutrition_publication_date
-      - nutrition_record_id
-      - nutrition_reviewed_on
-      - nutrition_serving_g
-      - nutrition_serving_ml
+      - energy_kcal_100g
       - protein_g_100g
-      - protein_g_100g_source
-      - nutrition_source
-      - tags
-      - title
-      - type
+      - fiber_g_100g
+      - fat_g_100g
     sort:
-      - property: energy_kcal_100g_source
-        direction: ASC
       - property: aip_modified_status
         direction: ASC
       - property: aip_core_status
@@ -105,9 +79,6 @@ views:
         direction: ASC
       - property: file.name
         direction: ASC
-    columnSize:
-      note.aip_reference: 506
-      note.aip_reintroduction_reference: 503
   - type: table
     name: Excellent
     filters:
@@ -267,6 +238,23 @@ views:
       - protein_g_100g
       - fiber_g_100g
       - fat_g_100g
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Nutrient Sources
+    order:
+      - file.name
+      - nutrition_form
+      - nutrition_source
+      - energy_kcal_100g
+      - energy_kcal_100g_source
+      - protein_g_100g
+      - protein_g_100g_source
+      - fiber_g_100g
+      - fiber_g_100g_source
+      - fat_g_100g
+      - fat_g_100g_source
     sort:
       - property: file.name
         direction: ASC
