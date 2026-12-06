@@ -2,9 +2,7 @@
 title: Sugar Snap Peas
 type: ingredient
 category: legume
-aip_status: reintroduction
-aip_stage: 1
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -12,23 +10,22 @@ aip_food_groups:
 nutrient_status: partial
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Peas, sugar-snap, raw"
+nutrition_form: Peas, sugar-snap, raw
 nutrition_provider: CoFID
-nutrition_record_id: "13-143"
-nutrition_dataset: "CoFID 2021"
+nutrition_record_id: 13-143
+nutrition_dataset: CoFID 2021
 nutrition_source: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 100.0
+nutrition_serving_g: 100
 nutrition_comparison_status: single-source
-nutrition_energy_method: "CoFID calculation"
-energy_kcal_100g: 34.0
+nutrition_energy_method: CoFID calculation
+energy_kcal_100g: 34
 protein_g_100g: 3.4
 fat_g_100g: 0.2
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: Component-level independence unverified
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -37,11 +34,10 @@ aip_modified_status: allowed
 aip_core_stage: 1
 aliases:
   - health/nutrition/ingredients/sugar-snap-peas
-fuhrman_food: "Snap peas"
+fuhrman_food: Snap peas
 fuhrman_niq: 64
-fuhrman_serving: "1 cup"
-fuhrman_aip: "N"
-fuhrman_section: "Not AIP Compliant"
+fuhrman_serving: 1 cup
+fuhrman_section: Not AIP Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 aip_list_details: "Peas: Sugar Snap"
 ---

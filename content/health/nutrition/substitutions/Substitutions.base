@@ -1,0 +1,27 @@
+filters:
+  and:
+    - file.inFolder("health/nutrition/substitutions")
+    - note.type == "ingredient-substitution"
+properties:
+  note.ingredient_a:
+    displayName: Ingredient
+  note.ingredient_b:
+    displayName: Alternative
+  note.use:
+    displayName: Use
+  note.quantity_adjustment:
+    displayName: Quantity adjustment
+views:
+  - type: table
+    name: Smoothies
+    filters:
+      and:
+        - note.use == "smoothies"
+    order:
+      - ingredient_a
+      - ingredient_b
+      - use
+      - quantity_adjustment
+    sort:
+      - property: file.name
+        direction: ASC

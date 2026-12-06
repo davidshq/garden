@@ -2,8 +2,7 @@
 title: Sage
 type: ingredient
 category: herb
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: needs-review
@@ -11,11 +10,11 @@ aip_review_status: reviewed
 aip_food_groups:
   - Herbs & Spices
 nutrition_basis_g: 100
-nutrition_form: "Spices, sage, ground"
+nutrition_form: Spices, sage, ground
 nutrition_provider: USDA
 nutrition_record_id: "170935"
 nutrition_fdc_id: 170935
-nutrition_dataset: "SR Legacy; April 2018"
+nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170935/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 0.7
@@ -24,12 +23,11 @@ energy_kcal_100g: 315
 protein_g_100g: 10.6
 fiber_g_100g: 40.3
 fat_g_100g: 12.8
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: Component-level independence unverified
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -104,7 +102,7 @@ Screened 19 compatible numeric measures: protein, fat/fatty-acid totals, sugars,
 
 ## Recorded AIP assessment
 
-The allowed status is copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
 
 ## Nutrition evidence review — December 5, 2026
 

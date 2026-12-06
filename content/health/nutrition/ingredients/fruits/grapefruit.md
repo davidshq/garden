@@ -2,8 +2,7 @@
 title: Grapefruit
 type: ingredient
 category: fruit
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: needs-review
@@ -11,24 +10,23 @@ aip_review_status: reviewed
 aip_food_groups:
   - Fruits
 nutrition_basis_g: 100
-nutrition_form: "Grapefruit, raw"
+nutrition_form: Grapefruit, raw
 nutrition_provider: USDA
 nutrition_record_id: "2758977"
 nutrition_fdc_id: 2758977
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2758977/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 100.0
+nutrition_serving_g: 100
 nutrition_comparison_status: unresolved
 fiber_g_100g: 0.652
-nutrition_energy_method: "Supplementary COFID 14-384; CoFID calculation"
+nutrition_energy_method: Supplementary COFID 14-384; CoFID calculation
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: Component-level independence unverified
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2025-06-16
 nutrition_acquisition_end: 2025-06-16
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -37,18 +35,17 @@ aip_modified_status: allowed
 nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 energy_kcal_100g: 34.077
-energy_kcal_100g_source: "COFID 14-384"
+energy_kcal_100g_source: COFID 14-384
 protein_g_100g: 0.888
-protein_g_100g_source: "COFID 14-384"
+protein_g_100g_source: COFID 14-384
 fat_g_100g: 0.5
-fat_g_100g_source: "COFID 14-384"
+fat_g_100g_source: COFID 14-384
 aliases:
   - health/nutrition/ingredients/grapefruit
-fuhrman_food: "Grapefruit"
+fuhrman_food: Grapefruit
 fuhrman_niq: 19
-fuhrman_serving: "1 cup"
-fuhrman_aip: "Y"
-fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_serving: 1 cup
+fuhrman_section: Largely Autoimmune Protocol (AIP) Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 
@@ -137,7 +134,7 @@ CoFID reports pantothenate on a calcium D-pantothenate basis, separately from US
 
 ## Recorded AIP assessment
 
-The allowed status is copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
 
 ## Nutrition evidence review — December 5, 2026
 

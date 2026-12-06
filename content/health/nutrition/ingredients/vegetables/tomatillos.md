@@ -2,9 +2,7 @@
 title: Tomatillos
 type: ingredient
 category: vegetable
-aip_status: reintroduction
-aip_stage: 4
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -12,25 +10,24 @@ aip_food_groups:
 nutrient_status: partial
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Tomatillos, dehusked, raw"
+nutrition_form: Tomatillos, dehusked, raw
 nutrition_provider: USDA
 nutrition_record_id: "2727582"
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2727582/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 85.0
+nutrition_serving_g: 85
 nutrition_comparison_status: single-source
-nutrition_energy_method: "Supplementary USDA 168566; USDA reported energy; calculation method not specified"
+nutrition_energy_method: Supplementary USDA 168566; USDA reported energy; calculation method not specified
 nutrition_fdc_id: 2727582
 protein_g_100g: 1.06
 fiber_g_100g: 1.7
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "No independent matched profile established"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: No independent matched profile established
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2024-11-08
 nutrition_acquisition_end: 2024-11-12
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -40,10 +37,10 @@ aip_core_stage: 4
 aip_modified_stage: 2
 nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
-energy_kcal_100g: 32.0
-energy_kcal_100g_source: "USDA 168566"
+energy_kcal_100g: 32
+energy_kcal_100g_source: USDA 168566
 fat_g_100g: 1.02
-fat_g_100g_source: "USDA 168566"
+fat_g_100g_source: USDA 168566
 aliases:
   - health/nutrition/ingredients/tomatillos
 ---

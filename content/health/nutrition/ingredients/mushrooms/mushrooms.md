@@ -3,15 +3,13 @@ title: Mushrooms
 type: ingredient-group
 category: mushroom
 smoothie_status: excellent
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
 aip_review_status: reviewed
 aip_food_groups:
   - Vegetables
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05

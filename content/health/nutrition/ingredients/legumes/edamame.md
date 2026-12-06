@@ -2,7 +2,6 @@
 title: "Edamame"
 type: "ingredient"
 category: "legume"
-aip_status: "excluded"
 aip_source: "[[health/nutrition/h-n-fuhrman#Not AIP Compliant]]"
 aip_review_status: "pending"
 nutrient_status: "pending"
@@ -12,9 +11,9 @@ tags:
 fuhrman_food: "Edamame"
 fuhrman_niq: 104
 fuhrman_serving: "1 cup"
-fuhrman_aip: "N"
 fuhrman_section: "Not AIP Compliant"
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+aip_core_status: excluded
 ---
 
 Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Edamame**.

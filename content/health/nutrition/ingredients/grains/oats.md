@@ -2,9 +2,7 @@
 title: Oats
 type: ingredient
 category: grain
-aip_status: reintroduction
-aip_stage: 4
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -12,26 +10,25 @@ aip_food_groups:
 nutrient_status: needs-review
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Oats, whole grain, rolled, old fashioned"
+nutrition_form: Oats, whole grain, rolled, old fashioned
 nutrition_provider: USDA
 nutrition_record_id: "2346396"
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2346396/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 40.0
+nutrition_serving_g: 40
 nutrition_comparison_status: unresolved
-nutrition_energy_method: "Atwater specific factors"
+nutrition_energy_method: Atwater specific factors
 nutrition_fdc_id: 2346396
 energy_kcal_100g: 379
 protein_g_100g: 13.5
 fat_g_100g: 5.89
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: AFCD provides Australian analytical components; mixed component provenance
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2022-03-14
 nutrition_acquisition_end: 2022-03-15
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -39,17 +36,13 @@ aip_core_status: reintroduction
 aip_modified_status: reintroduction
 aip_core_stage: 4
 aip_modified_stage: 2
-
-
-
-
 nutrition_afcd_id: F006143
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
 nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 fiber_g_100g: 10.6
-fiber_g_100g_source: "USDA 169705"
+fiber_g_100g_source: USDA 169705
 aliases:
   - health/nutrition/ingredients/oats
 ---

@@ -3,7 +3,6 @@ title: Collard Greens
 type: ingredient
 category: vegetable
 smoothie_status: candidate
-aip_status: unknown
 tags:
   - nutrition
   - smoothies
@@ -30,7 +29,6 @@ nutrition_independence: "No independent matched profile established"
 nutrition_measurement_date: "Unknown; see evidence review"
 nutrition_acquisition_start: 2023-10-30
 nutrition_acquisition_end: 2024-01-02
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -43,7 +41,6 @@ aliases:
 fuhrman_food: "Collard greens"
 fuhrman_niq: 79
 fuhrman_serving: "1 cup"
-fuhrman_aip: "Y"
 fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 fuhrman_form: "Raw"

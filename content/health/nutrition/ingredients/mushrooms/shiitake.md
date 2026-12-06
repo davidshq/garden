@@ -2,11 +2,12 @@
 title: "Shiitake mushrooms"
 type: ingredient
 category: mushroom
-aip_status: unknown
 smoothie_status: unconfirmed
 nutrient_status: needs-research
 tags:
   - nutrition
+aip_core_status: unknown
+aip_review_status: pending
 ---
 
 A culinary mushroom with a dark brown cap and a thin cream-colored stem.

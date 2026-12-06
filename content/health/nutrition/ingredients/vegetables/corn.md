@@ -3,9 +3,7 @@ title: Corn
 type: ingredient
 category: vegetable
 smoothie_status: unconfirmed
-aip_status: reintroduction
-aip_stage: 4
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
   - smoothies
@@ -14,11 +12,11 @@ aip_review_status: reviewed
 aip_food_groups:
   - Grains and Pseudo-Grains
 nutrition_basis_g: 100
-nutrition_form: "Corn, sweet, yellow and white kernels,  fresh, raw"
+nutrition_form: Corn, sweet, yellow and white kernels,  fresh, raw
 nutrition_provider: USDA
 nutrition_record_id: "2710826"
 nutrition_fdc_id: 2710826
-nutrition_dataset: "Foundation; downloaded 2026-12-05"
+nutrition_dataset: Foundation; downloaded 2026-12-05
 nutrition_source: https://fdc.nal.usda.gov/food-details/2710826/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 85
@@ -27,14 +25,13 @@ energy_kcal_100g: 72.9
 protein_g_100g: 2.79
 fiber_g_100g: 2.43
 fat_g_100g: 1.63
-nutrition_energy_method: "Atwater specific factors"
+nutrition_energy_method: Atwater specific factors
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: AFCD provides Australian analytical components; mixed component provenance
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2024-05-13
 nutrition_acquisition_end: 2024-06-12
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -42,10 +39,6 @@ aip_core_status: reintroduction
 aip_modified_status: reintroduction
 aip_core_stage: 4
 aip_modified_stage: 2
-
-
-
-
 nutrition_afcd_id: F003209
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
@@ -53,13 +46,11 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/corn
-fuhrman_food: "Corn"
+fuhrman_food: Corn
 fuhrman_niq: 45
-fuhrman_serving: "1 cup"
-fuhrman_aip: "N"
-fuhrman_section: "Not AIP Compliant"
+fuhrman_serving: 1 cup
+fuhrman_section: Not AIP Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_emphasis: ["Corn"]
 ---
 
 ## Notes

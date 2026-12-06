@@ -2,13 +2,14 @@
 title: "Portobello mushrooms"
 type: ingredient
 category: mushroom
-aip_status: unknown
 smoothie_status: unconfirmed
 nutrient_status: needs-research
 tags:
   - nutrition
 aliases:
   - "Portabella mushrooms"
+aip_core_status: unknown
+aip_review_status: pending
 ---
 
 Portobello mushrooms have large brown caps. [[health/nutrition/ingredients/mushrooms/cremini|Cremini / baby bella]] are their younger form.

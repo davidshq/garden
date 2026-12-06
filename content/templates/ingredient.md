@@ -2,7 +2,8 @@
 title:
 type: ingredient
 category:
-aip_status: unknown
+aip_core_status: unknown
+aip_modified_status: unknown
 aip_review_status: pending
 nutrient_status: pending
 nutrition_comparison_status: pending

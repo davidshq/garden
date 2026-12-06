@@ -10,17 +10,18 @@ tags:
 Food sections with ingredient notes use filtered Base tables. Food lists without
 ingredient notes remain below.
 
-The AIP views use the recorded assessments with the approved Core corrections
-for Kamut, spelt, pumpkin seeds and Cape gooseberries. Earlier values remain in
-the affected notes' recorded-history properties. Separate Core and Modified
-views show protocol-specific assessments. `aip_source` links to the recorded assessment,
-not necessarily a primary source. A blank source means no assessment was recorded.
+The AIP views use `aip_core_status` and `aip_core_stage`. Existing reviewed
+assessments take precedence. Earlier classifications carried into these fields
+remain marked `aip_review_status: pending` until reviewed against Core guidance;
+they are not included in the reviewed-only views. Modified assessments remain
+separate and are not inferred from Core classifications.
+
+`aip_source` links to the recorded assessment, not necessarily a primary source.
 Existing ingredient caveats still apply, including preparation and processing.
-The section tables show the recorded S1–S4 stage alongside reviewed Core and
-Modified stages where available; a blank stage means none was recorded.
+A blank stage means none was recorded.
 
 - `allowed`: listed under Allowed Foods; included in the elimination view.
-- `reintroduction`: listed under Forbidden with a documented stage in `aip_stage`
+- `reintroduction`: listed under Forbidden with a documented stage in `aip_core_stage`
   (1–4); excluded during elimination. Lower stages come earlier in the recorded
   reintroduction order.
 - `excluded`: listed under Forbidden without a documented reintroduction stage.
@@ -48,8 +49,7 @@ Modified stages where available; a blank stage means none was recorded.
 
 The reviewed fields describe the named reference food or product. `unknown` is
 not an allowance, and a reintroduction stage is not evidence of personal tolerance.
-Approved corrections are reflected above. Source details and earlier assessments
-are recorded in each ingredient note and the research ledger.
+Approved corrections are reflected above. Source details are recorded in each ingredient note and the research ledger.
 
 ![[health/nutrition/ingredients/Ingredients.base#Current Protocol Review]]
 

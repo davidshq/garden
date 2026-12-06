@@ -2,9 +2,7 @@
 title: Runner Beans
 type: ingredient
 category: legume
-aip_status: reintroduction
-aip_stage: 1
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -12,24 +10,23 @@ aip_food_groups:
 nutrient_status: partial
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Beans, runner, boiled in unsalted water"
+nutrition_form: Beans, runner, boiled in unsalted water
 nutrition_provider: CoFID
-nutrition_record_id: "13-654"
-nutrition_dataset: "CoFID 2021"
+nutrition_record_id: 13-654
+nutrition_dataset: CoFID 2021
 nutrition_source: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 100.0
+nutrition_serving_g: 100
 nutrition_comparison_status: single-source
-nutrition_energy_method: "CoFID calculation"
-energy_kcal_100g: 16.0
+nutrition_energy_method: CoFID calculation
+energy_kcal_100g: 16
 protein_g_100g: 1.1
 fiber_g_100g: 2.2
 fat_g_100g: 0.5
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: Component-level independence unverified
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05

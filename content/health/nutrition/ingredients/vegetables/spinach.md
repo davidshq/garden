@@ -3,8 +3,7 @@ title: Spinach
 type: ingredient
 category: vegetable
 smoothie_status: excellent
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
@@ -13,11 +12,11 @@ aip_review_status: reviewed
 aip_food_groups:
   - Vegetables
 nutrition_basis_g: 100
-nutrition_form: "Spinach, baby"
+nutrition_form: Spinach, baby
 nutrition_provider: USDA
 nutrition_record_id: "1999632"
 nutrition_fdc_id: 1999632
-nutrition_dataset: "Foundation; downloaded 2026-12-05"
+nutrition_dataset: Foundation; downloaded 2026-12-05
 nutrition_source: https://fdc.nal.usda.gov/food-details/1999632/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 85
@@ -26,23 +25,18 @@ energy_kcal_100g: 20.7
 protein_g_100g: 2.85
 fiber_g_100g: 1.56
 fat_g_100g: 0.619
-nutrition_energy_method: "Atwater specific factors"
+nutrition_energy_method: Atwater specific factors
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: AFCD provides Australian analytical components; mixed component provenance
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2020-09-21
 nutrition_acquisition_end: 2021-01-25
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
-
-
-
-
 nutrition_afcd_id: F008749
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
@@ -50,13 +44,11 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/spinach
-fuhrman_food: "Spinach"
+fuhrman_food: Spinach
 fuhrman_niq: 32
-fuhrman_serving: "1 cup"
-fuhrman_aip: "Y"
-fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_serving: 1 cup
+fuhrman_section: Largely Autoimmune Protocol (AIP) Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_emphasis: ["Spinach"]
 ---
 
 ## Nutrition sources and open questions

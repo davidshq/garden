@@ -3,8 +3,7 @@ title: Collagen Peptides
 type: ingredient
 category: protein
 smoothie_status: excellent
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
@@ -13,7 +12,7 @@ aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: Vital Proteins bovine collagen peptides unflavored label reference
 nutrition_provider: Vital Proteins
-nutrition_record_id: "NIH DSLD 309503 label reference"
+nutrition_record_id: NIH DSLD 309503 label reference
 nutrition_dataset: Manufacturer label; label date unverified
 nutrition_source: https://dsld.od.nih.gov/label/309503
 nutrition_checked_on: 2026-12-05
@@ -21,19 +20,19 @@ nutrition_serving_g: 20
 nutrition_comparison_status: single-source
 energy_kcal_100g: 350
 protein_g_100g: 90
-nutrition_energy_method: "Manufacturer label (rounded)"
+nutrition_energy_method: Manufacturer label (rounded)
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "No independent matched profile established"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: No independent matched profile established
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: unknown
 aip_modified_status: unknown
-aip_food_groups: ["Protein"]
-aip_list_details: "Collagen Powder; not a complete protein."
+aip_food_groups:
+  - Protein
+aip_list_details: Collagen Powder; not a complete protein.
 ---
 
 ## Product prices

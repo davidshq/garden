@@ -2,7 +2,6 @@
 title: "Escarole"
 type: "ingredient"
 category: "vegetable"
-aip_status: "allowed"
 aip_source: "[[health/nutrition/h-n-fuhrman#Largely Autoimmune Protocol (AIP) Compliant]]"
 aip_review_status: "pending"
 nutrient_status: "needs-review"
@@ -28,9 +27,9 @@ tags:
 fuhrman_food: "Escarole"
 fuhrman_niq: 32
 fuhrman_serving: "1 cup"
-fuhrman_aip: "Y"
 fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+aip_core_status: allowed
 ---
 
 Shared raw-endive reference, rather than a cultivar-specific escarole analysis. [Health Canada groups raw escarole and endive together](https://aliments-nutrition.canada.ca/cnf-fce/serving-portion?id=2090) as Cichorium endivia (CNF food 2090); the downloaded CNF record maps it to USDA NDB 11213, the same raw-endive record used here. The serving weight is doubled from USDA’s ½ cup chopped (25 g), not from Health Canada’s 250 mL measure. [[health/nutrition/ingredients/vegetables/endive|Endive]] remains a separate note. A distinct raw-escarole profile remains a research gap; the USDA cooked-escarole record is not substituted.

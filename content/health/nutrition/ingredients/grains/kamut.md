@@ -2,7 +2,6 @@
 title: Kamut
 type: ingredient
 category: grain
-aip_status: excluded
 aip_source: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 tags:
   - nutrition
@@ -29,16 +28,11 @@ nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
 nutrition_independence: "No independent matched profile established"
 nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: excluded
 aip_modified_status: excluded
-aip_recorded_status: reintroduction
-aip_recorded_stage: 4
-aip_recorded_source: "[[health/nutrition/h-n-aip#Forbidden]]"
-aip_reconciled_on: 2026-12-05
 aliases:
   - health/nutrition/ingredients/kamut
 ---
@@ -120,7 +114,7 @@ No screened difference is treated as proof of independent agreement. Missing nut
 
 Assessment applies to the named plain food/form; added ingredients can change applicability.
 
-The approved correction is applied to `aip_status`; no reintroduction stage is assigned. The earlier assessment is retained in `aip_recorded_status`, optional `aip_recorded_stage` and `aip_recorded_source`.
+The approved correction is applied to `aip_core_status`; no reintroduction stage is assigned.
 
 ## AFCD follow-up — December 5, 2026
 

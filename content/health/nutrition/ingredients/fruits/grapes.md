@@ -2,8 +2,7 @@
 title: Grapes
 type: ingredient
 category: fruit
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: needs-review
@@ -11,26 +10,25 @@ aip_review_status: reviewed
 aip_food_groups:
   - Fruits
 nutrition_basis_g: 100
-nutrition_form: "Grapes, red, seedless, raw"
+nutrition_form: Grapes, red, seedless, raw
 nutrition_provider: USDA
 nutrition_record_id: "2346412"
 nutrition_fdc_id: 2346412
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2346412/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 140.0
+nutrition_serving_g: 140
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 77.2
 protein_g_100g: 0.914
 fat_g_100g: 0.164
-nutrition_energy_method: "Atwater specific factors"
+nutrition_energy_method: Atwater specific factors
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: Component-level independence unverified
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2021-04-20
 nutrition_acquisition_end: 2022-01-13
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -38,13 +36,11 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/grapes
-fuhrman_food: "Grapes"
+fuhrman_food: Grapes
 fuhrman_niq: 19
-fuhrman_serving: "1 cup"
-fuhrman_aip: "Y"
-fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_serving: 1 cup
+fuhrman_section: Largely Autoimmune Protocol (AIP) Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_emphasis: ["Grapes"]
 ---
 
 ## Nutrients
@@ -124,7 +120,7 @@ CoFID reports pantothenate on a calcium D-pantothenate basis, separately from US
 
 ## Recorded AIP assessment
 
-The allowed status is copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
 
 ## Nutrition evidence review — December 5, 2026
 

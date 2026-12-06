@@ -2,8 +2,7 @@
 title: Leek
 type: ingredient
 category: vegetable
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: needs-review
@@ -11,25 +10,24 @@ aip_review_status: reviewed
 aip_food_groups:
   - Vegetables
 nutrition_basis_g: 100
-nutrition_form: "Leeks, bulb and greens, root removed, raw"
+nutrition_form: Leeks, bulb and greens, root removed, raw
 nutrition_provider: USDA
 nutrition_record_id: "2727584"
 nutrition_fdc_id: 2727584
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2727584/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 85.0
+nutrition_serving_g: 85
 nutrition_comparison_status: unresolved
 protein_g_100g: 1.47
-fiber_g_100g: 3.0
-nutrition_energy_method: "Supplementary USDA 169246; USDA reported energy; calculation method not specified"
+fiber_g_100g: 3
+nutrition_energy_method: Supplementary USDA 169246; USDA reported energy; calculation method not specified
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: Component-level independence unverified
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2024-11-08
 nutrition_acquisition_end: 2025-01-13
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -37,10 +35,10 @@ aip_core_status: allowed
 aip_modified_status: allowed
 nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
-energy_kcal_100g: 61.0
-energy_kcal_100g_source: "USDA 169246"
+energy_kcal_100g: 61
+energy_kcal_100g_source: USDA 169246
 fat_g_100g: 0.3
-fat_g_100g_source: "USDA 169246"
+fat_g_100g_source: USDA 169246
 aliases:
   - health/nutrition/ingredients/leek
 ---
@@ -129,7 +127,7 @@ B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA r
 
 ## Recorded AIP assessment
 
-The allowed status is copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
 
 ## Nutrition evidence review — December 5, 2026
 

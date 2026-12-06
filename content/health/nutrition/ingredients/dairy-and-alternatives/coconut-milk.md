@@ -2,8 +2,7 @@
 title: Coconut Milk
 type: ingredient
 category: non-dairy
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: needs-review
@@ -11,11 +10,11 @@ aip_review_status: reviewed
 aip_food_groups:
   - Non-Dairy
 nutrition_basis_g: 100
-nutrition_form: "Nuts, coconut milk, canned (liquid expressed from grated meat and water)"
+nutrition_form: Nuts, coconut milk, canned (liquid expressed from grated meat and water)
 nutrition_provider: USDA
 nutrition_record_id: "170173"
 nutrition_fdc_id: 170173
-nutrition_dataset: "SR Legacy; downloaded 2026-12-05"
+nutrition_dataset: SR Legacy; downloaded 2026-12-05
 nutrition_source: https://fdc.nal.usda.gov/food-details/170173/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 15
@@ -23,29 +22,25 @@ nutrition_comparison_status: unresolved
 energy_kcal_100g: 197
 protein_g_100g: 2.02
 fat_g_100g: 21.3
-nutrition_energy_method: "USDA reported; method unspecified"
+nutrition_energy_method: USDA reported; method unspecified
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: AFCD provides Australian analytical components; mixed component provenance
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
-
-
-
 nutrition_afcd_id: F002991
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
 nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 fiber_g_100g: 0.4
-fiber_g_100g_source: "COFID 14-889"
+fiber_g_100g_source: COFID 14-889
 aliases:
-  - "health/nutrition/ingredients/coconut-milk"
+  - health/nutrition/ingredients/coconut-milk
 ---
 
 ## Nutrients
@@ -129,7 +124,7 @@ B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA r
 
 ## Recorded AIP assessment
 
-Status and any stage are copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against Core or Modified guidance. The broad allowed listing does not assess every branded formulation or its additives. AIP review remains pending.
+Status and any stage are copied from [[h-n-aip|the existing AIP list]], not independently verified against Core or Modified guidance. The broad allowed listing does not assess every branded formulation or its additives. AIP review remains pending.
 
 ## Branded beverage reference
 

@@ -2,11 +2,12 @@
 title: "King oyster mushrooms"
 type: ingredient
 category: mushroom
-aip_status: unknown
 smoothie_status: unconfirmed
 nutrient_status: needs-research
 tags:
   - nutrition
+aip_core_status: unknown
+aip_review_status: pending
 ---
 
 A separate ingredient entry from [[health/nutrition/ingredients/mushrooms/oyster|oyster mushrooms]]. Species identification and a matching food-composition reference remain to be researched.

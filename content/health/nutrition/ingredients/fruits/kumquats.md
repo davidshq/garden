@@ -2,7 +2,6 @@
 title: "Kumquats"
 type: "ingredient"
 category: "fruit"
-aip_status: "allowed"
 aip_source: "[[health/nutrition/h-n-fuhrman#Largely Autoimmune Protocol (AIP) Compliant]]"
 aip_review_status: "pending"
 nutrient_status: "partial"
@@ -28,9 +27,9 @@ tags:
 fuhrman_food: "Kumquats"
 fuhrman_niq: 4.8
 fuhrman_serving: "1 item"
-fuhrman_aip: "Y"
 fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+aip_core_status: allowed
 ---
 
 Raw edible fruit; USDA’s serving excludes refuse.

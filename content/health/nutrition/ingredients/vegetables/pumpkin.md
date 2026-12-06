@@ -2,8 +2,7 @@
 title: Pumpkin
 type: ingredient
 category: vegetable
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: needs-review
@@ -11,27 +10,26 @@ aip_review_status: reviewed
 aip_food_groups:
   - Vegetables
 nutrition_basis_g: 100
-nutrition_form: "Squash, pie pumpkin, peeled, seeded, raw"
+nutrition_form: Squash, pie pumpkin, peeled, seeded, raw
 nutrition_provider: USDA
 nutrition_record_id: "2727578"
 nutrition_fdc_id: 2727578
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2727578/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 85.0
+nutrition_serving_g: 85
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 30.2
 protein_g_100g: 0.854
 fiber_g_100g: 2.3
 fat_g_100g: 0.21
-nutrition_energy_method: "Atwater specific factors"
+nutrition_energy_method: Atwater specific factors
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: Component-level independence unverified
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2024-09-20
 nutrition_acquisition_end: 2024-10-08
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -39,11 +37,10 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/pumpkin
-fuhrman_food: "Pumpkin"
+fuhrman_food: Pumpkin
 fuhrman_niq: 45
-fuhrman_serving: "1 cup"
-fuhrman_aip: "Y"
-fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_serving: 1 cup
+fuhrman_section: Largely Autoimmune Protocol (AIP) Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 
@@ -128,7 +125,7 @@ B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA r
 
 ## Recorded AIP assessment
 
-The allowed status is copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
 
 ## Nutrition evidence review — December 5, 2026
 

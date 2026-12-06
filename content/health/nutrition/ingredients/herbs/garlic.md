@@ -3,8 +3,7 @@ title: Garlic
 type: ingredient
 category: herb
 smoothie_status: deferred
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
@@ -13,36 +12,31 @@ aip_review_status: reviewed
 aip_food_groups:
   - Herbs & Spices
 nutrition_basis_g: 100
-nutrition_form: "Garlic, raw"
+nutrition_form: Garlic, raw
 nutrition_provider: USDA
 nutrition_record_id: "1104647"
 nutrition_fdc_id: 1104647
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/1104647/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 85.0
+nutrition_serving_g: 85
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 143
 protein_g_100g: 6.62
 fiber_g_100g: 2.7
 fat_g_100g: 0.38
-nutrition_energy_method: "USDA reported; method unspecified"
+nutrition_energy_method: USDA reported; method unspecified
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: AFCD provides Australian analytical components; mixed component provenance
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2020-03-18
 nutrition_acquisition_end: 2020-03-24
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
-
-
-
-
 nutrition_afcd_id: F004193
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05

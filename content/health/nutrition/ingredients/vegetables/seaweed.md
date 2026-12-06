@@ -2,8 +2,7 @@
 title: Seaweed
 type: ingredient
 category: vegetable
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -11,25 +10,24 @@ aip_food_groups:
 nutrient_status: needs-review
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Seaweed, irishmoss, raw"
+nutrition_form: Seaweed, irishmoss, raw
 nutrition_provider: USDA
 nutrition_record_id: "168456"
-nutrition_dataset: "SR Legacy; April 2018"
+nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/168456/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 10.0
+nutrition_serving_g: 10
 nutrition_comparison_status: unresolved
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 168456
-energy_kcal_100g: 49.0
+energy_kcal_100g: 49
 protein_g_100g: 1.51
 fiber_g_100g: 1.3
 fat_g_100g: 0.16
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: Component-level independence unverified
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05

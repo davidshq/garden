@@ -2,7 +2,6 @@
 title: "White button mushrooms"
 type: ingredient
 category: mushroom
-aip_status: unknown
 smoothie_status: unconfirmed
 nutrient_status: complete
 nutrition_basis_g: 100
@@ -35,6 +34,8 @@ tags:
   - nutrition
 aliases:
   - "Button mushrooms"
+aip_core_status: unknown
+aip_review_status: pending
 ---
 
 White button mushrooms are one of the products recorded in the [[health/nutrition/h-n-mushrooms#Options|mushroom options]]. The existing nutrient reference is specifically white button.

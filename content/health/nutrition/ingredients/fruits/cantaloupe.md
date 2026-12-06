@@ -2,8 +2,7 @@
 title: Cantaloupe
 type: ingredient
 category: fruit
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: complete
@@ -11,36 +10,31 @@ aip_review_status: reviewed
 aip_food_groups:
   - Fruits
 nutrition_basis_g: 100
-nutrition_form: "Melons, cantaloupe, raw"
+nutrition_form: Melons, cantaloupe, raw
 nutrition_provider: USDA
 nutrition_record_id: "746770"
 nutrition_fdc_id: 746770
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/746770/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 140.0
+nutrition_serving_g: 140
 nutrition_comparison_status: unresolved
-energy_kcal_100g: 34.0
+energy_kcal_100g: 34
 protein_g_100g: 0.82
 fiber_g_100g: 0.8
 fat_g_100g: 0.18
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: AFCD provides Australian analytical components; mixed component provenance
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2000-08-27
 nutrition_acquisition_end: 2001-08-13
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
-
-
-
-
 nutrition_afcd_id: F005519
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
@@ -48,13 +42,11 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/cantaloupe
-fuhrman_food: "Melons (watermelon, honeydew, cantaloupe)"
+fuhrman_food: Melons (watermelon, honeydew, cantaloupe)
 fuhrman_niq: 19
-fuhrman_serving: "1 cup"
-fuhrman_aip: "Y"
-fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_serving: 1 cup
+fuhrman_section: Largely Autoimmune Protocol (AIP) Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_emphasis: ["Melons (watermelon, honeydew, cantaloupe)"]
 ---
 
 ## Nutrients
@@ -149,7 +141,7 @@ CoFID reports pantothenate on a calcium D-pantothenate basis, separately from US
 
 ## Recorded AIP assessment
 
-The allowed status is copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
 
 ## Nutrition evidence review — December 5, 2026
 

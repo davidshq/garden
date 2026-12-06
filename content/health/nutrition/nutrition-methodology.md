@@ -98,8 +98,11 @@ evidence outcome remains unresolved.
 
 The current protocol views use `aip_core_status`, `aip_core_stage`,
 `aip_modified_status` and `aip_modified_stage`, with external references and
-`aip_reviewed_on`. Original `aip_status`, `aip_stage` and `aip_source` remain the
-historical assessment. A reviewed `unknown` is not allowance, and a missing stage
+`aip_reviewed_on`. Where no Core assessment existed, the earlier classification
+and stage were carried into the Core fields with `aip_review_status: pending`.
+These entries retain their recorded `aip_source` and are excluded from reviewed-only
+views. Existing reviewed assessments and Modified fields are unchanged.
+A reviewed `unknown` is not allowance, and a missing stage
 is not inferred from a related food. Protocol publishers' food lists are guidance;
 they do not establish personal tolerance or clinical efficacy.
 
@@ -113,10 +116,8 @@ from the primary profile and Base numbers. Numeric differences use unrounded
 source values; mg EPA/DHA are converted to g. Missing/qualified primary values
 are not converted to exact zeros.
 
-After an approved classification correction, `aip_status`, optional `aip_stage`
-and `aip_source` reflect the adopted Core assessment. Earlier values are retained
-in `aip_recorded_status`, `aip_recorded_stage` and `aip_recorded_source`, with
-`aip_reconciled_on`. Current Core/Modified fields remain separate. In particular,
+Approved classification corrections are reflected in `aip_core_status` and
+`aip_modified_status`, with their corresponding stage fields. In particular,
 regular Ribes gooseberries and Cape gooseberries are distinct ingredient notes.
 
 ## Filling missing nutrient entries

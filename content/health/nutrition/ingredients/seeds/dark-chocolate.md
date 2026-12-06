@@ -2,7 +2,6 @@
 title: "Dark Chocolate"
 type: "ingredient"
 category: "seed"
-aip_status: "excluded"
 aip_source: "[[health/nutrition/h-n-fuhrman#Not AIP Compliant]]"
 aip_review_status: "pending"
 nutrient_status: "partial"
@@ -22,17 +21,16 @@ tags:
 fuhrman_food: "Dark chocolate, 85-100% cocoa"
 fuhrman_niq: 7
 fuhrman_serving: "1.5 oz"
-fuhrman_aip: "N"
 fuhrman_section: "Not AIP Compliant"
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 fuhrman_form: "85-100% cocoa"
 fuhrman_alt_food: "Dark chocolate, 65-80% cocoa"
 fuhrman_alt_niq: 6
 fuhrman_alt_serving: "1.5 oz"
-fuhrman_alt_aip: "N"
 fuhrman_alt_section: "Not AIP Compliant"
 fuhrman_alt_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 fuhrman_alt_form: "65-80% cocoa"
+aip_core_status: excluded
 ---
 
 Separate label examples cover **85% cocoa** and **70% cocoa**. These are individual UK formulations within the Fuhrman table’s 85–100% and 65–80% ranges; neither represents an entire range. They are separate from [[health/nutrition/ingredients/seeds/cocoa|unsweetened cocoa powder]].

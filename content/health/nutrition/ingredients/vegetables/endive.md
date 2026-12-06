@@ -2,7 +2,6 @@
 title: "Endive"
 type: "ingredient"
 category: "vegetable"
-aip_status: "allowed"
 aip_source: "[[health/nutrition/h-n-fuhrman#Largely Autoimmune Protocol (AIP) Compliant]]"
 aip_review_status: "pending"
 nutrient_status: "partial"
@@ -28,9 +27,9 @@ tags:
 fuhrman_food: "Endive"
 fuhrman_niq: 32
 fuhrman_serving: "1 cup"
-fuhrman_aip: "Y"
 fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+aip_core_status: allowed
 ---
 
 Raw endive reference. USDA lists ½ cup chopped as 25 g; the 1-cup column doubles that weight. This is separate from [[health/nutrition/ingredients/vegetables/chicory|chicory]].

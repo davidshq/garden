@@ -2,9 +2,7 @@
 title: Chestnuts
 type: ingredient
 category: nut
-aip_status: reintroduction
-aip_stage: 2
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -12,24 +10,23 @@ aip_food_groups:
 nutrient_status: needs-review
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Nuts, chestnuts, european, raw, peeled"
+nutrition_form: Nuts, chestnuts, european, raw, peeled
 nutrition_provider: USDA
 nutrition_record_id: "170575"
-nutrition_dataset: "SR Legacy; April 2018"
+nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170575/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 28.35
 nutrition_comparison_status: unresolved
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 170575
 energy_kcal_100g: 196
 protein_g_100g: 1.63
 fat_g_100g: 1.25
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: AFCD provides Australian analytical components; mixed component provenance
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -37,10 +34,6 @@ aip_core_status: reintroduction
 aip_modified_status: reintroduction
 aip_core_stage: 2
 aip_modified_stage: 1
-
-
-
-
 nutrition_afcd_id: F006095
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05

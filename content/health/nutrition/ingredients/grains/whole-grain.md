@@ -2,7 +2,6 @@
 title: "100% Whole Grain"
 type: "ingredient"
 category: "grain"
-aip_status: "excluded"
 aip_source: "[[health/nutrition/h-n-fuhrman#Not AIP Compliant]]"
 aip_review_status: "pending"
 nutrient_status: "pending"
@@ -12,9 +11,9 @@ tags:
 fuhrman_food: "100% whole grain"
 fuhrman_niq: 7
 fuhrman_serving: "1 item"
-fuhrman_aip: "N"
 fuhrman_section: "Not AIP Compliant"
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+aip_core_status: excluded
 ---
 
 Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **100% whole grain**.

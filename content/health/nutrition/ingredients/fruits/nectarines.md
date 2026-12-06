@@ -2,8 +2,7 @@
 title: Nectarines
 type: ingredient
 category: fruit
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: needs-review
@@ -11,27 +10,26 @@ aip_review_status: reviewed
 aip_food_groups:
   - Fruits
 nutrition_basis_g: 100
-nutrition_form: "Nectarines, raw"
+nutrition_form: Nectarines, raw
 nutrition_provider: USDA
 nutrition_record_id: "327357"
 nutrition_fdc_id: 327357
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/327357/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 140.0
+nutrition_serving_g: 140
 nutrition_comparison_status: unresolved
-energy_kcal_100g: 39.0
+energy_kcal_100g: 39
 protein_g_100g: 1.06
 fiber_g_100g: 1.5
 fat_g_100g: 0.28
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: Component-level independence unverified
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2000-07-15
 nutrition_acquisition_end: 2001-07-30
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -41,11 +39,10 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/nectarines
-fuhrman_food: "Peaches or nectarines"
+fuhrman_food: Peaches or nectarines
 fuhrman_niq: 19
-fuhrman_serving: "1 item"
-fuhrman_aip: "Y"
-fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_serving: 1 item
+fuhrman_section: Largely Autoimmune Protocol (AIP) Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 
@@ -140,7 +137,7 @@ CoFID reports pantothenate on a calcium D-pantothenate basis, separately from US
 
 ## Recorded AIP assessment
 
-The allowed status is copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
 
 ## Nutrition evidence review — December 5, 2026
 

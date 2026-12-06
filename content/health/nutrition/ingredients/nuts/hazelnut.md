@@ -2,9 +2,7 @@
 title: Hazelnut
 type: ingredient
 category: nut
-aip_status: reintroduction
-aip_stage: 2
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -12,15 +10,15 @@ aip_food_groups:
 nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Nuts, hazelnuts or filberts, raw"
+nutrition_form: Nuts, hazelnuts or filberts, raw
 nutrition_provider: USDA
 nutrition_record_id: "2515375"
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2515375/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 30.0
+nutrition_serving_g: 30
 nutrition_comparison_status: unresolved
-nutrition_energy_method: "Atwater specific factors"
+nutrition_energy_method: Atwater specific factors
 nutrition_fdc_id: 2515375
 energy_kcal_100g: 602
 protein_g_100g: 13.5
@@ -28,11 +26,10 @@ fiber_g_100g: 8.41
 fat_g_100g: 53.5
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: AFCD provides Australian analytical components; mixed component provenance
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2022-09-26
 nutrition_acquisition_end: 2022-10-07
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -40,10 +37,6 @@ aip_core_status: reintroduction
 aip_modified_status: reintroduction
 aip_core_stage: 2
 aip_modified_stage: 1
-
-
-
-
 nutrition_afcd_id: F006098
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
@@ -51,11 +44,10 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/hazelnut
-fuhrman_food: "Cashews, almonds, pistachios, pecans, hazelnuts, or Brazil nuts"
+fuhrman_food: Cashews, almonds, pistachios, pecans, hazelnuts, or Brazil nuts
 fuhrman_niq: 104
-fuhrman_serving: "1 cup"
-fuhrman_aip: "N"
-fuhrman_section: "Not AIP Compliant"
+fuhrman_serving: 1 cup
+fuhrman_section: Not AIP Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 

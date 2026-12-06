@@ -2,9 +2,7 @@
 title: Ashwagandha
 type: ingredient
 category: supplement
-aip_status: reintroduction
-aip_stage: 4
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 aip_food_groups:
   - Nightshade Vegetables
 tags:
@@ -12,21 +10,20 @@ tags:
 nutrient_status: needs-review
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Frontier Co-op ashwagandha root powder, Withania somnifera"
-nutrition_provider: "Frontier Co-op / HerbsPro label transcription"
-nutrition_record_id: "SKU 1329; UPC 089836013293"
-nutrition_dataset: "Named product label; checked December 2026"
+nutrition_form: Frontier Co-op ashwagandha root powder, Withania somnifera
+nutrition_provider: Frontier Co-op / HerbsPro label transcription
+nutrition_record_id: SKU 1329; UPC 089836013293
+nutrition_dataset: Named product label; checked December 2026
 nutrition_source: https://wholesale.frontiercoop.com/products/frontier-co-op-ashwagandha-root-powder-1-lb
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 2.1
-nutrition_energy_method: "Rounded manufacturer label"
+nutrition_energy_method: Rounded manufacturer label
 nutrition_comparison_status: single-source
 energy_kcal_100g: 238.09523809523807
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "No independent matched profile established"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: No independent matched profile established
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -36,7 +33,7 @@ aip_core_stage: 4
 aip_modified_stage: 2
 aliases:
   - health/nutrition/ingredients/ashwagandha
-aip_list_details: "Ashwaganda"
+aip_list_details: Ashwaganda
 ---
 
 ## Nutrients

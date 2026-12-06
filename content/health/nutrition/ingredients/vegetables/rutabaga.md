@@ -2,8 +2,7 @@
 title: Rutabaga
 type: ingredient
 category: vegetable
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: complete
@@ -11,50 +10,44 @@ aip_review_status: reviewed
 aip_food_groups:
   - Vegetables
 nutrition_basis_g: 100
-nutrition_form: "Rutabaga, peeled, raw"
+nutrition_form: Rutabaga, peeled, raw
 nutrition_provider: USDA
 nutrition_record_id: "2727580"
 nutrition_fdc_id: 2727580
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2727580/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 85.0
+nutrition_serving_g: 85
 nutrition_comparison_status: unresolved
 protein_g_100g: 0.888
 fiber_g_100g: 2.9
-nutrition_energy_method: "Supplementary USDA 168454; USDA reported energy; calculation method not specified"
+nutrition_energy_method: Supplementary USDA 168454; USDA reported energy; calculation method not specified
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: AFCD provides Australian analytical components; mixed component provenance
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2024-11-08
 nutrition_acquisition_end: 2025-01-07
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
-
-
-
-
 nutrition_afcd_id: F009021
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
 nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
-energy_kcal_100g: 37.0
-energy_kcal_100g_source: "USDA 168454"
+energy_kcal_100g: 37
+energy_kcal_100g_source: USDA 168454
 fat_g_100g: 0.16
-fat_g_100g_source: "USDA 168454"
+fat_g_100g_source: USDA 168454
 aliases:
   - health/nutrition/ingredients/rutabaga
-fuhrman_food: "Rutabaga"
+fuhrman_food: Rutabaga
 fuhrman_niq: 45
-fuhrman_serving: "1 cup"
-fuhrman_aip: "Y"
-fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_serving: 1 cup
+fuhrman_section: Largely Autoimmune Protocol (AIP) Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 
@@ -145,7 +138,7 @@ B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA r
 
 ## Recorded AIP assessment
 
-The allowed status is copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
 
 ## Nutrition evidence review — December 5, 2026
 

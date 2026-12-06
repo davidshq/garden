@@ -2,8 +2,7 @@
 title: Papaya
 type: ingredient
 category: fruit
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: needs-review
@@ -11,25 +10,24 @@ aip_review_status: reviewed
 aip_food_groups:
   - Fruits
 nutrition_basis_g: 100
-nutrition_form: "Papayas, raw"
+nutrition_form: Papayas, raw
 nutrition_provider: USDA
 nutrition_record_id: "169926"
 nutrition_fdc_id: 169926
-nutrition_dataset: "SR Legacy; April 2018"
+nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/169926/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 157.0
+nutrition_serving_g: 157
 nutrition_comparison_status: unresolved
-energy_kcal_100g: 43.0
+energy_kcal_100g: 43
 protein_g_100g: 0.47
 fiber_g_100g: 1.7
 fat_g_100g: 0.26
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: Component-level independence unverified
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -39,11 +37,10 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/papaya
-fuhrman_food: "Papaya"
+fuhrman_food: Papaya
 fuhrman_niq: 19
-fuhrman_serving: "1 cup"
-fuhrman_aip: "Y"
-fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_serving: 1 cup
+fuhrman_section: Largely Autoimmune Protocol (AIP) Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 
@@ -136,7 +133,7 @@ CoFID reports pantothenate on a calcium D-pantothenate basis, separately from US
 
 ## Recorded AIP assessment
 
-The allowed status is copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
 
 ## Nutrition evidence review — December 5, 2026
 

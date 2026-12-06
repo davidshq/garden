@@ -2,8 +2,7 @@
 title: Coconut Yogurt
 type: ingredient
 category: non-dairy
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 aip_food_groups:
   - Non-Dairy
 tags:
@@ -11,30 +10,29 @@ tags:
 nutrient_status: needs-review
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "So Delicious unsweetened plain coconutmilk yogurt alternative"
-nutrition_provider: "So Delicious"
-nutrition_record_id: "manufacturer US unsweetened plain; 170-g serving"
-nutrition_dataset: "Named product label; checked December 2026"
+nutrition_form: So Delicious unsweetened plain coconutmilk yogurt alternative
+nutrition_provider: So Delicious
+nutrition_record_id: manufacturer US unsweetened plain; 170-g serving
+nutrition_dataset: Named product label; checked December 2026
 nutrition_source: https://www.sodeliciousdairyfree.com/dairy-free-foods/dairy-free-yogurt-alternatives/coconutmilk-yogurt/unsweetened-plain/
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 170
-nutrition_energy_method: "Rounded manufacturer label"
+nutrition_energy_method: Rounded manufacturer label
 nutrition_comparison_status: single-source
 energy_kcal_100g: 52.94117647058823
 fiber_g_100g: 1.1764705882352942
 fat_g_100g: 3.5294117647058822
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "No independent matched profile established"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: No independent matched profile established
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: unknown
 aip_modified_status: unknown
 aliases:
-  - "health/nutrition/ingredients/coconut-yogurt"
+  - health/nutrition/ingredients/coconut-yogurt
 ---
 
 ## Nutrients

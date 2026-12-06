@@ -2,9 +2,7 @@
 title: Rice
 type: ingredient
 category: grain
-aip_status: reintroduction
-aip_stage: 4
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -12,15 +10,15 @@ aip_food_groups:
 nutrient_status: needs-review
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Rice, white, long grain, unenriched, raw"
+nutrition_form: Rice, white, long grain, unenriched, raw
 nutrition_provider: USDA
 nutrition_record_id: "2512381"
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2512381/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 45.0
+nutrition_serving_g: 45
 nutrition_comparison_status: unresolved
-nutrition_energy_method: "Atwater specific factors"
+nutrition_energy_method: Atwater specific factors
 nutrition_fdc_id: 2512381
 energy_kcal_100g: 370
 protein_g_100g: 7.04
@@ -28,11 +26,10 @@ fiber_g_100g: 0.149
 fat_g_100g: 1.03
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: Component-level independence unverified
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2022-06-29
 nutrition_acquisition_end: 2022-07-06
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05

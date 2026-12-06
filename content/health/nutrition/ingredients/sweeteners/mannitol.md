@@ -2,8 +2,7 @@
 title: Mannitol
 type: ingredient
 category: sweetener
-aip_status: excluded
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 aip_food_groups:
   - Artificial Sweeteners
 tags:
@@ -11,21 +10,20 @@ tags:
 nutrient_status: partial
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "BulkSupplements pure mannitol powder reference"
-nutrition_provider: "NIH DSLD / FDA factor"
-nutrition_record_id: "NIH DSLD 311031; 3-g declared mannitol serving"
-nutrition_dataset: "Named product label; checked December 2026"
+nutrition_form: BulkSupplements pure mannitol powder reference
+nutrition_provider: NIH DSLD / FDA factor
+nutrition_record_id: NIH DSLD 311031; 3-g declared mannitol serving
+nutrition_dataset: Named product label; checked December 2026
 nutrition_source: https://dsld.od.nih.gov/label/311031
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 3
-nutrition_energy_method: "FDA mannitol factor, 1.6 kcal/g; calculated"
+nutrition_energy_method: FDA mannitol factor, 1.6 kcal/g; calculated
 nutrition_comparison_status: single-source
-energy_kcal_100g: 160.0
+energy_kcal_100g: 160
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "No independent matched profile established"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: No independent matched profile established
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05

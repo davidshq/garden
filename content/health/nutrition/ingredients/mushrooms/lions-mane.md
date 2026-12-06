@@ -2,13 +2,14 @@
 title: "Lion’s mane mushrooms"
 type: ingredient
 category: mushroom
-aip_status: unknown
 smoothie_status: unconfirmed
 nutrient_status: needs-research
 tags:
   - nutrition
 aliases:
   - "Lion's mane mushrooms"
+aip_core_status: unknown
+aip_review_status: pending
 ---
 
 Listed in the [[health/nutrition/h-n-mushrooms#Ingredients|MUD/WTR ingredient notes]].

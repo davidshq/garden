@@ -2,8 +2,7 @@
 title: Bulgur
 type: ingredient
 category: grain
-aip_status: excluded
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -11,15 +10,15 @@ aip_food_groups:
 nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Bulgur, dry, raw"
+nutrition_form: Bulgur, dry, raw
 nutrition_provider: USDA
 nutrition_record_id: "2710820"
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2710820/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 45.0
+nutrition_serving_g: 45
 nutrition_comparison_status: unresolved
-nutrition_energy_method: "Atwater specific factors"
+nutrition_energy_method: Atwater specific factors
 nutrition_fdc_id: 2710820
 energy_kcal_100g: 349
 protein_g_100g: 11.8
@@ -27,20 +26,15 @@ fiber_g_100g: 11.7
 fat_g_100g: 2.42
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: AFCD provides Australian analytical components; mixed component provenance
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2023-12-17
 nutrition_acquisition_end: 2024-01-05
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: excluded
 aip_modified_status: excluded
-
-
-
-
 nutrition_afcd_id: F001929
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
@@ -48,7 +42,7 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/bulgur
-aip_list_details: "Bulger"
+aip_list_details: Bulger
 ---
 
 ## Nutrients

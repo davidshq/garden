@@ -2,8 +2,7 @@
 title: Red Wine Vinegar
 type: ingredient
 category: vinegar
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -11,25 +10,24 @@ aip_food_groups:
 nutrient_status: partial
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Vinegar, red wine"
+nutrition_form: Vinegar, red wine
 nutrition_provider: USDA
 nutrition_record_id: "172240"
-nutrition_dataset: "SR Legacy; April 2018"
+nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/172240/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 14.9
 nutrition_comparison_status: single-source
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 172240
-energy_kcal_100g: 19.0
+energy_kcal_100g: 19
 protein_g_100g: 0.04
-fiber_g_100g: 0.0
-fat_g_100g: 0.0
+fiber_g_100g: 0
+fat_g_100g: 0
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "No independent matched profile established"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: No independent matched profile established
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05

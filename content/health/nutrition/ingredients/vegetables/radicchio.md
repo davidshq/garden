@@ -2,8 +2,7 @@
 title: Radicchio
 type: ingredient
 category: vegetable
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: partial
@@ -11,27 +10,26 @@ aip_review_status: reviewed
 aip_food_groups:
   - Vegetables
 nutrition_basis_g: 100
-nutrition_form: "Radicchio, raw"
+nutrition_form: Radicchio, raw
 nutrition_provider: USDA
 nutrition_record_id: "2747664"
 nutrition_fdc_id: 2747664
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2747664/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 100.0
+nutrition_serving_g: 100
 nutrition_comparison_status: single-source
 energy_kcal_100g: 26.4
 protein_g_100g: 1.31
 fiber_g_100g: 2.11
 fat_g_100g: 0.143
-nutrition_energy_method: "Atwater general factors"
+nutrition_energy_method: Atwater general factors
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "No independent matched profile established"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: No independent matched profile established
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2024-11-08
 nutrition_acquisition_end: 2025-02-07
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -41,11 +39,10 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/radicchio
-fuhrman_food: "Radicchio"
+fuhrman_food: Radicchio
 fuhrman_niq: 60
-fuhrman_serving: "1 cup"
-fuhrman_aip: "Y"
-fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_serving: 1 cup
+fuhrman_section: Largely Autoimmune Protocol (AIP) Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 
@@ -115,7 +112,7 @@ No compatible CoFID comparison selected. Seek another national database, a match
 
 ## Recorded AIP assessment
 
-The allowed status is copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
 
 ## Nutrition evidence review — December 5, 2026
 

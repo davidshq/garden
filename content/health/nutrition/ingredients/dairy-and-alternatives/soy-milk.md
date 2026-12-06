@@ -2,7 +2,6 @@
 title: "Soy Milk"
 type: "ingredient"
 category: "non-dairy"
-aip_status: "excluded"
 aip_source: "[[health/nutrition/h-n-fuhrman#Not AIP Compliant]]"
 aip_review_status: "pending"
 nutrient_status: "partial"
@@ -27,12 +26,12 @@ tags:
 fuhrman_food: "Soy, hemp, or almond milk (unsweetened)"
 fuhrman_niq: 15
 fuhrman_serving: "1 cup"
-fuhrman_aip: "N"
 fuhrman_section: "Not AIP Compliant"
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 fuhrman_form: "Unsweetened"
 aliases:
   - "health/nutrition/ingredients/soy-milk"
+aip_core_status: excluded
 ---
 
 Unsweetened, plain, shelf-stable beverage reference. This is separate from [[health/nutrition/ingredients/legumes/soy-beans|soy beans]]. Brand, fortification and refrigeration can change the profile.

@@ -2,7 +2,6 @@
 title: Pumpkin Seeds
 type: ingredient
 category: seed
-aip_status: reintroduction
 aip_source: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 tags:
   - nutrition
@@ -31,17 +30,12 @@ nutrition_independence: "AFCD provides Australian analytical components; mixed c
 nutrition_measurement_date: "Unknown; see evidence review"
 nutrition_acquisition_start: 2022-10-21
 nutrition_acquisition_end: 2022-10-28
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction
 aip_modified_status: allowed
 aip_core_stage: 2
-aip_recorded_status: excluded
-aip_recorded_source: "[[health/nutrition/h-n-aip#Forbidden]]"
-aip_reconciled_on: 2026-12-05
-aip_stage: 2
 
 
 
@@ -56,10 +50,8 @@ aliases:
 fuhrman_food: "Sunflower, pumpkin, or sesame seeds"
 fuhrman_niq: 136
 fuhrman_serving: "1 cup"
-fuhrman_aip: "N"
 fuhrman_section: "Not AIP Compliant"
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_emphasis: ["Sunflower, pumpkin, or sesame seeds"]
 ---
 
 ## Nutrients
@@ -160,7 +152,7 @@ Reviewed **5 flagged comparison rows**. Outcome: **unresolved**. Named food-form
 
 Assessment applies to the named plain food/form; added ingredients can change applicability.
 
-The approved correction is applied to `aip_status` and `aip_stage` (Core stage 2). The earlier assessment is retained in `aip_recorded_status`, optional `aip_recorded_stage` and `aip_recorded_source`.
+The approved correction is applied to `aip_core_status` and `aip_core_stage` (Core stage 2).
 
 ## AFCD follow-up — December 5, 2026
 

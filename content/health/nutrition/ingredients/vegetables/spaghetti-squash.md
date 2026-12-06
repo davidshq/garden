@@ -2,8 +2,7 @@
 title: Spaghetti Squash
 type: ingredient
 category: vegetable
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: partial
@@ -11,25 +10,24 @@ aip_review_status: reviewed
 aip_food_groups:
   - Vegetables
 nutrition_basis_g: 100
-nutrition_form: "Squash, spaghetti, peeled, seeded, raw"
+nutrition_form: Squash, spaghetti, peeled, seeded, raw
 nutrition_provider: USDA
 nutrition_record_id: "2727579"
 nutrition_fdc_id: 2727579
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2727579/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 85.0
+nutrition_serving_g: 85
 nutrition_comparison_status: single-source
 protein_g_100g: 0.792
 fiber_g_100g: 1.4
-nutrition_energy_method: "Supplementary USDA 169298; USDA reported energy; calculation method not specified"
+nutrition_energy_method: Supplementary USDA 169298; USDA reported energy; calculation method not specified
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "No independent matched profile established"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: No independent matched profile established
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2024-11-08
 nutrition_acquisition_end: 2024-11-19
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -37,19 +35,17 @@ aip_core_status: allowed
 aip_modified_status: allowed
 nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
-energy_kcal_100g: 31.0
-energy_kcal_100g_source: "USDA 169298"
+energy_kcal_100g: 31
+energy_kcal_100g_source: USDA 169298
 fat_g_100g: 0.57
-fat_g_100g_source: "USDA 169298"
+fat_g_100g_source: USDA 169298
 aliases:
   - health/nutrition/ingredients/spaghetti-squash
-fuhrman_food: "Winter squash (butternet, acorn, spaghetti)"
+fuhrman_food: Winter squash (butternet, acorn, spaghetti)
 fuhrman_niq: 45
-fuhrman_serving: "1 cup"
-fuhrman_aip: "Y"
-fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_serving: 1 cup
+fuhrman_section: Largely Autoimmune Protocol (AIP) Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_emphasis: ["Winter squash (butternet, acorn, spaghetti)"]
 aip_list_details: "Squash: Spaghetti"
 ---
 
@@ -119,7 +115,7 @@ No compatible CoFID comparison selected. Seek another national database, a match
 
 ## Recorded AIP assessment
 
-The allowed status is copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
 
 ## Nutrition evidence review — December 5, 2026
 

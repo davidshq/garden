@@ -2,9 +2,7 @@
 title: Cumin
 type: ingredient
 category: spice
-aip_status: reintroduction
-aip_stage: 1
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -12,15 +10,15 @@ aip_food_groups:
 nutrient_status: partial
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Spices, cumin seed"
+nutrition_form: Spices, cumin seed
 nutrition_provider: USDA
 nutrition_record_id: "170923"
-nutrition_dataset: "SR Legacy; April 2018"
+nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170923/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 2.1
 nutrition_comparison_status: single-source
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 170923
 energy_kcal_100g: 375
 protein_g_100g: 17.8
@@ -28,9 +26,8 @@ fiber_g_100g: 10.5
 fat_g_100g: 22.3
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "USDA-derived comparison; not independent"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: USDA-derived comparison; not independent
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05

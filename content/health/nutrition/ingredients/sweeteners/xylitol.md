@@ -2,8 +2,7 @@
 title: Xylitol
 type: ingredient
 category: sweetener
-aip_status: excluded
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 aip_food_groups:
   - Artificial Sweeteners
 tags:
@@ -11,23 +10,22 @@ tags:
 nutrient_status: partial
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "NOW Real Food pure xylitol"
-nutrition_provider: "NOW Foods"
-nutrition_record_id: "UPC 733739069832"
-nutrition_dataset: "Named product label; checked December 2026"
+nutrition_form: NOW Real Food pure xylitol
+nutrition_provider: NOW Foods
+nutrition_record_id: UPC 733739069832
+nutrition_dataset: Named product label; checked December 2026
 nutrition_source: https://www.nowfoods.com/products/natural-foods/xylitol
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 8
-nutrition_energy_method: "Rounded manufacturer label"
+nutrition_energy_method: Rounded manufacturer label
 nutrition_comparison_status: single-source
-energy_kcal_100g: 250.0
-protein_g_100g: 0.0
-fat_g_100g: 0.0
+energy_kcal_100g: 250
+protein_g_100g: 0
+fat_g_100g: 0
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "No independent matched profile established"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: No independent matched profile established
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05

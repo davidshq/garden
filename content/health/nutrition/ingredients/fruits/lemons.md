@@ -3,8 +3,7 @@ title: Lemons
 type: ingredient
 category: fruit
 smoothie_status: excellent
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
@@ -13,34 +12,29 @@ aip_review_status: reviewed
 aip_food_groups:
   - Fruits
 nutrition_basis_g: 100
-nutrition_form: "Lemons, raw, without peel"
+nutrition_form: Lemons, raw, without peel
 nutrition_provider: USDA
 nutrition_record_id: "167746"
 nutrition_fdc_id: 167746
-nutrition_dataset: "SR Legacy; April 2018"
+nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/167746/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 212.0
+nutrition_serving_g: 212
 nutrition_comparison_status: unresolved
-energy_kcal_100g: 29.0
+energy_kcal_100g: 29
 protein_g_100g: 1.1
 fiber_g_100g: 2.8
 fat_g_100g: 0.3
-nutrition_energy_method: "USDA reported; method unspecified"
+nutrition_energy_method: USDA reported; method unspecified
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: AFCD provides Australian analytical components; mixed component provenance
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
-
-
-
-
 nutrition_afcd_id: F005174
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05

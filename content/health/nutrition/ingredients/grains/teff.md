@@ -2,9 +2,7 @@
 title: Teff
 type: ingredient
 category: grain
-aip_status: reintroduction
-aip_stage: 4
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -12,25 +10,24 @@ aip_food_groups:
 nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Teff, uncooked"
+nutrition_form: Teff, uncooked
 nutrition_provider: USDA
 nutrition_record_id: "169747"
-nutrition_dataset: "SR Legacy; April 2018"
+nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/169747/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 193.0
+nutrition_serving_g: 193
 nutrition_comparison_status: single-source
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 169747
 energy_kcal_100g: 367
 protein_g_100g: 13.3
-fiber_g_100g: 8.0
+fiber_g_100g: 8
 fat_g_100g: 2.38
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "No independent matched profile established"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: No independent matched profile established
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -38,10 +35,6 @@ aip_core_status: reintroduction
 aip_modified_status: reintroduction
 aip_core_stage: 4
 aip_modified_stage: 2
-
-
-
-
 nutrition_afcd_id: F009860
 nutrition_afcd_derivation: Borrowed
 nutrition_afcd_checked_on: 2026-12-05

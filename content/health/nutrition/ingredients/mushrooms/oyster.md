@@ -2,11 +2,12 @@
 title: "Oyster mushrooms"
 type: ingredient
 category: mushroom
-aip_status: unknown
 smoothie_status: unconfirmed
 nutrient_status: needs-research
 tags:
   - nutrition
+aip_core_status: unknown
+aip_review_status: pending
 ---
 
 A culinary mushroom with a delicate, fan-shaped cap. [[health/nutrition/ingredients/mushrooms/king-oyster|King oyster]] has a separate ingredient page.

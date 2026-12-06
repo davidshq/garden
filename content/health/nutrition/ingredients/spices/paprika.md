@@ -2,9 +2,7 @@
 title: Paprika
 type: ingredient
 category: spice
-aip_status: reintroduction
-aip_stage: 3
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -12,15 +10,15 @@ aip_food_groups:
 nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Spices, paprika"
+nutrition_form: Spices, paprika
 nutrition_provider: USDA
 nutrition_record_id: "171329"
-nutrition_dataset: "SR Legacy; April 2018"
+nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/171329/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 6.8
 nutrition_comparison_status: single-source
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 171329
 energy_kcal_100g: 282
 protein_g_100g: 14.1
@@ -28,9 +26,8 @@ fiber_g_100g: 34.9
 fat_g_100g: 12.9
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "USDA-derived comparison; not independent"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: USDA-derived comparison; not independent
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -38,10 +35,6 @@ aip_core_status: reintroduction
 aip_modified_status: reintroduction
 aip_core_stage: 3
 aip_modified_stage: 1
-
-
-
-
 nutrition_afcd_id: F006316
 nutrition_afcd_derivation: Borrowed
 nutrition_afcd_checked_on: 2026-12-05

@@ -2,7 +2,6 @@
 title: "Tofu"
 type: "ingredient"
 category: "legume"
-aip_status: "excluded"
 aip_source: "[[health/nutrition/h-n-fuhrman#Not AIP Compliant]]"
 aip_review_status: "pending"
 nutrient_status: "partial"
@@ -28,9 +27,9 @@ tags:
 fuhrman_food: "Tofu"
 fuhrman_niq: 15
 fuhrman_serving: "1 cup"
-fuhrman_aip: "N"
 fuhrman_section: "Not AIP Compliant"
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
+aip_core_status: excluded
 ---
 
 Firm tofu prepared with calcium sulfate. Calcium content depends on coagulant and product; this profile does not describe all tofu. USDA lists ½ cup as 126 g, so the Fuhrman table’s 1-cup serving would be 252 g for this reference.

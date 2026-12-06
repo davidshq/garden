@@ -2,8 +2,6 @@
 title: Gooseberries
 type: ingredient
 category: fruit
-aip_status: allowed
-aip_recorded_stage: 4
 aip_source: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 tags:
   - nutrition
@@ -30,15 +28,11 @@ nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
 nutrition_independence: "Component-level independence unverified"
 nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
-aip_recorded_status: unknown
-aip_recorded_source: "[[health/nutrition/h-n-aip#Forbidden]]"
-aip_reconciled_on: 2026-12-05
 nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
@@ -46,7 +40,6 @@ aliases:
 fuhrman_food: "Gooseberries"
 fuhrman_niq: 90
 fuhrman_serving: "1 cup"
-fuhrman_aip: "Y"
 fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---

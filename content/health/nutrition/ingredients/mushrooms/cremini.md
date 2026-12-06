@@ -2,7 +2,6 @@
 title: "Cremini mushrooms (baby bella)"
 type: ingredient
 category: mushroom
-aip_status: unknown
 smoothie_status: unconfirmed
 nutrient_status: needs-research
 tags:
@@ -10,6 +9,8 @@ tags:
 aliases:
   - "Baby bella mushrooms"
   - "Cremini mushrooms"
+aip_core_status: unknown
+aip_review_status: pending
 ---
 
 Baby bella and cremini refer to the same mushroom variety, the young form of [[health/nutrition/ingredients/mushrooms/portobello|portobello]].

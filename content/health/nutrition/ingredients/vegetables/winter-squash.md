@@ -2,8 +2,7 @@
 title: Winter Squash
 type: ingredient
 category: vegetable
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -11,25 +10,24 @@ aip_food_groups:
 nutrient_status: partial
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Squash, winter, all varieties, raw"
+nutrition_form: Squash, winter, all varieties, raw
 nutrition_provider: USDA
 nutrition_record_id: "170489"
-nutrition_dataset: "SR Legacy; April 2018"
+nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170489/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 116.0
+nutrition_serving_g: 116
 nutrition_comparison_status: single-source
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 170489
-energy_kcal_100g: 34.0
+energy_kcal_100g: 34
 protein_g_100g: 0.95
 fiber_g_100g: 1.5
 fat_g_100g: 0.13
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "No independent matched profile established"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: No independent matched profile established
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -37,13 +35,11 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/winter-squash
-fuhrman_food: "Winter squash (butternet, acorn, spaghetti)"
+fuhrman_food: Winter squash (butternet, acorn, spaghetti)
 fuhrman_niq: 45
-fuhrman_serving: "1 cup"
-fuhrman_aip: "Y"
-fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_serving: 1 cup
+fuhrman_section: Largely Autoimmune Protocol (AIP) Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_emphasis: ["Winter squash (butternet, acorn, spaghetti)"]
 aip_list_details: "Squash: Winter"
 ---
 

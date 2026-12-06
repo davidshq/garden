@@ -2,9 +2,7 @@
 title: Potatoes
 type: ingredient
 category: vegetable
-aip_status: reintroduction
-aip_stage: 3
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -12,26 +10,25 @@ aip_food_groups:
 nutrient_status: needs-review
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Potatoes, russet, without skin, raw"
+nutrition_form: Potatoes, russet, without skin, raw
 nutrition_provider: USDA
 nutrition_record_id: "2346401"
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2346401/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 110.0
+nutrition_serving_g: 110
 nutrition_comparison_status: unresolved
-nutrition_energy_method: "Atwater specific factors"
+nutrition_energy_method: Atwater specific factors
 nutrition_fdc_id: 2346401
-energy_kcal_100g: 81.0
+energy_kcal_100g: 81
 protein_g_100g: 2.27
 fat_g_100g: 0.36
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: Component-level independence unverified
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2022-02-24
 nutrition_acquisition_end: 2022-07-11
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -41,15 +38,14 @@ aip_core_stage: 3
 aip_modified_stage: 1
 nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
-fiber_g_100g: 2.0
-fiber_g_100g_source: "COFID 13-489"
+fiber_g_100g: 2
+fiber_g_100g_source: COFID 13-489
 aliases:
   - health/nutrition/ingredients/potatoes
-fuhrman_food: "White potatoes"
+fuhrman_food: White potatoes
 fuhrman_niq: 12
-fuhrman_serving: "1 cup"
-fuhrman_aip: "N"
-fuhrman_section: "Not AIP Compliant"
+fuhrman_serving: 1 cup
+fuhrman_section: Not AIP Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
 ---
 

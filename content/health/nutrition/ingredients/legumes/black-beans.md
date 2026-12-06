@@ -2,9 +2,7 @@
 title: Black Beans
 type: ingredient
 category: legume
-aip_status: reintroduction
-aip_stage: 4
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -12,15 +10,15 @@ aip_food_groups:
 nutrient_status: partial
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Beans, black, mature seeds, cooked, boiled, without salt"
+nutrition_form: Beans, black, mature seeds, cooked, boiled, without salt
 nutrition_provider: USDA
 nutrition_record_id: "173735"
-nutrition_dataset: "SR Legacy; April 2018"
+nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/173735/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 172.0
+nutrition_serving_g: 172
 nutrition_comparison_status: single-source
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 173735
 energy_kcal_100g: 132
 protein_g_100g: 8.86
@@ -28,9 +26,8 @@ fiber_g_100g: 8.7
 fat_g_100g: 0.54
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "No independent matched profile established"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: No independent matched profile established
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05

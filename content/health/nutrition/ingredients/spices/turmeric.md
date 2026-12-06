@@ -3,8 +3,7 @@ title: Turmeric
 type: ingredient
 category: spice
 smoothie_status: excellent
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
@@ -13,25 +12,24 @@ aip_review_status: reviewed
 aip_food_groups:
   - Herbs & Spices
 nutrition_basis_g: 100
-nutrition_form: "Spices, turmeric, ground"
+nutrition_form: Spices, turmeric, ground
 nutrition_provider: USDA
 nutrition_record_id: "172231"
 nutrition_fdc_id: 172231
-nutrition_dataset: "SR Legacy; April 2018"
+nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/172231/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 3.0
+nutrition_serving_g: 3
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 312
 protein_g_100g: 9.68
 fiber_g_100g: 22.7
 fat_g_100g: 3.25
-nutrition_energy_method: "USDA reported; method unspecified"
+nutrition_energy_method: USDA reported; method unspecified
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: Component-level independence unverified
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
@@ -39,14 +37,12 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/turmeric
-fuhrman_food: "Turmeric, ground"
+fuhrman_food: Turmeric, ground
 fuhrman_niq: 25
-fuhrman_serving: "1 tsp"
-fuhrman_aip: "Y"
-fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_serving: 1 tsp
+fuhrman_section: Largely Autoimmune Protocol (AIP) Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_form: "Ground"
-fuhrman_emphasis: ["Turmeric, ground"]
+fuhrman_form: Ground
 ---
 
 ## Product prices

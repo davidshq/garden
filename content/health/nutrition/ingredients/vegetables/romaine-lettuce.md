@@ -1,10 +1,9 @@
 ---
-title: Lettuce
+title: Romaine Lettuce
 type: ingredient
 category: vegetable
 smoothie_status: good
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
   - smoothies
@@ -13,36 +12,31 @@ aip_review_status: reviewed
 aip_food_groups:
   - Vegetables
 nutrition_basis_g: 100
-nutrition_form: "Lettuce, cos or romaine, raw"
+nutrition_form: Lettuce, cos or romaine, raw
 nutrition_provider: USDA
 nutrition_record_id: "746769"
 nutrition_fdc_id: 746769
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/746769/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 85.0
+nutrition_serving_g: 85
 nutrition_comparison_status: unresolved
-energy_kcal_100g: 17.0
+energy_kcal_100g: 17
 protein_g_100g: 1.24
 fiber_g_100g: 1.8
 fat_g_100g: 0.26
-nutrition_energy_method: "USDA reported; method unspecified"
+nutrition_energy_method: USDA reported; method unspecified
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: AFCD provides Australian analytical components; mixed component provenance
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2001-01-28
 nutrition_acquisition_end: 2009-12-02
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
-
-
-
-
 nutrition_afcd_id: F005191
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
@@ -50,21 +44,13 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/lettuce
-fuhrman_food: "Romaine or other lettuces"
+  - health/nutrition/ingredients/vegetables/lettuce
+fuhrman_food: Romaine or other lettuces
 fuhrman_niq: 32
-fuhrman_serving: "1 cup"
-fuhrman_aip: "Y"
-fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_serving: 1 cup
+fuhrman_section: Largely Autoimmune Protocol (AIP) Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_form: "Romaine or other lettuces"
-fuhrman_emphasis: ["Romaine or other lettuces"]
-fuhrman_alt_food: "Iceberg lettuce"
-fuhrman_alt_niq: 5.5
-fuhrman_alt_serving: "1 cup"
-fuhrman_alt_aip: "Y"
-fuhrman_alt_section: "Largely Autoimmune Protocol (AIP) Compliant"
-fuhrman_alt_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_alt_form: "Iceberg lettuce"
+fuhrman_form: Romaine or other lettuces
 ---
 
 ## Product prices
@@ -77,7 +63,6 @@ Package ounces are weight unless marked fl oz.
 
 ## Notes
 
-- Iceberg - less nutrients?
 - Romaine
 
 ## Nutrients
@@ -229,3 +214,7 @@ These AFCD measures were absent or qualified in the original primary source. The
 | Iodine (µg) | 2.1 | 1.785 |
 
 **Decision:** This adds independently sampled Australian components to the evidence; it does not independently validate borrowed components or settle every cross-source difference. The remaining numeric differences are unresolved: original samples and component-level methods do not establish a common cause. A third mean is not a deciding vote, and no values are averaged. Primary values are retained for their named food/form.
+
+## Related ingredients
+
+- [[health/nutrition/ingredients/vegetables/iceberg-lettuce|Iceberg lettuce]]

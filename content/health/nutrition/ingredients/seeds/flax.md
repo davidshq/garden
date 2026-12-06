@@ -2,9 +2,7 @@
 title: Flax
 type: ingredient
 category: seed
-aip_status: reintroduction
-aip_stage: 2
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -12,15 +10,15 @@ aip_food_groups:
 nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Seeds, flaxseed"
+nutrition_form: Seeds, flaxseed
 nutrition_provider: USDA
 nutrition_record_id: "169414"
-nutrition_dataset: "SR Legacy; April 2018"
+nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/169414/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 2.5
 nutrition_comparison_status: unresolved
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 169414
 energy_kcal_100g: 534
 protein_g_100g: 18.3
@@ -28,19 +26,14 @@ fiber_g_100g: 27.3
 fat_g_100g: 42.2
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: AFCD provides Australian analytical components; mixed component provenance
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction
 aip_modified_status: allowed
 aip_core_stage: 2
-
-
-
-
 nutrition_afcd_id: F008210
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
@@ -48,13 +41,11 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/flax
-fuhrman_food: "Chia, flax, or hemp seeds"
+fuhrman_food: Chia, flax, or hemp seeds
 fuhrman_niq: 41
-fuhrman_serving: "2 Tbs"
-fuhrman_aip: "N"
-fuhrman_section: "Not AIP Compliant"
+fuhrman_serving: 2 Tbs
+fuhrman_section: Not AIP Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_emphasis: ["Chia, flax, or hemp seeds"]
 ---
 
 ## Nutrients
@@ -177,3 +168,7 @@ These AFCD measures were absent or qualified in the original primary source. The
 | Iodine (µg) | 4.3 | 0.1075 |
 
 **Decision:** This adds independently sampled Australian components to the evidence; it does not independently validate borrowed components or settle every cross-source difference. The remaining numeric differences are unresolved: original samples and component-level methods do not establish a common cause. A third mean is not a deciding vote, and no values are averaged. Primary values are retained for their named food/form.
+
+## Substitutions
+
+[[health/nutrition/substitutions/Substitutions.base|Chia, flax and hemp smoothie substitutions]]

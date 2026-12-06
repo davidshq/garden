@@ -2,8 +2,7 @@
 title: Soy Beans
 type: ingredient
 category: legume
-aip_status: excluded
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 aip_food_groups:
@@ -11,34 +10,29 @@ aip_food_groups:
 nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Soybeans, mature cooked, boiled, without salt"
+nutrition_form: Soybeans, mature cooked, boiled, without salt
 nutrition_provider: USDA
 nutrition_record_id: "174271"
-nutrition_dataset: "SR Legacy; April 2018"
+nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/174271/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 172.0
+nutrition_serving_g: 172
 nutrition_comparison_status: unresolved
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 174271
 energy_kcal_100g: 172
 protein_g_100g: 18.2
-fiber_g_100g: 6.0
+fiber_g_100g: 6
 fat_g_100g: 8.97
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: AFCD provides Australian analytical components; mixed component provenance
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: excluded
 aip_modified_status: excluded
-
-
-
-
 nutrition_afcd_id: F000459
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05

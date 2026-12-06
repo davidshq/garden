@@ -3,9 +3,7 @@ title: Chia Seeds
 type: ingredient
 category: seed
 smoothie_status: excellent
-aip_status: reintroduction
-aip_stage: 2
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 aliases:
   - health/nutrition/ingredients/chia-seeds
   - Chia
@@ -17,64 +15,55 @@ aip_review_status: reviewed
 aip_food_groups:
   - Nuts and Seeds
 nutrition_basis_g: 100
-nutrition_form: "Chia seeds, dry, raw"
+nutrition_form: Chia seeds, dry, raw
 nutrition_provider: USDA
 nutrition_record_id: "2710819"
 nutrition_fdc_id: 2710819
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2710819/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 45.0
+nutrition_serving_g: 45
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 490
-protein_g_100g: 17.0
+protein_g_100g: 17
 fat_g_100g: 32.9
-nutrition_energy_method: "Atwater specific factors"
+nutrition_energy_method: Atwater specific factors
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "AFCD provides Australian analytical components; mixed component provenance"
-nutrition_measurement_date: "Unknown; see evidence review"
+nutrition_independence: AFCD provides Australian analytical components; mixed component provenance
+nutrition_measurement_date: Unknown; see evidence review
 nutrition_acquisition_start: 2023-12-08
 nutrition_acquisition_end: 2023-12-17
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction
 aip_modified_status: allowed
 aip_core_stage: 2
-
-
-
-
 nutrition_afcd_id: F008209
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
 nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 fiber_g_100g: 34.4
-fiber_g_100g_source: "USDA 170554"
-fuhrman_food: "Chia seeds"
+fiber_g_100g_source: USDA 170554
+fuhrman_food: Chia seeds
 fuhrman_niq: 102.5
-fuhrman_serving: "5 Tbsp"
-fuhrman_aip: "N"
-fuhrman_section: "Largely Autoimmune Protocol (AIP) Compliant"
+fuhrman_serving: 5 Tbsp
+fuhrman_section: Largely Autoimmune Protocol (AIP) Compliant
 fuhrman_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_emphasis: ["Chia seeds"]
-fuhrman_alt_food: "Chia, flax, or hemp seeds"
+fuhrman_alt_food: Chia, flax, or hemp seeds
 fuhrman_alt_niq: 41
-fuhrman_alt_serving: "2 Tbs"
-fuhrman_alt_aip: "N"
-fuhrman_alt_section: "Not AIP Compliant"
+fuhrman_alt_serving: 2 Tbs
+fuhrman_alt_section: Not AIP Compliant
 fuhrman_alt_source: "[[health/nutrition/h-n-fuhrman|Eat for Life, pp. 32-33; portions as listed]]"
-fuhrman_alt_emphasis: ["Chia, flax, or hemp seeds"]
-aip_list_details: "Chia"
+aip_list_details: Chia
 ---
 
 ## Nutrition sources
 
 - [Mayorga Organics chia seeds](https://www.amazon.com/Mayorga-Organics-Certified-Gluten-Free-Verified/dp/B07WCPWPYQ), the product source recorded with the [[health/nutrition/smoothies/versions/smoothie-2025-05-01-mix-1|May 1, 2025 recipe]]. Its original serving-specific nutrition remains in that snapshot.
-- The smoothie overview recorded chia as not AIP compliant; see [[health/nutrition/h-n-aip|AIP notes]].
+- The smoothie overview recorded chia as not AIP compliant; see [[h-n-aip|AIP notes]].
 
 ## Preparation and measured conversions
 
@@ -219,3 +208,7 @@ These AFCD measures were absent or qualified in the original primary source. The
 | Iodine (µg) | 0 | 0 |
 
 **Decision:** This adds independently sampled Australian components to the evidence; it does not independently validate borrowed components or settle every cross-source difference. The remaining numeric differences are unresolved: original samples and component-level methods do not establish a common cause. A third mean is not a deciding vote, and no values are averaged. Primary values are retained for their named food/form.
+
+## Substitutions
+
+[[health/nutrition/substitutions/Substitutions.base|Chia, flax and hemp smoothie substitutions]]

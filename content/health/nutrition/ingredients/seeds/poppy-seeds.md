@@ -2,9 +2,7 @@
 title: Poppy Seeds
 type: ingredient
 category: seed
-aip_status: reintroduction
-aip_stage: 2
-aip_source: "[[health/nutrition/h-n-aip#Forbidden]]"
+aip_source: "[[h-n-aip#Forbidden]]"
 tags:
   - nutrition
 nutrient_status: complete
@@ -13,35 +11,30 @@ aip_food_groups:
   - Nuts and Seeds
   - Spices
 nutrition_basis_g: 100
-nutrition_form: "Spices, poppy seed"
+nutrition_form: Spices, poppy seed
 nutrition_provider: USDA
 nutrition_record_id: "171330"
 nutrition_fdc_id: 171330
-nutrition_dataset: "SR Legacy; downloaded 2026-12-05"
+nutrition_dataset: SR Legacy; downloaded 2026-12-05
 nutrition_source: https://fdc.nal.usda.gov/food-details/171330/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 2.8
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 525
-protein_g_100g: 18.0
+protein_g_100g: 18
 fiber_g_100g: 19.5
 fat_g_100g: 41.6
-nutrition_energy_method: "USDA reported; method unspecified"
+nutrition_energy_method: USDA reported; method unspecified
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "Component-level independence unverified"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: Component-level independence unverified
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction
 aip_modified_status: allowed
 aip_core_stage: 2
-
-
-
-
 nutrition_afcd_id: F008211
 nutrition_afcd_derivation: Borrowed
 nutrition_afcd_checked_on: 2026-12-05
@@ -133,7 +126,7 @@ B5 source definitions differ: CoFID reports calcium D-pantothenate, while USDA r
 
 ## Recorded AIP assessment
 
-Status and any stage are copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against Core or Modified guidance. The Nuts and Seeds entry records S2; the Spices entry has no stage. Both now link to this note. AIP review remains pending.
+Status and any stage are copied from [[h-n-aip|the existing AIP list]], not independently verified against Core or Modified guidance. The Nuts and Seeds entry records S2; the Spices entry has no stage. Both now link to this note. AIP review remains pending.
 
 ## Nutrition evidence review — December 5, 2026
 

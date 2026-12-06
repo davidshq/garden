@@ -3,7 +3,6 @@ title: Dragon Fruit
 type: ingredient
 category: fruit
 smoothie_status: good
-aip_status: unknown
 tags:
   - nutrition
   - smoothies
@@ -27,7 +26,6 @@ nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
 nutrition_independence: "No independent matched profile established"
 nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05

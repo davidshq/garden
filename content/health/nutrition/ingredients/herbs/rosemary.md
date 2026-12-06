@@ -2,8 +2,7 @@
 title: Rosemary
 type: ingredient
 category: herb
-aip_status: allowed
-aip_source: "[[health/nutrition/h-n-aip#Allowed Foods]]"
+aip_source: "[[h-n-aip#Allowed Foods]]"
 tags:
   - nutrition
 nutrient_status: needs-review
@@ -11,11 +10,11 @@ aip_review_status: reviewed
 aip_food_groups:
   - Herbs & Spices
 nutrition_basis_g: 100
-nutrition_form: "Rosemary, fresh"
+nutrition_form: Rosemary, fresh
 nutrition_provider: USDA
 nutrition_record_id: "173473"
 nutrition_fdc_id: 173473
-nutrition_dataset: "SR Legacy; April 2018"
+nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/173473/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 1.7
@@ -24,21 +23,16 @@ energy_kcal_100g: 131
 protein_g_100g: 3.31
 fiber_g_100g: 14.1
 fat_g_100g: 5.86
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_reviewed_on: 2026-12-05
 nutrition_evidence_status: reviewed-with-limitations
-nutrition_independence: "USDA-derived comparison; not independent"
-nutrition_measurement_date: "Unknown; see evidence review"
-aip_protocol: "Core and Modified; separate assessments"
+nutrition_independence: USDA-derived comparison; not independent
+nutrition_measurement_date: Unknown; see evidence review
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
-
-
-
-
 nutrition_afcd_id: F007716
 nutrition_afcd_derivation: Borrowed
 nutrition_afcd_checked_on: 2026-12-05
@@ -133,7 +127,7 @@ Screened 21 compatible numeric measures: protein, fat/fatty-acid totals, sugars,
 
 ## Recorded AIP assessment
 
-The allowed status is copied from [[health/nutrition/h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
 
 ## Nutrition evidence review — December 5, 2026
 
