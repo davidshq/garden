@@ -11,8 +11,7 @@ nutrition_comparison_status: pending
 tags:
   - nutrition
 aip_list_details: Yolks Only
-aip_core_status: reintroduction
-aip_core_stage: 1
+aip_core_status: reintroduction - 1
 ---
 
 ## Recorded AIP assessment

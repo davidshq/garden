@@ -33,9 +33,8 @@ nutrition_acquisition_end: 2022-07-06
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
-aip_core_status: reintroduction
+aip_core_status: reintroduction - 4
 aip_modified_status: allowed
-aip_core_stage: 4
 nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:

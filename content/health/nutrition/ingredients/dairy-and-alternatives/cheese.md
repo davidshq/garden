@@ -12,8 +12,7 @@ aliases:
   - health/nutrition/ingredients/dairy/cheese
 aip_food_groups:
   - Dairy
-aip_core_status: reintroduction
-aip_core_stage: 3
+aip_core_status: reintroduction - 3
 ---
 
 Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Cheese**.

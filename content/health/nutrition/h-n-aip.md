@@ -10,7 +10,8 @@ tags:
 Food sections with ingredient notes use filtered Base tables. Food lists without
 ingredient notes remain below.
 
-The AIP views use `aip_core_status` and `aip_core_stage`. Existing reviewed
+The AIP views use `aip_core_status` and `aip_modified_status`, with any recorded
+reintroduction stage included in the status value. Existing reviewed
 assessments take precedence. Earlier classifications carried into these fields
 remain marked `aip_review_status: pending` until reviewed against Core guidance;
 they are not included in the reviewed-only views. Modified assessments remain
@@ -18,12 +19,12 @@ separate and are not inferred from Core classifications.
 
 `aip_source` links to the recorded assessment, not necessarily a primary source.
 Existing ingredient caveats still apply, including preparation and processing.
-A blank stage means none was recorded.
+A `reintroduction` value without a stage number means none was recorded.
 
 - `allowed`: listed under Allowed Foods; included in the elimination view.
-- `reintroduction`: listed under Forbidden with a documented stage in `aip_core_stage`
-  (1–4); excluded during elimination. Lower stages come earlier in the recorded
-  reintroduction order.
+- `reintroduction - 1` through `reintroduction - 4`: excluded during elimination,
+  with the recorded stage included in the value. Lower stages come earlier in
+  the recorded reintroduction order. `reintroduction` alone leaves the stage unspecified.
 - `excluded`: listed under Forbidden without a documented reintroduction stage.
 - `unknown`: no recorded classification, or an explicitly uncertain assessment.
   Absence from the food list does not establish that an ingredient is allowed.

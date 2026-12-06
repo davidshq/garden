@@ -33,9 +33,8 @@ nutrition_acquisition_end: 2022-10-28
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
-aip_core_status: reintroduction
+aip_core_status: reintroduction - 2
 aip_modified_status: allowed
-aip_core_stage: 2
 
 
 
@@ -147,7 +146,7 @@ Reviewed **5 flagged comparison rows**. Outcome: **unresolved**. Named food-form
 
 Assessment applies to the named plain food/form; added ingredients can change applicability.
 
-The approved correction is applied to `aip_core_status` and `aip_core_stage` (Core stage 2).
+The approved correction is applied to `aip_core_status` as `reintroduction - 2` (Core stage 2).
 
 ## AFCD follow-up — December 5, 2026
 

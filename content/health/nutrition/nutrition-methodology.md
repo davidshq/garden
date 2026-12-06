@@ -96,12 +96,14 @@ records the review date, and `nutrition_independence` states whether a matching
 independent underlying source was established. A review can be finished while its
 evidence outcome remains unresolved.
 
-The current protocol views use `aip_core_status`, `aip_core_stage`,
-`aip_modified_status` and `aip_modified_stage`, with external references and
-`aip_reviewed_on`. Where no Core assessment existed, the earlier classification
-and stage were carried into the Core fields with `aip_review_status: pending`.
+The current protocol views use `aip_core_status` and `aip_modified_status`,
+with external references and `aip_reviewed_on`. Where no Core assessment existed,
+the earlier classification
+and stage were carried into the Core status with `aip_review_status: pending`.
 These entries retain their recorded `aip_source` and are excluded from reviewed-only
-views. Existing reviewed assessments and Modified fields are unchanged.
+views. Reintroduction stages are stored in the status values, for example
+`reintroduction - 2`; `reintroduction` without a number leaves the stage unspecified.
+The assessments and recorded stage numbers are preserved.
 A reviewed `unknown` is not allowance, and a missing stage
 is not inferred from a related food. Protocol publishers' food lists are guidance;
 they do not establish personal tolerance or clinical efficacy.

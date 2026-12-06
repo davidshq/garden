@@ -35,9 +35,8 @@ nutrition_acquisition_end: 2022-06-27
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
-aip_core_status: reintroduction
+aip_core_status: reintroduction - 1
 aip_modified_status: allowed
-aip_core_stage: 1
 nutrition_afcd_id: F000431
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05

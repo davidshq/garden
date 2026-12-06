@@ -10,8 +10,7 @@ nutrient_status: pending
 nutrition_comparison_status: pending
 tags:
   - nutrition
-aip_core_status: reintroduction
-aip_core_stage: 3
+aip_core_status: reintroduction - 3
 ---
 
 ## Recorded AIP assessment

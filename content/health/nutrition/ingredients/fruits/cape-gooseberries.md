@@ -9,10 +9,8 @@ aip_review_status: reviewed
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
-aip_core_status: reintroduction
-aip_core_stage: 4
-aip_modified_status: reintroduction
-aip_modified_stage: 2
+aip_core_status: reintroduction - 4
+aip_modified_status: reintroduction - 2
 tags:
   - nutrition
 nutrient_status: partial

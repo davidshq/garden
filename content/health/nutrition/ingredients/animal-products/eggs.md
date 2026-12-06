@@ -11,8 +11,7 @@ tags:
 aip_food_groups:
   - Eggs
 aip_list_details: Whites or Whole
-aip_core_status: reintroduction
-aip_core_stage: 2
+aip_core_status: reintroduction - 2
 ---
 
 Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Eggs**.
