@@ -17,6 +17,8 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/169260/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 95
+nutrition_serving_override_g: 95
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 33
 protein_g_100g: 1.93
@@ -37,6 +39,53 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/okra
 smoothie_status: candidate
+protein_g_serving: 1.833
+carbohydrate_g_100g: 7.45
+carbohydrate_g_serving: 7.077
+sugars_g_100g: 1.48
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F006195
+saturated_fat_g_100g: 0.026
+monounsaturated_fat_g_100g: 0.017
+polyunsaturated_fat_g_100g: 0.027
+cholesterol_mg_100g: 0
+ala_g_100g: 0
+ala_g_100g_source: AFCD F006195
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 36
+vitamin_c_mg_100g: 23
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.27
+vitamin_k_phylloquinone_ug_100g: 31.3
+vitamin_k_phylloquinone_ug_serving: 29.73
+thiamin_b1_mg_100g: 0.2
+riboflavin_b2_mg_100g: 0.06
+niacin_b3_mg_100g: 1
+pantothenic_acid_b5_mg_100g: 0.245
+pantothenic_acid_b5_mg_serving: 0.2327
+vitamin_b6_mg_100g: 0.215
+folate_dfe_ug_100g: 60
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 12.3
+calcium_mg_100g: 82
+iron_mg_100g: 0.62
+magnesium_mg_100g: 57
+phosphorus_mg_100g: 61
+potassium_mg_100g: 299
+sodium_mg_100g: 7
+zinc_mg_100g: 0.58
+copper_mg_100g: 0.109
+manganese_mg_100g: 0.788
+selenium_ug_100g: 0.7
+iodine_ug_100g: 0.6
+iodine_ug_100g_source: AFCD F006195
+water_g_100g: 89.6
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 8  pods (3" long) (USDA record) (95 g), calculated
 ---
 
 ## Nutrients
@@ -47,52 +96,14 @@ Source: [USDA FoodData Central 169260](https://fdc.nal.usda.gov/food-details/169
 
 Serving: 8  pods (3" long) (USDA record), **95 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 8  pods (3" long) (USDA record) (95 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 33 | 31.35 |
-| Protein (g) | 1.93 | 1.833 |
-| Total carbohydrate, by difference (g) | 7.45 | 7.077 |
-| Dietary fiber (g) | 3.2 | 3.04 |
-| Total sugars (g) | 1.48 | 1.406 |
-| Added sugars (g)[^nutrient-gap-afcd-F006195] | 0 | 0 |
-| Total fat (g) | 0.19 | 0.1805 |
-| Saturated fat (g) | 0.026 | 0.0247 |
-| Monounsaturated fat (g) | 0.017 | 0.01615 |
-| Polyunsaturated fat (g) | 0.027 | 0.02565 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F006195] | 0 | 0 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 36 | 34.2 |
-| Vitamin C (mg) | 23 | 21.85 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.27 | 0.2565 |
-| Vitamin K, phylloquinone (µg) | 31.3 | 29.73 |
-| Thiamin/B1 (mg) | 0.2 | 0.19 |
-| Riboflavin/B2 (mg) | 0.06 | 0.057 |
-| Niacin/B3 (mg) | 1 | 0.95 |
-| Pantothenic acid/B5 (mg) | 0.245 | 0.2327 |
-| Vitamin B6 (mg) | 0.215 | 0.2043 |
-| Folate (µg DFE) | 60 | 57 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 12.3 | 11.69 |
-| Calcium (mg) | 82 | 77.9 |
-| Iron (mg) | 0.62 | 0.589 |
-| Magnesium (mg) | 57 | 54.15 |
-| Phosphorus (mg) | 61 | 57.95 |
-| Potassium (mg) | 299 | 284.1 |
-| Sodium (mg) | 7 | 6.65 |
-| Zinc (mg) | 0.58 | 0.551 |
-| Copper (mg) | 0.109 | 0.1036 |
-| Manganese (mg) | 0.788 | 0.7486 |
-| Selenium (µg) | 0.7 | 0.665 |
-| Iodine (µg)[^nutrient-gap-afcd-F006195] | 0.6 | 0.57 |
-| Water (g) | 89.6 | 85.12 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F006195].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F006195]: [AFCD F006195](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Okra, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

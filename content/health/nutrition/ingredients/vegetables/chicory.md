@@ -17,6 +17,8 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170404/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 45
+nutrition_serving_override_g: 45
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 17
 protein_g_100g: 0.9
@@ -34,6 +36,70 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/chicory
 smoothie_status: candidate
+carbohydrate_g_100g: 4
+sugars_g_100g: 0.7
+sugars_g_100g_source: COFID 13-225
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.024
+monounsaturated_fat_g_100g: 0.002
+polyunsaturated_fat_g_100g: 0.044
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: null
+epa_g_100g_qualifier: Not reported
+epa_g_serving: null
+epa_g_serving_qualifier: Not reported
+dha_g_100g: null
+dha_g_100g_qualifier: Not reported
+dha_g_serving: null
+dha_g_serving_qualifier: Not reported
+vitamin_a_rae_ug_100g: 1
+vitamin_c_mg_100g: 2.8
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: null
+vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_serving: null
+vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
+vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
+vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+thiamin_b1_mg_100g: 0.062
+riboflavin_b2_mg_100g: 0.027
+niacin_b3_mg_100g: 0.16
+pantothenic_acid_b5_mg_100g: 0.145
+vitamin_b6_mg_100g: 0.042
+folate_dfe_ug_100g: 37
+vitamin_b12_ug_100g: 0
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 19
+iron_mg_100g: 0.24
+magnesium_mg_100g: 10
+phosphorus_mg_100g: 26
+potassium_mg_100g: 211
+sodium_mg_100g: 2
+zinc_mg_100g: 0.16
+copper_mg_100g: 0.051
+manganese_mg_100g: 0.1
+selenium_ug_100g: 0.2
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 94.5
+water_g_serving: 42.52
+sugars_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 0.5  cup (USDA record) (45 g), calculated
 ---
 
 ## Nutrients
@@ -44,52 +110,14 @@ Source: [USDA FoodData Central 170404](https://fdc.nal.usda.gov/food-details/170
 
 Serving: 0.5  cup (USDA record), **45 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 0.5  cup (USDA record) (45 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 17 | 7.65 |
-| Protein (g) | 0.9 | 0.405 |
-| Total carbohydrate, by difference (g) | 4 | 1.8 |
-| Dietary fiber (g) | 3.1 | 1.395 |
-| Total sugars (g)[^nutrient-gap-cofid-13-225] | 0.7 | 0.315 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.1 | 0.045 |
-| Saturated fat (g) | 0.024 | 0.0108 |
-| Monounsaturated fat (g) | 0.002 | 0.0009 |
-| Polyunsaturated fat (g) | 0.044 | 0.0198 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | 1 | 0.45 |
-| Vitamin C (mg) | 2.8 | 1.26 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | 0.062 | 0.0279 |
-| Riboflavin/B2 (mg) | 0.027 | 0.01215 |
-| Niacin/B3 (mg) | 0.16 | 0.072 |
-| Pantothenic acid/B5 (mg) | 0.145 | 0.06525 |
-| Vitamin B6 (mg) | 0.042 | 0.0189 |
-| Folate (µg DFE) | 37 | 16.65 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 19 | 8.55 |
-| Iron (mg) | 0.24 | 0.108 |
-| Magnesium (mg) | 10 | 4.5 |
-| Phosphorus (mg) | 26 | 11.7 |
-| Potassium (mg) | 211 | 94.95 |
-| Sodium (mg) | 2 | 0.9 |
-| Zinc (mg) | 0.16 | 0.072 |
-| Copper (mg) | 0.051 | 0.02295 |
-| Manganese (mg) | 0.1 | 0.045 |
-| Selenium (µg) | 0.2 | 0.09 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 94.5 | 42.52 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-cofid-13-225].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-cofid-13-225]: [COFID 13-225](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Chicory, pale variety, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

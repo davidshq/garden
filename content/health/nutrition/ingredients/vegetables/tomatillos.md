@@ -16,6 +16,8 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2727582/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 85
+nutrition_serving_override_g: 85
+nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 nutrition_energy_method: Supplementary USDA 168566; USDA reported energy; calculation method not specified
 nutrition_fdc_id: 2727582
@@ -37,6 +39,99 @@ fat_g_100g: 1.02
 fat_g_100g_source: USDA 168566
 aliases:
   - health/nutrition/ingredients/tomatillos
+carbohydrate_g_100g: 5.84
+carbohydrate_g_100g_source: USDA 168566
+sugars_g_100g: 2.87
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.139
+saturated_fat_g_100g_source: USDA 168566
+monounsaturated_fat_g_100g: 0.155
+monounsaturated_fat_g_100g_source: USDA 168566
+polyunsaturated_fat_g_100g: 0.417
+polyunsaturated_fat_g_serving: 0.3544
+polyunsaturated_fat_g_100g_source: USDA 168566
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 168566
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+epa_g_100g_source: USDA 168566
+dha_g_100g: 0
+dha_g_100g_source: USDA 168566
+vitamin_a_rae_ug_100g: 6
+vitamin_a_rae_ug_100g_source: USDA 168566
+vitamin_c_mg_100g: 2.18
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 168566
+vitamin_e_alpha_tocopherol_mg_100g: 0.38
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 168566
+vitamin_k_phylloquinone_ug_100g: 10.1
+vitamin_k_phylloquinone_ug_100g_source: USDA 168566
+thiamin_b1_mg_100g: 0.044
+thiamin_b1_mg_100g_source: USDA 168566
+riboflavin_b2_mg_100g: 0.035
+riboflavin_b2_mg_100g_source: USDA 168566
+niacin_b3_mg_100g: 1.85
+niacin_b3_mg_100g_source: USDA 168566
+pantothenic_acid_b5_mg_100g: 0.15
+pantothenic_acid_b5_mg_100g_source: USDA 168566
+vitamin_b6_mg_100g: 0.056
+vitamin_b6_mg_100g_source: USDA 168566
+folate_dfe_ug_100g: 7
+folate_dfe_ug_100g_source: USDA 168566
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 168566
+choline_mg_100g: 7.6
+choline_mg_100g_source: USDA 168566
+calcium_mg_100g: 7.14
+iron_mg_100g: 0.245
+iron_mg_serving: 0.2082
+magnesium_mg_100g: 13.5
+magnesium_mg_serving: 11.47
+phosphorus_mg_100g: 24.2
+potassium_mg_100g: 239
+sodium_mg_100g: 0.311
+zinc_mg_100g: 0.159
+zinc_mg_serving: 0.1351
+copper_mg_100g: 0.052
+manganese_mg_100g: 0.12
+selenium_ug_100g: 0.5
+selenium_ug_100g_source: USDA 168566
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 92.6
+folate_total_ug_100g: 16.4
+energy_kcal_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+carbohydrate_g_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+saturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+monounsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+polyunsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+cholesterol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+epa_g_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+dha_g_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+vitamin_a_rae_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+vitamin_d_d2_d3_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+vitamin_k_phylloquinone_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+thiamin_b1_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+riboflavin_b2_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+niacin_b3_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+pantothenic_acid_b5_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+vitamin_b6_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+selenium_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per USDA reference amount (85 g), calculated
 ---
 
 ## Nutrients
@@ -47,53 +142,14 @@ Source: [USDA 2727582](https://fdc.nal.usda.gov/food-details/2727582/nutrients),
 
 Serving: USDA reference amount, **85 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per USDA reference amount (85 g), calculated |
-| --- | --- | --- |
-| Energy (kcal)[^nutrient-gap-usda-168566] | 32 | 27.2 |
-| Protein (g) | 1.06 | 0.901 |
-| Total carbohydrate, by difference (g)[^nutrient-gap-usda-168566] | 5.84 | 4.964 |
-| Dietary fiber (g) | 1.7 | 1.445 |
-| Total sugars (g) | 2.87 | 2.44 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g)[^nutrient-gap-usda-168566] | 1.02 | 0.867 |
-| Saturated fat (g)[^nutrient-gap-usda-168566] | 0.139 | 0.1182 |
-| Monounsaturated fat (g)[^nutrient-gap-usda-168566] | 0.155 | 0.1318 |
-| Polyunsaturated fat (g)[^nutrient-gap-usda-168566] | 0.417 | 0.3544 |
-| Cholesterol (mg)[^nutrient-gap-usda-168566] | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g)[^nutrient-gap-usda-168566] | 0 | 0 |
-| DHA (g)[^nutrient-gap-usda-168566] | 0 | 0 |
-| Vitamin A (µg RAE)[^nutrient-gap-usda-168566] | 6 | 5.1 |
-| Vitamin C (mg) | 2.18 | 1.853 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-168566] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-168566] | 0.38 | 0.323 |
-| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-168566] | 10.1 | 8.585 |
-| Thiamin/B1 (mg)[^nutrient-gap-usda-168566] | 0.044 | 0.0374 |
-| Riboflavin/B2 (mg)[^nutrient-gap-usda-168566] | 0.035 | 0.02975 |
-| Niacin/B3 (mg)[^nutrient-gap-usda-168566] | 1.85 | 1.573 |
-| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-168566] | 0.15 | 0.1275 |
-| Vitamin B6 (mg)[^nutrient-gap-usda-168566] | 0.056 | 0.0476 |
-| Folate (µg DFE)[^nutrient-gap-usda-168566] | 7 | 5.95 |
-| Vitamin B12 (µg)[^nutrient-gap-usda-168566] | 0 | 0 |
-| Choline (mg)[^nutrient-gap-usda-168566] | 7.6 | 6.46 |
-| Calcium (mg) | 7.14 | 6.069 |
-| Iron (mg) | 0.245 | 0.2082 |
-| Magnesium (mg) | 13.5 | 11.47 |
-| Phosphorus (mg) | 24.2 | 20.57 |
-| Potassium (mg) | 239 | 203.2 |
-| Sodium (mg) | 0.311 | 0.2643 |
-| Zinc (mg) | 0.159 | 0.1351 |
-| Copper (mg) | 0.052 | 0.0442 |
-| Manganese (mg) | 0.12 | 0.102 |
-| Selenium (µg)[^nutrient-gap-usda-168566] | 0.5 | 0.425 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 92.6 | 78.71 |
-| Folate, total (µg; not DFE) | 16.4 | 13.94 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-168566].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-usda-168566]: [USDA 168566](https://fdc.nal.usda.gov/food-details/168566/nutrients), Tomatillos, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

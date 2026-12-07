@@ -17,6 +17,8 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/172232/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 5.3
+nutrition_serving_override_g: 5.3
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 23
 protein_g_100g: 3.15
@@ -37,6 +39,51 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/basil
 smoothie_status: candidate
+carbohydrate_g_100g: 2.65
+carbohydrate_g_serving: 0.1404
+sugars_g_100g: 0.3
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F000396
+saturated_fat_g_100g: 0.041
+monounsaturated_fat_g_100g: 0.088
+polyunsaturated_fat_g_100g: 0.389
+cholesterol_mg_100g: 0
+ala_g_100g: 0.24
+ala_g_100g_source: AFCD F000396
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 264
+vitamin_c_mg_100g: 18
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.8
+vitamin_k_phylloquinone_ug_100g: 415
+thiamin_b1_mg_100g: 0.034
+riboflavin_b2_mg_100g: 0.076
+niacin_b3_mg_100g: 0.902
+pantothenic_acid_b5_mg_100g: 0.209
+vitamin_b6_mg_100g: 0.155
+folate_dfe_ug_100g: 68
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 11.4
+calcium_mg_100g: 177
+iron_mg_100g: 3.17
+magnesium_mg_100g: 64
+phosphorus_mg_100g: 56
+potassium_mg_100g: 295
+potassium_mg_serving: 15.63
+sodium_mg_100g: 4
+zinc_mg_100g: 0.81
+copper_mg_100g: 0.385
+manganese_mg_100g: 1.15
+selenium_ug_100g: 0.3
+iodine_ug_100g: 6.4
+iodine_ug_100g_source: AFCD F000396
+water_g_100g: 92.1
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 2  tbsp, chopped (USDA record) (5.3 g), calculated
 ---
 
 ## Nutrients
@@ -47,52 +94,14 @@ Source: [USDA FoodData Central 172232](https://fdc.nal.usda.gov/food-details/172
 
 Serving: 2  tbsp, chopped (USDA record), **5.3 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 2  tbsp, chopped (USDA record) (5.3 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 23 | 1.219 |
-| Protein (g) | 3.15 | 0.167 |
-| Total carbohydrate, by difference (g) | 2.65 | 0.1404 |
-| Dietary fiber (g) | 1.6 | 0.0848 |
-| Total sugars (g) | 0.3 | 0.0159 |
-| Added sugars (g)[^nutrient-gap-afcd-F000396] | 0 | 0 |
-| Total fat (g) | 0.64 | 0.03392 |
-| Saturated fat (g) | 0.041 | 0.002173 |
-| Monounsaturated fat (g) | 0.088 | 0.004664 |
-| Polyunsaturated fat (g) | 0.389 | 0.02062 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F000396] | 0.24 | 0.01272 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 264 | 13.99 |
-| Vitamin C (mg) | 18 | 0.954 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.8 | 0.0424 |
-| Vitamin K, phylloquinone (µg) | 415 | 22 |
-| Thiamin/B1 (mg) | 0.034 | 0.001802 |
-| Riboflavin/B2 (mg) | 0.076 | 0.004028 |
-| Niacin/B3 (mg) | 0.902 | 0.04781 |
-| Pantothenic acid/B5 (mg) | 0.209 | 0.01108 |
-| Vitamin B6 (mg) | 0.155 | 0.008215 |
-| Folate (µg DFE) | 68 | 3.604 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 11.4 | 0.6042 |
-| Calcium (mg) | 177 | 9.381 |
-| Iron (mg) | 3.17 | 0.168 |
-| Magnesium (mg) | 64 | 3.392 |
-| Phosphorus (mg) | 56 | 2.968 |
-| Potassium (mg) | 295 | 15.63 |
-| Sodium (mg) | 4 | 0.212 |
-| Zinc (mg) | 0.81 | 0.04293 |
-| Copper (mg) | 0.385 | 0.0204 |
-| Manganese (mg) | 1.15 | 0.06095 |
-| Selenium (µg) | 0.3 | 0.0159 |
-| Iodine (µg)[^nutrient-gap-afcd-F000396] | 6.4 | 0.3392 |
-| Water (g) | 92.1 | 4.881 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F000396].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F000396]: [AFCD F000396](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Basil, green, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

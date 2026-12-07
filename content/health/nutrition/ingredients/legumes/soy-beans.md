@@ -16,6 +16,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/174271/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 172
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 174271
@@ -37,6 +38,49 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/soy-beans
 
+carbohydrate_g_100g: 8.36
+sugars_g_100g: 3
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F000459
+saturated_fat_g_100g: 1.3
+monounsaturated_fat_g_100g: 1.98
+polyunsaturated_fat_g_100g: 5.06
+cholesterol_mg_100g: 0
+ala_g_100g: 0.59
+ala_g_100g_source: AFCD F000459
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 0
+vitamin_c_mg_100g: 1.7
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.35
+vitamin_k_phylloquinone_ug_100g: 19.2
+thiamin_b1_mg_100g: 0.155
+riboflavin_b2_mg_100g: 0.285
+niacin_b3_mg_100g: 0.399
+pantothenic_acid_b5_mg_100g: 0.179
+vitamin_b6_mg_100g: 0.234
+folate_dfe_ug_100g: 54
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 47.5
+calcium_mg_100g: 102
+iron_mg_100g: 5.14
+magnesium_mg_100g: 86
+phosphorus_mg_100g: 245
+potassium_mg_100g: 515
+sodium_mg_100g: 1
+zinc_mg_100g: 1.15
+copper_mg_100g: 0.407
+manganese_mg_100g: 0.824
+selenium_ug_100g: 7.3
+iodine_ug_100g: 2
+iodine_ug_100g_source: COFID 13-116
+water_g_100g: 62.6
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 cup (172 g), calculated
 ---
 
 ## Nutrients
@@ -47,52 +91,14 @@ Source: [USDA 174271](https://fdc.nal.usda.gov/food-details/174271/nutrients), S
 
 Serving: 1 cup, **172 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 cup (172 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 172 | 295.8 |
-| Protein (g) | 18.2 | 31.3 |
-| Total carbohydrate, by difference (g) | 8.36 | 14.38 |
-| Dietary fiber (g) | 6 | 10.32 |
-| Total sugars (g) | 3 | 5.16 |
-| Added sugars (g)[^nutrient-gap-afcd-F000459] | 0 | 0 |
-| Total fat (g) | 8.97 | 15.43 |
-| Saturated fat (g) | 1.3 | 2.236 |
-| Monounsaturated fat (g) | 1.98 | 3.406 |
-| Polyunsaturated fat (g) | 5.06 | 8.703 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F000459] | 0.59 | 1.015 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 0 | 0 |
-| Vitamin C (mg) | 1.7 | 2.924 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.35 | 0.602 |
-| Vitamin K, phylloquinone (µg) | 19.2 | 33.02 |
-| Thiamin/B1 (mg) | 0.155 | 0.2666 |
-| Riboflavin/B2 (mg) | 0.285 | 0.4902 |
-| Niacin/B3 (mg) | 0.399 | 0.6863 |
-| Pantothenic acid/B5 (mg) | 0.179 | 0.3079 |
-| Vitamin B6 (mg) | 0.234 | 0.4025 |
-| Folate (µg DFE) | 54 | 92.88 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 47.5 | 81.7 |
-| Calcium (mg) | 102 | 175.4 |
-| Iron (mg) | 5.14 | 8.841 |
-| Magnesium (mg) | 86 | 147.9 |
-| Phosphorus (mg) | 245 | 421.4 |
-| Potassium (mg) | 515 | 885.8 |
-| Sodium (mg) | 1 | 1.72 |
-| Zinc (mg) | 1.15 | 1.978 |
-| Copper (mg) | 0.407 | 0.7 |
-| Manganese (mg) | 0.824 | 1.417 |
-| Selenium (µg) | 7.3 | 12.56 |
-| Iodine (µg)[^nutrient-gap-cofid-13-116] | 2 | 3.44 |
-| Water (g) | 62.6 | 107.7 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F000459], [^nutrient-gap-cofid-13-116].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F000459]: [AFCD F000459](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Bean, soya (soy), dried, boiled, drained; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-cofid-13-116]: [COFID 13-116](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Beans, soya, dried, boiled in unsalted water; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

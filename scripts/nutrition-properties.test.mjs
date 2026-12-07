@@ -1,0 +1,171 @@
+import assert from "node:assert/strict"
+import fs from "node:fs"
+import test from "node:test"
+import YAML from "yaml"
+import { evaluate } from "@quartz-community/bases-page/compiler"
+import { checkEnergyLabels, checkNutrientBasis } from "./nutrition-properties.mjs"
+
+const base = YAML.parse(
+  fs.readFileSync("content/health/nutrition/nutrients/Nutrients.base", "utf8"),
+)
+
+test("serving-label values cannot be stored as per-100-g measurements", () => {
+  const invalid = {
+    nutrition_table_basis: "Per 1 cup (240 mL), label",
+    nutrition_serving_ml: 240,
+    energy_kcal_100g: 60,
+  }
+  assert.throws(() => checkNutrientBasis(invalid, "hemp-milk"), /per-100-g source basis/)
+  const serving = { ...invalid, energy_kcal_serving: 60 }
+  delete serving.energy_kcal_100g
+  assert.doesNotThrow(() => checkNutrientBasis(serving, "hemp-milk"))
+  const definition = { nutrient_property: "energy_kcal" }
+  const context = {
+    note: definition,
+    self: {
+      ...serving,
+      file: {
+        path: "hemp-milk.md",
+        name: "hemp-milk",
+        basename: "hemp-milk",
+        folder: "",
+        ext: "md",
+        tags: [],
+        links: [],
+        properties: serving,
+      },
+    },
+    file: {},
+    formula: { per_serving_raw: 60 },
+  }
+  assert.equal(
+    evaluate(base.views.find((view) => view.name === "Serving Only").filters.and[0], context),
+    true,
+  )
+  assert.equal(
+    evaluate(base.views.find((view) => view.name === "Per 100 g").filters.and[0], context),
+    false,
+  )
+  assert.equal(evaluate(base.formulas.per_serving, context), 60)
+})
+
+test("primary energy labels distinguish the recorded method from its alternative", () => {
+  const note = {
+    nutrition_energy_method: "Atwater specific factors",
+    energy_kcal_100g: 206,
+    energy_atwater_general_kcal_100g: 223,
+    energy_kcal_label: "Energy, Atwater general factors (kcal; alternative)",
+  }
+  assert.throws(() => checkEnergyLabels(note, "avocado"), /primary energy label disagrees/)
+  note.energy_kcal_label = "Energy, Atwater specific factors (kcal)"
+  assert.doesNotThrow(() => checkEnergyLabels(note, "avocado"))
+})
+
+test("all embedded value columns round long decimals while retaining zeros and qualifiers", () => {
+  for (const [formula, prefix, basis] of [
+    ["per_100g", "", "_100g"],
+    ["per_serving", "", "_serving"],
+    ["cocoa_100g", "profile_70_cocoa_", "_100g"],
+    ["cocoa_serving", "profile_70_cocoa_", "_serving"],
+  ]) {
+    for (const [value, qualifier, expected] of [
+      [66.66666666666667, undefined, 66.67],
+      [16.666666666666668, undefined, 16.67],
+      [0.05456, undefined, 0.05456],
+      [0.00009, undefined, 0.00009],
+      [0.00000123456789, undefined, 0.000001235],
+      [0.00000000123456789, undefined, 0.00000000123456789],
+      [0, undefined, 0],
+      [null, "<33.33", "<33.33"],
+      [null, "Trace (CoFID)", "Trace (CoFID)"],
+      [null, "Not reported", "Not reported"],
+    ]) {
+      const key = `${prefix}protein_g${basis}`
+      const properties = { [key]: value }
+      if (qualifier !== undefined) properties[key + "_qualifier"] = qualifier
+      const context = {
+        note: { nutrient_property: "protein_g" },
+        self: {
+          ...properties,
+          file: {
+            path: "test.md",
+            name: "test",
+            basename: "test",
+            folder: "",
+            ext: "md",
+            tags: [],
+            links: [],
+            properties,
+          },
+        },
+        file: {},
+        formula: {},
+      }
+      context.formula.per_serving_explicit = evaluate(base.formulas.per_serving_explicit, context)
+      context.formula.serving_override_stale = evaluate(
+        base.formulas.serving_override_stale,
+        context,
+      )
+      context.formula[formula + "_raw"] = evaluate(base.formulas[formula + "_raw"], context)
+      assert.equal(evaluate(base.formulas[formula], context), expected, `${formula}: ${value}`)
+      assert.equal(properties[key], value, "Rendering must preserve the stored value")
+    }
+  }
+})
+
+test("both Bases calculate serving values and honor explicit overrides", () => {
+  const comparison = YAML.parse(
+    fs.readFileSync("content/health/nutrition/ingredients/Ingredients.base", "utf8"),
+  )
+  for (const [overrides, expected] of [
+    [{}, 114.1],
+    [{ energy_kcal_serving: 114 }, 114],
+    [{ energy_kcal_serving: 0 }, 0],
+    [{ nutrition_serving_g: 496 }, 228.2],
+    [{ nutrition_serving_g: 496, energy_kcal_serving: 114 }, "Check serving weight"],
+    [{ nutrition_serving_g: 496, energy_kcal_serving: 0 }, "Check serving weight"],
+    [{ nutrition_serving_override_g: null, energy_kcal_serving: 114 }, "Check serving weight"],
+    [{ energy_kcal_serving: null, energy_kcal_serving_qualifier: "Trace (CoFID)" }, null],
+    [{ energy_kcal_100g: null }, null],
+    [{ nutrition_serving_g: null }, null],
+    [{ nutrition_calculate_servings: false }, null],
+  ]) {
+    const note = {
+      energy_kcal_100g: 46,
+      nutrition_serving_g: 248,
+      nutrition_serving_override_g: 248,
+      nutrition_calculate_servings: true,
+      ...overrides,
+    }
+    const file = {
+      path: "apple-juice.md",
+      name: "apple-juice",
+      basename: "apple-juice",
+      folder: "",
+      ext: "md",
+      tags: [],
+      links: [],
+      properties: note,
+    }
+    const context = { note, file, self: { ...note, file }, formula: {} }
+    context.formula.serving_override_stale = evaluate(
+      comparison.formulas.serving_override_stale,
+      context,
+    )
+    context.formula.energy_kcal_serving_calculated = evaluate(
+      comparison.formulas.energy_kcal_serving_calculated,
+      context,
+    )
+    assert.equal(evaluate(comparison.formulas.energy_kcal_serving, context), expected)
+
+    context.note = { nutrient_property: "energy_kcal" }
+    context.formula.per_100g_raw = evaluate(base.formulas.per_100g_raw, context)
+    context.formula.per_serving_explicit = evaluate(base.formulas.per_serving_explicit, context)
+    context.formula.serving_override_stale = evaluate(base.formulas.serving_override_stale, context)
+    context.formula.per_serving_raw = evaluate(base.formulas.per_serving_raw, context)
+    assert.equal(
+      evaluate(base.formulas.per_serving, context),
+      note.energy_kcal_serving_qualifier ?? expected,
+    )
+  }
+})

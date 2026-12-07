@@ -16,6 +16,8 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170419/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 145
+nutrition_serving_override_g: 145
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 170419
@@ -36,6 +38,51 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/peas
+carbohydrate_g_100g: 14.4
+sugars_g_100g: 5.67
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F006536
+saturated_fat_g_100g: 0.071
+saturated_fat_g_serving: 0.1029
+monounsaturated_fat_g_100g: 0.035
+polyunsaturated_fat_g_100g: 0.187
+cholesterol_mg_100g: 0
+ala_g_100g: 0
+ala_g_100g_source: AFCD F006536
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 38
+vitamin_c_mg_100g: 40
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.13
+vitamin_k_phylloquinone_ug_100g: 24.8
+thiamin_b1_mg_100g: 0.266
+riboflavin_b2_mg_100g: 0.132
+niacin_b3_mg_100g: 2.09
+pantothenic_acid_b5_mg_100g: 0.104
+vitamin_b6_mg_100g: 0.169
+folate_dfe_ug_100g: 65
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 28.4
+calcium_mg_100g: 25
+iron_mg_100g: 1.47
+iron_mg_serving: 2.131
+magnesium_mg_100g: 33
+phosphorus_mg_100g: 108
+potassium_mg_100g: 244
+sodium_mg_100g: 5
+zinc_mg_100g: 1.24
+copper_mg_100g: 0.176
+manganese_mg_100g: 0.41
+selenium_ug_100g: 1.8
+iodine_ug_100g: 2
+iodine_ug_100g_source: COFID 13-438
+water_g_100g: 78.9
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 cup (145 g), calculated
 ---
 
 ## Nutrients
@@ -46,52 +93,14 @@ Source: [USDA 170419](https://fdc.nal.usda.gov/food-details/170419/nutrients), S
 
 Serving: 1 cup, **145 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 cup (145 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 81 | 117.5 |
-| Protein (g) | 5.42 | 7.859 |
-| Total carbohydrate, by difference (g) | 14.4 | 20.88 |
-| Dietary fiber (g) | 5.7 | 8.265 |
-| Total sugars (g) | 5.67 | 8.221 |
-| Added sugars (g)[^nutrient-gap-afcd-F006536] | 0 | 0 |
-| Total fat (g) | 0.4 | 0.58 |
-| Saturated fat (g) | 0.071 | 0.1029 |
-| Monounsaturated fat (g) | 0.035 | 0.05075 |
-| Polyunsaturated fat (g) | 0.187 | 0.2712 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F006536] | 0 | 0 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 38 | 55.1 |
-| Vitamin C (mg) | 40 | 58 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.13 | 0.1885 |
-| Vitamin K, phylloquinone (µg) | 24.8 | 35.96 |
-| Thiamin/B1 (mg) | 0.266 | 0.3857 |
-| Riboflavin/B2 (mg) | 0.132 | 0.1914 |
-| Niacin/B3 (mg) | 2.09 | 3.03 |
-| Pantothenic acid/B5 (mg) | 0.104 | 0.1508 |
-| Vitamin B6 (mg) | 0.169 | 0.2451 |
-| Folate (µg DFE) | 65 | 94.25 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 28.4 | 41.18 |
-| Calcium (mg) | 25 | 36.25 |
-| Iron (mg) | 1.47 | 2.131 |
-| Magnesium (mg) | 33 | 47.85 |
-| Phosphorus (mg) | 108 | 156.6 |
-| Potassium (mg) | 244 | 353.8 |
-| Sodium (mg) | 5 | 7.25 |
-| Zinc (mg) | 1.24 | 1.798 |
-| Copper (mg) | 0.176 | 0.2552 |
-| Manganese (mg) | 0.41 | 0.5945 |
-| Selenium (µg) | 1.8 | 2.61 |
-| Iodine (µg)[^nutrient-gap-cofid-13-438] | 2 | 2.9 |
-| Water (g) | 78.9 | 114.4 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F006536], [^nutrient-gap-cofid-13-438].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F006536]: [AFCD F006536](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Pea, green, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-cofid-13-438]: [COFID 13-438](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Peas, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

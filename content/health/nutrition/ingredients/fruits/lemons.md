@@ -19,6 +19,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/167746/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 212
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 29
 protein_g_100g: 1.1
@@ -39,6 +40,49 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/lemons
 
+carbohydrate_g_100g: 9.32
+sugars_g_100g: 2.5
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F005174
+saturated_fat_g_100g: 0.039
+monounsaturated_fat_g_100g: 0.011
+polyunsaturated_fat_g_100g: 0.089
+cholesterol_mg_100g: 0
+ala_g_100g: 0
+ala_g_100g_source: AFCD F005174
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 1
+vitamin_c_mg_100g: 53
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.15
+vitamin_k_phylloquinone_ug_100g: 0
+thiamin_b1_mg_100g: 0.04
+riboflavin_b2_mg_100g: 0.02
+niacin_b3_mg_100g: 0.1
+pantothenic_acid_b5_mg_100g: 0.19
+vitamin_b6_mg_100g: 0.08
+folate_dfe_ug_100g: 11
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 5.1
+calcium_mg_100g: 26
+iron_mg_100g: 0.6
+magnesium_mg_100g: 8
+phosphorus_mg_100g: 16
+potassium_mg_100g: 138
+sodium_mg_100g: 2
+zinc_mg_100g: 0.06
+copper_mg_100g: 0.037
+manganese_mg_100g: 0.03
+selenium_ug_100g: 0.4
+iodine_ug_100g: 0
+iodine_ug_100g_source: AFCD F005174
+water_g_100g: 89
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1  cup, sections (USDA record) (212 g), calculated
 ---
 
 ## Product prices
@@ -68,52 +112,14 @@ Source: [USDA FoodData Central 167746](https://fdc.nal.usda.gov/food-details/167
 
 Serving: 1  cup, sections (USDA record), **212 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 1  cup, sections (USDA record) (212 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 29 | 61.48 |
-| Protein (g) | 1.1 | 2.332 |
-| Total carbohydrate, by difference (g) | 9.32 | 19.76 |
-| Dietary fiber (g) | 2.8 | 5.936 |
-| Total sugars (g) | 2.5 | 5.3 |
-| Added sugars (g)[^nutrient-gap-afcd-F005174] | 0 | 0 |
-| Total fat (g) | 0.3 | 0.636 |
-| Saturated fat (g) | 0.039 | 0.08268 |
-| Monounsaturated fat (g) | 0.011 | 0.02332 |
-| Polyunsaturated fat (g) | 0.089 | 0.1887 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F005174] | 0 | 0 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 1 | 2.12 |
-| Vitamin C (mg) | 53 | 112.4 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.15 | 0.318 |
-| Vitamin K, phylloquinone (µg) | 0 | 0 |
-| Thiamin/B1 (mg) | 0.04 | 0.0848 |
-| Riboflavin/B2 (mg) | 0.02 | 0.0424 |
-| Niacin/B3 (mg) | 0.1 | 0.212 |
-| Pantothenic acid/B5 (mg) | 0.19 | 0.4028 |
-| Vitamin B6 (mg) | 0.08 | 0.1696 |
-| Folate (µg DFE) | 11 | 23.32 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 5.1 | 10.81 |
-| Calcium (mg) | 26 | 55.12 |
-| Iron (mg) | 0.6 | 1.272 |
-| Magnesium (mg) | 8 | 16.96 |
-| Phosphorus (mg) | 16 | 33.92 |
-| Potassium (mg) | 138 | 292.6 |
-| Sodium (mg) | 2 | 4.24 |
-| Zinc (mg) | 0.06 | 0.1272 |
-| Copper (mg) | 0.037 | 0.07844 |
-| Manganese (mg) | 0.03 | 0.0636 |
-| Selenium (µg) | 0.4 | 0.848 |
-| Iodine (µg)[^nutrient-gap-afcd-F005174] | 0 | 0 |
-| Water (g) | 89 | 188.7 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F005174].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F005174]: [AFCD F005174](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Lemon, peeled, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

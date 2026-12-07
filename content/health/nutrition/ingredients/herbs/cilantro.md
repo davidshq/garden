@@ -17,6 +17,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/169997/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 20
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 23
 protein_g_100g: 2.13
@@ -37,6 +38,49 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/cilantro
 smoothie_status: candidate
+carbohydrate_g_100g: 3.67
+sugars_g_100g: 0.87
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F003192
+saturated_fat_g_100g: 0.014
+monounsaturated_fat_g_100g: 0.275
+polyunsaturated_fat_g_100g: 0.04
+cholesterol_mg_100g: 0
+ala_g_100g: 0
+ala_g_100g_source: AFCD F003192
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 337
+vitamin_c_mg_100g: 27
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 2.5
+vitamin_k_phylloquinone_ug_100g: 310
+thiamin_b1_mg_100g: 0.067
+riboflavin_b2_mg_100g: 0.162
+niacin_b3_mg_100g: 1.11
+pantothenic_acid_b5_mg_100g: 0.57
+vitamin_b6_mg_100g: 0.149
+folate_dfe_ug_100g: 62
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 12.8
+calcium_mg_100g: 67
+iron_mg_100g: 1.77
+magnesium_mg_100g: 26
+phosphorus_mg_100g: 48
+potassium_mg_100g: 521
+sodium_mg_100g: 46
+zinc_mg_100g: 0.5
+copper_mg_100g: 0.225
+manganese_mg_100g: 0.426
+selenium_ug_100g: 0.9
+iodine_ug_100g: 9.8
+iodine_ug_100g_source: AFCD F003192
+water_g_100g: 92.2
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 9  sprigs (USDA record) (20 g), calculated
 ---
 
 ## Nutrients
@@ -47,52 +91,14 @@ Source: [USDA FoodData Central 169997](https://fdc.nal.usda.gov/food-details/169
 
 Serving: 9  sprigs (USDA record), **20 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 9  sprigs (USDA record) (20 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 23 | 4.6 |
-| Protein (g) | 2.13 | 0.426 |
-| Total carbohydrate, by difference (g) | 3.67 | 0.734 |
-| Dietary fiber (g) | 2.8 | 0.56 |
-| Total sugars (g) | 0.87 | 0.174 |
-| Added sugars (g)[^nutrient-gap-afcd-F003192] | 0 | 0 |
-| Total fat (g) | 0.52 | 0.104 |
-| Saturated fat (g) | 0.014 | 0.0028 |
-| Monounsaturated fat (g) | 0.275 | 0.055 |
-| Polyunsaturated fat (g) | 0.04 | 0.008 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F003192] | 0 | 0 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 337 | 67.4 |
-| Vitamin C (mg) | 27 | 5.4 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 2.5 | 0.5 |
-| Vitamin K, phylloquinone (µg) | 310 | 62 |
-| Thiamin/B1 (mg) | 0.067 | 0.0134 |
-| Riboflavin/B2 (mg) | 0.162 | 0.0324 |
-| Niacin/B3 (mg) | 1.11 | 0.222 |
-| Pantothenic acid/B5 (mg) | 0.57 | 0.114 |
-| Vitamin B6 (mg) | 0.149 | 0.0298 |
-| Folate (µg DFE) | 62 | 12.4 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 12.8 | 2.56 |
-| Calcium (mg) | 67 | 13.4 |
-| Iron (mg) | 1.77 | 0.354 |
-| Magnesium (mg) | 26 | 5.2 |
-| Phosphorus (mg) | 48 | 9.6 |
-| Potassium (mg) | 521 | 104.2 |
-| Sodium (mg) | 46 | 9.2 |
-| Zinc (mg) | 0.5 | 0.1 |
-| Copper (mg) | 0.225 | 0.045 |
-| Manganese (mg) | 0.426 | 0.0852 |
-| Selenium (µg) | 0.9 | 0.18 |
-| Iodine (µg)[^nutrient-gap-afcd-F003192] | 9.8 | 1.96 |
-| Water (g) | 92.2 | 18.44 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F003192].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F003192]: [AFCD F003192](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Coriander, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

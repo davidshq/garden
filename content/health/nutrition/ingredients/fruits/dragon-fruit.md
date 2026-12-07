@@ -30,6 +30,130 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/dragon-fruit
+energy_kcal_serving: 80
+protein_g_serving: 1
+carbohydrate_label_g_100g: 13.57
+carbohydrate_label_g_serving: 19
+fiber_g_serving: 4
+sugars_g_100g: 7.857
+sugars_g_serving: 11
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+fat_g_serving: 0.5
+saturated_fat_g_100g: 0
+saturated_fat_g_serving: 0
+monounsaturated_fat_g_100g: null
+monounsaturated_fat_g_100g_qualifier: Not reported
+monounsaturated_fat_g_serving: null
+monounsaturated_fat_g_serving_qualifier: Not reported
+polyunsaturated_fat_g_100g: null
+polyunsaturated_fat_g_100g_qualifier: Not reported
+polyunsaturated_fat_g_serving: null
+polyunsaturated_fat_g_serving_qualifier: Not reported
+cholesterol_mg_100g: 0
+cholesterol_mg_serving: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: null
+epa_g_100g_qualifier: Not reported
+epa_g_serving: null
+epa_g_serving_qualifier: Not reported
+dha_g_100g: null
+dha_g_100g_qualifier: Not reported
+dha_g_serving: null
+dha_g_serving_qualifier: Not reported
+vitamin_a_rae_ug_100g: null
+vitamin_a_rae_ug_100g_qualifier: Not reported
+vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving_qualifier: Not reported
+vitamin_c_mg_100g: 6.429
+vitamin_c_mg_serving: 9
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_serving: 0
+vitamin_e_alpha_tocopherol_mg_100g: null
+vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_serving: null
+vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
+vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
+vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+thiamin_b1_mg_100g: null
+thiamin_b1_mg_100g_qualifier: Not reported
+thiamin_b1_mg_serving: null
+thiamin_b1_mg_serving_qualifier: Not reported
+riboflavin_b2_mg_100g: null
+riboflavin_b2_mg_100g_qualifier: Not reported
+riboflavin_b2_mg_serving: null
+riboflavin_b2_mg_serving_qualifier: Not reported
+niacin_b3_mg_100g: null
+niacin_b3_mg_100g_qualifier: Not reported
+niacin_b3_mg_serving: null
+niacin_b3_mg_serving_qualifier: Not reported
+pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g_qualifier: Not reported
+pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving_qualifier: Not reported
+vitamin_b6_mg_100g: null
+vitamin_b6_mg_100g_qualifier: Not reported
+vitamin_b6_mg_serving: null
+vitamin_b6_mg_serving_qualifier: Not reported
+folate_dfe_ug_100g: null
+folate_dfe_ug_100g_qualifier: Not reported
+folate_dfe_ug_serving: null
+folate_dfe_ug_serving_qualifier: Not reported
+vitamin_b12_ug_100g: null
+vitamin_b12_ug_100g_qualifier: Not reported
+vitamin_b12_ug_serving: null
+vitamin_b12_ug_serving_qualifier: Not reported
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 2.143
+calcium_mg_serving: 3
+iron_mg_100g: 0.7143
+iron_mg_serving: 1
+magnesium_mg_100g: 21.43
+magnesium_mg_serving: 30
+phosphorus_mg_100g: null
+phosphorus_mg_100g_qualifier: Not reported
+phosphorus_mg_serving: null
+phosphorus_mg_serving_qualifier: Not reported
+potassium_mg_100g: 185.7
+potassium_mg_serving: 260
+sodium_mg_100g: 0.7143
+sodium_mg_serving: 1
+zinc_mg_100g: null
+zinc_mg_100g_qualifier: Not reported
+zinc_mg_serving: null
+zinc_mg_serving_qualifier: Not reported
+copper_mg_100g: null
+copper_mg_100g_qualifier: Not reported
+copper_mg_serving: null
+copper_mg_serving_qualifier: Not reported
+manganese_mg_100g: null
+manganese_mg_100g_qualifier: Not reported
+manganese_mg_serving: null
+manganese_mg_serving_qualifier: Not reported
+selenium_ug_100g: null
+selenium_ug_100g_qualifier: Not reported
+selenium_ug_serving: null
+selenium_ug_serving_qualifier: Not reported
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: null
+water_g_100g_qualifier: Not reported
+water_g_serving: null
+water_g_serving_qualifier: Not reported
+nutrition_table_basis: Per 100 g, calculated from label
+nutrition_serving_description: Per reference serving (140 g), label unless specified
 ---
 
 ## Product prices
@@ -48,47 +172,7 @@ Source: [Pitaya Foods](https://www.pitayafoods.com/products/organic-dragon-fruit
 
 Serving mass: **140 g**, as declared in this reference. Label zeros and qualifiers are retained. Per-100-g values are calculated from rounded label amounts and are not an analytical assay; `Not reported` is not zero. Carbohydrate is shown as declared on the label without assuming a by-difference definition. The reference serving is not a recommendation to consume it.
 
-| Nutrient | Per 100 g, calculated from label | Per reference serving (140 g), label unless specified |
-| --- | --- | --- |
-| Energy (kcal) | 57.14 | 80 |
-| Protein (g) | 0.7143 | 1 |
-| Total carbohydrate, label (g) | 13.57 | 19 |
-| Dietary fiber (g) | 2.857 | 4 |
-| Total sugars (g) | 7.857 | 11 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.3571 | 0.5 |
-| Saturated fat (g) | 0 | 0 |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
-| Vitamin C (mg) | 6.429 | 9 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | Not reported | Not reported |
-| Riboflavin/B2 (mg) | Not reported | Not reported |
-| Niacin/B3 (mg) | Not reported | Not reported |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | Not reported | Not reported |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 2.143 | 3 |
-| Iron (mg) | 0.7143 | 1 |
-| Magnesium (mg) | 21.43 | 30 |
-| Phosphorus (mg) | Not reported | Not reported |
-| Potassium (mg) | 185.7 | 260 |
-| Sodium (mg) | 0.7143 | 1 |
-| Zinc (mg) | Not reported | Not reported |
-| Copper (mg) | Not reported | Not reported |
-| Manganese (mg) | Not reported | Not reported |
-| Selenium (µg) | Not reported | Not reported |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | Not reported | Not reported |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Source comparisons and disagreements
 

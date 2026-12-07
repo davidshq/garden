@@ -17,6 +17,7 @@ nutrition_dataset: SR Legacy; downloaded 2026-12-05
 nutrition_source: https://fdc.nal.usda.gov/food-details/172421/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 99
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 116
 protein_g_100g: 9.02
@@ -36,6 +37,49 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/lentils
+carbohydrate_g_100g: 20.1
+sugars_g_100g: 1.8
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F005177
+saturated_fat_g_100g: 0.053
+monounsaturated_fat_g_100g: 0.064
+polyunsaturated_fat_g_100g: 0.175
+cholesterol_mg_100g: 0
+ala_g_100g: 0.05
+ala_g_100g_source: AFCD F005177
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 0
+vitamin_c_mg_100g: 1.5
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.11
+vitamin_k_phylloquinone_ug_100g: 1.7
+thiamin_b1_mg_100g: 0.169
+riboflavin_b2_mg_100g: 0.073
+niacin_b3_mg_100g: 1.06
+pantothenic_acid_b5_mg_100g: 0.638
+vitamin_b6_mg_100g: 0.178
+folate_dfe_ug_100g: 181
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 32.7
+calcium_mg_100g: 19
+iron_mg_100g: 3.33
+magnesium_mg_100g: 36
+phosphorus_mg_100g: 180
+potassium_mg_100g: 369
+sodium_mg_100g: 2
+zinc_mg_100g: 1.27
+copper_mg_100g: 0.251
+manganese_mg_100g: 0.494
+selenium_ug_100g: 2.8
+iodine_ug_100g: 1
+iodine_ug_100g_source: COFID 13-661
+water_g_100g: 69.6
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per ½ cup (half the USDA cup weight) (99 g), calculated
 ---
 
 ## Nutrients
@@ -46,52 +90,14 @@ Source: [USDA FoodData Central 172421](https://fdc.nal.usda.gov/food-details/172
 
 Values refer to edible food. Serving values are calculated from the unrounded source amounts. `Not reported` is missing data; reported zero is retained and does not establish an analytical absence. No untyped 18:3 fatty acid is relabeled as ALA. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per ½ cup (half the USDA cup weight) (99 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 116 | 114.8 |
-| Protein (g) | 9.02 | 8.93 |
-| Total carbohydrate, by difference (g) | 20.1 | 19.9 |
-| Dietary fiber (g) | 7.9 | 7.821 |
-| Total sugars (g) | 1.8 | 1.782 |
-| Added sugars (g)[^nutrient-gap-afcd-F005177] | 0 | 0 |
-| Total fat (g) | 0.38 | 0.3762 |
-| Saturated fat (g) | 0.053 | 0.05247 |
-| Monounsaturated fat (g) | 0.064 | 0.06336 |
-| Polyunsaturated fat (g) | 0.175 | 0.1732 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F005177] | 0.05 | 0.0495 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 0 | 0 |
-| Vitamin C (mg) | 1.5 | 1.485 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.11 | 0.1089 |
-| Vitamin K, phylloquinone (µg) | 1.7 | 1.683 |
-| Thiamin/B1 (mg) | 0.169 | 0.1673 |
-| Riboflavin/B2 (mg) | 0.073 | 0.07227 |
-| Niacin/B3 (mg) | 1.06 | 1.049 |
-| Pantothenic acid/B5 (mg) | 0.638 | 0.6316 |
-| Vitamin B6 (mg) | 0.178 | 0.1762 |
-| Folate (µg DFE) | 181 | 179.2 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 32.7 | 32.37 |
-| Calcium (mg) | 19 | 18.81 |
-| Iron (mg) | 3.33 | 3.297 |
-| Magnesium (mg) | 36 | 35.64 |
-| Phosphorus (mg) | 180 | 178.2 |
-| Potassium (mg) | 369 | 365.3 |
-| Sodium (mg) | 2 | 1.98 |
-| Zinc (mg) | 1.27 | 1.257 |
-| Copper (mg) | 0.251 | 0.2485 |
-| Manganese (mg) | 0.494 | 0.4891 |
-| Selenium (µg) | 2.8 | 2.772 |
-| Iodine (µg)[^nutrient-gap-cofid-13-661] | 1 | 0.99 |
-| Water (g) | 69.6 | 68.9 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F005177], [^nutrient-gap-cofid-13-661].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F005177]: [AFCD F005177](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Lentil, dried, boiled, drained; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-cofid-13-661]: [COFID 13-661](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Lentils, green and brown, whole, dried, boiled in unsalted water; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

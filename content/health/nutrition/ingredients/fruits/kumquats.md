@@ -16,6 +16,8 @@ nutrition_source: "https://fdc.nal.usda.gov/food-details/168154/nutrients"
 nutrition_checked_on: "2026-12-06"
 nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
 nutrition_serving_g: 19
+nutrition_serving_override_g: 19
+nutrition_calculate_servings: true
 energy_kcal_100g: 71.0
 protein_g_100g: 1.88
 fiber_g_100g: 6.5
@@ -24,6 +26,54 @@ tags:
   - nutrition
 aip_core_status: allowed
 smoothie_status: candidate
+carbohydrate_g_100g: 15.9
+sugars_g_100g: 9.36
+sugars_g_serving: 1.7784
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.103
+monounsaturated_fat_g_100g: 0.154
+polyunsaturated_fat_g_100g: 0.171
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 15
+vitamin_c_mg_100g: 43.9
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.15
+vitamin_k_phylloquinone_ug_100g: 0
+thiamin_b1_mg_100g: 0.037
+riboflavin_b2_mg_100g: 0.09
+niacin_b3_mg_100g: 0.429
+pantothenic_acid_b5_mg_100g: 0.208
+vitamin_b6_mg_100g: 0.036
+folate_dfe_ug_100g: 17
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 8.4
+calcium_mg_100g: 62
+iron_mg_100g: 0.86
+magnesium_mg_100g: 20
+phosphorus_mg_100g: 19
+potassium_mg_100g: 186
+sodium_mg_100g: 10
+zinc_mg_100g: 0.17
+copper_mg_100g: 0.095
+manganese_mg_100g: 0.135
+selenium_ug_100g: 0
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 80.8
+water_g_serving: 15.352
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 fruit without refuse (19 g), calculated
 ---
 
 Raw edible fruit; USDA’s serving excludes refuse.
@@ -34,47 +84,7 @@ Raw edible fruit; USDA’s serving excludes refuse.
 
 Values are per 100 g edible food; serving values are calculated from the unrounded source amounts. Missing entries are `Not reported`; a reported zero is retained. Unspecified 18:3 is not treated as ALA. See [[health/nutrition/nutrition-methodology|nutrition methodology]].
 
-| Nutrient | Per 100 g | Per 1 fruit without refuse (19 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 71 | 13.49 |
-| Protein (g) | 1.88 | 0.3572 |
-| Total carbohydrate, by difference (g) | 15.9 | 3.021 |
-| Dietary fiber (g) | 6.5 | 1.235 |
-| Total sugars (g) | 9.36 | 1.7784 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.86 | 0.1634 |
-| Saturated fat (g) | 0.103 | 0.01957 |
-| Monounsaturated fat (g) | 0.154 | 0.02926 |
-| Polyunsaturated fat (g) | 0.171 | 0.03249 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 15 | 2.85 |
-| Vitamin C (mg) | 43.9 | 8.341 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.15 | 0.0285 |
-| Vitamin K, phylloquinone (µg) | 0 | 0 |
-| Thiamin/B1 (mg) | 0.037 | 0.00703 |
-| Riboflavin/B2 (mg) | 0.09 | 0.0171 |
-| Niacin/B3 (mg) | 0.429 | 0.08151 |
-| Pantothenic acid/B5 (mg) | 0.208 | 0.03952 |
-| Vitamin B6 (mg) | 0.036 | 0.00684 |
-| Folate (µg DFE) | 17 | 3.23 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 8.4 | 1.596 |
-| Calcium (mg) | 62 | 11.78 |
-| Iron (mg) | 0.86 | 0.1634 |
-| Magnesium (mg) | 20 | 3.8 |
-| Phosphorus (mg) | 19 | 3.61 |
-| Potassium (mg) | 186 | 35.34 |
-| Sodium (mg) | 10 | 1.9 |
-| Zinc (mg) | 0.17 | 0.0323 |
-| Copper (mg) | 0.095 | 0.01805 |
-| Manganese (mg) | 0.135 | 0.02565 |
-| Selenium (µg) | 0 | 0 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 80.8 | 15.352 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Source comparisons and disagreements
 

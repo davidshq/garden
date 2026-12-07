@@ -19,6 +19,8 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/747447/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 85
+nutrition_serving_override_g: 85
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 31
 protein_g_100g: 2.57
@@ -40,6 +42,67 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/broccoli
+protein_g_serving: 2.184
+carbohydrate_g_100g: 6.27
+sugars_g_100g: 1.4
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F001905
+saturated_fat_g_100g: 0.039
+monounsaturated_fat_g_100g: 0.011
+polyunsaturated_fat_g_100g: 0.017
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 170379
+ala_g_100g: 0
+ala_g_100g_source: AFCD F001905
+epa_g_100g: 0
+epa_g_100g_source: USDA 170379
+dha_g_100g: 0
+dha_g_100g_source: USDA 170379
+vitamin_a_rae_ug_100g: 8
+vitamin_c_mg_100g: 91.3
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 170379
+vitamin_e_alpha_tocopherol_mg_100g: 0.15
+vitamin_k_phylloquinone_ug_100g: 102
+thiamin_b1_mg_100g: 0.077
+riboflavin_b2_mg_100g: 0.114
+niacin_b3_mg_100g: 0.639
+pantothenic_acid_b5_mg_100g: 0.61
+vitamin_b6_mg_100g: 0.191
+vitamin_b6_mg_serving: 0.1623
+folate_dfe_ug_100g: 63
+folate_dfe_ug_100g_source: USDA 170379
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 170379
+choline_mg_100g: 18.7
+choline_mg_serving: 15.89
+choline_mg_100g_source: USDA 170379
+calcium_mg_100g: 46
+iron_mg_100g: 0.69
+magnesium_mg_100g: 21
+phosphorus_mg_100g: 67
+potassium_mg_100g: 303
+sodium_mg_100g: 36
+zinc_mg_100g: 0.42
+copper_mg_100g: 0.059
+manganese_mg_100g: 0.197
+selenium_ug_100g: 1.6
+iodine_ug_100g: 2
+iodine_ug_100g_source: COFID 13-502
+water_g_100g: 90
+folate_total_ug_100g: 65
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+cholesterol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170379/nutrients
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170379/nutrients
+dha_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170379/nutrients
+vitamin_d_d2_d3_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170379/nutrients
+folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170379/nutrients
+vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170379/nutrients
+choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170379/nutrients
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per USDA reference amount (USDA record) (85 g), calculated
 ---
 
 ## Product prices
@@ -63,53 +126,14 @@ Source: [USDA FoodData Central 747447](https://fdc.nal.usda.gov/food-details/747
 
 Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (85 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 31 | 26.35 |
-| Protein (g) | 2.57 | 2.184 |
-| Total carbohydrate, by difference (g) | 6.27 | 5.329 |
-| Dietary fiber (g) | 2.4 | 2.04 |
-| Total sugars (g) | 1.4 | 1.19 |
-| Added sugars (g)[^nutrient-gap-afcd-F001905] | 0 | 0 |
-| Total fat (g) | 0.34 | 0.289 |
-| Saturated fat (g) | 0.039 | 0.03315 |
-| Monounsaturated fat (g) | 0.011 | 0.00935 |
-| Polyunsaturated fat (g) | 0.017 | 0.01445 |
-| Cholesterol (mg)[^nutrient-gap-usda-170379] | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F001905] | 0 | 0 |
-| EPA (g)[^nutrient-gap-usda-170379] | 0 | 0 |
-| DHA (g)[^nutrient-gap-usda-170379] | 0 | 0 |
-| Vitamin A (µg RAE) | 8 | 6.8 |
-| Vitamin C (mg) | 91.3 | 77.61 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-170379] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.15 | 0.1275 |
-| Vitamin K, phylloquinone (µg) | 102 | 86.7 |
-| Thiamin/B1 (mg) | 0.077 | 0.06545 |
-| Riboflavin/B2 (mg) | 0.114 | 0.0969 |
-| Niacin/B3 (mg) | 0.639 | 0.5432 |
-| Pantothenic acid/B5 (mg) | 0.61 | 0.5185 |
-| Vitamin B6 (mg) | 0.191 | 0.1623 |
-| Folate (µg DFE)[^nutrient-gap-usda-170379] | 63 | 53.55 |
-| Vitamin B12 (µg)[^nutrient-gap-usda-170379] | 0 | 0 |
-| Choline (mg)[^nutrient-gap-usda-170379] | 18.7 | 15.89 |
-| Calcium (mg) | 46 | 39.1 |
-| Iron (mg) | 0.69 | 0.5865 |
-| Magnesium (mg) | 21 | 17.85 |
-| Phosphorus (mg) | 67 | 56.95 |
-| Potassium (mg) | 303 | 257.6 |
-| Sodium (mg) | 36 | 30.6 |
-| Zinc (mg) | 0.42 | 0.357 |
-| Copper (mg) | 0.059 | 0.05015 |
-| Manganese (mg) | 0.197 | 0.1675 |
-| Selenium (µg) | 1.6 | 1.36 |
-| Iodine (µg)[^nutrient-gap-cofid-13-502] | 2 | 1.7 |
-| Water (g) | 90 | 76.5 |
-| Folate, total (µg; not DFE) | 65 | 55.25 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F001905], [^nutrient-gap-usda-170379], [^nutrient-gap-cofid-13-502].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F001905]: [AFCD F001905](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Broccoli, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-usda-170379]: [USDA 170379](https://fdc.nal.usda.gov/food-details/170379/nutrients), Broccoli, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

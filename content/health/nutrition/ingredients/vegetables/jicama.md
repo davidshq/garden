@@ -17,6 +17,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170073/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 6
+nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 energy_kcal_100g: 38
 protein_g_100g: 0.72
@@ -32,6 +33,52 @@ aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/jicama
 smoothie_status: candidate
+carbohydrate_g_100g: 8.82
+sugars_g_100g: 1.8
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.021
+monounsaturated_fat_g_100g: 0.005
+polyunsaturated_fat_g_100g: 0.043
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 1
+vitamin_c_mg_100g: 20.2
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.46
+vitamin_k_phylloquinone_ug_100g: 0.3
+thiamin_b1_mg_100g: 0.02
+riboflavin_b2_mg_100g: 0.029
+niacin_b3_mg_100g: 0.2
+pantothenic_acid_b5_mg_100g: 0.135
+vitamin_b6_mg_100g: 0.042
+folate_dfe_ug_100g: 12
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 13.6
+calcium_mg_100g: 12
+iron_mg_100g: 0.6
+magnesium_mg_100g: 12
+phosphorus_mg_100g: 18
+potassium_mg_100g: 150
+sodium_mg_100g: 4
+zinc_mg_100g: 0.16
+copper_mg_100g: 0.048
+manganese_mg_100g: 0.06
+selenium_ug_100g: 0.7
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 90.1
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1  slice (USDA record) (6 g), calculated
 ---
 
 ## Nutrients
@@ -42,47 +89,7 @@ Source: [USDA FoodData Central 170073](https://fdc.nal.usda.gov/food-details/170
 
 Serving: 1  slice (USDA record), **6 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 1  slice (USDA record) (6 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 38 | 2.28 |
-| Protein (g) | 0.72 | 0.0432 |
-| Total carbohydrate, by difference (g) | 8.82 | 0.5292 |
-| Dietary fiber (g) | 4.9 | 0.294 |
-| Total sugars (g) | 1.8 | 0.108 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.09 | 0.0054 |
-| Saturated fat (g) | 0.021 | 0.00126 |
-| Monounsaturated fat (g) | 0.005 | 0.0003 |
-| Polyunsaturated fat (g) | 0.043 | 0.00258 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 1 | 0.06 |
-| Vitamin C (mg) | 20.2 | 1.212 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.46 | 0.0276 |
-| Vitamin K, phylloquinone (µg) | 0.3 | 0.018 |
-| Thiamin/B1 (mg) | 0.02 | 0.0012 |
-| Riboflavin/B2 (mg) | 0.029 | 0.00174 |
-| Niacin/B3 (mg) | 0.2 | 0.012 |
-| Pantothenic acid/B5 (mg) | 0.135 | 0.0081 |
-| Vitamin B6 (mg) | 0.042 | 0.00252 |
-| Folate (µg DFE) | 12 | 0.72 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 13.6 | 0.816 |
-| Calcium (mg) | 12 | 0.72 |
-| Iron (mg) | 0.6 | 0.036 |
-| Magnesium (mg) | 12 | 0.72 |
-| Phosphorus (mg) | 18 | 1.08 |
-| Potassium (mg) | 150 | 9 |
-| Sodium (mg) | 4 | 0.24 |
-| Zinc (mg) | 0.16 | 0.0096 |
-| Copper (mg) | 0.048 | 0.00288 |
-| Manganese (mg) | 0.06 | 0.0036 |
-| Selenium (µg) | 0.7 | 0.042 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 90.1 | 5.406 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Source comparisons and disagreements
 

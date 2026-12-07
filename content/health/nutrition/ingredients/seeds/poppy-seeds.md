@@ -18,6 +18,7 @@ nutrition_dataset: SR Legacy; downloaded 2026-12-05
 nutrition_source: https://fdc.nal.usda.gov/food-details/171330/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 2.8
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 525
 protein_g_100g: 18
@@ -37,6 +38,47 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/poppy-seeds
+carbohydrate_g_100g: 28.1
+sugars_g_100g: 2.99
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F008211
+saturated_fat_g_100g: 4.52
+monounsaturated_fat_g_100g: 5.98
+polyunsaturated_fat_g_100g: 28.6
+cholesterol_mg_100g: 0
+ala_g_100g: 0.273
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 0
+vitamin_c_mg_100g: 1
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 1.77
+vitamin_k_phylloquinone_ug_100g: 0
+thiamin_b1_mg_100g: 0.854
+riboflavin_b2_mg_100g: 0.1
+niacin_b3_mg_100g: 0.896
+pantothenic_acid_b5_mg_100g: 0.324
+vitamin_b6_mg_100g: 0.247
+folate_dfe_ug_100g: 82
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 8.8
+calcium_mg_100g: 1440
+iron_mg_100g: 9.76
+magnesium_mg_100g: 347
+phosphorus_mg_100g: 870
+potassium_mg_100g: 719
+sodium_mg_100g: 26
+zinc_mg_100g: 7.9
+copper_mg_100g: 1.63
+manganese_mg_100g: 6.71
+selenium_ug_100g: 13.5
+iodine_ug_100g: 0
+iodine_ug_100g_source: AFCD F008211
+water_g_100g: 5.95
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 tsp (2.8 g), calculated
 ---
 
 ## Nutrients
@@ -47,52 +89,14 @@ Source: [USDA FoodData Central 171330](https://fdc.nal.usda.gov/food-details/171
 
 Values refer to edible food. Serving values are calculated from the unrounded source amounts. `Not reported` is missing data; reported zero is retained and does not establish an analytical absence. No untyped 18:3 fatty acid is relabeled as ALA. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 tsp (2.8 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 525 | 14.7 |
-| Protein (g) | 18 | 0.504 |
-| Total carbohydrate, by difference (g) | 28.1 | 0.7868 |
-| Dietary fiber (g) | 19.5 | 0.546 |
-| Total sugars (g) | 2.99 | 0.08372 |
-| Added sugars (g)[^nutrient-gap-afcd-F008211] | 0 | 0 |
-| Total fat (g) | 41.6 | 1.165 |
-| Saturated fat (g) | 4.52 | 0.1266 |
-| Monounsaturated fat (g) | 5.98 | 0.1674 |
-| Polyunsaturated fat (g) | 28.6 | 0.8008 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | 0.273 | 0.007644 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 0 | 0 |
-| Vitamin C (mg) | 1 | 0.028 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 1.77 | 0.04956 |
-| Vitamin K, phylloquinone (µg) | 0 | 0 |
-| Thiamin/B1 (mg) | 0.854 | 0.02391 |
-| Riboflavin/B2 (mg) | 0.1 | 0.0028 |
-| Niacin/B3 (mg) | 0.896 | 0.02509 |
-| Pantothenic acid/B5 (mg) | 0.324 | 0.009072 |
-| Vitamin B6 (mg) | 0.247 | 0.006916 |
-| Folate (µg DFE) | 82 | 2.296 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 8.8 | 0.2464 |
-| Calcium (mg) | 1440 | 40.32 |
-| Iron (mg) | 9.76 | 0.2733 |
-| Magnesium (mg) | 347 | 9.716 |
-| Phosphorus (mg) | 870 | 24.36 |
-| Potassium (mg) | 719 | 20.13 |
-| Sodium (mg) | 26 | 0.728 |
-| Zinc (mg) | 7.9 | 0.2212 |
-| Copper (mg) | 1.63 | 0.04564 |
-| Manganese (mg) | 6.71 | 0.1879 |
-| Selenium (µg) | 13.5 | 0.378 |
-| Iodine (µg)[^nutrient-gap-afcd-F008211] | 0 | 0 |
-| Water (g) | 5.95 | 0.1666 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F008211].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F008211]: [AFCD F008211](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Seed, poppy; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

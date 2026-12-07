@@ -19,6 +19,7 @@ nutrition_dataset: SR Legacy; downloaded 2026-12-05
 nutrition_source: https://fdc.nal.usda.gov/food-details/169640/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 21
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 304
 protein_g_100g: 0.3
@@ -38,6 +39,52 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/honey
+carbohydrate_g_100g: 82.4
+sugars_g_100g: 82.1
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F004380
+saturated_fat_g_100g: 0
+monounsaturated_fat_g_100g: 0
+polyunsaturated_fat_g_100g: 0
+cholesterol_mg_100g: 0
+ala_g_100g: 0
+ala_g_100g_source: AFCD F004380
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 0
+vitamin_c_mg_100g: 0.5
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0
+vitamin_k_phylloquinone_ug_100g: 0
+thiamin_b1_mg_100g: 0
+riboflavin_b2_mg_100g: 0.038
+niacin_b3_mg_100g: 0.121
+pantothenic_acid_b5_mg_100g: 0.068
+vitamin_b6_mg_100g: 0.024
+folate_dfe_ug_100g: 2
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 2.2
+calcium_mg_100g: 6
+iron_mg_100g: 0.42
+magnesium_mg_100g: 2
+phosphorus_mg_100g: 4
+potassium_mg_100g: 52
+sodium_mg_100g: 4
+zinc_mg_100g: 0.22
+copper_mg_100g: 0.036
+manganese_mg_100g: 0.08
+selenium_ug_100g: 0.8
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Trace (CoFID)
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Trace (CoFID)
+iodine_ug_100g_source: COFID 17-050
+water_g_100g: 17.1
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 tbsp (21 g), calculated
 ---
 
 ## Product prices
@@ -56,52 +103,14 @@ Source: [USDA FoodData Central 169640](https://fdc.nal.usda.gov/food-details/169
 
 Values refer to edible food. Serving values are calculated from the unrounded source amounts. `Not reported` is missing data; reported zero is retained and does not establish an analytical absence. No untyped 18:3 fatty acid is relabeled as ALA. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 tbsp (21 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 304 | 63.84 |
-| Protein (g) | 0.3 | 0.063 |
-| Total carbohydrate, by difference (g) | 82.4 | 17.3 |
-| Dietary fiber (g) | 0.2 | 0.042 |
-| Total sugars (g) | 82.1 | 17.24 |
-| Added sugars (g)[^nutrient-gap-afcd-F004380] | 0 | 0 |
-| Total fat (g) | 0 | 0 |
-| Saturated fat (g) | 0 | 0 |
-| Monounsaturated fat (g) | 0 | 0 |
-| Polyunsaturated fat (g) | 0 | 0 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F004380] | 0 | 0 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 0 | 0 |
-| Vitamin C (mg) | 0.5 | 0.105 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0 | 0 |
-| Vitamin K, phylloquinone (µg) | 0 | 0 |
-| Thiamin/B1 (mg) | 0 | 0 |
-| Riboflavin/B2 (mg) | 0.038 | 0.00798 |
-| Niacin/B3 (mg) | 0.121 | 0.02541 |
-| Pantothenic acid/B5 (mg) | 0.068 | 0.01428 |
-| Vitamin B6 (mg) | 0.024 | 0.00504 |
-| Folate (µg DFE) | 2 | 0.42 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 2.2 | 0.462 |
-| Calcium (mg) | 6 | 1.26 |
-| Iron (mg) | 0.42 | 0.0882 |
-| Magnesium (mg) | 2 | 0.42 |
-| Phosphorus (mg) | 4 | 0.84 |
-| Potassium (mg) | 52 | 10.92 |
-| Sodium (mg) | 4 | 0.84 |
-| Zinc (mg) | 0.22 | 0.0462 |
-| Copper (mg) | 0.036 | 0.00756 |
-| Manganese (mg) | 0.08 | 0.0168 |
-| Selenium (µg) | 0.8 | 0.168 |
-| Iodine (µg)[^nutrient-gap-cofid-17-050] | Trace (CoFID) | Trace (CoFID) |
-| Water (g) | 17.1 | 3.591 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F004380], [^nutrient-gap-cofid-17-050].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F004380]: [AFCD F004380](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Honey; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-cofid-17-050]: [COFID 17-050](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Honey; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

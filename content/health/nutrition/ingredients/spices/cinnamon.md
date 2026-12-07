@@ -19,6 +19,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/171320/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 2.6
+nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 energy_kcal_100g: 247
 protein_g_100g: 3.99
@@ -38,6 +39,47 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/cinnamon
+carbohydrate_g_100g: 80.6
+sugars_g_100g: 2.17
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F002963
+saturated_fat_g_100g: 0.345
+monounsaturated_fat_g_100g: 0.246
+polyunsaturated_fat_g_100g: 0.068
+cholesterol_mg_100g: 0
+ala_g_100g: 0.011
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 15
+vitamin_c_mg_100g: 3.8
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 2.32
+vitamin_k_phylloquinone_ug_100g: 31.2
+thiamin_b1_mg_100g: 0.022
+riboflavin_b2_mg_100g: 0.041
+niacin_b3_mg_100g: 1.33
+pantothenic_acid_b5_mg_100g: 0.358
+vitamin_b6_mg_100g: 0.158
+folate_dfe_ug_100g: 6
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 11
+calcium_mg_100g: 1000
+iron_mg_100g: 8.32
+magnesium_mg_100g: 60
+phosphorus_mg_100g: 64
+potassium_mg_100g: 431
+sodium_mg_100g: 10
+zinc_mg_100g: 1.83
+copper_mg_100g: 0.339
+manganese_mg_100g: 17.5
+selenium_ug_100g: 3.1
+iodine_ug_100g: 0.1
+iodine_ug_100g_source: AFCD F002963
+water_g_100g: 10.6
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1  tsp (USDA record) (2.6 g), calculated
 ---
 
 ## Product prices
@@ -61,52 +103,14 @@ Source: [USDA FoodData Central 171320](https://fdc.nal.usda.gov/food-details/171
 
 Serving: 1  tsp (USDA record), **2.6 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 1  tsp (USDA record) (2.6 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 247 | 6.422 |
-| Protein (g) | 3.99 | 0.1037 |
-| Total carbohydrate, by difference (g) | 80.6 | 2.096 |
-| Dietary fiber (g) | 53.1 | 1.381 |
-| Total sugars (g) | 2.17 | 0.05642 |
-| Added sugars (g)[^nutrient-gap-afcd-F002963] | 0 | 0 |
-| Total fat (g) | 1.24 | 0.03224 |
-| Saturated fat (g) | 0.345 | 0.00897 |
-| Monounsaturated fat (g) | 0.246 | 0.006396 |
-| Polyunsaturated fat (g) | 0.068 | 0.001768 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | 0.011 | 0.000286 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 15 | 0.39 |
-| Vitamin C (mg) | 3.8 | 0.0988 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 2.32 | 0.06032 |
-| Vitamin K, phylloquinone (µg) | 31.2 | 0.8112 |
-| Thiamin/B1 (mg) | 0.022 | 0.000572 |
-| Riboflavin/B2 (mg) | 0.041 | 0.001066 |
-| Niacin/B3 (mg) | 1.33 | 0.03458 |
-| Pantothenic acid/B5 (mg) | 0.358 | 0.009308 |
-| Vitamin B6 (mg) | 0.158 | 0.004108 |
-| Folate (µg DFE) | 6 | 0.156 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 11 | 0.286 |
-| Calcium (mg) | 1000 | 26 |
-| Iron (mg) | 8.32 | 0.2163 |
-| Magnesium (mg) | 60 | 1.56 |
-| Phosphorus (mg) | 64 | 1.664 |
-| Potassium (mg) | 431 | 11.21 |
-| Sodium (mg) | 10 | 0.26 |
-| Zinc (mg) | 1.83 | 0.04758 |
-| Copper (mg) | 0.339 | 0.008814 |
-| Manganese (mg) | 17.5 | 0.455 |
-| Selenium (µg) | 3.1 | 0.0806 |
-| Iodine (µg)[^nutrient-gap-afcd-F002963] | 0.1 | 0.0026 |
-| Water (g) | 10.6 | 0.2756 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F002963].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F002963]: [AFCD F002963](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Cinnamon, dried, ground; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

@@ -17,6 +17,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/169926/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 157
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 43
 protein_g_100g: 0.47
@@ -34,6 +35,54 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/papaya
 smoothie_status: candidate
+carbohydrate_g_100g: 10.8
+sugars_g_100g: 7.82
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.081
+monounsaturated_fat_g_100g: 0.072
+polyunsaturated_fat_g_100g: 0.058
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 47
+vitamin_c_mg_100g: 60.9
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.3
+vitamin_k_phylloquinone_ug_100g: 2.6
+thiamin_b1_mg_100g: 0.023
+riboflavin_b2_mg_100g: 0.027
+niacin_b3_mg_100g: 0.357
+pantothenic_acid_b5_mg_100g: 0.191
+vitamin_b6_mg_100g: 0.038
+folate_dfe_ug_100g: 37
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 6.1
+calcium_mg_100g: 20
+iron_mg_100g: 0.25
+magnesium_mg_100g: 21
+phosphorus_mg_100g: 10
+potassium_mg_100g: 182
+sodium_mg_100g: 8
+zinc_mg_100g: 0.08
+copper_mg_100g: 0.045
+manganese_mg_100g: 0.04
+selenium_ug_100g: 0.6
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Trace (CoFID)
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Trace (CoFID)
+iodine_ug_100g_source: COFID 14-390
+water_g_100g: 88.1
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1  fruit, small (USDA record) (157 g), calculated
 ---
 
 ## Nutrients
@@ -44,52 +93,14 @@ Source: [USDA FoodData Central 169926](https://fdc.nal.usda.gov/food-details/169
 
 Serving: 1  fruit, small (USDA record), **157 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 1  fruit, small (USDA record) (157 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 43 | 67.51 |
-| Protein (g) | 0.47 | 0.7379 |
-| Total carbohydrate, by difference (g) | 10.8 | 16.96 |
-| Dietary fiber (g) | 1.7 | 2.669 |
-| Total sugars (g) | 7.82 | 12.28 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.26 | 0.4082 |
-| Saturated fat (g) | 0.081 | 0.1272 |
-| Monounsaturated fat (g) | 0.072 | 0.113 |
-| Polyunsaturated fat (g) | 0.058 | 0.09106 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 47 | 73.79 |
-| Vitamin C (mg) | 60.9 | 95.61 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.3 | 0.471 |
-| Vitamin K, phylloquinone (µg) | 2.6 | 4.082 |
-| Thiamin/B1 (mg) | 0.023 | 0.03611 |
-| Riboflavin/B2 (mg) | 0.027 | 0.04239 |
-| Niacin/B3 (mg) | 0.357 | 0.5605 |
-| Pantothenic acid/B5 (mg) | 0.191 | 0.2999 |
-| Vitamin B6 (mg) | 0.038 | 0.05966 |
-| Folate (µg DFE) | 37 | 58.09 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 6.1 | 9.577 |
-| Calcium (mg) | 20 | 31.4 |
-| Iron (mg) | 0.25 | 0.3925 |
-| Magnesium (mg) | 21 | 32.97 |
-| Phosphorus (mg) | 10 | 15.7 |
-| Potassium (mg) | 182 | 285.7 |
-| Sodium (mg) | 8 | 12.56 |
-| Zinc (mg) | 0.08 | 0.1256 |
-| Copper (mg) | 0.045 | 0.07065 |
-| Manganese (mg) | 0.04 | 0.0628 |
-| Selenium (µg) | 0.6 | 0.942 |
-| Iodine (µg)[^nutrient-gap-cofid-14-390] | Trace (CoFID) | Trace (CoFID) |
-| Water (g) | 88.1 | 138.3 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-cofid-14-390].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-cofid-14-390]: [COFID 14-390](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Papaya, flesh only, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

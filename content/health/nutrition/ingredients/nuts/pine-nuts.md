@@ -16,6 +16,7 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2346392/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 30
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 nutrition_fdc_id: 2346392
@@ -39,6 +40,85 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/pine-nuts
 
+carbohydrate_g_100g: 18.6
+sugars_g_100g: 3.59
+sugars_g_100g_source: USDA 170591
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F006112
+saturated_fat_g_100g: 4.9
+saturated_fat_g_100g_source: USDA 170591
+monounsaturated_fat_g_100g: 18.8
+monounsaturated_fat_g_100g_source: USDA 170591
+polyunsaturated_fat_g_100g: 34.1
+polyunsaturated_fat_g_100g_source: USDA 170591
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 170591
+ala_g_100g: 0.112
+ala_g_100g_source: USDA 170591
+epa_g_100g: 0
+epa_g_100g_source: USDA 170591
+dha_g_100g: 0
+dha_g_100g_source: USDA 170591
+vitamin_a_rae_ug_100g: 1
+vitamin_a_rae_ug_100g_source: USDA 170591
+vitamin_c_mg_100g: 0.8
+vitamin_c_mg_100g_source: USDA 170591
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 170591
+vitamin_e_alpha_tocopherol_mg_100g: 9.33
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 170591
+vitamin_k_phylloquinone_ug_100g: 3.2
+thiamin_b1_mg_100g: 0.625
+riboflavin_b2_mg_100g: 0.227
+riboflavin_b2_mg_100g_source: USDA 170591
+niacin_b3_mg_100g: 4.47
+pantothenic_acid_b5_mg_100g: 0.313
+pantothenic_acid_b5_mg_100g_source: USDA 170591
+vitamin_b6_mg_100g: 0.255
+folate_dfe_ug_100g: 34
+folate_dfe_ug_100g_source: USDA 170591
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 170591
+choline_mg_100g: 55.8
+choline_mg_100g_source: USDA 170591
+calcium_mg_100g: 8.74
+iron_mg_100g: 5.36
+magnesium_mg_100g: 206
+phosphorus_mg_100g: 540
+potassium_mg_100g: 655
+sodium_mg_100g: 0
+zinc_mg_100g: 5.71
+copper_mg_100g: 1.12
+manganese_mg_100g: 10.2
+selenium_ug_100g: 0.7
+selenium_ug_100g_source: USDA 170591
+iodine_ug_100g: 0
+iodine_ug_100g_source: AFCD F006112
+water_g_100g: 1.92
+energy_atwater_general_kcal_100g: 689
+energy_kcal_label: Energy, Atwater specific factors (kcal)
+sugars_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+saturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+monounsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+polyunsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+cholesterol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+ala_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+epa_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+dha_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+vitamin_a_rae_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+vitamin_c_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+vitamin_d_d2_d3_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+riboflavin_b2_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+pantothenic_acid_b5_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+selenium_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrients
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per USDA reference amount (30 g), calculated
 ---
 
 ## Nutrients
@@ -49,53 +129,14 @@ Source: [USDA 2346392](https://fdc.nal.usda.gov/food-details/2346392/nutrients),
 
 Serving: USDA reference amount, **30 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per USDA reference amount (30 g), calculated |
-| --- | --- | --- |
-| Energy, Atwater specific factors (kcal) | 643 | 192.9 |
-| Protein (g) | 15.7 | 4.71 |
-| Total carbohydrate, by difference (g) | 18.6 | 5.58 |
-| Dietary fiber (g) | 3.94 | 1.182 |
-| Total sugars (g)[^nutrient-gap-usda-170591] | 3.59 | 1.077 |
-| Added sugars (g)[^nutrient-gap-afcd-F006112] | 0 | 0 |
-| Total fat (g) | 61.3 | 18.39 |
-| Saturated fat (g)[^nutrient-gap-usda-170591] | 4.9 | 1.47 |
-| Monounsaturated fat (g)[^nutrient-gap-usda-170591] | 18.8 | 5.64 |
-| Polyunsaturated fat (g)[^nutrient-gap-usda-170591] | 34.1 | 10.23 |
-| Cholesterol (mg)[^nutrient-gap-usda-170591] | 0 | 0 |
-| ALA (g)[^nutrient-gap-usda-170591] | 0.112 | 0.0336 |
-| EPA (g)[^nutrient-gap-usda-170591] | 0 | 0 |
-| DHA (g)[^nutrient-gap-usda-170591] | 0 | 0 |
-| Vitamin A (µg RAE)[^nutrient-gap-usda-170591] | 1 | 0.3 |
-| Vitamin C (mg)[^nutrient-gap-usda-170591] | 0.8 | 0.24 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-170591] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-170591] | 9.33 | 2.799 |
-| Vitamin K, phylloquinone (µg) | 3.2 | 0.96 |
-| Thiamin/B1 (mg) | 0.625 | 0.1875 |
-| Riboflavin/B2 (mg)[^nutrient-gap-usda-170591] | 0.227 | 0.0681 |
-| Niacin/B3 (mg) | 4.47 | 1.341 |
-| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-170591] | 0.313 | 0.0939 |
-| Vitamin B6 (mg) | 0.255 | 0.0765 |
-| Folate (µg DFE)[^nutrient-gap-usda-170591] | 34 | 10.2 |
-| Vitamin B12 (µg)[^nutrient-gap-usda-170591] | 0 | 0 |
-| Choline (mg)[^nutrient-gap-usda-170591] | 55.8 | 16.74 |
-| Calcium (mg) | 8.74 | 2.622 |
-| Iron (mg) | 5.36 | 1.608 |
-| Magnesium (mg) | 206 | 61.8 |
-| Phosphorus (mg) | 540 | 162 |
-| Potassium (mg) | 655 | 196.5 |
-| Sodium (mg) | 0 | 0 |
-| Zinc (mg) | 5.71 | 1.713 |
-| Copper (mg) | 1.12 | 0.336 |
-| Manganese (mg) | 10.2 | 3.06 |
-| Selenium (µg)[^nutrient-gap-usda-170591] | 0.7 | 0.21 |
-| Iodine (µg)[^nutrient-gap-afcd-F006112] | 0 | 0 |
-| Water (g) | 1.92 | 0.576 |
-| Energy, Atwater general factors (kcal; alternative) | 689 | 206.7 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-170591], [^nutrient-gap-afcd-F006112].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-usda-170591]: [USDA 170591](https://fdc.nal.usda.gov/food-details/170591/nutrients), Nuts, pine nuts, dried; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-afcd-F006112]: [AFCD F006112](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, pine, raw, unsalted; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

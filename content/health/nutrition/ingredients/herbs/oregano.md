@@ -17,6 +17,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/171328/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 1
+nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 energy_kcal_100g: 265
 protein_g_100g: 9
@@ -37,6 +38,47 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/oregano
 smoothie_status: candidate
+carbohydrate_g_100g: 68.9
+sugars_g_100g: 4.09
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F006281
+saturated_fat_g_100g: 1.55
+monounsaturated_fat_g_100g: 0.716
+polyunsaturated_fat_g_100g: 1.37
+cholesterol_mg_100g: 0
+ala_g_100g: 0.621
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 85
+vitamin_c_mg_100g: 2.3
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 18.3
+vitamin_k_phylloquinone_ug_100g: 622
+thiamin_b1_mg_100g: 0.177
+riboflavin_b2_mg_100g: 0.528
+niacin_b3_mg_100g: 4.64
+pantothenic_acid_b5_mg_100g: 0.921
+vitamin_b6_mg_100g: 1.04
+folate_dfe_ug_100g: 237
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 32.3
+calcium_mg_100g: 1600
+iron_mg_100g: 36.8
+magnesium_mg_100g: 270
+phosphorus_mg_100g: 148
+potassium_mg_100g: 1260
+sodium_mg_100g: 25
+zinc_mg_100g: 2.69
+copper_mg_100g: 0.633
+manganese_mg_100g: 4.99
+selenium_ug_100g: 4.5
+iodine_ug_100g: 0
+iodine_ug_100g_source: AFCD F006281
+water_g_100g: 9.93
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 tsp, leaves (USDA record) (1 g), calculated
 ---
 
 ## Nutrients
@@ -47,52 +89,14 @@ Source: [USDA FoodData Central 171328](https://fdc.nal.usda.gov/food-details/171
 
 Serving: 1 tsp, leaves (USDA record), **1 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 1 tsp, leaves (USDA record) (1 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 265 | 2.65 |
-| Protein (g) | 9 | 0.09 |
-| Total carbohydrate, by difference (g) | 68.9 | 0.689 |
-| Dietary fiber (g) | 42.5 | 0.425 |
-| Total sugars (g) | 4.09 | 0.0409 |
-| Added sugars (g)[^nutrient-gap-afcd-F006281] | 0 | 0 |
-| Total fat (g) | 4.28 | 0.0428 |
-| Saturated fat (g) | 1.55 | 0.0155 |
-| Monounsaturated fat (g) | 0.716 | 0.00716 |
-| Polyunsaturated fat (g) | 1.37 | 0.0137 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | 0.621 | 0.00621 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 85 | 0.85 |
-| Vitamin C (mg) | 2.3 | 0.023 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 18.3 | 0.183 |
-| Vitamin K, phylloquinone (µg) | 622 | 6.22 |
-| Thiamin/B1 (mg) | 0.177 | 0.00177 |
-| Riboflavin/B2 (mg) | 0.528 | 0.00528 |
-| Niacin/B3 (mg) | 4.64 | 0.0464 |
-| Pantothenic acid/B5 (mg) | 0.921 | 0.00921 |
-| Vitamin B6 (mg) | 1.04 | 0.0104 |
-| Folate (µg DFE) | 237 | 2.37 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 32.3 | 0.323 |
-| Calcium (mg) | 1600 | 16 |
-| Iron (mg) | 36.8 | 0.368 |
-| Magnesium (mg) | 270 | 2.7 |
-| Phosphorus (mg) | 148 | 1.48 |
-| Potassium (mg) | 1260 | 12.6 |
-| Sodium (mg) | 25 | 0.25 |
-| Zinc (mg) | 2.69 | 0.0269 |
-| Copper (mg) | 0.633 | 0.00633 |
-| Manganese (mg) | 4.99 | 0.0499 |
-| Selenium (µg) | 4.5 | 0.045 |
-| Iodine (µg)[^nutrient-gap-afcd-F006281] | 0 | 0 |
-| Water (g) | 9.93 | 0.0993 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F006281].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F006281]: [AFCD F006281](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Oregano, dried; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

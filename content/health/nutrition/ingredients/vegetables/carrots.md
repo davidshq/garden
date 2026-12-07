@@ -19,6 +19,8 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2258587/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 85
+nutrition_serving_override_g: 85
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 38.3
 protein_g_100g: 0.805
@@ -40,6 +42,86 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/carrots
+carbohydrate_g_100g: 9.08
+sugars_g_100g: 4.76
+sugars_g_100g_source: USDA 168568
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F002266
+saturated_fat_g_100g: 0.023
+saturated_fat_g_100g_source: USDA 168568
+monounsaturated_fat_g_100g: 0.007
+monounsaturated_fat_g_100g_source: USDA 168568
+polyunsaturated_fat_g_100g: 0.065
+polyunsaturated_fat_g_100g_source: USDA 168568
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 168568
+ala_g_100g: 0
+ala_g_100g_source: AFCD F002266
+epa_g_100g: 0
+epa_g_100g_source: AFCD F002266
+dha_g_100g: 0
+dha_g_100g_source: AFCD F002266
+vitamin_a_rae_ug_100g: 690
+vitamin_a_rae_ug_100g_source: USDA 168568
+vitamin_c_mg_100g: 2.6
+vitamin_c_mg_100g_source: USDA 168568
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 168568
+vitamin_e_alpha_tocopherol_mg_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F002266
+vitamin_k_phylloquinone_ug_100g: 9.4
+vitamin_k_phylloquinone_ug_100g_source: USDA 168568
+thiamin_b1_mg_100g: 0.044
+riboflavin_b2_mg_100g: 0.116
+niacin_b3_mg_100g: 0.741
+pantothenic_acid_b5_mg_100g: 0.401
+pantothenic_acid_b5_mg_serving: 0.3408
+pantothenic_acid_b5_mg_100g_source: USDA 168568
+vitamin_b6_mg_100g: 0.115
+folate_dfe_ug_100g: 27
+folate_dfe_ug_100g_source: USDA 168568
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 168568
+choline_mg_100g: 7.5
+choline_mg_100g_source: USDA 168568
+calcium_mg_100g: 42.2
+iron_mg_100g: 0.088
+magnesium_mg_100g: 11.1
+phosphorus_mg_100g: 29.6
+potassium_mg_100g: 237
+potassium_mg_serving: 201.4
+sodium_mg_100g: 62.7
+zinc_mg_100g: 0.16
+copper_mg_100g: 0.041
+manganese_mg_100g: 0.093
+selenium_ug_100g: 0
+iodine_ug_100g: 0
+iodine_ug_100g_source: AFCD F002266
+water_g_100g: 89.3
+folate_total_ug_100g: 43.6
+energy_atwater_general_kcal_100g: 40.8
+energy_kcal_label: Energy, Atwater specific factors (kcal)
+sugars_g_100g_source_url: https://fdc.nal.usda.gov/food-details/168568/nutrients
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+saturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/168568/nutrients
+monounsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/168568/nutrients
+polyunsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/168568/nutrients
+cholesterol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/168568/nutrients
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+dha_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+vitamin_a_rae_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/168568/nutrients
+vitamin_c_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/168568/nutrients
+vitamin_d_d2_d3_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/168568/nutrients
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+vitamin_k_phylloquinone_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/168568/nutrients
+pantothenic_acid_b5_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/168568/nutrients
+folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/168568/nutrients
+vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/168568/nutrients
+choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/168568/nutrients
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per USDA reference amount (USDA record) (85 g), calculated
 ---
 
 ## Product prices
@@ -62,54 +144,14 @@ Source: [USDA FoodData Central 2258587](https://fdc.nal.usda.gov/food-details/22
 
 Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (85 g), calculated |
-| --- | --- | --- |
-| Energy, Atwater specific factors (kcal) | 38.3 | 32.55 |
-| Protein (g) | 0.805 | 0.6843 |
-| Total carbohydrate, by difference (g) | 9.08 | 7.718 |
-| Dietary fiber (g) | 2.69 | 2.287 |
-| Total sugars (g)[^nutrient-gap-usda-168568] | 4.76 | 4.046 |
-| Added sugars (g)[^nutrient-gap-afcd-F002266] | 0 | 0 |
-| Total fat (g) | 0.138 | 0.1173 |
-| Saturated fat (g)[^nutrient-gap-usda-168568] | 0.023 | 0.01955 |
-| Monounsaturated fat (g)[^nutrient-gap-usda-168568] | 0.007 | 0.00595 |
-| Polyunsaturated fat (g)[^nutrient-gap-usda-168568] | 0.065 | 0.05525 |
-| Cholesterol (mg)[^nutrient-gap-usda-168568] | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F002266] | 0 | 0 |
-| EPA (g)[^nutrient-gap-afcd-F002266] | 0 | 0 |
-| DHA (g)[^nutrient-gap-afcd-F002266] | 0 | 0 |
-| Vitamin A (µg RAE)[^nutrient-gap-usda-168568] | 690 | 586.5 |
-| Vitamin C (mg)[^nutrient-gap-usda-168568] | 2.6 | 2.21 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-168568] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-afcd-F002266] | 0 | 0 |
-| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-168568] | 9.4 | 7.99 |
-| Thiamin/B1 (mg) | 0.044 | 0.0374 |
-| Riboflavin/B2 (mg) | 0.116 | 0.0986 |
-| Niacin/B3 (mg) | 0.741 | 0.6299 |
-| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-168568] | 0.401 | 0.3408 |
-| Vitamin B6 (mg) | 0.115 | 0.09775 |
-| Folate (µg DFE)[^nutrient-gap-usda-168568] | 27 | 22.95 |
-| Vitamin B12 (µg)[^nutrient-gap-usda-168568] | 0 | 0 |
-| Choline (mg)[^nutrient-gap-usda-168568] | 7.5 | 6.375 |
-| Calcium (mg) | 42.2 | 35.87 |
-| Iron (mg) | 0.088 | 0.0748 |
-| Magnesium (mg) | 11.1 | 9.435 |
-| Phosphorus (mg) | 29.6 | 25.16 |
-| Potassium (mg) | 237 | 201.4 |
-| Sodium (mg) | 62.7 | 53.3 |
-| Zinc (mg) | 0.16 | 0.136 |
-| Copper (mg) | 0.041 | 0.03485 |
-| Manganese (mg) | 0.093 | 0.07905 |
-| Selenium (µg) | 0 | 0 |
-| Iodine (µg)[^nutrient-gap-afcd-F002266] | 0 | 0 |
-| Water (g) | 89.3 | 75.91 |
-| Folate, total (µg; not DFE) | 43.6 | 37.06 |
-| Energy, Atwater general factors (kcal; alternative) | 40.8 | 34.68 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-168568], [^nutrient-gap-afcd-F002266].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-usda-168568]: [USDA 168568](https://fdc.nal.usda.gov/food-details/168568/nutrients), Carrots, baby, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-afcd-F002266]: [AFCD F002266](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Carrot, baby, peeled, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

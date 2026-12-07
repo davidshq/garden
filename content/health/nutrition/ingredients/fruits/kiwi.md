@@ -17,6 +17,7 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2710831/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 140
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 58.5
 protein_g_100g: 1.01
@@ -39,6 +40,103 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/kiwi
 smoothie_status: candidate
+carbohydrate_g_100g: 13.8
+sugars_g_100g: 8.56
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F004816
+saturated_fat_g_100g: 0.07
+saturated_fat_g_100g_source: COFID 14-371
+monounsaturated_fat_g_100g: 0.1
+monounsaturated_fat_g_100g_source: COFID 14-371
+polyunsaturated_fat_g_100g: 0.52
+polyunsaturated_fat_g_100g_source: COFID 14-371
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: COFID 14-371
+ala_g_100g: 0.14
+ala_g_100g_source: AFCD F004816
+epa_g_100g: 0
+epa_g_100g_source: AFCD F004816
+dha_g_100g: 0
+dha_g_100g_source: AFCD F004816
+vitamin_a_rae_ug_100g: null
+vitamin_a_rae_ug_100g_qualifier: Not reported
+vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving_qualifier: Not reported
+vitamin_c_mg_100g: 58.8
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: AFCD F004816
+vitamin_e_alpha_tocopherol_mg_100g: 1.1
+vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F004816
+vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
+vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+thiamin_b1_mg_100g: null
+thiamin_b1_mg_100g_qualifier: Trace (CoFID)
+thiamin_b1_mg_serving: null
+thiamin_b1_mg_serving_qualifier: Trace (CoFID)
+thiamin_b1_mg_100g_source: COFID 14-371
+riboflavin_b2_mg_100g: null
+riboflavin_b2_mg_100g_qualifier: Trace (CoFID)
+riboflavin_b2_mg_serving: null
+riboflavin_b2_mg_serving_qualifier: Trace (CoFID)
+riboflavin_b2_mg_100g_source: COFID 14-371
+niacin_b3_mg_100g: 0.3
+niacin_b3_mg_100g_source: COFID 14-371
+pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g_qualifier: Not reported
+pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving_qualifier: Not reported
+vitamin_b6_mg_100g: 0.09
+vitamin_b6_mg_100g_source: COFID 14-371
+folate_dfe_ug_100g: 32
+folate_dfe_ug_100g_source: AFCD F004816
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: COFID 14-371
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 24.4
+iron_mg_100g: 0.037
+magnesium_mg_100g: 14.8
+phosphorus_mg_100g: 27.6
+potassium_mg_100g: 302
+sodium_mg_100g: 2.28
+zinc_mg_100g: 0.455
+copper_mg_100g: 0.128
+manganese_mg_100g: 0.068
+selenium_ug_100g: null
+selenium_ug_100g_qualifier: Trace (CoFID)
+selenium_ug_serving: null
+selenium_ug_serving_qualifier: Trace (CoFID)
+selenium_ug_100g_source: COFID 14-371
+iodine_ug_100g: 2
+iodine_ug_100g_source: COFID 14-371
+water_g_100g: 83.8
+folate_total_ug_100g: 32.8
+energy_atwater_general_kcal_100g: 65.1
+energy_kcal_label: Energy, Atwater specific factors (kcal)
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+saturated_fat_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+monounsaturated_fat_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+polyunsaturated_fat_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+cholesterol_mg_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+dha_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+vitamin_d_d2_d3_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+thiamin_b1_mg_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+riboflavin_b2_mg_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+niacin_b3_mg_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+vitamin_b6_mg_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+folate_dfe_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+vitamin_b12_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+selenium_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per USDA reference amount (USDA record) (140 g), calculated
 ---
 
 ## Nutrients
@@ -49,54 +147,14 @@ Source: [USDA FoodData Central 2710831](https://fdc.nal.usda.gov/food-details/27
 
 Serving: USDA reference amount (USDA record), **140 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (140 g), calculated |
-| --- | --- | --- |
-| Energy, Atwater specific factors (kcal) | 58.5 | 81.9 |
-| Protein (g) | 1.01 | 1.414 |
-| Total carbohydrate, by difference (g) | 13.8 | 19.32 |
-| Dietary fiber (g) | 2.13 | 2.982 |
-| Total sugars (g) | 8.56 | 11.98 |
-| Added sugars (g)[^nutrient-gap-afcd-F004816] | 0 | 0 |
-| Total fat (g) | 0.64 | 0.896 |
-| Saturated fat (g)[^nutrient-gap-cofid-14-371] | 0.07 | 0.098 |
-| Monounsaturated fat (g)[^nutrient-gap-cofid-14-371] | 0.1 | 0.14 |
-| Polyunsaturated fat (g)[^nutrient-gap-cofid-14-371] | 0.52 | 0.728 |
-| Cholesterol (mg)[^nutrient-gap-cofid-14-371] | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F004816] | 0.14 | 0.196 |
-| EPA (g)[^nutrient-gap-afcd-F004816] | 0 | 0 |
-| DHA (g)[^nutrient-gap-afcd-F004816] | 0 | 0 |
-| Vitamin A (µg RAE) | Not reported | Not reported |
-| Vitamin C (mg) | 58.8 | 82.32 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-afcd-F004816] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-afcd-F004816] | 1.1 | 1.54 |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg)[^nutrient-gap-cofid-14-371] | Trace (CoFID) | Trace (CoFID) |
-| Riboflavin/B2 (mg)[^nutrient-gap-cofid-14-371] | Trace (CoFID) | Trace (CoFID) |
-| Niacin/B3 (mg)[^nutrient-gap-cofid-14-371] | 0.3 | 0.42 |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg)[^nutrient-gap-cofid-14-371] | 0.09 | 0.126 |
-| Folate (µg DFE)[^nutrient-gap-afcd-F004816] | 32 | 44.8 |
-| Vitamin B12 (µg)[^nutrient-gap-cofid-14-371] | 0 | 0 |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 24.4 | 34.16 |
-| Iron (mg) | 0.037 | 0.0518 |
-| Magnesium (mg) | 14.8 | 20.72 |
-| Phosphorus (mg) | 27.6 | 38.64 |
-| Potassium (mg) | 302 | 422.8 |
-| Sodium (mg) | 2.28 | 3.192 |
-| Zinc (mg) | 0.455 | 0.637 |
-| Copper (mg) | 0.128 | 0.1792 |
-| Manganese (mg) | 0.068 | 0.0952 |
-| Selenium (µg)[^nutrient-gap-cofid-14-371] | Trace (CoFID) | Trace (CoFID) |
-| Iodine (µg)[^nutrient-gap-cofid-14-371] | 2 | 2.8 |
-| Water (g) | 83.8 | 117.3 |
-| Folate, total (µg; not DFE) | 32.8 | 45.92 |
-| Energy, Atwater general factors (kcal; alternative) | 65.1 | 91.14 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F004816], [^nutrient-gap-cofid-14-371].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F004816]: [AFCD F004816](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Kiwifruit, green (hayward), peeled, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-cofid-14-371]: [COFID 14-371](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Kiwi fruit, flesh only, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

@@ -16,6 +16,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170148/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 30
+nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 170148
@@ -36,6 +37,66 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/hemp
+carbohydrate_g_100g: 8.67
+sugars_g_100g: 1.5
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F009977
+saturated_fat_g_100g: 4.6
+monounsaturated_fat_g_100g: 5.4
+polyunsaturated_fat_g_100g: 38.1
+cholesterol_mg_100g: 0
+ala_g_100g: 8.68
+epa_g_100g: 0
+epa_g_100g_source: AFCD F009977
+dha_g_100g: 0
+dha_g_100g_source: AFCD F009977
+vitamin_a_rae_ug_100g: 1
+vitamin_c_mg_100g: 0.5
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: AFCD F009977
+vitamin_e_alpha_tocopherol_mg_100g: 0.8
+vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
+vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+thiamin_b1_mg_100g: 1.28
+riboflavin_b2_mg_100g: 0.285
+niacin_b3_mg_100g: 9.2
+pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g_qualifier: Not reported
+pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving_qualifier: Not reported
+vitamin_b6_mg_100g: 0.6
+folate_dfe_ug_100g: 110
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: AFCD F009977
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 70
+iron_mg_100g: 7.95
+magnesium_mg_100g: 700
+phosphorus_mg_100g: 1650
+potassium_mg_100g: 1200
+sodium_mg_100g: 5
+zinc_mg_100g: 9.9
+copper_mg_100g: 1.6
+manganese_mg_100g: 7.6
+selenium_ug_100g: 36
+selenium_ug_100g_source: AFCD F009977
+iodine_ug_100g: 2.9
+iodine_ug_100g_source: AFCD F009977
+water_g_100g: 4.96
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+dha_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+vitamin_d_d2_d3_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+vitamin_b12_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+selenium_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 3 tbsp (30 g), calculated
 ---
 
 ## Nutrients
@@ -46,52 +107,14 @@ Source: [USDA 170148](https://fdc.nal.usda.gov/food-details/170148/nutrients), S
 
 Serving: 3 tbsp, **30 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 3 tbsp (30 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 553 | 165.9 |
-| Protein (g) | 31.6 | 9.48 |
-| Total carbohydrate, by difference (g) | 8.67 | 2.601 |
-| Dietary fiber (g) | 4 | 1.2 |
-| Total sugars (g) | 1.5 | 0.45 |
-| Added sugars (g)[^nutrient-gap-afcd-F009977] | 0 | 0 |
-| Total fat (g) | 48.8 | 14.64 |
-| Saturated fat (g) | 4.6 | 1.38 |
-| Monounsaturated fat (g) | 5.4 | 1.62 |
-| Polyunsaturated fat (g) | 38.1 | 11.43 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | 8.68 | 2.604 |
-| EPA (g)[^nutrient-gap-afcd-F009977] | 0 | 0 |
-| DHA (g)[^nutrient-gap-afcd-F009977] | 0 | 0 |
-| Vitamin A (µg RAE) | 1 | 0.3 |
-| Vitamin C (mg) | 0.5 | 0.15 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-afcd-F009977] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.8 | 0.24 |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | 1.28 | 0.384 |
-| Riboflavin/B2 (mg) | 0.285 | 0.0855 |
-| Niacin/B3 (mg) | 9.2 | 2.76 |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | 0.6 | 0.18 |
-| Folate (µg DFE) | 110 | 33 |
-| Vitamin B12 (µg)[^nutrient-gap-afcd-F009977] | 0 | 0 |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 70 | 21 |
-| Iron (mg) | 7.95 | 2.385 |
-| Magnesium (mg) | 700 | 210 |
-| Phosphorus (mg) | 1650 | 495 |
-| Potassium (mg) | 1200 | 360 |
-| Sodium (mg) | 5 | 1.5 |
-| Zinc (mg) | 9.9 | 2.97 |
-| Copper (mg) | 1.6 | 0.48 |
-| Manganese (mg) | 7.6 | 2.28 |
-| Selenium (µg)[^nutrient-gap-afcd-F009977] | 36 | 10.8 |
-| Iodine (µg)[^nutrient-gap-afcd-F009977] | 2.9 | 0.87 |
-| Water (g) | 4.96 | 1.488 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F009977].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F009977]: [AFCD F009977](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Seed, hemp, dried; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

@@ -17,6 +17,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/169991/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 48
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 19
 protein_g_100g: 1.8
@@ -37,6 +38,49 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/chard
 smoothie_status: candidate
+carbohydrate_g_100g: 3.74
+sugars_g_100g: 1.1
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F008267
+saturated_fat_g_100g: 0.03
+monounsaturated_fat_g_100g: 0.04
+polyunsaturated_fat_g_100g: 0.07
+cholesterol_mg_100g: 0
+ala_g_100g: 0
+ala_g_100g_source: AFCD F008267
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 306
+vitamin_c_mg_100g: 30
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 1.89
+vitamin_k_phylloquinone_ug_100g: 830
+thiamin_b1_mg_100g: 0.04
+riboflavin_b2_mg_100g: 0.09
+niacin_b3_mg_100g: 0.4
+pantothenic_acid_b5_mg_100g: 0.172
+vitamin_b6_mg_100g: 0.099
+folate_dfe_ug_100g: 14
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 18
+calcium_mg_100g: 51
+iron_mg_100g: 1.8
+magnesium_mg_100g: 81
+phosphorus_mg_100g: 46
+potassium_mg_100g: 379
+sodium_mg_100g: 213
+zinc_mg_100g: 0.36
+copper_mg_100g: 0.179
+manganese_mg_100g: 0.366
+selenium_ug_100g: 0.9
+iodine_ug_100g: 3.6
+iodine_ug_100g_source: AFCD F008267
+water_g_100g: 92.7
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1  leaf (USDA record) (48 g), calculated
 ---
 
 ## Nutrients
@@ -47,52 +91,14 @@ Source: [USDA FoodData Central 169991](https://fdc.nal.usda.gov/food-details/169
 
 Serving: 1  leaf (USDA record), **48 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 1  leaf (USDA record) (48 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 19 | 9.12 |
-| Protein (g) | 1.8 | 0.864 |
-| Total carbohydrate, by difference (g) | 3.74 | 1.795 |
-| Dietary fiber (g) | 1.6 | 0.768 |
-| Total sugars (g) | 1.1 | 0.528 |
-| Added sugars (g)[^nutrient-gap-afcd-F008267] | 0 | 0 |
-| Total fat (g) | 0.2 | 0.096 |
-| Saturated fat (g) | 0.03 | 0.0144 |
-| Monounsaturated fat (g) | 0.04 | 0.0192 |
-| Polyunsaturated fat (g) | 0.07 | 0.0336 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F008267] | 0 | 0 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 306 | 146.9 |
-| Vitamin C (mg) | 30 | 14.4 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 1.89 | 0.9072 |
-| Vitamin K, phylloquinone (µg) | 830 | 398.4 |
-| Thiamin/B1 (mg) | 0.04 | 0.0192 |
-| Riboflavin/B2 (mg) | 0.09 | 0.0432 |
-| Niacin/B3 (mg) | 0.4 | 0.192 |
-| Pantothenic acid/B5 (mg) | 0.172 | 0.08256 |
-| Vitamin B6 (mg) | 0.099 | 0.04752 |
-| Folate (µg DFE) | 14 | 6.72 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 18 | 8.64 |
-| Calcium (mg) | 51 | 24.48 |
-| Iron (mg) | 1.8 | 0.864 |
-| Magnesium (mg) | 81 | 38.88 |
-| Phosphorus (mg) | 46 | 22.08 |
-| Potassium (mg) | 379 | 181.9 |
-| Sodium (mg) | 213 | 102.2 |
-| Zinc (mg) | 0.36 | 0.1728 |
-| Copper (mg) | 0.179 | 0.08592 |
-| Manganese (mg) | 0.366 | 0.1757 |
-| Selenium (µg) | 0.9 | 0.432 |
-| Iodine (µg)[^nutrient-gap-afcd-F008267] | 3.6 | 1.728 |
-| Water (g) | 92.7 | 44.5 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F008267].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F008267]: [AFCD F008267](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Silverbeet, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

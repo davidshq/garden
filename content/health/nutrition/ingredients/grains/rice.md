@@ -16,6 +16,8 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2512381/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 45
+nutrition_serving_override_g: 45
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 nutrition_fdc_id: 2512381
@@ -35,6 +37,89 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/rice
+carbohydrate_g_100g: 80.3
+carbohydrate_g_serving: 36.13
+sugars_g_100g: 0.12
+sugars_g_100g_source: USDA 169756
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.18
+saturated_fat_g_100g_source: USDA 169756
+monounsaturated_fat_g_100g: 0.206
+monounsaturated_fat_g_100g_source: USDA 169756
+polyunsaturated_fat_g_100g: 0.177
+polyunsaturated_fat_g_100g_source: USDA 169756
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 169756
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+epa_g_100g_source: USDA 169756
+dha_g_100g: 0
+dha_g_100g_source: USDA 169756
+vitamin_a_rae_ug_100g: 0
+vitamin_a_rae_ug_100g_source: USDA 169756
+vitamin_c_mg_100g: 0
+vitamin_c_mg_100g_source: USDA 169756
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 169756
+vitamin_e_alpha_tocopherol_mg_100g: 0.11
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 169756
+vitamin_k_phylloquinone_ug_100g: 0.1
+vitamin_k_phylloquinone_ug_100g_source: USDA 169756
+thiamin_b1_mg_100g: 0.065
+riboflavin_b2_mg_100g: 0.08
+niacin_b3_mg_100g: 1.43
+pantothenic_acid_b5_mg_100g: 1.01
+pantothenic_acid_b5_mg_100g_source: USDA 169756
+vitamin_b6_mg_100g: 0.058
+folate_dfe_ug_100g: 8
+folate_dfe_ug_100g_source: USDA 169756
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 169756
+choline_mg_100g: 5.8
+choline_mg_100g_source: USDA 169756
+calcium_mg_100g: 4.46
+iron_mg_100g: 0.14
+magnesium_mg_100g: 26.5
+phosphorus_mg_100g: 108
+potassium_mg_100g: 82.3
+sodium_mg_100g: 0.462
+zinc_mg_100g: 1.35
+copper_mg_100g: 0.214
+manganese_mg_100g: 0.981
+selenium_ug_100g: 6.6
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Trace (CoFID)
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Trace (CoFID)
+iodine_ug_100g_source: COFID 11-861
+water_g_100g: 11.2
+energy_atwater_general_kcal_100g: 359
+energy_kcal_label: Energy, Atwater specific factors (kcal)
+sugars_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169756/nutrients
+saturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169756/nutrients
+monounsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169756/nutrients
+polyunsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169756/nutrients
+cholesterol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169756/nutrients
+epa_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169756/nutrients
+dha_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169756/nutrients
+vitamin_a_rae_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169756/nutrients
+vitamin_c_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169756/nutrients
+vitamin_d_d2_d3_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169756/nutrients
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169756/nutrients
+vitamin_k_phylloquinone_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169756/nutrients
+pantothenic_acid_b5_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169756/nutrients
+folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169756/nutrients
+vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169756/nutrients
+choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169756/nutrients
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per USDA reference amount (45 g), calculated
 ---
 
 ## Nutrients
@@ -45,53 +130,14 @@ Source: [USDA 2512381](https://fdc.nal.usda.gov/food-details/2512381/nutrients),
 
 Serving: USDA reference amount, **45 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per USDA reference amount (45 g), calculated |
-| --- | --- | --- |
-| Energy, Atwater specific factors (kcal) | 370 | 166.5 |
-| Protein (g) | 7.04 | 3.168 |
-| Total carbohydrate, by difference (g) | 80.3 | 36.13 |
-| Dietary fiber (g) | 0.149 | 0.06705 |
-| Total sugars (g)[^nutrient-gap-usda-169756] | 0.12 | 0.054 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 1.03 | 0.4635 |
-| Saturated fat (g)[^nutrient-gap-usda-169756] | 0.18 | 0.081 |
-| Monounsaturated fat (g)[^nutrient-gap-usda-169756] | 0.206 | 0.0927 |
-| Polyunsaturated fat (g)[^nutrient-gap-usda-169756] | 0.177 | 0.07965 |
-| Cholesterol (mg)[^nutrient-gap-usda-169756] | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g)[^nutrient-gap-usda-169756] | 0 | 0 |
-| DHA (g)[^nutrient-gap-usda-169756] | 0 | 0 |
-| Vitamin A (µg RAE)[^nutrient-gap-usda-169756] | 0 | 0 |
-| Vitamin C (mg)[^nutrient-gap-usda-169756] | 0 | 0 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-169756] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-169756] | 0.11 | 0.0495 |
-| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-169756] | 0.1 | 0.045 |
-| Thiamin/B1 (mg) | 0.065 | 0.02925 |
-| Riboflavin/B2 (mg) | 0.08 | 0.036 |
-| Niacin/B3 (mg) | 1.43 | 0.6435 |
-| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-169756] | 1.01 | 0.4545 |
-| Vitamin B6 (mg) | 0.058 | 0.0261 |
-| Folate (µg DFE)[^nutrient-gap-usda-169756] | 8 | 3.6 |
-| Vitamin B12 (µg)[^nutrient-gap-usda-169756] | 0 | 0 |
-| Choline (mg)[^nutrient-gap-usda-169756] | 5.8 | 2.61 |
-| Calcium (mg) | 4.46 | 2.007 |
-| Iron (mg) | 0.14 | 0.063 |
-| Magnesium (mg) | 26.5 | 11.93 |
-| Phosphorus (mg) | 108 | 48.6 |
-| Potassium (mg) | 82.3 | 37.03 |
-| Sodium (mg) | 0.462 | 0.2079 |
-| Zinc (mg) | 1.35 | 0.6075 |
-| Copper (mg) | 0.214 | 0.0963 |
-| Manganese (mg) | 0.981 | 0.4414 |
-| Selenium (µg) | 6.6 | 2.97 |
-| Iodine (µg)[^nutrient-gap-cofid-11-861] | Trace (CoFID) | Trace (CoFID) |
-| Water (g) | 11.2 | 5.04 |
-| Energy, Atwater general factors (kcal; alternative) | 359 | 161.6 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-169756], [^nutrient-gap-cofid-11-861].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-usda-169756]: [USDA 169756](https://fdc.nal.usda.gov/food-details/169756/nutrients), Rice, white, long-grain, regular, raw, unenriched; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-cofid-11-861]: [COFID 11-861](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Rice, white, long grain, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

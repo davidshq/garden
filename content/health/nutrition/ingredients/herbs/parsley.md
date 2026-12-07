@@ -20,6 +20,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170416/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 60
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 36
 protein_g_100g: 2.97
@@ -34,6 +35,52 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/parsley
+carbohydrate_g_100g: 6.33
+sugars_g_100g: 0.85
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.132
+monounsaturated_fat_g_100g: 0.295
+polyunsaturated_fat_g_100g: 0.124
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 421
+vitamin_c_mg_100g: 133
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.75
+vitamin_k_phylloquinone_ug_100g: 1640
+thiamin_b1_mg_100g: 0.086
+riboflavin_b2_mg_100g: 0.098
+niacin_b3_mg_100g: 1.31
+pantothenic_acid_b5_mg_100g: 0.4
+vitamin_b6_mg_100g: 0.09
+folate_dfe_ug_100g: 152
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 12.8
+calcium_mg_100g: 138
+iron_mg_100g: 6.2
+magnesium_mg_100g: 50
+phosphorus_mg_100g: 58
+potassium_mg_100g: 554
+sodium_mg_100g: 56
+zinc_mg_100g: 1.07
+copper_mg_100g: 0.149
+manganese_mg_100g: 0.16
+selenium_ug_100g: 0.1
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 87.7
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1  cup chopped (USDA record) (60 g), calculated
 ---
 
 ## Recorded nutrition
@@ -64,47 +111,7 @@ Source: [USDA FoodData Central 170416](https://fdc.nal.usda.gov/food-details/170
 
 Serving: 1  cup chopped (USDA record), **60 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 1  cup chopped (USDA record) (60 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 36 | 21.6 |
-| Protein (g) | 2.97 | 1.782 |
-| Total carbohydrate, by difference (g) | 6.33 | 3.798 |
-| Dietary fiber (g) | 3.3 | 1.98 |
-| Total sugars (g) | 0.85 | 0.51 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.79 | 0.474 |
-| Saturated fat (g) | 0.132 | 0.0792 |
-| Monounsaturated fat (g) | 0.295 | 0.177 |
-| Polyunsaturated fat (g) | 0.124 | 0.0744 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 421 | 252.6 |
-| Vitamin C (mg) | 133 | 79.8 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.75 | 0.45 |
-| Vitamin K, phylloquinone (µg) | 1640 | 984 |
-| Thiamin/B1 (mg) | 0.086 | 0.0516 |
-| Riboflavin/B2 (mg) | 0.098 | 0.0588 |
-| Niacin/B3 (mg) | 1.31 | 0.786 |
-| Pantothenic acid/B5 (mg) | 0.4 | 0.24 |
-| Vitamin B6 (mg) | 0.09 | 0.054 |
-| Folate (µg DFE) | 152 | 91.2 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 12.8 | 7.68 |
-| Calcium (mg) | 138 | 82.8 |
-| Iron (mg) | 6.2 | 3.72 |
-| Magnesium (mg) | 50 | 30 |
-| Phosphorus (mg) | 58 | 34.8 |
-| Potassium (mg) | 554 | 332.4 |
-| Sodium (mg) | 56 | 33.6 |
-| Zinc (mg) | 1.07 | 0.642 |
-| Copper (mg) | 0.149 | 0.0894 |
-| Manganese (mg) | 0.16 | 0.096 |
-| Selenium (µg) | 0.1 | 0.06 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 87.7 | 52.62 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Source comparisons and disagreements
 

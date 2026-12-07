@@ -17,6 +17,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/172233/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 1
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 43
 protein_g_100g: 3.46
@@ -37,6 +38,65 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/dill
 smoothie_status: candidate
+carbohydrate_g_100g: 7.02
+sugars_g_100g: 0.8
+sugars_g_100g_source: COFID 13-824
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F003509
+saturated_fat_g_100g: 0.06
+monounsaturated_fat_g_100g: 0.802
+polyunsaturated_fat_g_100g: 0.095
+cholesterol_mg_100g: 0
+ala_g_100g: 0.01
+ala_g_100g_source: AFCD F003509
+epa_g_100g: 0
+epa_g_100g_source: AFCD F003509
+dha_g_100g: 0
+dha_g_100g_source: AFCD F003509
+vitamin_a_rae_ug_100g: 386
+vitamin_c_mg_100g: 85
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F003509
+vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
+vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+thiamin_b1_mg_100g: 0.058
+riboflavin_b2_mg_100g: 0.296
+niacin_b3_mg_100g: 1.57
+pantothenic_acid_b5_mg_100g: 0.397
+vitamin_b6_mg_100g: 0.185
+folate_dfe_ug_100g: 150
+vitamin_b12_ug_100g: 0
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 208
+iron_mg_100g: 6.59
+magnesium_mg_100g: 55
+phosphorus_mg_100g: 66
+potassium_mg_100g: 738
+sodium_mg_100g: 61
+zinc_mg_100g: 0.91
+copper_mg_100g: 0.146
+manganese_mg_100g: 1.26
+selenium_ug_100g: 2
+selenium_ug_100g_source: COFID 13-824
+iodine_ug_100g: 6.6
+iodine_ug_100g_source: AFCD F003509
+water_g_100g: 86
+sugars_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+dha_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+selenium_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 5  sprigs (USDA record) (1 g), calculated
 ---
 
 ## Nutrients
@@ -47,52 +107,14 @@ Source: [USDA FoodData Central 172233](https://fdc.nal.usda.gov/food-details/172
 
 Serving: 5  sprigs (USDA record), **1 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 5  sprigs (USDA record) (1 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 43 | 0.43 |
-| Protein (g) | 3.46 | 0.0346 |
-| Total carbohydrate, by difference (g) | 7.02 | 0.0702 |
-| Dietary fiber (g) | 2.1 | 0.021 |
-| Total sugars (g)[^nutrient-gap-cofid-13-824] | 0.8 | 0.008 |
-| Added sugars (g)[^nutrient-gap-afcd-F003509] | 0 | 0 |
-| Total fat (g) | 1.12 | 0.0112 |
-| Saturated fat (g) | 0.06 | 0.0006 |
-| Monounsaturated fat (g) | 0.802 | 0.00802 |
-| Polyunsaturated fat (g) | 0.095 | 0.00095 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F003509] | 0.01 | 0.0001 |
-| EPA (g)[^nutrient-gap-afcd-F003509] | 0 | 0 |
-| DHA (g)[^nutrient-gap-afcd-F003509] | 0 | 0 |
-| Vitamin A (µg RAE) | 386 | 3.86 |
-| Vitamin C (mg) | 85 | 0.85 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-afcd-F003509] | 0 | 0 |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | 0.058 | 0.00058 |
-| Riboflavin/B2 (mg) | 0.296 | 0.00296 |
-| Niacin/B3 (mg) | 1.57 | 0.0157 |
-| Pantothenic acid/B5 (mg) | 0.397 | 0.00397 |
-| Vitamin B6 (mg) | 0.185 | 0.00185 |
-| Folate (µg DFE) | 150 | 1.5 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 208 | 2.08 |
-| Iron (mg) | 6.59 | 0.0659 |
-| Magnesium (mg) | 55 | 0.55 |
-| Phosphorus (mg) | 66 | 0.66 |
-| Potassium (mg) | 738 | 7.38 |
-| Sodium (mg) | 61 | 0.61 |
-| Zinc (mg) | 0.91 | 0.0091 |
-| Copper (mg) | 0.146 | 0.00146 |
-| Manganese (mg) | 1.26 | 0.0126 |
-| Selenium (µg)[^nutrient-gap-cofid-13-824] | 2 | 0.02 |
-| Iodine (µg)[^nutrient-gap-afcd-F003509] | 6.6 | 0.066 |
-| Water (g) | 86 | 0.86 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-cofid-13-824], [^nutrient-gap-afcd-F003509].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-cofid-13-824]: [COFID 13-824](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Dill, fresh; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-afcd-F003509]: [AFCD F003509](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Dill, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

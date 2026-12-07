@@ -16,6 +16,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/168874/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 170
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 168874
@@ -36,6 +37,56 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/quinoa
+carbohydrate_g_100g: 64.2
+sugars_g_100g: 6.1
+sugars_g_100g_source: COFID 14-843
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.706
+monounsaturated_fat_g_100g: 1.61
+polyunsaturated_fat_g_100g: 3.29
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+dha_g_100g: 0.047
+vitamin_a_rae_ug_100g: 1
+vitamin_c_mg_100g: 0
+vitamin_c_mg_100g_source: COFID 14-843
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 2.44
+vitamin_k_phylloquinone_ug_100g: 0
+thiamin_b1_mg_100g: 0.36
+riboflavin_b2_mg_100g: 0.318
+niacin_b3_mg_100g: 1.52
+pantothenic_acid_b5_mg_100g: 0.772
+vitamin_b6_mg_100g: 0.487
+folate_dfe_ug_100g: 184
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 70.2
+calcium_mg_100g: 47
+iron_mg_100g: 4.57
+magnesium_mg_100g: 197
+phosphorus_mg_100g: 457
+potassium_mg_100g: 563
+sodium_mg_100g: 5
+zinc_mg_100g: 3.1
+copper_mg_100g: 0.59
+manganese_mg_100g: 2.03
+selenium_ug_100g: 8.5
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 13.3
+sugars_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+vitamin_c_mg_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 cup (170 g), calculated
 ---
 
 ## Nutrients
@@ -46,52 +97,14 @@ Source: [USDA 168874](https://fdc.nal.usda.gov/food-details/168874/nutrients), S
 
 Serving: 1 cup, **170 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 cup (170 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 368 | 625.6 |
-| Protein (g) | 14.1 | 23.97 |
-| Total carbohydrate, by difference (g) | 64.2 | 109.1 |
-| Dietary fiber (g) | 7 | 11.9 |
-| Total sugars (g)[^nutrient-gap-cofid-14-843] | 6.1 | 10.37 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 6.07 | 10.32 |
-| Saturated fat (g) | 0.706 | 1.2 |
-| Monounsaturated fat (g) | 1.61 | 2.737 |
-| Polyunsaturated fat (g) | 3.29 | 5.593 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0.047 | 0.0799 |
-| Vitamin A (µg RAE) | 1 | 1.7 |
-| Vitamin C (mg)[^nutrient-gap-cofid-14-843] | 0 | 0 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 2.44 | 4.148 |
-| Vitamin K, phylloquinone (µg) | 0 | 0 |
-| Thiamin/B1 (mg) | 0.36 | 0.612 |
-| Riboflavin/B2 (mg) | 0.318 | 0.5406 |
-| Niacin/B3 (mg) | 1.52 | 2.584 |
-| Pantothenic acid/B5 (mg) | 0.772 | 1.312 |
-| Vitamin B6 (mg) | 0.487 | 0.8279 |
-| Folate (µg DFE) | 184 | 312.8 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 70.2 | 119.3 |
-| Calcium (mg) | 47 | 79.9 |
-| Iron (mg) | 4.57 | 7.769 |
-| Magnesium (mg) | 197 | 334.9 |
-| Phosphorus (mg) | 457 | 776.9 |
-| Potassium (mg) | 563 | 957.1 |
-| Sodium (mg) | 5 | 8.5 |
-| Zinc (mg) | 3.1 | 5.27 |
-| Copper (mg) | 0.59 | 1.003 |
-| Manganese (mg) | 2.03 | 3.451 |
-| Selenium (µg) | 8.5 | 14.45 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 13.3 | 22.61 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-cofid-14-843].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-cofid-14-843]: [COFID 14-843](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Quinoa, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

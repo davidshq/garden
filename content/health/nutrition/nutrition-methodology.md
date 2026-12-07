@@ -155,3 +155,66 @@ unnamed ALA, rounded tiny-serving zeros and unreported branded micronutrients
 remain unavailable. Newly filled Base numbers identify their supplementary source.
 The Ingredients Base keeps these in the Nutrient Sources view as source overrides;
 a populated nutrient value with no override uses the note's main Nutrition source.
+
+## Structured nutrient properties
+
+Ingredient properties are the source of truth for their nutrient profiles.
+Names include their units: for example, `potassium_mg_100g` and
+`potassium_mg_serving`. The Base provides per-100-g and per-serving views for
+macros and sugars, fats, vitamins, and minerals. An explicit serving property
+takes precedence, including a recorded zero or a qualified value. Profiles
+with `nutrition_calculate_servings: true` calculate missing numeric serving
+values from the per-100-g value and the recorded serving mass, using the
+display rounding below. These profiles retain explicit values where that
+calculation differs from the original serving table. The
+`nutrition_serving_override_g` property records the weight used for those
+numeric overrides. If the serving weight changes, both Bases show “Check
+serving weight” in place of each affected override. Review the override values
+before recording a new override weight. Manufacturer label amounts are stored
+explicitly.
+
+Numeric properties contain exact reported numbers, including reported zeros.
+Qualified or unavailable entries have a null numeric property and a companion
+`_qualifier` property retaining the recorded text, such as `Trace (CoFID)`,
+`Not reported`, `<1`, or `Not established from rounded serving`. A less-than
+limit is not stored as an exact amount. Qualifier columns appear beside the
+corresponding values in the nutrient views.
+
+Supplementary sources use the corresponding `_100g_source` and
+`_100g_source_url` properties for both columns; the source label identifies the
+existing footnote in the note, and the Base links to the source. Otherwise
+the main `nutrition_source` applies. Different nutrient definitions have separate
+properties: carbohydrate by difference, label carbohydrate, UK-label carbohydrate,
+and CoFID carbohydrate; folate DFE and total folate; vitamin A RAE and RE;
+vitamin E alpha-tocopherol and equivalents; and pantothenic acid and calcium
+D-pantothenate. Alternative Atwater general energy has its own property.
+The separate 70% cocoa chocolate formulation uses `profile_70_cocoa_` properties
+with its own source; the main Base values remain the named 85% formulation.
+
+The existing four numeric properties retain their original precision. Newly
+structured values use the precision recorded in the original tables; additional
+source precision is not invented. Embedded nutrient tables round display values
+to four significant digits below 1,000 and whole units above it. Values below
+0.000001 retain their stored precision, so small positive quantities do not become
+displayed zeros. Qualifiers are displayed unchanged; rounding does not modify
+stored nutrient values. The original column descriptions are retained
+in `nutrition_table_basis` and `nutrition_serving_description` (with the profile
+prefix for an additional formulation). Nutrient labels use the shared definitions
+unless an ingredient has an explicit `_label` property.
+
+Ingredient notes embed [[health/nutrition/nutrients/Nutrients.base|Nutrients]] to
+display one nutrient per row directly from their properties. The shared nutrient
+definition notes supply row names and ordering, not copies of ingredient values.
+Notes with no serving values use the per-100-g view. Serving-only label profiles use
+`_serving` properties and the Serving Only view; they have no `_100g` properties
+unless a sourced mass or density establishes that conversion. The serving views
+show recorded gram and mL quantities separately. Source footnotes and research
+comparisons remain in the ingredient notes. Edit the ingredient's properties to
+update both its embedded table and the Ingredients Base; there is no separate
+handwritten profile table to maintain. The source-comparison tables retain their
+separate research values.
+
+Run `node scripts/nutrition-properties.mjs` from the repository root to validate
+the properties, qualifiers, source links, row definitions, and embedded formulas.
+The check also rejects duplicate handwritten nutrient profiles and properties
+that are missing from the embedded views.

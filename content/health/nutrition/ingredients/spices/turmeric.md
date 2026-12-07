@@ -19,6 +19,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/172231/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 3
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 312
 protein_g_100g: 9.68
@@ -33,6 +34,49 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/turmeric
+carbohydrate_g_100g: 67.1
+sugars_g_100g: 3.21
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 1.84
+monounsaturated_fat_g_100g: 0.449
+polyunsaturated_fat_g_100g: 0.756
+cholesterol_mg_100g: 0
+ala_g_100g: 0.003
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 0
+vitamin_c_mg_100g: 0.7
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 4.43
+vitamin_k_phylloquinone_ug_100g: 13.4
+thiamin_b1_mg_100g: 0.058
+riboflavin_b2_mg_100g: 0.15
+niacin_b3_mg_100g: 1.35
+pantothenic_acid_b5_mg_100g: 0.542
+vitamin_b6_mg_100g: 0.107
+folate_dfe_ug_100g: 20
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 49.2
+calcium_mg_100g: 168
+iron_mg_100g: 55
+magnesium_mg_100g: 208
+phosphorus_mg_100g: 299
+potassium_mg_100g: 2080
+sodium_mg_100g: 27
+zinc_mg_100g: 4.5
+copper_mg_100g: 1.3
+manganese_mg_100g: 19.8
+selenium_ug_100g: 6.2
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 12.8
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1  tsp (USDA record) (3 g), calculated
 ---
 
 ## Product prices
@@ -54,47 +98,7 @@ Source: [USDA FoodData Central 172231](https://fdc.nal.usda.gov/food-details/172
 
 Serving: 1  tsp (USDA record), **3 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 1  tsp (USDA record) (3 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 312 | 9.36 |
-| Protein (g) | 9.68 | 0.2904 |
-| Total carbohydrate, by difference (g) | 67.1 | 2.013 |
-| Dietary fiber (g) | 22.7 | 0.681 |
-| Total sugars (g) | 3.21 | 0.0963 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 3.25 | 0.0975 |
-| Saturated fat (g) | 1.84 | 0.0552 |
-| Monounsaturated fat (g) | 0.449 | 0.01347 |
-| Polyunsaturated fat (g) | 0.756 | 0.02268 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | 0.003 | 9e-05 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 0 | 0 |
-| Vitamin C (mg) | 0.7 | 0.021 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 4.43 | 0.1329 |
-| Vitamin K, phylloquinone (µg) | 13.4 | 0.402 |
-| Thiamin/B1 (mg) | 0.058 | 0.00174 |
-| Riboflavin/B2 (mg) | 0.15 | 0.0045 |
-| Niacin/B3 (mg) | 1.35 | 0.0405 |
-| Pantothenic acid/B5 (mg) | 0.542 | 0.01626 |
-| Vitamin B6 (mg) | 0.107 | 0.00321 |
-| Folate (µg DFE) | 20 | 0.6 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 49.2 | 1.476 |
-| Calcium (mg) | 168 | 5.04 |
-| Iron (mg) | 55 | 1.65 |
-| Magnesium (mg) | 208 | 6.24 |
-| Phosphorus (mg) | 299 | 8.97 |
-| Potassium (mg) | 2080 | 62.4 |
-| Sodium (mg) | 27 | 0.81 |
-| Zinc (mg) | 4.5 | 0.135 |
-| Copper (mg) | 1.3 | 0.039 |
-| Manganese (mg) | 19.8 | 0.594 |
-| Selenium (µg) | 6.2 | 0.186 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 12.8 | 0.384 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Source comparisons and disagreements
 

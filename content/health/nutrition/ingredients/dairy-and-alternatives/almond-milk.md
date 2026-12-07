@@ -24,6 +24,51 @@ tags:
 aliases:
   - "health/nutrition/ingredients/almond-milk"
 aip_core_status: excluded
+carbohydrate_g_100g: 0.337
+sugars_g_100g: 0
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+saturated_fat_g_100g: 0.104
+monounsaturated_fat_g_100g: 0.729
+polyunsaturated_fat_g_100g: 0.276
+cholesterol_mg_100g: null
+cholesterol_mg_100g_qualifier: Not reported
+ala_g_100g: 0.001
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 41.4
+vitamin_c_mg_100g: null
+vitamin_c_mg_100g_qualifier: Not reported
+vitamin_d_d2_d3_ug_100g: 0.927
+vitamin_e_alpha_tocopherol_mg_100g: 3.32
+vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
+thiamin_b1_mg_100g: 0
+riboflavin_b2_mg_100g: 0.033
+niacin_b3_mg_100g: 0.074
+pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g_qualifier: Not reported
+vitamin_b6_mg_100g: 0
+folate_dfe_ug_100g: null
+folate_dfe_ug_100g_qualifier: Not reported
+vitamin_b12_ug_100g: 0.338
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+calcium_mg_100g: 173
+iron_mg_100g: 0.29
+magnesium_mg_100g: 6.78
+phosphorus_mg_100g: 29.8
+potassium_mg_100g: 30.8
+sodium_mg_100g: 59.6
+zinc_mg_100g: 0.172
+copper_mg_100g: 0.021
+manganese_mg_100g: 0.045
+selenium_ug_100g: 0
+iodine_ug_100g: 0
+water_g_100g: 97.4
+folate_total_ug_100g: 0
+energy_kcal_label: Energy, Atwater specific factors (kcal)
+nutrition_table_basis: Per 100 g
 ---
 
 Unsweetened, plain, shelf-stable beverage reference. This is separate from [[health/nutrition/ingredients/nuts/almonds|almonds]]. Brand, fortification and refrigeration can change the profile.
@@ -36,48 +81,7 @@ Values are per 100 g edible food. Missing entries are `Not reported`; a reported
 
 The selected record has no serving gram weight. No cup-to-gram conversion is assumed; the Fuhrman table’s 1-cup portion is not calculated here.
 
-| Nutrient | Per 100 g |
-| --- | --- |
-| Energy, Atwater specific factors (kcal) | 14.6 |
-| Protein (g) | 0.555 |
-| Total carbohydrate, by difference (g) | 0.337 |
-| Dietary fiber (g) | 0 |
-| Total sugars (g) | 0 |
-| Added sugars (g) | Not reported |
-| Total fat (g) | 1.22 |
-| Saturated fat (g) | 0.104 |
-| Monounsaturated fat (g) | 0.729 |
-| Polyunsaturated fat (g) | 0.276 |
-| Cholesterol (mg) | Not reported |
-| ALA (g) | 0.001 |
-| EPA (g) | 0 |
-| DHA (g) | 0 |
-| Vitamin A (µg RAE) | 41.4 |
-| Vitamin C (mg) | Not reported |
-| Vitamin D, D2 + D3 (µg) | 0.927 |
-| Vitamin E, alpha-tocopherol (mg) | 3.32 |
-| Vitamin K, phylloquinone (µg) | Not reported |
-| Thiamin/B1 (mg) | 0 |
-| Riboflavin/B2 (mg) | 0.033 |
-| Niacin/B3 (mg) | 0.074 |
-| Pantothenic acid/B5 (mg) | Not reported |
-| Vitamin B6 (mg) | 0 |
-| Folate (µg DFE) | Not reported |
-| Vitamin B12 (µg) | 0.338 |
-| Choline (mg) | Not reported |
-| Calcium (mg) | 173 |
-| Iron (mg) | 0.29 |
-| Magnesium (mg) | 6.78 |
-| Phosphorus (mg) | 29.8 |
-| Potassium (mg) | 30.8 |
-| Sodium (mg) | 59.6 |
-| Zinc (mg) | 0.172 |
-| Copper (mg) | 0.021 |
-| Manganese (mg) | 0.045 |
-| Selenium (µg) | 0 |
-| Iodine (µg) | 0 |
-| Water (g) | 97.4 |
-| Folate, total (µg; not DFE) | 0 |
+![[health/nutrition/nutrients/Nutrients.base#Per 100 g]]
 
 ## Source comparisons and disagreements
 

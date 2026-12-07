@@ -16,6 +16,7 @@ nutrition_dataset: CoFID 2021
 nutrition_source: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 100
+nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 nutrition_energy_method: CoFID calculation
 energy_kcal_100g: 34
@@ -30,6 +31,106 @@ aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/sugar-snap-peas
 
+carbohydrate_g_100g: null
+carbohydrate_g_100g_qualifier: Not reported
+carbohydrate_g_serving: null
+carbohydrate_g_serving_qualifier: Not reported
+fiber_g_100g: null
+fiber_g_100g_qualifier: Not reported
+fiber_g_serving: null
+fiber_g_serving_qualifier: Not reported
+sugars_g_100g: 3.7
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: null
+saturated_fat_g_100g_qualifier: Not reported
+saturated_fat_g_serving: null
+saturated_fat_g_serving_qualifier: Not reported
+monounsaturated_fat_g_100g: null
+monounsaturated_fat_g_100g_qualifier: Not reported
+monounsaturated_fat_g_serving: null
+monounsaturated_fat_g_serving_qualifier: Not reported
+polyunsaturated_fat_g_100g: null
+polyunsaturated_fat_g_100g_qualifier: Not reported
+polyunsaturated_fat_g_serving: null
+polyunsaturated_fat_g_serving_qualifier: Not reported
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: null
+epa_g_100g_qualifier: Not reported
+epa_g_serving: null
+epa_g_serving_qualifier: Not reported
+dha_g_100g: null
+dha_g_100g_qualifier: Not reported
+dha_g_serving: null
+dha_g_serving_qualifier: Not reported
+vitamin_a_rae_ug_100g: null
+vitamin_a_rae_ug_100g_qualifier: Not reported
+vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving_qualifier: Not reported
+vitamin_c_mg_100g: 32
+vitamin_d_d2_d3_ug_100g: null
+vitamin_d_d2_d3_ug_100g_qualifier: Not reported
+vitamin_d_d2_d3_ug_serving: null
+vitamin_d_d2_d3_ug_serving_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_100g: null
+vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_serving: null
+vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
+vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
+vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+thiamin_b1_mg_100g: 0.17
+riboflavin_b2_mg_100g: 0.14
+niacin_b3_mg_100g: 0.7
+pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g_qualifier: Not reported
+pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving_qualifier: Not reported
+vitamin_b6_mg_100g: 0.18
+folate_dfe_ug_100g: null
+folate_dfe_ug_100g_qualifier: Not reported
+folate_dfe_ug_serving: null
+folate_dfe_ug_serving_qualifier: Not reported
+vitamin_b12_ug_100g: 0
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 54
+iron_mg_100g: 0.8
+magnesium_mg_100g: 25
+phosphorus_mg_100g: 53
+potassium_mg_100g: 150
+sodium_mg_100g: 4
+zinc_mg_100g: 0.6
+copper_mg_100g: 0.1
+manganese_mg_100g: 0.4
+selenium_ug_100g: null
+selenium_ug_100g_qualifier: Trace (CoFID)
+selenium_ug_serving: null
+selenium_ug_serving_qualifier: Trace (CoFID)
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 87.1
+carbohydrate_cofid_g_100g: 5
+vitamin_a_re_ug_100g: 33
+vitamin_d_cofid_ug_100g: 0
+vitamin_e_equivalents_mg_100g: null
+vitamin_e_equivalents_mg_100g_qualifier: Not reported
+vitamin_e_equivalents_mg_serving: null
+vitamin_e_equivalents_mg_serving_qualifier: Not reported
+folate_total_ug_100g: 7
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per weighed reference portion (chosen for comparison) (100 g), calculated
 ---
 
 ## Nutrients
@@ -40,52 +141,7 @@ Source: [CoFID 13-143](https://www.gov.uk/government/publications/composition-of
 
 Serving: weighed reference portion (chosen for comparison), **100 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per weighed reference portion (chosen for comparison) (100 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 34 | 34 |
-| Protein (g) | 3.4 | 3.4 |
-| Total carbohydrate, by difference (g) | Not reported | Not reported |
-| Dietary fiber (g) | Not reported | Not reported |
-| Total sugars (g) | 3.7 | 3.7 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.2 | 0.2 |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
-| Vitamin C (mg) | 32 | 32 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | 0.17 | 0.17 |
-| Riboflavin/B2 (mg) | 0.14 | 0.14 |
-| Niacin/B3 (mg) | 0.7 | 0.7 |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | 0.18 | 0.18 |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 54 | 54 |
-| Iron (mg) | 0.8 | 0.8 |
-| Magnesium (mg) | 25 | 25 |
-| Phosphorus (mg) | 53 | 53 |
-| Potassium (mg) | 150 | 150 |
-| Sodium (mg) | 4 | 4 |
-| Zinc (mg) | 0.6 | 0.6 |
-| Copper (mg) | 0.1 | 0.1 |
-| Manganese (mg) | 0.4 | 0.4 |
-| Selenium (µg) | Trace (CoFID) | Trace (CoFID) |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 87.1 | 87.1 |
-| Carbohydrate, CoFID definition (g) | 5 | 5 |
-| Vitamin A, retinol equivalents (µg RE; not RAE) | 33 | 33 |
-| Vitamin D, CoFID total (µg) | 0 | 0 |
-| Vitamin E (mg alpha-tocopherol equivalents) | Not reported | Not reported |
-| Folate, total (µg; not DFE) | 7 | 7 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Source comparisons and disagreements
 

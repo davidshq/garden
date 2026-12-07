@@ -19,6 +19,7 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/325430/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 140
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 42
 protein_g_100g: 0.91
@@ -41,6 +42,72 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/peaches
 
+carbohydrate_g_100g: 10.1
+sugars_g_100g: 8.39
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F006573
+saturated_fat_g_100g: 0.019
+saturated_fat_g_100g_source: USDA 169928
+monounsaturated_fat_g_100g: 0.067
+monounsaturated_fat_g_100g_source: USDA 169928
+polyunsaturated_fat_g_100g: 0.086
+polyunsaturated_fat_g_100g_source: USDA 169928
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 169928
+ala_g_100g: 0
+ala_g_100g_source: AFCD F006573
+epa_g_100g: 0
+epa_g_100g_source: USDA 169928
+dha_g_100g: 0
+dha_g_100g_source: USDA 169928
+vitamin_a_rae_ug_100g: 24
+vitamin_c_mg_100g: 4.1
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 169928
+vitamin_e_alpha_tocopherol_mg_100g: 0.73
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 169928
+vitamin_k_phylloquinone_ug_100g: 3
+thiamin_b1_mg_100g: 0.024
+riboflavin_b2_mg_100g: 0.031
+niacin_b3_mg_100g: 0.806
+pantothenic_acid_b5_mg_100g: 0.153
+vitamin_b6_mg_100g: 0.025
+folate_dfe_ug_100g: 4
+folate_dfe_ug_100g_source: USDA 169928
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 169928
+choline_mg_100g: 6.1
+choline_mg_100g_source: USDA 169928
+calcium_mg_100g: 4
+iron_mg_100g: 0.34
+magnesium_mg_100g: 8
+phosphorus_mg_100g: 22
+potassium_mg_100g: 122
+sodium_mg_100g: 13
+zinc_mg_100g: 0.23
+copper_mg_100g: 0.078
+manganese_mg_100g: 0.026
+selenium_ug_100g: 2.1
+iodine_ug_100g: 3
+iodine_ug_100g_source: COFID 14-299
+water_g_100g: 88.3
+folate_total_ug_100g: 6
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+saturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169928/nutrients
+monounsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169928/nutrients
+polyunsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169928/nutrients
+cholesterol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169928/nutrients
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169928/nutrients
+dha_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169928/nutrients
+vitamin_d_d2_d3_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169928/nutrients
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169928/nutrients
+folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169928/nutrients
+vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169928/nutrients
+choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169928/nutrients
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per USDA reference amount (USDA record) (140 g), calculated
 ---
 
 ## Product prices
@@ -61,53 +128,14 @@ Source: [USDA FoodData Central 325430](https://fdc.nal.usda.gov/food-details/325
 
 Serving: USDA reference amount (USDA record), **140 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (140 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 42 | 58.8 |
-| Protein (g) | 0.91 | 1.274 |
-| Total carbohydrate, by difference (g) | 10.1 | 14.14 |
-| Dietary fiber (g) | 1.5 | 2.1 |
-| Total sugars (g) | 8.39 | 11.75 |
-| Added sugars (g)[^nutrient-gap-afcd-F006573] | 0 | 0 |
-| Total fat (g) | 0.27 | 0.378 |
-| Saturated fat (g)[^nutrient-gap-usda-169928] | 0.019 | 0.0266 |
-| Monounsaturated fat (g)[^nutrient-gap-usda-169928] | 0.067 | 0.0938 |
-| Polyunsaturated fat (g)[^nutrient-gap-usda-169928] | 0.086 | 0.1204 |
-| Cholesterol (mg)[^nutrient-gap-usda-169928] | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F006573] | 0 | 0 |
-| EPA (g)[^nutrient-gap-usda-169928] | 0 | 0 |
-| DHA (g)[^nutrient-gap-usda-169928] | 0 | 0 |
-| Vitamin A (µg RAE) | 24 | 33.6 |
-| Vitamin C (mg) | 4.1 | 5.74 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-169928] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-169928] | 0.73 | 1.022 |
-| Vitamin K, phylloquinone (µg) | 3 | 4.2 |
-| Thiamin/B1 (mg) | 0.024 | 0.0336 |
-| Riboflavin/B2 (mg) | 0.031 | 0.0434 |
-| Niacin/B3 (mg) | 0.806 | 1.128 |
-| Pantothenic acid/B5 (mg) | 0.153 | 0.2142 |
-| Vitamin B6 (mg) | 0.025 | 0.035 |
-| Folate (µg DFE)[^nutrient-gap-usda-169928] | 4 | 5.6 |
-| Vitamin B12 (µg)[^nutrient-gap-usda-169928] | 0 | 0 |
-| Choline (mg)[^nutrient-gap-usda-169928] | 6.1 | 8.54 |
-| Calcium (mg) | 4 | 5.6 |
-| Iron (mg) | 0.34 | 0.476 |
-| Magnesium (mg) | 8 | 11.2 |
-| Phosphorus (mg) | 22 | 30.8 |
-| Potassium (mg) | 122 | 170.8 |
-| Sodium (mg) | 13 | 18.2 |
-| Zinc (mg) | 0.23 | 0.322 |
-| Copper (mg) | 0.078 | 0.1092 |
-| Manganese (mg) | 0.026 | 0.0364 |
-| Selenium (µg) | 2.1 | 2.94 |
-| Iodine (µg)[^nutrient-gap-cofid-14-299] | 3 | 4.2 |
-| Water (g) | 88.3 | 123.6 |
-| Folate, total (µg; not DFE) | 6 | 8.4 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F006573], [^nutrient-gap-usda-169928], [^nutrient-gap-cofid-14-299].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F006573]: [AFCD F006573](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Peach, yellow, unpeeled, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-usda-169928]: [USDA 169928](https://fdc.nal.usda.gov/food-details/169928/nutrients), Peaches, yellow, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

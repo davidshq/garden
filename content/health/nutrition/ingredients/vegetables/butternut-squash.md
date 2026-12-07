@@ -19,6 +19,8 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2685570/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 85
+nutrition_serving_override_g: 85
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 41.7
 protein_g_100g: 1.15
@@ -41,6 +43,97 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/butternut-squash
 
+carbohydrate_g_100g: 10.5
+sugars_g_100g: 2.2
+sugars_g_100g_source: USDA 169295
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F007535
+saturated_fat_g_100g: 0.021
+saturated_fat_g_100g_source: USDA 169295
+monounsaturated_fat_g_100g: 0.007
+monounsaturated_fat_g_100g_source: USDA 169295
+polyunsaturated_fat_g_100g: 0.042
+polyunsaturated_fat_g_100g_source: USDA 169295
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 169295
+ala_g_100g: 0.2
+ala_g_100g_source: AFCD F007535
+epa_g_100g: 0
+epa_g_100g_source: USDA 169295
+dha_g_100g: 0
+dha_g_100g_source: USDA 169295
+vitamin_a_rae_ug_100g: 532
+vitamin_a_rae_ug_100g_source: USDA 169295
+vitamin_c_mg_100g: 7.6
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 169295
+vitamin_e_alpha_tocopherol_mg_100g: 1.44
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 169295
+vitamin_k_phylloquinone_ug_100g: 1.1
+vitamin_k_phylloquinone_ug_100g_source: USDA 169295
+thiamin_b1_mg_100g: 0.1
+thiamin_b1_mg_100g_source: USDA 169295
+riboflavin_b2_mg_100g: 0.02
+riboflavin_b2_mg_100g_source: USDA 169295
+niacin_b3_mg_100g: 1.2
+niacin_b3_mg_100g_source: USDA 169295
+pantothenic_acid_b5_mg_100g: 0.4
+pantothenic_acid_b5_mg_100g_source: USDA 169295
+vitamin_b6_mg_100g: 0.154
+vitamin_b6_mg_100g_source: USDA 169295
+folate_dfe_ug_100g: 27
+folate_dfe_ug_100g_source: USDA 169295
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 169295
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 21.7
+iron_mg_100g: 0.213
+magnesium_mg_100g: 15
+phosphorus_mg_100g: 26.5
+phosphorus_mg_serving: 22.52
+potassium_mg_100g: 329
+potassium_mg_serving: 279.6
+sodium_mg_100g: 0
+zinc_mg_100g: 0.193
+copper_mg_100g: 0.073
+manganese_mg_100g: 0.075
+selenium_ug_100g: 0.5
+selenium_ug_100g_source: USDA 169295
+iodine_ug_100g: 0
+iodine_ug_100g_source: AFCD F007535
+water_g_100g: 87.3
+water_g_serving: 74.2
+folate_total_ug_100g: 55
+energy_atwater_general_kcal_100g: 48.1
+energy_atwater_general_kcal_serving: 40.88
+energy_kcal_label: Energy, Atwater specific factors (kcal)
+sugars_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+saturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+monounsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+polyunsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+cholesterol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+dha_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+vitamin_a_rae_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+vitamin_d_d2_d3_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+vitamin_k_phylloquinone_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+thiamin_b1_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+riboflavin_b2_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+niacin_b3_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+pantothenic_acid_b5_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+vitamin_b6_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+selenium_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169295/nutrients
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per USDA reference amount (USDA record) (85 g), calculated
 ---
 
 ## Nutrients
@@ -51,54 +144,14 @@ Source: [USDA FoodData Central 2685570](https://fdc.nal.usda.gov/food-details/26
 
 Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (85 g), calculated |
-| --- | --- | --- |
-| Energy, Atwater specific factors (kcal) | 41.7 | 35.45 |
-| Protein (g) | 1.15 | 0.9775 |
-| Total carbohydrate, by difference (g) | 10.5 | 8.925 |
-| Dietary fiber (g) | 1.96 | 1.666 |
-| Total sugars (g)[^nutrient-gap-usda-169295] | 2.2 | 1.87 |
-| Added sugars (g)[^nutrient-gap-afcd-F007535] | 0 | 0 |
-| Total fat (g) | 0.168 | 0.1428 |
-| Saturated fat (g)[^nutrient-gap-usda-169295] | 0.021 | 0.01785 |
-| Monounsaturated fat (g)[^nutrient-gap-usda-169295] | 0.007 | 0.00595 |
-| Polyunsaturated fat (g)[^nutrient-gap-usda-169295] | 0.042 | 0.0357 |
-| Cholesterol (mg)[^nutrient-gap-usda-169295] | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F007535] | 0.2 | 0.17 |
-| EPA (g)[^nutrient-gap-usda-169295] | 0 | 0 |
-| DHA (g)[^nutrient-gap-usda-169295] | 0 | 0 |
-| Vitamin A (µg RAE)[^nutrient-gap-usda-169295] | 532 | 452.2 |
-| Vitamin C (mg) | 7.6 | 6.46 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-169295] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-169295] | 1.44 | 1.224 |
-| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-169295] | 1.1 | 0.935 |
-| Thiamin/B1 (mg)[^nutrient-gap-usda-169295] | 0.1 | 0.085 |
-| Riboflavin/B2 (mg)[^nutrient-gap-usda-169295] | 0.02 | 0.017 |
-| Niacin/B3 (mg)[^nutrient-gap-usda-169295] | 1.2 | 1.02 |
-| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-169295] | 0.4 | 0.34 |
-| Vitamin B6 (mg)[^nutrient-gap-usda-169295] | 0.154 | 0.1309 |
-| Folate (µg DFE)[^nutrient-gap-usda-169295] | 27 | 22.95 |
-| Vitamin B12 (µg)[^nutrient-gap-usda-169295] | 0 | 0 |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 21.7 | 18.45 |
-| Iron (mg) | 0.213 | 0.1811 |
-| Magnesium (mg) | 15 | 12.75 |
-| Phosphorus (mg) | 26.5 | 22.52 |
-| Potassium (mg) | 329 | 279.6 |
-| Sodium (mg) | 0 | 0 |
-| Zinc (mg) | 0.193 | 0.1641 |
-| Copper (mg) | 0.073 | 0.06205 |
-| Manganese (mg) | 0.075 | 0.06375 |
-| Selenium (µg)[^nutrient-gap-usda-169295] | 0.5 | 0.425 |
-| Iodine (µg)[^nutrient-gap-afcd-F007535] | 0 | 0 |
-| Water (g) | 87.3 | 74.2 |
-| Folate, total (µg; not DFE) | 55 | 46.75 |
-| Energy, Atwater general factors (kcal; alternative) | 48.1 | 40.88 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-169295], [^nutrient-gap-afcd-F007535].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-usda-169295]: [USDA 169295](https://fdc.nal.usda.gov/food-details/169295/nutrients), Squash, winter, butternut, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-afcd-F007535]: [AFCD F007535](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Pumpkin, butternut, peeled, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

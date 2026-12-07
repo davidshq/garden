@@ -16,6 +16,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/168884/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 169
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 168884
@@ -36,6 +37,49 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/rye
+carbohydrate_g_100g: 75.9
+sugars_g_100g: 0.98
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F007722
+saturated_fat_g_100g: 0.197
+monounsaturated_fat_g_100g: 0.208
+polyunsaturated_fat_g_100g: 0.767
+cholesterol_mg_100g: 0
+ala_g_100g: 0.16
+ala_g_100g_source: AFCD F007722
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 1
+vitamin_c_mg_100g: 0
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.85
+vitamin_k_phylloquinone_ug_100g: 5.9
+thiamin_b1_mg_100g: 0.316
+riboflavin_b2_mg_100g: 0.251
+niacin_b3_mg_100g: 4.27
+pantothenic_acid_b5_mg_100g: 1.46
+vitamin_b6_mg_100g: 0.294
+folate_dfe_ug_100g: 38
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 30.4
+calcium_mg_100g: 24
+iron_mg_100g: 2.63
+magnesium_mg_100g: 110
+phosphorus_mg_100g: 332
+potassium_mg_100g: 510
+sodium_mg_100g: 2
+zinc_mg_100g: 2.65
+copper_mg_100g: 0.367
+manganese_mg_100g: 2.58
+selenium_ug_100g: 13.9
+iodine_ug_100g: 3
+iodine_ug_100g_source: AFCD F007722
+water_g_100g: 10.6
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 cup (169 g), calculated
 ---
 
 ## Nutrients
@@ -46,52 +90,14 @@ Source: [USDA 168884](https://fdc.nal.usda.gov/food-details/168884/nutrients), S
 
 Serving: 1 cup, **169 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 cup (169 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 338 | 571.2 |
-| Protein (g) | 10.3 | 17.41 |
-| Total carbohydrate, by difference (g) | 75.9 | 128.3 |
-| Dietary fiber (g) | 15.1 | 25.52 |
-| Total sugars (g) | 0.98 | 1.656 |
-| Added sugars (g)[^nutrient-gap-afcd-F007722] | 0 | 0 |
-| Total fat (g) | 1.63 | 2.755 |
-| Saturated fat (g) | 0.197 | 0.3329 |
-| Monounsaturated fat (g) | 0.208 | 0.3515 |
-| Polyunsaturated fat (g) | 0.767 | 1.296 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F007722] | 0.16 | 0.2704 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 1 | 1.69 |
-| Vitamin C (mg) | 0 | 0 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.85 | 1.437 |
-| Vitamin K, phylloquinone (µg) | 5.9 | 9.971 |
-| Thiamin/B1 (mg) | 0.316 | 0.534 |
-| Riboflavin/B2 (mg) | 0.251 | 0.4242 |
-| Niacin/B3 (mg) | 4.27 | 7.216 |
-| Pantothenic acid/B5 (mg) | 1.46 | 2.467 |
-| Vitamin B6 (mg) | 0.294 | 0.4969 |
-| Folate (µg DFE) | 38 | 64.22 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 30.4 | 51.38 |
-| Calcium (mg) | 24 | 40.56 |
-| Iron (mg) | 2.63 | 4.445 |
-| Magnesium (mg) | 110 | 185.9 |
-| Phosphorus (mg) | 332 | 561.1 |
-| Potassium (mg) | 510 | 861.9 |
-| Sodium (mg) | 2 | 3.38 |
-| Zinc (mg) | 2.65 | 4.478 |
-| Copper (mg) | 0.367 | 0.6202 |
-| Manganese (mg) | 2.58 | 4.36 |
-| Selenium (µg) | 13.9 | 23.49 |
-| Iodine (µg)[^nutrient-gap-afcd-F007722] | 3 | 5.07 |
-| Water (g) | 10.6 | 17.91 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F007722].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F007722]: [AFCD F007722](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Rye, grain, whole, uncooked; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

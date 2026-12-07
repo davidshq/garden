@@ -17,6 +17,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170169/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 80
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 170169
@@ -38,6 +39,49 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/coconut
 smoothie_status: candidate
+carbohydrate_g_100g: 15.2
+sugars_g_100g: 6.23
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F002983
+saturated_fat_g_100g: 29.7
+monounsaturated_fat_g_100g: 1.42
+polyunsaturated_fat_g_100g: 0.366
+cholesterol_mg_100g: 0
+ala_g_100g: 0
+ala_g_100g_source: AFCD F002983
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 0
+vitamin_c_mg_100g: 3.3
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.24
+vitamin_k_phylloquinone_ug_100g: 0.2
+thiamin_b1_mg_100g: 0.066
+riboflavin_b2_mg_100g: 0.02
+niacin_b3_mg_100g: 0.54
+pantothenic_acid_b5_mg_100g: 0.3
+vitamin_b6_mg_100g: 0.054
+folate_dfe_ug_100g: 26
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 12.1
+calcium_mg_100g: 14
+iron_mg_100g: 2.43
+magnesium_mg_100g: 32
+phosphorus_mg_100g: 113
+potassium_mg_100g: 356
+sodium_mg_100g: 20
+zinc_mg_100g: 1.1
+copper_mg_100g: 0.435
+manganese_mg_100g: 1.5
+selenium_ug_100g: 10.1
+iodine_ug_100g: 1
+iodine_ug_100g_source: COFID 14-816
+water_g_100g: 47
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 cup, shredded (80 g), calculated
 ---
 
 ## Nutrients
@@ -48,52 +92,14 @@ Source: [USDA 170169](https://fdc.nal.usda.gov/food-details/170169/nutrients), S
 
 Serving: 1 cup, shredded, **80 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 cup, shredded (80 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 354 | 283.2 |
-| Protein (g) | 3.33 | 2.664 |
-| Total carbohydrate, by difference (g) | 15.2 | 12.16 |
-| Dietary fiber (g) | 9 | 7.2 |
-| Total sugars (g) | 6.23 | 4.984 |
-| Added sugars (g)[^nutrient-gap-afcd-F002983] | 0 | 0 |
-| Total fat (g) | 33.5 | 26.8 |
-| Saturated fat (g) | 29.7 | 23.76 |
-| Monounsaturated fat (g) | 1.42 | 1.136 |
-| Polyunsaturated fat (g) | 0.366 | 0.2928 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F002983] | 0 | 0 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 0 | 0 |
-| Vitamin C (mg) | 3.3 | 2.64 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.24 | 0.192 |
-| Vitamin K, phylloquinone (µg) | 0.2 | 0.16 |
-| Thiamin/B1 (mg) | 0.066 | 0.0528 |
-| Riboflavin/B2 (mg) | 0.02 | 0.016 |
-| Niacin/B3 (mg) | 0.54 | 0.432 |
-| Pantothenic acid/B5 (mg) | 0.3 | 0.24 |
-| Vitamin B6 (mg) | 0.054 | 0.0432 |
-| Folate (µg DFE) | 26 | 20.8 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 12.1 | 9.68 |
-| Calcium (mg) | 14 | 11.2 |
-| Iron (mg) | 2.43 | 1.944 |
-| Magnesium (mg) | 32 | 25.6 |
-| Phosphorus (mg) | 113 | 90.4 |
-| Potassium (mg) | 356 | 284.8 |
-| Sodium (mg) | 20 | 16 |
-| Zinc (mg) | 1.1 | 0.88 |
-| Copper (mg) | 0.435 | 0.348 |
-| Manganese (mg) | 1.5 | 1.2 |
-| Selenium (µg) | 10.1 | 8.08 |
-| Iodine (µg)[^nutrient-gap-cofid-14-816] | 1 | 0.8 |
-| Water (g) | 47 | 37.6 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F002983], [^nutrient-gap-cofid-14-816].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F002983]: [AFCD F002983](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Coconut, fresh, mature fruit, flesh; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-cofid-14-816]: [COFID 14-816](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Coconut, flesh only, fresh; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

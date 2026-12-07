@@ -16,6 +16,7 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2346401/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 110
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 nutrition_fdc_id: 2346401
@@ -36,6 +37,90 @@ fiber_g_100g: 2
 fiber_g_100g_source: COFID 13-489
 aliases:
   - health/nutrition/ingredients/potatoes
+carbohydrate_g_100g: 17.8
+sugars_g_100g: 0.526
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.03
+saturated_fat_g_100g_source: COFID 13-489
+monounsaturated_fat_g_100g: 0.01
+monounsaturated_fat_g_100g_source: COFID 13-489
+polyunsaturated_fat_g_100g: 0.01
+polyunsaturated_fat_g_100g_source: COFID 13-489
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: COFID 13-489
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: null
+epa_g_100g_qualifier: Not reported
+epa_g_serving: null
+epa_g_serving_qualifier: Not reported
+dha_g_100g: null
+dha_g_100g_qualifier: Not reported
+dha_g_serving: null
+dha_g_serving_qualifier: Not reported
+vitamin_a_rae_ug_100g: null
+vitamin_a_rae_ug_100g_qualifier: Not reported
+vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving_qualifier: Not reported
+vitamin_c_mg_100g: 10.9
+vitamin_d_d2_d3_ug_100g: null
+vitamin_d_d2_d3_ug_100g_qualifier: Not reported
+vitamin_d_d2_d3_ug_serving: null
+vitamin_d_d2_d3_ug_serving_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_100g: null
+vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_serving: null
+vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
+vitamin_k_phylloquinone_ug_100g: 1.5
+thiamin_b1_mg_100g: 0.074
+riboflavin_b2_mg_100g: 0.01
+riboflavin_b2_mg_100g_source: COFID 13-489
+niacin_b3_mg_100g: 1.5
+pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g_qualifier: Not reported
+pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving_qualifier: Not reported
+vitamin_b6_mg_100g: 0.157
+folate_dfe_ug_100g: null
+folate_dfe_ug_100g_qualifier: Not reported
+folate_dfe_ug_serving: null
+folate_dfe_ug_serving_qualifier: Not reported
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: COFID 13-489
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 7.8
+iron_mg_100g: 0.384
+magnesium_mg_100g: 25.6
+phosphorus_mg_100g: 55.2
+potassium_mg_100g: 450
+sodium_mg_100g: 2.74
+zinc_mg_100g: 0.378
+copper_mg_100g: 0.091
+manganese_mg_100g: 0.152
+selenium_ug_100g: 0
+iodine_ug_100g: 1
+iodine_ug_100g_source: COFID 13-489
+water_g_100g: 78.6
+energy_atwater_general_kcal_100g: 83.4
+energy_kcal_label: Energy, Atwater specific factors (kcal)
+fiber_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+saturated_fat_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+monounsaturated_fat_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+polyunsaturated_fat_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+cholesterol_mg_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+riboflavin_b2_mg_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+vitamin_b12_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per USDA reference amount (110 g), calculated
 ---
 
 ## Nutrients
@@ -46,53 +131,14 @@ Source: [USDA 2346401](https://fdc.nal.usda.gov/food-details/2346401/nutrients),
 
 Serving: USDA reference amount, **110 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per USDA reference amount (110 g), calculated |
-| --- | --- | --- |
-| Energy, Atwater specific factors (kcal) | 81 | 89.1 |
-| Protein (g) | 2.27 | 2.497 |
-| Total carbohydrate, by difference (g) | 17.8 | 19.58 |
-| Dietary fiber (g)[^nutrient-gap-cofid-13-489] | 2 | 2.2 |
-| Total sugars (g) | 0.526 | 0.5786 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.36 | 0.396 |
-| Saturated fat (g)[^nutrient-gap-cofid-13-489] | 0.03 | 0.033 |
-| Monounsaturated fat (g)[^nutrient-gap-cofid-13-489] | 0.01 | 0.011 |
-| Polyunsaturated fat (g)[^nutrient-gap-cofid-13-489] | 0.01 | 0.011 |
-| Cholesterol (mg)[^nutrient-gap-cofid-13-489] | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
-| Vitamin C (mg) | 10.9 | 11.99 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | 1.5 | 1.65 |
-| Thiamin/B1 (mg) | 0.074 | 0.0814 |
-| Riboflavin/B2 (mg)[^nutrient-gap-cofid-13-489] | 0.01 | 0.011 |
-| Niacin/B3 (mg) | 1.5 | 1.65 |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | 0.157 | 0.1727 |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg)[^nutrient-gap-cofid-13-489] | 0 | 0 |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 7.8 | 8.58 |
-| Iron (mg) | 0.384 | 0.4224 |
-| Magnesium (mg) | 25.6 | 28.16 |
-| Phosphorus (mg) | 55.2 | 60.72 |
-| Potassium (mg) | 450 | 495 |
-| Sodium (mg) | 2.74 | 3.014 |
-| Zinc (mg) | 0.378 | 0.4158 |
-| Copper (mg) | 0.091 | 0.1001 |
-| Manganese (mg) | 0.152 | 0.1672 |
-| Selenium (µg) | 0 | 0 |
-| Iodine (µg)[^nutrient-gap-cofid-13-489] | 1 | 1.1 |
-| Water (g) | 78.6 | 86.46 |
-| Energy, Atwater general factors (kcal; alternative) | 83.4 | 91.74 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-cofid-13-489].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-cofid-13-489]: [COFID 13-489](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Potatoes, old, raw, flesh only; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

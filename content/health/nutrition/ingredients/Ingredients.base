@@ -3,7 +3,1204 @@ filters:
     - file.inFolder("health/nutrition/ingredients")
     - note.type == "ingredient"
 formulas:
+  serving_override_stale: >-
+    (note.nutrition_calculate_servings == true || note.nutrition_serving_override_g != null) &&
+    (note.nutrition_serving_override_g == null || note.nutrition_serving_override_g != note.nutrition_serving_g)
   ingredient: link(file.path, if(note.title, note.title, file.name))
+  energy_kcal_serving_calculated: note.energy_kcal_100g * note.nutrition_serving_g / 100
+  energy_kcal_serving: if(formula.serving_override_stale && note.energy_kcal_serving != null,
+    "Check serving weight", if(file.hasProperty("energy_kcal_serving"), note.energy_kcal_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.energy_kcal_100g != null && note.energy_kcal_100g_qualifier == null &&
+    note.energy_kcal_serving_qualifier == null, if(formula.energy_kcal_serving_calculated >=
+    1000, formula.energy_kcal_serving_calculated.round(0),
+    if(formula.energy_kcal_serving_calculated >= 100,
+    formula.energy_kcal_serving_calculated.round(1), if(formula.energy_kcal_serving_calculated >=
+    10, formula.energy_kcal_serving_calculated.round(2),
+    if(formula.energy_kcal_serving_calculated >= 1,
+    formula.energy_kcal_serving_calculated.round(3), if(formula.energy_kcal_serving_calculated >=
+    0.1, formula.energy_kcal_serving_calculated.round(4),
+    if(formula.energy_kcal_serving_calculated >= 0.01,
+    formula.energy_kcal_serving_calculated.round(5), if(formula.energy_kcal_serving_calculated >=
+    0.001, formula.energy_kcal_serving_calculated.round(6),
+    if(formula.energy_kcal_serving_calculated >= 0.0001,
+    formula.energy_kcal_serving_calculated.round(7), if(formula.energy_kcal_serving_calculated >=
+    0.00001, formula.energy_kcal_serving_calculated.round(8),
+    if(formula.energy_kcal_serving_calculated >= 0.000001,
+    formula.energy_kcal_serving_calculated.round(9),
+    formula.energy_kcal_serving_calculated)))))))))), null)))
+  protein_g_serving_calculated: note.protein_g_100g * note.nutrition_serving_g / 100
+  protein_g_serving: if(formula.serving_override_stale && note.protein_g_serving != null,
+    "Check serving weight", if(file.hasProperty("protein_g_serving"), note.protein_g_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.protein_g_100g != null && note.protein_g_100g_qualifier == null &&
+    note.protein_g_serving_qualifier == null, if(formula.protein_g_serving_calculated >= 1000,
+    formula.protein_g_serving_calculated.round(0), if(formula.protein_g_serving_calculated >=
+    100, formula.protein_g_serving_calculated.round(1), if(formula.protein_g_serving_calculated
+    >= 10, formula.protein_g_serving_calculated.round(2), if(formula.protein_g_serving_calculated
+    >= 1, formula.protein_g_serving_calculated.round(3), if(formula.protein_g_serving_calculated
+    >= 0.1, formula.protein_g_serving_calculated.round(4),
+    if(formula.protein_g_serving_calculated >= 0.01,
+    formula.protein_g_serving_calculated.round(5), if(formula.protein_g_serving_calculated >=
+    0.001, formula.protein_g_serving_calculated.round(6), if(formula.protein_g_serving_calculated
+    >= 0.0001, formula.protein_g_serving_calculated.round(7),
+    if(formula.protein_g_serving_calculated >= 0.00001,
+    formula.protein_g_serving_calculated.round(8), if(formula.protein_g_serving_calculated >=
+    0.000001, formula.protein_g_serving_calculated.round(9),
+    formula.protein_g_serving_calculated)))))))))), null)))
+  carbohydrate_g_serving_calculated: note.carbohydrate_g_100g * note.nutrition_serving_g / 100
+  carbohydrate_g_serving: if(formula.serving_override_stale && note.carbohydrate_g_serving != null,
+    "Check serving weight", if(file.hasProperty("carbohydrate_g_serving"),
+    note.carbohydrate_g_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.carbohydrate_g_100g != null &&
+    note.carbohydrate_g_100g_qualifier == null && note.carbohydrate_g_serving_qualifier == null,
+    if(formula.carbohydrate_g_serving_calculated >= 1000,
+    formula.carbohydrate_g_serving_calculated.round(0),
+    if(formula.carbohydrate_g_serving_calculated >= 100,
+    formula.carbohydrate_g_serving_calculated.round(1),
+    if(formula.carbohydrate_g_serving_calculated >= 10,
+    formula.carbohydrate_g_serving_calculated.round(2),
+    if(formula.carbohydrate_g_serving_calculated >= 1,
+    formula.carbohydrate_g_serving_calculated.round(3),
+    if(formula.carbohydrate_g_serving_calculated >= 0.1,
+    formula.carbohydrate_g_serving_calculated.round(4),
+    if(formula.carbohydrate_g_serving_calculated >= 0.01,
+    formula.carbohydrate_g_serving_calculated.round(5),
+    if(formula.carbohydrate_g_serving_calculated >= 0.001,
+    formula.carbohydrate_g_serving_calculated.round(6),
+    if(formula.carbohydrate_g_serving_calculated >= 0.0001,
+    formula.carbohydrate_g_serving_calculated.round(7),
+    if(formula.carbohydrate_g_serving_calculated >= 0.00001,
+    formula.carbohydrate_g_serving_calculated.round(8),
+    if(formula.carbohydrate_g_serving_calculated >= 0.000001,
+    formula.carbohydrate_g_serving_calculated.round(9),
+    formula.carbohydrate_g_serving_calculated)))))))))), null)))
+  fiber_g_serving_calculated: note.fiber_g_100g * note.nutrition_serving_g / 100
+  fiber_g_serving: if(formula.serving_override_stale && note.fiber_g_serving != null,
+    "Check serving weight", if(file.hasProperty("fiber_g_serving"), note.fiber_g_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.fiber_g_100g != null && note.fiber_g_100g_qualifier == null &&
+    note.fiber_g_serving_qualifier == null, if(formula.fiber_g_serving_calculated >= 1000,
+    formula.fiber_g_serving_calculated.round(0), if(formula.fiber_g_serving_calculated >= 100,
+    formula.fiber_g_serving_calculated.round(1), if(formula.fiber_g_serving_calculated >= 10,
+    formula.fiber_g_serving_calculated.round(2), if(formula.fiber_g_serving_calculated >= 1,
+    formula.fiber_g_serving_calculated.round(3), if(formula.fiber_g_serving_calculated >= 0.1,
+    formula.fiber_g_serving_calculated.round(4), if(formula.fiber_g_serving_calculated >= 0.01,
+    formula.fiber_g_serving_calculated.round(5), if(formula.fiber_g_serving_calculated >= 0.001,
+    formula.fiber_g_serving_calculated.round(6), if(formula.fiber_g_serving_calculated >= 0.0001,
+    formula.fiber_g_serving_calculated.round(7), if(formula.fiber_g_serving_calculated >=
+    0.00001, formula.fiber_g_serving_calculated.round(8), if(formula.fiber_g_serving_calculated
+    >= 0.000001, formula.fiber_g_serving_calculated.round(9),
+    formula.fiber_g_serving_calculated)))))))))), null)))
+  sugars_g_serving_calculated: note.sugars_g_100g * note.nutrition_serving_g / 100
+  sugars_g_serving: if(formula.serving_override_stale && note.sugars_g_serving != null,
+    "Check serving weight", if(file.hasProperty("sugars_g_serving"), note.sugars_g_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.sugars_g_100g != null && note.sugars_g_100g_qualifier == null &&
+    note.sugars_g_serving_qualifier == null, if(formula.sugars_g_serving_calculated >= 1000,
+    formula.sugars_g_serving_calculated.round(0), if(formula.sugars_g_serving_calculated >= 100,
+    formula.sugars_g_serving_calculated.round(1), if(formula.sugars_g_serving_calculated >= 10,
+    formula.sugars_g_serving_calculated.round(2), if(formula.sugars_g_serving_calculated >= 1,
+    formula.sugars_g_serving_calculated.round(3), if(formula.sugars_g_serving_calculated >= 0.1,
+    formula.sugars_g_serving_calculated.round(4), if(formula.sugars_g_serving_calculated >= 0.01,
+    formula.sugars_g_serving_calculated.round(5), if(formula.sugars_g_serving_calculated >=
+    0.001, formula.sugars_g_serving_calculated.round(6), if(formula.sugars_g_serving_calculated
+    >= 0.0001, formula.sugars_g_serving_calculated.round(7),
+    if(formula.sugars_g_serving_calculated >= 0.00001,
+    formula.sugars_g_serving_calculated.round(8), if(formula.sugars_g_serving_calculated >=
+    0.000001, formula.sugars_g_serving_calculated.round(9),
+    formula.sugars_g_serving_calculated)))))))))), null)))
+  added_sugars_g_serving_calculated: note.added_sugars_g_100g * note.nutrition_serving_g / 100
+  added_sugars_g_serving: if(formula.serving_override_stale && note.added_sugars_g_serving != null,
+    "Check serving weight", if(file.hasProperty("added_sugars_g_serving"),
+    note.added_sugars_g_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.added_sugars_g_100g != null &&
+    note.added_sugars_g_100g_qualifier == null && note.added_sugars_g_serving_qualifier == null,
+    if(formula.added_sugars_g_serving_calculated >= 1000,
+    formula.added_sugars_g_serving_calculated.round(0),
+    if(formula.added_sugars_g_serving_calculated >= 100,
+    formula.added_sugars_g_serving_calculated.round(1),
+    if(formula.added_sugars_g_serving_calculated >= 10,
+    formula.added_sugars_g_serving_calculated.round(2),
+    if(formula.added_sugars_g_serving_calculated >= 1,
+    formula.added_sugars_g_serving_calculated.round(3),
+    if(formula.added_sugars_g_serving_calculated >= 0.1,
+    formula.added_sugars_g_serving_calculated.round(4),
+    if(formula.added_sugars_g_serving_calculated >= 0.01,
+    formula.added_sugars_g_serving_calculated.round(5),
+    if(formula.added_sugars_g_serving_calculated >= 0.001,
+    formula.added_sugars_g_serving_calculated.round(6),
+    if(formula.added_sugars_g_serving_calculated >= 0.0001,
+    formula.added_sugars_g_serving_calculated.round(7),
+    if(formula.added_sugars_g_serving_calculated >= 0.00001,
+    formula.added_sugars_g_serving_calculated.round(8),
+    if(formula.added_sugars_g_serving_calculated >= 0.000001,
+    formula.added_sugars_g_serving_calculated.round(9),
+    formula.added_sugars_g_serving_calculated)))))))))), null)))
+  fat_g_serving_calculated: note.fat_g_100g * note.nutrition_serving_g / 100
+  fat_g_serving: if(formula.serving_override_stale && note.fat_g_serving != null,
+    "Check serving weight", if(file.hasProperty("fat_g_serving"), note.fat_g_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.fat_g_100g != null && note.fat_g_100g_qualifier == null && note.fat_g_serving_qualifier
+    == null, if(formula.fat_g_serving_calculated >= 1000,
+    formula.fat_g_serving_calculated.round(0), if(formula.fat_g_serving_calculated >= 100,
+    formula.fat_g_serving_calculated.round(1), if(formula.fat_g_serving_calculated >= 10,
+    formula.fat_g_serving_calculated.round(2), if(formula.fat_g_serving_calculated >= 1,
+    formula.fat_g_serving_calculated.round(3), if(formula.fat_g_serving_calculated >= 0.1,
+    formula.fat_g_serving_calculated.round(4), if(formula.fat_g_serving_calculated >= 0.01,
+    formula.fat_g_serving_calculated.round(5), if(formula.fat_g_serving_calculated >= 0.001,
+    formula.fat_g_serving_calculated.round(6), if(formula.fat_g_serving_calculated >= 0.0001,
+    formula.fat_g_serving_calculated.round(7), if(formula.fat_g_serving_calculated >= 0.00001,
+    formula.fat_g_serving_calculated.round(8), if(formula.fat_g_serving_calculated >= 0.000001,
+    formula.fat_g_serving_calculated.round(9), formula.fat_g_serving_calculated)))))))))), null)))
+  water_g_serving_calculated: note.water_g_100g * note.nutrition_serving_g / 100
+  water_g_serving: if(formula.serving_override_stale && note.water_g_serving != null,
+    "Check serving weight", if(file.hasProperty("water_g_serving"), note.water_g_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.water_g_100g != null && note.water_g_100g_qualifier == null &&
+    note.water_g_serving_qualifier == null, if(formula.water_g_serving_calculated >= 1000,
+    formula.water_g_serving_calculated.round(0), if(formula.water_g_serving_calculated >= 100,
+    formula.water_g_serving_calculated.round(1), if(formula.water_g_serving_calculated >= 10,
+    formula.water_g_serving_calculated.round(2), if(formula.water_g_serving_calculated >= 1,
+    formula.water_g_serving_calculated.round(3), if(formula.water_g_serving_calculated >= 0.1,
+    formula.water_g_serving_calculated.round(4), if(formula.water_g_serving_calculated >= 0.01,
+    formula.water_g_serving_calculated.round(5), if(formula.water_g_serving_calculated >= 0.001,
+    formula.water_g_serving_calculated.round(6), if(formula.water_g_serving_calculated >= 0.0001,
+    formula.water_g_serving_calculated.round(7), if(formula.water_g_serving_calculated >=
+    0.00001, formula.water_g_serving_calculated.round(8), if(formula.water_g_serving_calculated
+    >= 0.000001, formula.water_g_serving_calculated.round(9),
+    formula.water_g_serving_calculated)))))))))), null)))
+  carbohydrate_label_g_serving_calculated: note.carbohydrate_label_g_100g * note.nutrition_serving_g / 100
+  carbohydrate_label_g_serving: if(formula.serving_override_stale && note.carbohydrate_label_g_serving != null,
+    "Check serving weight", if(file.hasProperty("carbohydrate_label_g_serving"),
+    note.carbohydrate_label_g_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.carbohydrate_label_g_100g != null &&
+    note.carbohydrate_label_g_100g_qualifier == null &&
+    note.carbohydrate_label_g_serving_qualifier == null,
+    if(formula.carbohydrate_label_g_serving_calculated >= 1000,
+    formula.carbohydrate_label_g_serving_calculated.round(0),
+    if(formula.carbohydrate_label_g_serving_calculated >= 100,
+    formula.carbohydrate_label_g_serving_calculated.round(1),
+    if(formula.carbohydrate_label_g_serving_calculated >= 10,
+    formula.carbohydrate_label_g_serving_calculated.round(2),
+    if(formula.carbohydrate_label_g_serving_calculated >= 1,
+    formula.carbohydrate_label_g_serving_calculated.round(3),
+    if(formula.carbohydrate_label_g_serving_calculated >= 0.1,
+    formula.carbohydrate_label_g_serving_calculated.round(4),
+    if(formula.carbohydrate_label_g_serving_calculated >= 0.01,
+    formula.carbohydrate_label_g_serving_calculated.round(5),
+    if(formula.carbohydrate_label_g_serving_calculated >= 0.001,
+    formula.carbohydrate_label_g_serving_calculated.round(6),
+    if(formula.carbohydrate_label_g_serving_calculated >= 0.0001,
+    formula.carbohydrate_label_g_serving_calculated.round(7),
+    if(formula.carbohydrate_label_g_serving_calculated >= 0.00001,
+    formula.carbohydrate_label_g_serving_calculated.round(8),
+    if(formula.carbohydrate_label_g_serving_calculated >= 0.000001,
+    formula.carbohydrate_label_g_serving_calculated.round(9),
+    formula.carbohydrate_label_g_serving_calculated)))))))))), null)))
+  carbohydrate_unspecified_g_serving_calculated: note.carbohydrate_unspecified_g_100g * note.nutrition_serving_g / 100
+  carbohydrate_unspecified_g_serving: if(formula.serving_override_stale && note.carbohydrate_unspecified_g_serving != null,
+    "Check serving weight", if(file.hasProperty("carbohydrate_unspecified_g_serving"),
+    note.carbohydrate_unspecified_g_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.carbohydrate_unspecified_g_100g != null &&
+    note.carbohydrate_unspecified_g_100g_qualifier == null &&
+    note.carbohydrate_unspecified_g_serving_qualifier == null,
+    if(formula.carbohydrate_unspecified_g_serving_calculated >= 1000,
+    formula.carbohydrate_unspecified_g_serving_calculated.round(0),
+    if(formula.carbohydrate_unspecified_g_serving_calculated >= 100,
+    formula.carbohydrate_unspecified_g_serving_calculated.round(1),
+    if(formula.carbohydrate_unspecified_g_serving_calculated >= 10,
+    formula.carbohydrate_unspecified_g_serving_calculated.round(2),
+    if(formula.carbohydrate_unspecified_g_serving_calculated >= 1,
+    formula.carbohydrate_unspecified_g_serving_calculated.round(3),
+    if(formula.carbohydrate_unspecified_g_serving_calculated >= 0.1,
+    formula.carbohydrate_unspecified_g_serving_calculated.round(4),
+    if(formula.carbohydrate_unspecified_g_serving_calculated >= 0.01,
+    formula.carbohydrate_unspecified_g_serving_calculated.round(5),
+    if(formula.carbohydrate_unspecified_g_serving_calculated >= 0.001,
+    formula.carbohydrate_unspecified_g_serving_calculated.round(6),
+    if(formula.carbohydrate_unspecified_g_serving_calculated >= 0.0001,
+    formula.carbohydrate_unspecified_g_serving_calculated.round(7),
+    if(formula.carbohydrate_unspecified_g_serving_calculated >= 0.00001,
+    formula.carbohydrate_unspecified_g_serving_calculated.round(8),
+    if(formula.carbohydrate_unspecified_g_serving_calculated >= 0.000001,
+    formula.carbohydrate_unspecified_g_serving_calculated.round(9),
+    formula.carbohydrate_unspecified_g_serving_calculated)))))))))), null)))
+  carbohydrate_uk_label_g_serving_calculated: note.carbohydrate_uk_label_g_100g * note.nutrition_serving_g / 100
+  carbohydrate_uk_label_g_serving: if(formula.serving_override_stale && note.carbohydrate_uk_label_g_serving != null,
+    "Check serving weight", if(file.hasProperty("carbohydrate_uk_label_g_serving"),
+    note.carbohydrate_uk_label_g_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.carbohydrate_uk_label_g_100g != null &&
+    note.carbohydrate_uk_label_g_100g_qualifier == null &&
+    note.carbohydrate_uk_label_g_serving_qualifier == null,
+    if(formula.carbohydrate_uk_label_g_serving_calculated >= 1000,
+    formula.carbohydrate_uk_label_g_serving_calculated.round(0),
+    if(formula.carbohydrate_uk_label_g_serving_calculated >= 100,
+    formula.carbohydrate_uk_label_g_serving_calculated.round(1),
+    if(formula.carbohydrate_uk_label_g_serving_calculated >= 10,
+    formula.carbohydrate_uk_label_g_serving_calculated.round(2),
+    if(formula.carbohydrate_uk_label_g_serving_calculated >= 1,
+    formula.carbohydrate_uk_label_g_serving_calculated.round(3),
+    if(formula.carbohydrate_uk_label_g_serving_calculated >= 0.1,
+    formula.carbohydrate_uk_label_g_serving_calculated.round(4),
+    if(formula.carbohydrate_uk_label_g_serving_calculated >= 0.01,
+    formula.carbohydrate_uk_label_g_serving_calculated.round(5),
+    if(formula.carbohydrate_uk_label_g_serving_calculated >= 0.001,
+    formula.carbohydrate_uk_label_g_serving_calculated.round(6),
+    if(formula.carbohydrate_uk_label_g_serving_calculated >= 0.0001,
+    formula.carbohydrate_uk_label_g_serving_calculated.round(7),
+    if(formula.carbohydrate_uk_label_g_serving_calculated >= 0.00001,
+    formula.carbohydrate_uk_label_g_serving_calculated.round(8),
+    if(formula.carbohydrate_uk_label_g_serving_calculated >= 0.000001,
+    formula.carbohydrate_uk_label_g_serving_calculated.round(9),
+    formula.carbohydrate_uk_label_g_serving_calculated)))))))))), null)))
+  carbohydrate_cofid_g_serving_calculated: note.carbohydrate_cofid_g_100g * note.nutrition_serving_g / 100
+  carbohydrate_cofid_g_serving: if(formula.serving_override_stale && note.carbohydrate_cofid_g_serving != null,
+    "Check serving weight", if(file.hasProperty("carbohydrate_cofid_g_serving"),
+    note.carbohydrate_cofid_g_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.carbohydrate_cofid_g_100g != null &&
+    note.carbohydrate_cofid_g_100g_qualifier == null &&
+    note.carbohydrate_cofid_g_serving_qualifier == null,
+    if(formula.carbohydrate_cofid_g_serving_calculated >= 1000,
+    formula.carbohydrate_cofid_g_serving_calculated.round(0),
+    if(formula.carbohydrate_cofid_g_serving_calculated >= 100,
+    formula.carbohydrate_cofid_g_serving_calculated.round(1),
+    if(formula.carbohydrate_cofid_g_serving_calculated >= 10,
+    formula.carbohydrate_cofid_g_serving_calculated.round(2),
+    if(formula.carbohydrate_cofid_g_serving_calculated >= 1,
+    formula.carbohydrate_cofid_g_serving_calculated.round(3),
+    if(formula.carbohydrate_cofid_g_serving_calculated >= 0.1,
+    formula.carbohydrate_cofid_g_serving_calculated.round(4),
+    if(formula.carbohydrate_cofid_g_serving_calculated >= 0.01,
+    formula.carbohydrate_cofid_g_serving_calculated.round(5),
+    if(formula.carbohydrate_cofid_g_serving_calculated >= 0.001,
+    formula.carbohydrate_cofid_g_serving_calculated.round(6),
+    if(formula.carbohydrate_cofid_g_serving_calculated >= 0.0001,
+    formula.carbohydrate_cofid_g_serving_calculated.round(7),
+    if(formula.carbohydrate_cofid_g_serving_calculated >= 0.00001,
+    formula.carbohydrate_cofid_g_serving_calculated.round(8),
+    if(formula.carbohydrate_cofid_g_serving_calculated >= 0.000001,
+    formula.carbohydrate_cofid_g_serving_calculated.round(9),
+    formula.carbohydrate_cofid_g_serving_calculated)))))))))), null)))
+  salt_label_g_serving_calculated: note.salt_label_g_100g * note.nutrition_serving_g / 100
+  salt_label_g_serving: if(formula.serving_override_stale && note.salt_label_g_serving != null,
+    "Check serving weight", if(file.hasProperty("salt_label_g_serving"), note.salt_label_g_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.salt_label_g_100g != null && note.salt_label_g_100g_qualifier == null &&
+    note.salt_label_g_serving_qualifier == null, if(formula.salt_label_g_serving_calculated >=
+    1000, formula.salt_label_g_serving_calculated.round(0),
+    if(formula.salt_label_g_serving_calculated >= 100,
+    formula.salt_label_g_serving_calculated.round(1), if(formula.salt_label_g_serving_calculated
+    >= 10, formula.salt_label_g_serving_calculated.round(2),
+    if(formula.salt_label_g_serving_calculated >= 1,
+    formula.salt_label_g_serving_calculated.round(3), if(formula.salt_label_g_serving_calculated
+    >= 0.1, formula.salt_label_g_serving_calculated.round(4),
+    if(formula.salt_label_g_serving_calculated >= 0.01,
+    formula.salt_label_g_serving_calculated.round(5), if(formula.salt_label_g_serving_calculated
+    >= 0.001, formula.salt_label_g_serving_calculated.round(6),
+    if(formula.salt_label_g_serving_calculated >= 0.0001,
+    formula.salt_label_g_serving_calculated.round(7), if(formula.salt_label_g_serving_calculated
+    >= 0.00001, formula.salt_label_g_serving_calculated.round(8),
+    if(formula.salt_label_g_serving_calculated >= 0.000001,
+    formula.salt_label_g_serving_calculated.round(9),
+    formula.salt_label_g_serving_calculated)))))))))), null)))
+  xylitol_g_serving_calculated: note.xylitol_g_100g * note.nutrition_serving_g / 100
+  xylitol_g_serving: if(formula.serving_override_stale && note.xylitol_g_serving != null,
+    "Check serving weight", if(file.hasProperty("xylitol_g_serving"), note.xylitol_g_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.xylitol_g_100g != null && note.xylitol_g_100g_qualifier == null &&
+    note.xylitol_g_serving_qualifier == null, if(formula.xylitol_g_serving_calculated >= 1000,
+    formula.xylitol_g_serving_calculated.round(0), if(formula.xylitol_g_serving_calculated >=
+    100, formula.xylitol_g_serving_calculated.round(1), if(formula.xylitol_g_serving_calculated
+    >= 10, formula.xylitol_g_serving_calculated.round(2), if(formula.xylitol_g_serving_calculated
+    >= 1, formula.xylitol_g_serving_calculated.round(3), if(formula.xylitol_g_serving_calculated
+    >= 0.1, formula.xylitol_g_serving_calculated.round(4),
+    if(formula.xylitol_g_serving_calculated >= 0.01,
+    formula.xylitol_g_serving_calculated.round(5), if(formula.xylitol_g_serving_calculated >=
+    0.001, formula.xylitol_g_serving_calculated.round(6), if(formula.xylitol_g_serving_calculated
+    >= 0.0001, formula.xylitol_g_serving_calculated.round(7),
+    if(formula.xylitol_g_serving_calculated >= 0.00001,
+    formula.xylitol_g_serving_calculated.round(8), if(formula.xylitol_g_serving_calculated >=
+    0.000001, formula.xylitol_g_serving_calculated.round(9),
+    formula.xylitol_g_serving_calculated)))))))))), null)))
+  mannitol_g_serving_calculated: note.mannitol_g_100g * note.nutrition_serving_g / 100
+  mannitol_g_serving: if(formula.serving_override_stale && note.mannitol_g_serving != null,
+    "Check serving weight", if(file.hasProperty("mannitol_g_serving"), note.mannitol_g_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.mannitol_g_100g != null && note.mannitol_g_100g_qualifier == null &&
+    note.mannitol_g_serving_qualifier == null, if(formula.mannitol_g_serving_calculated >= 1000,
+    formula.mannitol_g_serving_calculated.round(0), if(formula.mannitol_g_serving_calculated >=
+    100, formula.mannitol_g_serving_calculated.round(1), if(formula.mannitol_g_serving_calculated
+    >= 10, formula.mannitol_g_serving_calculated.round(2),
+    if(formula.mannitol_g_serving_calculated >= 1,
+    formula.mannitol_g_serving_calculated.round(3), if(formula.mannitol_g_serving_calculated >=
+    0.1, formula.mannitol_g_serving_calculated.round(4), if(formula.mannitol_g_serving_calculated
+    >= 0.01, formula.mannitol_g_serving_calculated.round(5),
+    if(formula.mannitol_g_serving_calculated >= 0.001,
+    formula.mannitol_g_serving_calculated.round(6), if(formula.mannitol_g_serving_calculated >=
+    0.0001, formula.mannitol_g_serving_calculated.round(7),
+    if(formula.mannitol_g_serving_calculated >= 0.00001,
+    formula.mannitol_g_serving_calculated.round(8), if(formula.mannitol_g_serving_calculated >=
+    0.000001, formula.mannitol_g_serving_calculated.round(9),
+    formula.mannitol_g_serving_calculated)))))))))), null)))
+  saturated_fat_g_serving_calculated: note.saturated_fat_g_100g * note.nutrition_serving_g / 100
+  saturated_fat_g_serving: if(formula.serving_override_stale && note.saturated_fat_g_serving != null,
+    "Check serving weight", if(file.hasProperty("saturated_fat_g_serving"),
+    note.saturated_fat_g_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.saturated_fat_g_100g != null &&
+    note.saturated_fat_g_100g_qualifier == null && note.saturated_fat_g_serving_qualifier ==
+    null, if(formula.saturated_fat_g_serving_calculated >= 1000,
+    formula.saturated_fat_g_serving_calculated.round(0),
+    if(formula.saturated_fat_g_serving_calculated >= 100,
+    formula.saturated_fat_g_serving_calculated.round(1),
+    if(formula.saturated_fat_g_serving_calculated >= 10,
+    formula.saturated_fat_g_serving_calculated.round(2),
+    if(formula.saturated_fat_g_serving_calculated >= 1,
+    formula.saturated_fat_g_serving_calculated.round(3),
+    if(formula.saturated_fat_g_serving_calculated >= 0.1,
+    formula.saturated_fat_g_serving_calculated.round(4),
+    if(formula.saturated_fat_g_serving_calculated >= 0.01,
+    formula.saturated_fat_g_serving_calculated.round(5),
+    if(formula.saturated_fat_g_serving_calculated >= 0.001,
+    formula.saturated_fat_g_serving_calculated.round(6),
+    if(formula.saturated_fat_g_serving_calculated >= 0.0001,
+    formula.saturated_fat_g_serving_calculated.round(7),
+    if(formula.saturated_fat_g_serving_calculated >= 0.00001,
+    formula.saturated_fat_g_serving_calculated.round(8),
+    if(formula.saturated_fat_g_serving_calculated >= 0.000001,
+    formula.saturated_fat_g_serving_calculated.round(9),
+    formula.saturated_fat_g_serving_calculated)))))))))), null)))
+  monounsaturated_fat_g_serving_calculated: note.monounsaturated_fat_g_100g * note.nutrition_serving_g / 100
+  monounsaturated_fat_g_serving: if(formula.serving_override_stale && note.monounsaturated_fat_g_serving != null,
+    "Check serving weight", if(file.hasProperty("monounsaturated_fat_g_serving"),
+    note.monounsaturated_fat_g_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.monounsaturated_fat_g_100g != null &&
+    note.monounsaturated_fat_g_100g_qualifier == null &&
+    note.monounsaturated_fat_g_serving_qualifier == null,
+    if(formula.monounsaturated_fat_g_serving_calculated >= 1000,
+    formula.monounsaturated_fat_g_serving_calculated.round(0),
+    if(formula.monounsaturated_fat_g_serving_calculated >= 100,
+    formula.monounsaturated_fat_g_serving_calculated.round(1),
+    if(formula.monounsaturated_fat_g_serving_calculated >= 10,
+    formula.monounsaturated_fat_g_serving_calculated.round(2),
+    if(formula.monounsaturated_fat_g_serving_calculated >= 1,
+    formula.monounsaturated_fat_g_serving_calculated.round(3),
+    if(formula.monounsaturated_fat_g_serving_calculated >= 0.1,
+    formula.monounsaturated_fat_g_serving_calculated.round(4),
+    if(formula.monounsaturated_fat_g_serving_calculated >= 0.01,
+    formula.monounsaturated_fat_g_serving_calculated.round(5),
+    if(formula.monounsaturated_fat_g_serving_calculated >= 0.001,
+    formula.monounsaturated_fat_g_serving_calculated.round(6),
+    if(formula.monounsaturated_fat_g_serving_calculated >= 0.0001,
+    formula.monounsaturated_fat_g_serving_calculated.round(7),
+    if(formula.monounsaturated_fat_g_serving_calculated >= 0.00001,
+    formula.monounsaturated_fat_g_serving_calculated.round(8),
+    if(formula.monounsaturated_fat_g_serving_calculated >= 0.000001,
+    formula.monounsaturated_fat_g_serving_calculated.round(9),
+    formula.monounsaturated_fat_g_serving_calculated)))))))))), null)))
+  polyunsaturated_fat_g_serving_calculated: note.polyunsaturated_fat_g_100g * note.nutrition_serving_g / 100
+  polyunsaturated_fat_g_serving: if(formula.serving_override_stale && note.polyunsaturated_fat_g_serving != null,
+    "Check serving weight", if(file.hasProperty("polyunsaturated_fat_g_serving"),
+    note.polyunsaturated_fat_g_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.polyunsaturated_fat_g_100g != null &&
+    note.polyunsaturated_fat_g_100g_qualifier == null &&
+    note.polyunsaturated_fat_g_serving_qualifier == null,
+    if(formula.polyunsaturated_fat_g_serving_calculated >= 1000,
+    formula.polyunsaturated_fat_g_serving_calculated.round(0),
+    if(formula.polyunsaturated_fat_g_serving_calculated >= 100,
+    formula.polyunsaturated_fat_g_serving_calculated.round(1),
+    if(formula.polyunsaturated_fat_g_serving_calculated >= 10,
+    formula.polyunsaturated_fat_g_serving_calculated.round(2),
+    if(formula.polyunsaturated_fat_g_serving_calculated >= 1,
+    formula.polyunsaturated_fat_g_serving_calculated.round(3),
+    if(formula.polyunsaturated_fat_g_serving_calculated >= 0.1,
+    formula.polyunsaturated_fat_g_serving_calculated.round(4),
+    if(formula.polyunsaturated_fat_g_serving_calculated >= 0.01,
+    formula.polyunsaturated_fat_g_serving_calculated.round(5),
+    if(formula.polyunsaturated_fat_g_serving_calculated >= 0.001,
+    formula.polyunsaturated_fat_g_serving_calculated.round(6),
+    if(formula.polyunsaturated_fat_g_serving_calculated >= 0.0001,
+    formula.polyunsaturated_fat_g_serving_calculated.round(7),
+    if(formula.polyunsaturated_fat_g_serving_calculated >= 0.00001,
+    formula.polyunsaturated_fat_g_serving_calculated.round(8),
+    if(formula.polyunsaturated_fat_g_serving_calculated >= 0.000001,
+    formula.polyunsaturated_fat_g_serving_calculated.round(9),
+    formula.polyunsaturated_fat_g_serving_calculated)))))))))), null)))
+  cholesterol_mg_serving_calculated: note.cholesterol_mg_100g * note.nutrition_serving_g / 100
+  cholesterol_mg_serving: if(formula.serving_override_stale && note.cholesterol_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("cholesterol_mg_serving"),
+    note.cholesterol_mg_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.cholesterol_mg_100g != null &&
+    note.cholesterol_mg_100g_qualifier == null && note.cholesterol_mg_serving_qualifier == null,
+    if(formula.cholesterol_mg_serving_calculated >= 1000,
+    formula.cholesterol_mg_serving_calculated.round(0),
+    if(formula.cholesterol_mg_serving_calculated >= 100,
+    formula.cholesterol_mg_serving_calculated.round(1),
+    if(formula.cholesterol_mg_serving_calculated >= 10,
+    formula.cholesterol_mg_serving_calculated.round(2),
+    if(formula.cholesterol_mg_serving_calculated >= 1,
+    formula.cholesterol_mg_serving_calculated.round(3),
+    if(formula.cholesterol_mg_serving_calculated >= 0.1,
+    formula.cholesterol_mg_serving_calculated.round(4),
+    if(formula.cholesterol_mg_serving_calculated >= 0.01,
+    formula.cholesterol_mg_serving_calculated.round(5),
+    if(formula.cholesterol_mg_serving_calculated >= 0.001,
+    formula.cholesterol_mg_serving_calculated.round(6),
+    if(formula.cholesterol_mg_serving_calculated >= 0.0001,
+    formula.cholesterol_mg_serving_calculated.round(7),
+    if(formula.cholesterol_mg_serving_calculated >= 0.00001,
+    formula.cholesterol_mg_serving_calculated.round(8),
+    if(formula.cholesterol_mg_serving_calculated >= 0.000001,
+    formula.cholesterol_mg_serving_calculated.round(9),
+    formula.cholesterol_mg_serving_calculated)))))))))), null)))
+  ala_g_serving_calculated: note.ala_g_100g * note.nutrition_serving_g / 100
+  ala_g_serving: if(formula.serving_override_stale && note.ala_g_serving != null,
+    "Check serving weight", if(file.hasProperty("ala_g_serving"), note.ala_g_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.ala_g_100g != null && note.ala_g_100g_qualifier == null && note.ala_g_serving_qualifier
+    == null, if(formula.ala_g_serving_calculated >= 1000,
+    formula.ala_g_serving_calculated.round(0), if(formula.ala_g_serving_calculated >= 100,
+    formula.ala_g_serving_calculated.round(1), if(formula.ala_g_serving_calculated >= 10,
+    formula.ala_g_serving_calculated.round(2), if(formula.ala_g_serving_calculated >= 1,
+    formula.ala_g_serving_calculated.round(3), if(formula.ala_g_serving_calculated >= 0.1,
+    formula.ala_g_serving_calculated.round(4), if(formula.ala_g_serving_calculated >= 0.01,
+    formula.ala_g_serving_calculated.round(5), if(formula.ala_g_serving_calculated >= 0.001,
+    formula.ala_g_serving_calculated.round(6), if(formula.ala_g_serving_calculated >= 0.0001,
+    formula.ala_g_serving_calculated.round(7), if(formula.ala_g_serving_calculated >= 0.00001,
+    formula.ala_g_serving_calculated.round(8), if(formula.ala_g_serving_calculated >= 0.000001,
+    formula.ala_g_serving_calculated.round(9), formula.ala_g_serving_calculated)))))))))), null)))
+  epa_g_serving_calculated: note.epa_g_100g * note.nutrition_serving_g / 100
+  epa_g_serving: if(formula.serving_override_stale && note.epa_g_serving != null,
+    "Check serving weight", if(file.hasProperty("epa_g_serving"), note.epa_g_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.epa_g_100g != null && note.epa_g_100g_qualifier == null && note.epa_g_serving_qualifier
+    == null, if(formula.epa_g_serving_calculated >= 1000,
+    formula.epa_g_serving_calculated.round(0), if(formula.epa_g_serving_calculated >= 100,
+    formula.epa_g_serving_calculated.round(1), if(formula.epa_g_serving_calculated >= 10,
+    formula.epa_g_serving_calculated.round(2), if(formula.epa_g_serving_calculated >= 1,
+    formula.epa_g_serving_calculated.round(3), if(formula.epa_g_serving_calculated >= 0.1,
+    formula.epa_g_serving_calculated.round(4), if(formula.epa_g_serving_calculated >= 0.01,
+    formula.epa_g_serving_calculated.round(5), if(formula.epa_g_serving_calculated >= 0.001,
+    formula.epa_g_serving_calculated.round(6), if(formula.epa_g_serving_calculated >= 0.0001,
+    formula.epa_g_serving_calculated.round(7), if(formula.epa_g_serving_calculated >= 0.00001,
+    formula.epa_g_serving_calculated.round(8), if(formula.epa_g_serving_calculated >= 0.000001,
+    formula.epa_g_serving_calculated.round(9), formula.epa_g_serving_calculated)))))))))), null)))
+  dha_g_serving_calculated: note.dha_g_100g * note.nutrition_serving_g / 100
+  dha_g_serving: if(formula.serving_override_stale && note.dha_g_serving != null,
+    "Check serving weight", if(file.hasProperty("dha_g_serving"), note.dha_g_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.dha_g_100g != null && note.dha_g_100g_qualifier == null && note.dha_g_serving_qualifier
+    == null, if(formula.dha_g_serving_calculated >= 1000,
+    formula.dha_g_serving_calculated.round(0), if(formula.dha_g_serving_calculated >= 100,
+    formula.dha_g_serving_calculated.round(1), if(formula.dha_g_serving_calculated >= 10,
+    formula.dha_g_serving_calculated.round(2), if(formula.dha_g_serving_calculated >= 1,
+    formula.dha_g_serving_calculated.round(3), if(formula.dha_g_serving_calculated >= 0.1,
+    formula.dha_g_serving_calculated.round(4), if(formula.dha_g_serving_calculated >= 0.01,
+    formula.dha_g_serving_calculated.round(5), if(formula.dha_g_serving_calculated >= 0.001,
+    formula.dha_g_serving_calculated.round(6), if(formula.dha_g_serving_calculated >= 0.0001,
+    formula.dha_g_serving_calculated.round(7), if(formula.dha_g_serving_calculated >= 0.00001,
+    formula.dha_g_serving_calculated.round(8), if(formula.dha_g_serving_calculated >= 0.000001,
+    formula.dha_g_serving_calculated.round(9), formula.dha_g_serving_calculated)))))))))), null)))
+  vitamin_a_rae_ug_serving_calculated: note.vitamin_a_rae_ug_100g * note.nutrition_serving_g / 100
+  vitamin_a_rae_ug_serving: if(formula.serving_override_stale && note.vitamin_a_rae_ug_serving != null,
+    "Check serving weight", if(file.hasProperty("vitamin_a_rae_ug_serving"),
+    note.vitamin_a_rae_ug_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.vitamin_a_rae_ug_100g != null &&
+    note.vitamin_a_rae_ug_100g_qualifier == null && note.vitamin_a_rae_ug_serving_qualifier ==
+    null, if(formula.vitamin_a_rae_ug_serving_calculated >= 1000,
+    formula.vitamin_a_rae_ug_serving_calculated.round(0),
+    if(formula.vitamin_a_rae_ug_serving_calculated >= 100,
+    formula.vitamin_a_rae_ug_serving_calculated.round(1),
+    if(formula.vitamin_a_rae_ug_serving_calculated >= 10,
+    formula.vitamin_a_rae_ug_serving_calculated.round(2),
+    if(formula.vitamin_a_rae_ug_serving_calculated >= 1,
+    formula.vitamin_a_rae_ug_serving_calculated.round(3),
+    if(formula.vitamin_a_rae_ug_serving_calculated >= 0.1,
+    formula.vitamin_a_rae_ug_serving_calculated.round(4),
+    if(formula.vitamin_a_rae_ug_serving_calculated >= 0.01,
+    formula.vitamin_a_rae_ug_serving_calculated.round(5),
+    if(formula.vitamin_a_rae_ug_serving_calculated >= 0.001,
+    formula.vitamin_a_rae_ug_serving_calculated.round(6),
+    if(formula.vitamin_a_rae_ug_serving_calculated >= 0.0001,
+    formula.vitamin_a_rae_ug_serving_calculated.round(7),
+    if(formula.vitamin_a_rae_ug_serving_calculated >= 0.00001,
+    formula.vitamin_a_rae_ug_serving_calculated.round(8),
+    if(formula.vitamin_a_rae_ug_serving_calculated >= 0.000001,
+    formula.vitamin_a_rae_ug_serving_calculated.round(9),
+    formula.vitamin_a_rae_ug_serving_calculated)))))))))), null)))
+  vitamin_c_mg_serving_calculated: note.vitamin_c_mg_100g * note.nutrition_serving_g / 100
+  vitamin_c_mg_serving: if(formula.serving_override_stale && note.vitamin_c_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("vitamin_c_mg_serving"), note.vitamin_c_mg_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.vitamin_c_mg_100g != null && note.vitamin_c_mg_100g_qualifier == null &&
+    note.vitamin_c_mg_serving_qualifier == null, if(formula.vitamin_c_mg_serving_calculated >=
+    1000, formula.vitamin_c_mg_serving_calculated.round(0),
+    if(formula.vitamin_c_mg_serving_calculated >= 100,
+    formula.vitamin_c_mg_serving_calculated.round(1), if(formula.vitamin_c_mg_serving_calculated
+    >= 10, formula.vitamin_c_mg_serving_calculated.round(2),
+    if(formula.vitamin_c_mg_serving_calculated >= 1,
+    formula.vitamin_c_mg_serving_calculated.round(3), if(formula.vitamin_c_mg_serving_calculated
+    >= 0.1, formula.vitamin_c_mg_serving_calculated.round(4),
+    if(formula.vitamin_c_mg_serving_calculated >= 0.01,
+    formula.vitamin_c_mg_serving_calculated.round(5), if(formula.vitamin_c_mg_serving_calculated
+    >= 0.001, formula.vitamin_c_mg_serving_calculated.round(6),
+    if(formula.vitamin_c_mg_serving_calculated >= 0.0001,
+    formula.vitamin_c_mg_serving_calculated.round(7), if(formula.vitamin_c_mg_serving_calculated
+    >= 0.00001, formula.vitamin_c_mg_serving_calculated.round(8),
+    if(formula.vitamin_c_mg_serving_calculated >= 0.000001,
+    formula.vitamin_c_mg_serving_calculated.round(9),
+    formula.vitamin_c_mg_serving_calculated)))))))))), null)))
+  vitamin_d_d2_d3_ug_serving_calculated: note.vitamin_d_d2_d3_ug_100g * note.nutrition_serving_g / 100
+  vitamin_d_d2_d3_ug_serving: if(formula.serving_override_stale && note.vitamin_d_d2_d3_ug_serving != null,
+    "Check serving weight", if(file.hasProperty("vitamin_d_d2_d3_ug_serving"),
+    note.vitamin_d_d2_d3_ug_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.vitamin_d_d2_d3_ug_100g != null &&
+    note.vitamin_d_d2_d3_ug_100g_qualifier == null && note.vitamin_d_d2_d3_ug_serving_qualifier
+    == null, if(formula.vitamin_d_d2_d3_ug_serving_calculated >= 1000,
+    formula.vitamin_d_d2_d3_ug_serving_calculated.round(0),
+    if(formula.vitamin_d_d2_d3_ug_serving_calculated >= 100,
+    formula.vitamin_d_d2_d3_ug_serving_calculated.round(1),
+    if(formula.vitamin_d_d2_d3_ug_serving_calculated >= 10,
+    formula.vitamin_d_d2_d3_ug_serving_calculated.round(2),
+    if(formula.vitamin_d_d2_d3_ug_serving_calculated >= 1,
+    formula.vitamin_d_d2_d3_ug_serving_calculated.round(3),
+    if(formula.vitamin_d_d2_d3_ug_serving_calculated >= 0.1,
+    formula.vitamin_d_d2_d3_ug_serving_calculated.round(4),
+    if(formula.vitamin_d_d2_d3_ug_serving_calculated >= 0.01,
+    formula.vitamin_d_d2_d3_ug_serving_calculated.round(5),
+    if(formula.vitamin_d_d2_d3_ug_serving_calculated >= 0.001,
+    formula.vitamin_d_d2_d3_ug_serving_calculated.round(6),
+    if(formula.vitamin_d_d2_d3_ug_serving_calculated >= 0.0001,
+    formula.vitamin_d_d2_d3_ug_serving_calculated.round(7),
+    if(formula.vitamin_d_d2_d3_ug_serving_calculated >= 0.00001,
+    formula.vitamin_d_d2_d3_ug_serving_calculated.round(8),
+    if(formula.vitamin_d_d2_d3_ug_serving_calculated >= 0.000001,
+    formula.vitamin_d_d2_d3_ug_serving_calculated.round(9),
+    formula.vitamin_d_d2_d3_ug_serving_calculated)))))))))), null)))
+  vitamin_e_alpha_tocopherol_mg_serving_calculated: note.vitamin_e_alpha_tocopherol_mg_100g * note.nutrition_serving_g / 100
+  vitamin_e_alpha_tocopherol_mg_serving: if(formula.serving_override_stale && note.vitamin_e_alpha_tocopherol_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("vitamin_e_alpha_tocopherol_mg_serving"),
+    note.vitamin_e_alpha_tocopherol_mg_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.vitamin_e_alpha_tocopherol_mg_100g != null &&
+    note.vitamin_e_alpha_tocopherol_mg_100g_qualifier == null &&
+    note.vitamin_e_alpha_tocopherol_mg_serving_qualifier == null,
+    if(formula.vitamin_e_alpha_tocopherol_mg_serving_calculated >= 1000,
+    formula.vitamin_e_alpha_tocopherol_mg_serving_calculated.round(0),
+    if(formula.vitamin_e_alpha_tocopherol_mg_serving_calculated >= 100,
+    formula.vitamin_e_alpha_tocopherol_mg_serving_calculated.round(1),
+    if(formula.vitamin_e_alpha_tocopherol_mg_serving_calculated >= 10,
+    formula.vitamin_e_alpha_tocopherol_mg_serving_calculated.round(2),
+    if(formula.vitamin_e_alpha_tocopherol_mg_serving_calculated >= 1,
+    formula.vitamin_e_alpha_tocopherol_mg_serving_calculated.round(3),
+    if(formula.vitamin_e_alpha_tocopherol_mg_serving_calculated >= 0.1,
+    formula.vitamin_e_alpha_tocopherol_mg_serving_calculated.round(4),
+    if(formula.vitamin_e_alpha_tocopherol_mg_serving_calculated >= 0.01,
+    formula.vitamin_e_alpha_tocopherol_mg_serving_calculated.round(5),
+    if(formula.vitamin_e_alpha_tocopherol_mg_serving_calculated >= 0.001,
+    formula.vitamin_e_alpha_tocopherol_mg_serving_calculated.round(6),
+    if(formula.vitamin_e_alpha_tocopherol_mg_serving_calculated >= 0.0001,
+    formula.vitamin_e_alpha_tocopherol_mg_serving_calculated.round(7),
+    if(formula.vitamin_e_alpha_tocopherol_mg_serving_calculated >= 0.00001,
+    formula.vitamin_e_alpha_tocopherol_mg_serving_calculated.round(8),
+    if(formula.vitamin_e_alpha_tocopherol_mg_serving_calculated >= 0.000001,
+    formula.vitamin_e_alpha_tocopherol_mg_serving_calculated.round(9),
+    formula.vitamin_e_alpha_tocopherol_mg_serving_calculated)))))))))), null)))
+  vitamin_k_phylloquinone_ug_serving_calculated: note.vitamin_k_phylloquinone_ug_100g * note.nutrition_serving_g / 100
+  vitamin_k_phylloquinone_ug_serving: if(formula.serving_override_stale && note.vitamin_k_phylloquinone_ug_serving != null,
+    "Check serving weight", if(file.hasProperty("vitamin_k_phylloquinone_ug_serving"),
+    note.vitamin_k_phylloquinone_ug_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.vitamin_k_phylloquinone_ug_100g != null &&
+    note.vitamin_k_phylloquinone_ug_100g_qualifier == null &&
+    note.vitamin_k_phylloquinone_ug_serving_qualifier == null,
+    if(formula.vitamin_k_phylloquinone_ug_serving_calculated >= 1000,
+    formula.vitamin_k_phylloquinone_ug_serving_calculated.round(0),
+    if(formula.vitamin_k_phylloquinone_ug_serving_calculated >= 100,
+    formula.vitamin_k_phylloquinone_ug_serving_calculated.round(1),
+    if(formula.vitamin_k_phylloquinone_ug_serving_calculated >= 10,
+    formula.vitamin_k_phylloquinone_ug_serving_calculated.round(2),
+    if(formula.vitamin_k_phylloquinone_ug_serving_calculated >= 1,
+    formula.vitamin_k_phylloquinone_ug_serving_calculated.round(3),
+    if(formula.vitamin_k_phylloquinone_ug_serving_calculated >= 0.1,
+    formula.vitamin_k_phylloquinone_ug_serving_calculated.round(4),
+    if(formula.vitamin_k_phylloquinone_ug_serving_calculated >= 0.01,
+    formula.vitamin_k_phylloquinone_ug_serving_calculated.round(5),
+    if(formula.vitamin_k_phylloquinone_ug_serving_calculated >= 0.001,
+    formula.vitamin_k_phylloquinone_ug_serving_calculated.round(6),
+    if(formula.vitamin_k_phylloquinone_ug_serving_calculated >= 0.0001,
+    formula.vitamin_k_phylloquinone_ug_serving_calculated.round(7),
+    if(formula.vitamin_k_phylloquinone_ug_serving_calculated >= 0.00001,
+    formula.vitamin_k_phylloquinone_ug_serving_calculated.round(8),
+    if(formula.vitamin_k_phylloquinone_ug_serving_calculated >= 0.000001,
+    formula.vitamin_k_phylloquinone_ug_serving_calculated.round(9),
+    formula.vitamin_k_phylloquinone_ug_serving_calculated)))))))))), null)))
+  thiamin_b1_mg_serving_calculated: note.thiamin_b1_mg_100g * note.nutrition_serving_g / 100
+  thiamin_b1_mg_serving: if(formula.serving_override_stale && note.thiamin_b1_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("thiamin_b1_mg_serving"),
+    note.thiamin_b1_mg_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.thiamin_b1_mg_100g != null &&
+    note.thiamin_b1_mg_100g_qualifier == null && note.thiamin_b1_mg_serving_qualifier == null,
+    if(formula.thiamin_b1_mg_serving_calculated >= 1000,
+    formula.thiamin_b1_mg_serving_calculated.round(0),
+    if(formula.thiamin_b1_mg_serving_calculated >= 100,
+    formula.thiamin_b1_mg_serving_calculated.round(1),
+    if(formula.thiamin_b1_mg_serving_calculated >= 10,
+    formula.thiamin_b1_mg_serving_calculated.round(2),
+    if(formula.thiamin_b1_mg_serving_calculated >= 1,
+    formula.thiamin_b1_mg_serving_calculated.round(3),
+    if(formula.thiamin_b1_mg_serving_calculated >= 0.1,
+    formula.thiamin_b1_mg_serving_calculated.round(4),
+    if(formula.thiamin_b1_mg_serving_calculated >= 0.01,
+    formula.thiamin_b1_mg_serving_calculated.round(5),
+    if(formula.thiamin_b1_mg_serving_calculated >= 0.001,
+    formula.thiamin_b1_mg_serving_calculated.round(6),
+    if(formula.thiamin_b1_mg_serving_calculated >= 0.0001,
+    formula.thiamin_b1_mg_serving_calculated.round(7),
+    if(formula.thiamin_b1_mg_serving_calculated >= 0.00001,
+    formula.thiamin_b1_mg_serving_calculated.round(8),
+    if(formula.thiamin_b1_mg_serving_calculated >= 0.000001,
+    formula.thiamin_b1_mg_serving_calculated.round(9),
+    formula.thiamin_b1_mg_serving_calculated)))))))))), null)))
+  riboflavin_b2_mg_serving_calculated: note.riboflavin_b2_mg_100g * note.nutrition_serving_g / 100
+  riboflavin_b2_mg_serving: if(formula.serving_override_stale && note.riboflavin_b2_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("riboflavin_b2_mg_serving"),
+    note.riboflavin_b2_mg_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.riboflavin_b2_mg_100g != null &&
+    note.riboflavin_b2_mg_100g_qualifier == null && note.riboflavin_b2_mg_serving_qualifier ==
+    null, if(formula.riboflavin_b2_mg_serving_calculated >= 1000,
+    formula.riboflavin_b2_mg_serving_calculated.round(0),
+    if(formula.riboflavin_b2_mg_serving_calculated >= 100,
+    formula.riboflavin_b2_mg_serving_calculated.round(1),
+    if(formula.riboflavin_b2_mg_serving_calculated >= 10,
+    formula.riboflavin_b2_mg_serving_calculated.round(2),
+    if(formula.riboflavin_b2_mg_serving_calculated >= 1,
+    formula.riboflavin_b2_mg_serving_calculated.round(3),
+    if(formula.riboflavin_b2_mg_serving_calculated >= 0.1,
+    formula.riboflavin_b2_mg_serving_calculated.round(4),
+    if(formula.riboflavin_b2_mg_serving_calculated >= 0.01,
+    formula.riboflavin_b2_mg_serving_calculated.round(5),
+    if(formula.riboflavin_b2_mg_serving_calculated >= 0.001,
+    formula.riboflavin_b2_mg_serving_calculated.round(6),
+    if(formula.riboflavin_b2_mg_serving_calculated >= 0.0001,
+    formula.riboflavin_b2_mg_serving_calculated.round(7),
+    if(formula.riboflavin_b2_mg_serving_calculated >= 0.00001,
+    formula.riboflavin_b2_mg_serving_calculated.round(8),
+    if(formula.riboflavin_b2_mg_serving_calculated >= 0.000001,
+    formula.riboflavin_b2_mg_serving_calculated.round(9),
+    formula.riboflavin_b2_mg_serving_calculated)))))))))), null)))
+  niacin_b3_mg_serving_calculated: note.niacin_b3_mg_100g * note.nutrition_serving_g / 100
+  niacin_b3_mg_serving: if(formula.serving_override_stale && note.niacin_b3_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("niacin_b3_mg_serving"), note.niacin_b3_mg_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.niacin_b3_mg_100g != null && note.niacin_b3_mg_100g_qualifier == null &&
+    note.niacin_b3_mg_serving_qualifier == null, if(formula.niacin_b3_mg_serving_calculated >=
+    1000, formula.niacin_b3_mg_serving_calculated.round(0),
+    if(formula.niacin_b3_mg_serving_calculated >= 100,
+    formula.niacin_b3_mg_serving_calculated.round(1), if(formula.niacin_b3_mg_serving_calculated
+    >= 10, formula.niacin_b3_mg_serving_calculated.round(2),
+    if(formula.niacin_b3_mg_serving_calculated >= 1,
+    formula.niacin_b3_mg_serving_calculated.round(3), if(formula.niacin_b3_mg_serving_calculated
+    >= 0.1, formula.niacin_b3_mg_serving_calculated.round(4),
+    if(formula.niacin_b3_mg_serving_calculated >= 0.01,
+    formula.niacin_b3_mg_serving_calculated.round(5), if(formula.niacin_b3_mg_serving_calculated
+    >= 0.001, formula.niacin_b3_mg_serving_calculated.round(6),
+    if(formula.niacin_b3_mg_serving_calculated >= 0.0001,
+    formula.niacin_b3_mg_serving_calculated.round(7), if(formula.niacin_b3_mg_serving_calculated
+    >= 0.00001, formula.niacin_b3_mg_serving_calculated.round(8),
+    if(formula.niacin_b3_mg_serving_calculated >= 0.000001,
+    formula.niacin_b3_mg_serving_calculated.round(9),
+    formula.niacin_b3_mg_serving_calculated)))))))))), null)))
+  pantothenic_acid_b5_mg_serving_calculated: note.pantothenic_acid_b5_mg_100g * note.nutrition_serving_g / 100
+  pantothenic_acid_b5_mg_serving: if(formula.serving_override_stale && note.pantothenic_acid_b5_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("pantothenic_acid_b5_mg_serving"),
+    note.pantothenic_acid_b5_mg_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.pantothenic_acid_b5_mg_100g != null &&
+    note.pantothenic_acid_b5_mg_100g_qualifier == null &&
+    note.pantothenic_acid_b5_mg_serving_qualifier == null,
+    if(formula.pantothenic_acid_b5_mg_serving_calculated >= 1000,
+    formula.pantothenic_acid_b5_mg_serving_calculated.round(0),
+    if(formula.pantothenic_acid_b5_mg_serving_calculated >= 100,
+    formula.pantothenic_acid_b5_mg_serving_calculated.round(1),
+    if(formula.pantothenic_acid_b5_mg_serving_calculated >= 10,
+    formula.pantothenic_acid_b5_mg_serving_calculated.round(2),
+    if(formula.pantothenic_acid_b5_mg_serving_calculated >= 1,
+    formula.pantothenic_acid_b5_mg_serving_calculated.round(3),
+    if(formula.pantothenic_acid_b5_mg_serving_calculated >= 0.1,
+    formula.pantothenic_acid_b5_mg_serving_calculated.round(4),
+    if(formula.pantothenic_acid_b5_mg_serving_calculated >= 0.01,
+    formula.pantothenic_acid_b5_mg_serving_calculated.round(5),
+    if(formula.pantothenic_acid_b5_mg_serving_calculated >= 0.001,
+    formula.pantothenic_acid_b5_mg_serving_calculated.round(6),
+    if(formula.pantothenic_acid_b5_mg_serving_calculated >= 0.0001,
+    formula.pantothenic_acid_b5_mg_serving_calculated.round(7),
+    if(formula.pantothenic_acid_b5_mg_serving_calculated >= 0.00001,
+    formula.pantothenic_acid_b5_mg_serving_calculated.round(8),
+    if(formula.pantothenic_acid_b5_mg_serving_calculated >= 0.000001,
+    formula.pantothenic_acid_b5_mg_serving_calculated.round(9),
+    formula.pantothenic_acid_b5_mg_serving_calculated)))))))))), null)))
+  vitamin_b6_mg_serving_calculated: note.vitamin_b6_mg_100g * note.nutrition_serving_g / 100
+  vitamin_b6_mg_serving: if(formula.serving_override_stale && note.vitamin_b6_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("vitamin_b6_mg_serving"),
+    note.vitamin_b6_mg_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.vitamin_b6_mg_100g != null &&
+    note.vitamin_b6_mg_100g_qualifier == null && note.vitamin_b6_mg_serving_qualifier == null,
+    if(formula.vitamin_b6_mg_serving_calculated >= 1000,
+    formula.vitamin_b6_mg_serving_calculated.round(0),
+    if(formula.vitamin_b6_mg_serving_calculated >= 100,
+    formula.vitamin_b6_mg_serving_calculated.round(1),
+    if(formula.vitamin_b6_mg_serving_calculated >= 10,
+    formula.vitamin_b6_mg_serving_calculated.round(2),
+    if(formula.vitamin_b6_mg_serving_calculated >= 1,
+    formula.vitamin_b6_mg_serving_calculated.round(3),
+    if(formula.vitamin_b6_mg_serving_calculated >= 0.1,
+    formula.vitamin_b6_mg_serving_calculated.round(4),
+    if(formula.vitamin_b6_mg_serving_calculated >= 0.01,
+    formula.vitamin_b6_mg_serving_calculated.round(5),
+    if(formula.vitamin_b6_mg_serving_calculated >= 0.001,
+    formula.vitamin_b6_mg_serving_calculated.round(6),
+    if(formula.vitamin_b6_mg_serving_calculated >= 0.0001,
+    formula.vitamin_b6_mg_serving_calculated.round(7),
+    if(formula.vitamin_b6_mg_serving_calculated >= 0.00001,
+    formula.vitamin_b6_mg_serving_calculated.round(8),
+    if(formula.vitamin_b6_mg_serving_calculated >= 0.000001,
+    formula.vitamin_b6_mg_serving_calculated.round(9),
+    formula.vitamin_b6_mg_serving_calculated)))))))))), null)))
+  folate_dfe_ug_serving_calculated: note.folate_dfe_ug_100g * note.nutrition_serving_g / 100
+  folate_dfe_ug_serving: if(formula.serving_override_stale && note.folate_dfe_ug_serving != null,
+    "Check serving weight", if(file.hasProperty("folate_dfe_ug_serving"),
+    note.folate_dfe_ug_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.folate_dfe_ug_100g != null &&
+    note.folate_dfe_ug_100g_qualifier == null && note.folate_dfe_ug_serving_qualifier == null,
+    if(formula.folate_dfe_ug_serving_calculated >= 1000,
+    formula.folate_dfe_ug_serving_calculated.round(0),
+    if(formula.folate_dfe_ug_serving_calculated >= 100,
+    formula.folate_dfe_ug_serving_calculated.round(1),
+    if(formula.folate_dfe_ug_serving_calculated >= 10,
+    formula.folate_dfe_ug_serving_calculated.round(2),
+    if(formula.folate_dfe_ug_serving_calculated >= 1,
+    formula.folate_dfe_ug_serving_calculated.round(3),
+    if(formula.folate_dfe_ug_serving_calculated >= 0.1,
+    formula.folate_dfe_ug_serving_calculated.round(4),
+    if(formula.folate_dfe_ug_serving_calculated >= 0.01,
+    formula.folate_dfe_ug_serving_calculated.round(5),
+    if(formula.folate_dfe_ug_serving_calculated >= 0.001,
+    formula.folate_dfe_ug_serving_calculated.round(6),
+    if(formula.folate_dfe_ug_serving_calculated >= 0.0001,
+    formula.folate_dfe_ug_serving_calculated.round(7),
+    if(formula.folate_dfe_ug_serving_calculated >= 0.00001,
+    formula.folate_dfe_ug_serving_calculated.round(8),
+    if(formula.folate_dfe_ug_serving_calculated >= 0.000001,
+    formula.folate_dfe_ug_serving_calculated.round(9),
+    formula.folate_dfe_ug_serving_calculated)))))))))), null)))
+  vitamin_b12_ug_serving_calculated: note.vitamin_b12_ug_100g * note.nutrition_serving_g / 100
+  vitamin_b12_ug_serving: if(formula.serving_override_stale && note.vitamin_b12_ug_serving != null,
+    "Check serving weight", if(file.hasProperty("vitamin_b12_ug_serving"),
+    note.vitamin_b12_ug_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.vitamin_b12_ug_100g != null &&
+    note.vitamin_b12_ug_100g_qualifier == null && note.vitamin_b12_ug_serving_qualifier == null,
+    if(formula.vitamin_b12_ug_serving_calculated >= 1000,
+    formula.vitamin_b12_ug_serving_calculated.round(0),
+    if(formula.vitamin_b12_ug_serving_calculated >= 100,
+    formula.vitamin_b12_ug_serving_calculated.round(1),
+    if(formula.vitamin_b12_ug_serving_calculated >= 10,
+    formula.vitamin_b12_ug_serving_calculated.round(2),
+    if(formula.vitamin_b12_ug_serving_calculated >= 1,
+    formula.vitamin_b12_ug_serving_calculated.round(3),
+    if(formula.vitamin_b12_ug_serving_calculated >= 0.1,
+    formula.vitamin_b12_ug_serving_calculated.round(4),
+    if(formula.vitamin_b12_ug_serving_calculated >= 0.01,
+    formula.vitamin_b12_ug_serving_calculated.round(5),
+    if(formula.vitamin_b12_ug_serving_calculated >= 0.001,
+    formula.vitamin_b12_ug_serving_calculated.round(6),
+    if(formula.vitamin_b12_ug_serving_calculated >= 0.0001,
+    formula.vitamin_b12_ug_serving_calculated.round(7),
+    if(formula.vitamin_b12_ug_serving_calculated >= 0.00001,
+    formula.vitamin_b12_ug_serving_calculated.round(8),
+    if(formula.vitamin_b12_ug_serving_calculated >= 0.000001,
+    formula.vitamin_b12_ug_serving_calculated.round(9),
+    formula.vitamin_b12_ug_serving_calculated)))))))))), null)))
+  choline_mg_serving_calculated: note.choline_mg_100g * note.nutrition_serving_g / 100
+  choline_mg_serving: if(formula.serving_override_stale && note.choline_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("choline_mg_serving"), note.choline_mg_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.choline_mg_100g != null && note.choline_mg_100g_qualifier == null &&
+    note.choline_mg_serving_qualifier == null, if(formula.choline_mg_serving_calculated >= 1000,
+    formula.choline_mg_serving_calculated.round(0), if(formula.choline_mg_serving_calculated >=
+    100, formula.choline_mg_serving_calculated.round(1), if(formula.choline_mg_serving_calculated
+    >= 10, formula.choline_mg_serving_calculated.round(2),
+    if(formula.choline_mg_serving_calculated >= 1,
+    formula.choline_mg_serving_calculated.round(3), if(formula.choline_mg_serving_calculated >=
+    0.1, formula.choline_mg_serving_calculated.round(4), if(formula.choline_mg_serving_calculated
+    >= 0.01, formula.choline_mg_serving_calculated.round(5),
+    if(formula.choline_mg_serving_calculated >= 0.001,
+    formula.choline_mg_serving_calculated.round(6), if(formula.choline_mg_serving_calculated >=
+    0.0001, formula.choline_mg_serving_calculated.round(7),
+    if(formula.choline_mg_serving_calculated >= 0.00001,
+    formula.choline_mg_serving_calculated.round(8), if(formula.choline_mg_serving_calculated >=
+    0.000001, formula.choline_mg_serving_calculated.round(9),
+    formula.choline_mg_serving_calculated)))))))))), null)))
+  folate_total_ug_serving_calculated: note.folate_total_ug_100g * note.nutrition_serving_g / 100
+  folate_total_ug_serving: if(formula.serving_override_stale && note.folate_total_ug_serving != null,
+    "Check serving weight", if(file.hasProperty("folate_total_ug_serving"),
+    note.folate_total_ug_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.folate_total_ug_100g != null &&
+    note.folate_total_ug_100g_qualifier == null && note.folate_total_ug_serving_qualifier ==
+    null, if(formula.folate_total_ug_serving_calculated >= 1000,
+    formula.folate_total_ug_serving_calculated.round(0),
+    if(formula.folate_total_ug_serving_calculated >= 100,
+    formula.folate_total_ug_serving_calculated.round(1),
+    if(formula.folate_total_ug_serving_calculated >= 10,
+    formula.folate_total_ug_serving_calculated.round(2),
+    if(formula.folate_total_ug_serving_calculated >= 1,
+    formula.folate_total_ug_serving_calculated.round(3),
+    if(formula.folate_total_ug_serving_calculated >= 0.1,
+    formula.folate_total_ug_serving_calculated.round(4),
+    if(formula.folate_total_ug_serving_calculated >= 0.01,
+    formula.folate_total_ug_serving_calculated.round(5),
+    if(formula.folate_total_ug_serving_calculated >= 0.001,
+    formula.folate_total_ug_serving_calculated.round(6),
+    if(formula.folate_total_ug_serving_calculated >= 0.0001,
+    formula.folate_total_ug_serving_calculated.round(7),
+    if(formula.folate_total_ug_serving_calculated >= 0.00001,
+    formula.folate_total_ug_serving_calculated.round(8),
+    if(formula.folate_total_ug_serving_calculated >= 0.000001,
+    formula.folate_total_ug_serving_calculated.round(9),
+    formula.folate_total_ug_serving_calculated)))))))))), null)))
+  vitamin_a_re_ug_serving_calculated: note.vitamin_a_re_ug_100g * note.nutrition_serving_g / 100
+  vitamin_a_re_ug_serving: if(formula.serving_override_stale && note.vitamin_a_re_ug_serving != null,
+    "Check serving weight", if(file.hasProperty("vitamin_a_re_ug_serving"),
+    note.vitamin_a_re_ug_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.vitamin_a_re_ug_100g != null &&
+    note.vitamin_a_re_ug_100g_qualifier == null && note.vitamin_a_re_ug_serving_qualifier ==
+    null, if(formula.vitamin_a_re_ug_serving_calculated >= 1000,
+    formula.vitamin_a_re_ug_serving_calculated.round(0),
+    if(formula.vitamin_a_re_ug_serving_calculated >= 100,
+    formula.vitamin_a_re_ug_serving_calculated.round(1),
+    if(formula.vitamin_a_re_ug_serving_calculated >= 10,
+    formula.vitamin_a_re_ug_serving_calculated.round(2),
+    if(formula.vitamin_a_re_ug_serving_calculated >= 1,
+    formula.vitamin_a_re_ug_serving_calculated.round(3),
+    if(formula.vitamin_a_re_ug_serving_calculated >= 0.1,
+    formula.vitamin_a_re_ug_serving_calculated.round(4),
+    if(formula.vitamin_a_re_ug_serving_calculated >= 0.01,
+    formula.vitamin_a_re_ug_serving_calculated.round(5),
+    if(formula.vitamin_a_re_ug_serving_calculated >= 0.001,
+    formula.vitamin_a_re_ug_serving_calculated.round(6),
+    if(formula.vitamin_a_re_ug_serving_calculated >= 0.0001,
+    formula.vitamin_a_re_ug_serving_calculated.round(7),
+    if(formula.vitamin_a_re_ug_serving_calculated >= 0.00001,
+    formula.vitamin_a_re_ug_serving_calculated.round(8),
+    if(formula.vitamin_a_re_ug_serving_calculated >= 0.000001,
+    formula.vitamin_a_re_ug_serving_calculated.round(9),
+    formula.vitamin_a_re_ug_serving_calculated)))))))))), null)))
+  vitamin_d_cofid_ug_serving_calculated: note.vitamin_d_cofid_ug_100g * note.nutrition_serving_g / 100
+  vitamin_d_cofid_ug_serving: if(formula.serving_override_stale && note.vitamin_d_cofid_ug_serving != null,
+    "Check serving weight", if(file.hasProperty("vitamin_d_cofid_ug_serving"),
+    note.vitamin_d_cofid_ug_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.vitamin_d_cofid_ug_100g != null &&
+    note.vitamin_d_cofid_ug_100g_qualifier == null && note.vitamin_d_cofid_ug_serving_qualifier
+    == null, if(formula.vitamin_d_cofid_ug_serving_calculated >= 1000,
+    formula.vitamin_d_cofid_ug_serving_calculated.round(0),
+    if(formula.vitamin_d_cofid_ug_serving_calculated >= 100,
+    formula.vitamin_d_cofid_ug_serving_calculated.round(1),
+    if(formula.vitamin_d_cofid_ug_serving_calculated >= 10,
+    formula.vitamin_d_cofid_ug_serving_calculated.round(2),
+    if(formula.vitamin_d_cofid_ug_serving_calculated >= 1,
+    formula.vitamin_d_cofid_ug_serving_calculated.round(3),
+    if(formula.vitamin_d_cofid_ug_serving_calculated >= 0.1,
+    formula.vitamin_d_cofid_ug_serving_calculated.round(4),
+    if(formula.vitamin_d_cofid_ug_serving_calculated >= 0.01,
+    formula.vitamin_d_cofid_ug_serving_calculated.round(5),
+    if(formula.vitamin_d_cofid_ug_serving_calculated >= 0.001,
+    formula.vitamin_d_cofid_ug_serving_calculated.round(6),
+    if(formula.vitamin_d_cofid_ug_serving_calculated >= 0.0001,
+    formula.vitamin_d_cofid_ug_serving_calculated.round(7),
+    if(formula.vitamin_d_cofid_ug_serving_calculated >= 0.00001,
+    formula.vitamin_d_cofid_ug_serving_calculated.round(8),
+    if(formula.vitamin_d_cofid_ug_serving_calculated >= 0.000001,
+    formula.vitamin_d_cofid_ug_serving_calculated.round(9),
+    formula.vitamin_d_cofid_ug_serving_calculated)))))))))), null)))
+  vitamin_e_equivalents_mg_serving_calculated: note.vitamin_e_equivalents_mg_100g * note.nutrition_serving_g / 100
+  vitamin_e_equivalents_mg_serving: if(formula.serving_override_stale && note.vitamin_e_equivalents_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("vitamin_e_equivalents_mg_serving"),
+    note.vitamin_e_equivalents_mg_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.vitamin_e_equivalents_mg_100g != null &&
+    note.vitamin_e_equivalents_mg_100g_qualifier == null &&
+    note.vitamin_e_equivalents_mg_serving_qualifier == null,
+    if(formula.vitamin_e_equivalents_mg_serving_calculated >= 1000,
+    formula.vitamin_e_equivalents_mg_serving_calculated.round(0),
+    if(formula.vitamin_e_equivalents_mg_serving_calculated >= 100,
+    formula.vitamin_e_equivalents_mg_serving_calculated.round(1),
+    if(formula.vitamin_e_equivalents_mg_serving_calculated >= 10,
+    formula.vitamin_e_equivalents_mg_serving_calculated.round(2),
+    if(formula.vitamin_e_equivalents_mg_serving_calculated >= 1,
+    formula.vitamin_e_equivalents_mg_serving_calculated.round(3),
+    if(formula.vitamin_e_equivalents_mg_serving_calculated >= 0.1,
+    formula.vitamin_e_equivalents_mg_serving_calculated.round(4),
+    if(formula.vitamin_e_equivalents_mg_serving_calculated >= 0.01,
+    formula.vitamin_e_equivalents_mg_serving_calculated.round(5),
+    if(formula.vitamin_e_equivalents_mg_serving_calculated >= 0.001,
+    formula.vitamin_e_equivalents_mg_serving_calculated.round(6),
+    if(formula.vitamin_e_equivalents_mg_serving_calculated >= 0.0001,
+    formula.vitamin_e_equivalents_mg_serving_calculated.round(7),
+    if(formula.vitamin_e_equivalents_mg_serving_calculated >= 0.00001,
+    formula.vitamin_e_equivalents_mg_serving_calculated.round(8),
+    if(formula.vitamin_e_equivalents_mg_serving_calculated >= 0.000001,
+    formula.vitamin_e_equivalents_mg_serving_calculated.round(9),
+    formula.vitamin_e_equivalents_mg_serving_calculated)))))))))), null)))
+  pantothenate_calcium_mg_serving_calculated: note.pantothenate_calcium_mg_100g * note.nutrition_serving_g / 100
+  pantothenate_calcium_mg_serving: if(formula.serving_override_stale && note.pantothenate_calcium_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("pantothenate_calcium_mg_serving"),
+    note.pantothenate_calcium_mg_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.pantothenate_calcium_mg_100g != null &&
+    note.pantothenate_calcium_mg_100g_qualifier == null &&
+    note.pantothenate_calcium_mg_serving_qualifier == null,
+    if(formula.pantothenate_calcium_mg_serving_calculated >= 1000,
+    formula.pantothenate_calcium_mg_serving_calculated.round(0),
+    if(formula.pantothenate_calcium_mg_serving_calculated >= 100,
+    formula.pantothenate_calcium_mg_serving_calculated.round(1),
+    if(formula.pantothenate_calcium_mg_serving_calculated >= 10,
+    formula.pantothenate_calcium_mg_serving_calculated.round(2),
+    if(formula.pantothenate_calcium_mg_serving_calculated >= 1,
+    formula.pantothenate_calcium_mg_serving_calculated.round(3),
+    if(formula.pantothenate_calcium_mg_serving_calculated >= 0.1,
+    formula.pantothenate_calcium_mg_serving_calculated.round(4),
+    if(formula.pantothenate_calcium_mg_serving_calculated >= 0.01,
+    formula.pantothenate_calcium_mg_serving_calculated.round(5),
+    if(formula.pantothenate_calcium_mg_serving_calculated >= 0.001,
+    formula.pantothenate_calcium_mg_serving_calculated.round(6),
+    if(formula.pantothenate_calcium_mg_serving_calculated >= 0.0001,
+    formula.pantothenate_calcium_mg_serving_calculated.round(7),
+    if(formula.pantothenate_calcium_mg_serving_calculated >= 0.00001,
+    formula.pantothenate_calcium_mg_serving_calculated.round(8),
+    if(formula.pantothenate_calcium_mg_serving_calculated >= 0.000001,
+    formula.pantothenate_calcium_mg_serving_calculated.round(9),
+    formula.pantothenate_calcium_mg_serving_calculated)))))))))), null)))
+  calcium_mg_serving_calculated: note.calcium_mg_100g * note.nutrition_serving_g / 100
+  calcium_mg_serving: if(formula.serving_override_stale && note.calcium_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("calcium_mg_serving"), note.calcium_mg_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.calcium_mg_100g != null && note.calcium_mg_100g_qualifier == null &&
+    note.calcium_mg_serving_qualifier == null, if(formula.calcium_mg_serving_calculated >= 1000,
+    formula.calcium_mg_serving_calculated.round(0), if(formula.calcium_mg_serving_calculated >=
+    100, formula.calcium_mg_serving_calculated.round(1), if(formula.calcium_mg_serving_calculated
+    >= 10, formula.calcium_mg_serving_calculated.round(2),
+    if(formula.calcium_mg_serving_calculated >= 1,
+    formula.calcium_mg_serving_calculated.round(3), if(formula.calcium_mg_serving_calculated >=
+    0.1, formula.calcium_mg_serving_calculated.round(4), if(formula.calcium_mg_serving_calculated
+    >= 0.01, formula.calcium_mg_serving_calculated.round(5),
+    if(formula.calcium_mg_serving_calculated >= 0.001,
+    formula.calcium_mg_serving_calculated.round(6), if(formula.calcium_mg_serving_calculated >=
+    0.0001, formula.calcium_mg_serving_calculated.round(7),
+    if(formula.calcium_mg_serving_calculated >= 0.00001,
+    formula.calcium_mg_serving_calculated.round(8), if(formula.calcium_mg_serving_calculated >=
+    0.000001, formula.calcium_mg_serving_calculated.round(9),
+    formula.calcium_mg_serving_calculated)))))))))), null)))
+  iron_mg_serving_calculated: note.iron_mg_100g * note.nutrition_serving_g / 100
+  iron_mg_serving: if(formula.serving_override_stale && note.iron_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("iron_mg_serving"), note.iron_mg_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.iron_mg_100g != null && note.iron_mg_100g_qualifier == null &&
+    note.iron_mg_serving_qualifier == null, if(formula.iron_mg_serving_calculated >= 1000,
+    formula.iron_mg_serving_calculated.round(0), if(formula.iron_mg_serving_calculated >= 100,
+    formula.iron_mg_serving_calculated.round(1), if(formula.iron_mg_serving_calculated >= 10,
+    formula.iron_mg_serving_calculated.round(2), if(formula.iron_mg_serving_calculated >= 1,
+    formula.iron_mg_serving_calculated.round(3), if(formula.iron_mg_serving_calculated >= 0.1,
+    formula.iron_mg_serving_calculated.round(4), if(formula.iron_mg_serving_calculated >= 0.01,
+    formula.iron_mg_serving_calculated.round(5), if(formula.iron_mg_serving_calculated >= 0.001,
+    formula.iron_mg_serving_calculated.round(6), if(formula.iron_mg_serving_calculated >= 0.0001,
+    formula.iron_mg_serving_calculated.round(7), if(formula.iron_mg_serving_calculated >=
+    0.00001, formula.iron_mg_serving_calculated.round(8), if(formula.iron_mg_serving_calculated
+    >= 0.000001, formula.iron_mg_serving_calculated.round(9),
+    formula.iron_mg_serving_calculated)))))))))), null)))
+  magnesium_mg_serving_calculated: note.magnesium_mg_100g * note.nutrition_serving_g / 100
+  magnesium_mg_serving: if(formula.serving_override_stale && note.magnesium_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("magnesium_mg_serving"), note.magnesium_mg_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.magnesium_mg_100g != null && note.magnesium_mg_100g_qualifier == null &&
+    note.magnesium_mg_serving_qualifier == null, if(formula.magnesium_mg_serving_calculated >=
+    1000, formula.magnesium_mg_serving_calculated.round(0),
+    if(formula.magnesium_mg_serving_calculated >= 100,
+    formula.magnesium_mg_serving_calculated.round(1), if(formula.magnesium_mg_serving_calculated
+    >= 10, formula.magnesium_mg_serving_calculated.round(2),
+    if(formula.magnesium_mg_serving_calculated >= 1,
+    formula.magnesium_mg_serving_calculated.round(3), if(formula.magnesium_mg_serving_calculated
+    >= 0.1, formula.magnesium_mg_serving_calculated.round(4),
+    if(formula.magnesium_mg_serving_calculated >= 0.01,
+    formula.magnesium_mg_serving_calculated.round(5), if(formula.magnesium_mg_serving_calculated
+    >= 0.001, formula.magnesium_mg_serving_calculated.round(6),
+    if(formula.magnesium_mg_serving_calculated >= 0.0001,
+    formula.magnesium_mg_serving_calculated.round(7), if(formula.magnesium_mg_serving_calculated
+    >= 0.00001, formula.magnesium_mg_serving_calculated.round(8),
+    if(formula.magnesium_mg_serving_calculated >= 0.000001,
+    formula.magnesium_mg_serving_calculated.round(9),
+    formula.magnesium_mg_serving_calculated)))))))))), null)))
+  phosphorus_mg_serving_calculated: note.phosphorus_mg_100g * note.nutrition_serving_g / 100
+  phosphorus_mg_serving: if(formula.serving_override_stale && note.phosphorus_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("phosphorus_mg_serving"),
+    note.phosphorus_mg_serving, if(note.nutrition_calculate_servings == true &&
+    note.nutrition_serving_g > 0 && note.phosphorus_mg_100g != null &&
+    note.phosphorus_mg_100g_qualifier == null && note.phosphorus_mg_serving_qualifier == null,
+    if(formula.phosphorus_mg_serving_calculated >= 1000,
+    formula.phosphorus_mg_serving_calculated.round(0),
+    if(formula.phosphorus_mg_serving_calculated >= 100,
+    formula.phosphorus_mg_serving_calculated.round(1),
+    if(formula.phosphorus_mg_serving_calculated >= 10,
+    formula.phosphorus_mg_serving_calculated.round(2),
+    if(formula.phosphorus_mg_serving_calculated >= 1,
+    formula.phosphorus_mg_serving_calculated.round(3),
+    if(formula.phosphorus_mg_serving_calculated >= 0.1,
+    formula.phosphorus_mg_serving_calculated.round(4),
+    if(formula.phosphorus_mg_serving_calculated >= 0.01,
+    formula.phosphorus_mg_serving_calculated.round(5),
+    if(formula.phosphorus_mg_serving_calculated >= 0.001,
+    formula.phosphorus_mg_serving_calculated.round(6),
+    if(formula.phosphorus_mg_serving_calculated >= 0.0001,
+    formula.phosphorus_mg_serving_calculated.round(7),
+    if(formula.phosphorus_mg_serving_calculated >= 0.00001,
+    formula.phosphorus_mg_serving_calculated.round(8),
+    if(formula.phosphorus_mg_serving_calculated >= 0.000001,
+    formula.phosphorus_mg_serving_calculated.round(9),
+    formula.phosphorus_mg_serving_calculated)))))))))), null)))
+  potassium_mg_serving_calculated: note.potassium_mg_100g * note.nutrition_serving_g / 100
+  potassium_mg_serving: if(formula.serving_override_stale && note.potassium_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("potassium_mg_serving"), note.potassium_mg_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.potassium_mg_100g != null && note.potassium_mg_100g_qualifier == null &&
+    note.potassium_mg_serving_qualifier == null, if(formula.potassium_mg_serving_calculated >=
+    1000, formula.potassium_mg_serving_calculated.round(0),
+    if(formula.potassium_mg_serving_calculated >= 100,
+    formula.potassium_mg_serving_calculated.round(1), if(formula.potassium_mg_serving_calculated
+    >= 10, formula.potassium_mg_serving_calculated.round(2),
+    if(formula.potassium_mg_serving_calculated >= 1,
+    formula.potassium_mg_serving_calculated.round(3), if(formula.potassium_mg_serving_calculated
+    >= 0.1, formula.potassium_mg_serving_calculated.round(4),
+    if(formula.potassium_mg_serving_calculated >= 0.01,
+    formula.potassium_mg_serving_calculated.round(5), if(formula.potassium_mg_serving_calculated
+    >= 0.001, formula.potassium_mg_serving_calculated.round(6),
+    if(formula.potassium_mg_serving_calculated >= 0.0001,
+    formula.potassium_mg_serving_calculated.round(7), if(formula.potassium_mg_serving_calculated
+    >= 0.00001, formula.potassium_mg_serving_calculated.round(8),
+    if(formula.potassium_mg_serving_calculated >= 0.000001,
+    formula.potassium_mg_serving_calculated.round(9),
+    formula.potassium_mg_serving_calculated)))))))))), null)))
+  sodium_mg_serving_calculated: note.sodium_mg_100g * note.nutrition_serving_g / 100
+  sodium_mg_serving: if(formula.serving_override_stale && note.sodium_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("sodium_mg_serving"), note.sodium_mg_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.sodium_mg_100g != null && note.sodium_mg_100g_qualifier == null &&
+    note.sodium_mg_serving_qualifier == null, if(formula.sodium_mg_serving_calculated >= 1000,
+    formula.sodium_mg_serving_calculated.round(0), if(formula.sodium_mg_serving_calculated >=
+    100, formula.sodium_mg_serving_calculated.round(1), if(formula.sodium_mg_serving_calculated
+    >= 10, formula.sodium_mg_serving_calculated.round(2), if(formula.sodium_mg_serving_calculated
+    >= 1, formula.sodium_mg_serving_calculated.round(3), if(formula.sodium_mg_serving_calculated
+    >= 0.1, formula.sodium_mg_serving_calculated.round(4),
+    if(formula.sodium_mg_serving_calculated >= 0.01,
+    formula.sodium_mg_serving_calculated.round(5), if(formula.sodium_mg_serving_calculated >=
+    0.001, formula.sodium_mg_serving_calculated.round(6), if(formula.sodium_mg_serving_calculated
+    >= 0.0001, formula.sodium_mg_serving_calculated.round(7),
+    if(formula.sodium_mg_serving_calculated >= 0.00001,
+    formula.sodium_mg_serving_calculated.round(8), if(formula.sodium_mg_serving_calculated >=
+    0.000001, formula.sodium_mg_serving_calculated.round(9),
+    formula.sodium_mg_serving_calculated)))))))))), null)))
+  zinc_mg_serving_calculated: note.zinc_mg_100g * note.nutrition_serving_g / 100
+  zinc_mg_serving: if(formula.serving_override_stale && note.zinc_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("zinc_mg_serving"), note.zinc_mg_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.zinc_mg_100g != null && note.zinc_mg_100g_qualifier == null &&
+    note.zinc_mg_serving_qualifier == null, if(formula.zinc_mg_serving_calculated >= 1000,
+    formula.zinc_mg_serving_calculated.round(0), if(formula.zinc_mg_serving_calculated >= 100,
+    formula.zinc_mg_serving_calculated.round(1), if(formula.zinc_mg_serving_calculated >= 10,
+    formula.zinc_mg_serving_calculated.round(2), if(formula.zinc_mg_serving_calculated >= 1,
+    formula.zinc_mg_serving_calculated.round(3), if(formula.zinc_mg_serving_calculated >= 0.1,
+    formula.zinc_mg_serving_calculated.round(4), if(formula.zinc_mg_serving_calculated >= 0.01,
+    formula.zinc_mg_serving_calculated.round(5), if(formula.zinc_mg_serving_calculated >= 0.001,
+    formula.zinc_mg_serving_calculated.round(6), if(formula.zinc_mg_serving_calculated >= 0.0001,
+    formula.zinc_mg_serving_calculated.round(7), if(formula.zinc_mg_serving_calculated >=
+    0.00001, formula.zinc_mg_serving_calculated.round(8), if(formula.zinc_mg_serving_calculated
+    >= 0.000001, formula.zinc_mg_serving_calculated.round(9),
+    formula.zinc_mg_serving_calculated)))))))))), null)))
+  copper_mg_serving_calculated: note.copper_mg_100g * note.nutrition_serving_g / 100
+  copper_mg_serving: if(formula.serving_override_stale && note.copper_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("copper_mg_serving"), note.copper_mg_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.copper_mg_100g != null && note.copper_mg_100g_qualifier == null &&
+    note.copper_mg_serving_qualifier == null, if(formula.copper_mg_serving_calculated >= 1000,
+    formula.copper_mg_serving_calculated.round(0), if(formula.copper_mg_serving_calculated >=
+    100, formula.copper_mg_serving_calculated.round(1), if(formula.copper_mg_serving_calculated
+    >= 10, formula.copper_mg_serving_calculated.round(2), if(formula.copper_mg_serving_calculated
+    >= 1, formula.copper_mg_serving_calculated.round(3), if(formula.copper_mg_serving_calculated
+    >= 0.1, formula.copper_mg_serving_calculated.round(4),
+    if(formula.copper_mg_serving_calculated >= 0.01,
+    formula.copper_mg_serving_calculated.round(5), if(formula.copper_mg_serving_calculated >=
+    0.001, formula.copper_mg_serving_calculated.round(6), if(formula.copper_mg_serving_calculated
+    >= 0.0001, formula.copper_mg_serving_calculated.round(7),
+    if(formula.copper_mg_serving_calculated >= 0.00001,
+    formula.copper_mg_serving_calculated.round(8), if(formula.copper_mg_serving_calculated >=
+    0.000001, formula.copper_mg_serving_calculated.round(9),
+    formula.copper_mg_serving_calculated)))))))))), null)))
+  manganese_mg_serving_calculated: note.manganese_mg_100g * note.nutrition_serving_g / 100
+  manganese_mg_serving: if(formula.serving_override_stale && note.manganese_mg_serving != null,
+    "Check serving weight", if(file.hasProperty("manganese_mg_serving"), note.manganese_mg_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.manganese_mg_100g != null && note.manganese_mg_100g_qualifier == null &&
+    note.manganese_mg_serving_qualifier == null, if(formula.manganese_mg_serving_calculated >=
+    1000, formula.manganese_mg_serving_calculated.round(0),
+    if(formula.manganese_mg_serving_calculated >= 100,
+    formula.manganese_mg_serving_calculated.round(1), if(formula.manganese_mg_serving_calculated
+    >= 10, formula.manganese_mg_serving_calculated.round(2),
+    if(formula.manganese_mg_serving_calculated >= 1,
+    formula.manganese_mg_serving_calculated.round(3), if(formula.manganese_mg_serving_calculated
+    >= 0.1, formula.manganese_mg_serving_calculated.round(4),
+    if(formula.manganese_mg_serving_calculated >= 0.01,
+    formula.manganese_mg_serving_calculated.round(5), if(formula.manganese_mg_serving_calculated
+    >= 0.001, formula.manganese_mg_serving_calculated.round(6),
+    if(formula.manganese_mg_serving_calculated >= 0.0001,
+    formula.manganese_mg_serving_calculated.round(7), if(formula.manganese_mg_serving_calculated
+    >= 0.00001, formula.manganese_mg_serving_calculated.round(8),
+    if(formula.manganese_mg_serving_calculated >= 0.000001,
+    formula.manganese_mg_serving_calculated.round(9),
+    formula.manganese_mg_serving_calculated)))))))))), null)))
+  selenium_ug_serving_calculated: note.selenium_ug_100g * note.nutrition_serving_g / 100
+  selenium_ug_serving: if(formula.serving_override_stale && note.selenium_ug_serving != null,
+    "Check serving weight", if(file.hasProperty("selenium_ug_serving"), note.selenium_ug_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.selenium_ug_100g != null && note.selenium_ug_100g_qualifier == null &&
+    note.selenium_ug_serving_qualifier == null, if(formula.selenium_ug_serving_calculated >=
+    1000, formula.selenium_ug_serving_calculated.round(0),
+    if(formula.selenium_ug_serving_calculated >= 100,
+    formula.selenium_ug_serving_calculated.round(1), if(formula.selenium_ug_serving_calculated >=
+    10, formula.selenium_ug_serving_calculated.round(2),
+    if(formula.selenium_ug_serving_calculated >= 1,
+    formula.selenium_ug_serving_calculated.round(3), if(formula.selenium_ug_serving_calculated >=
+    0.1, formula.selenium_ug_serving_calculated.round(4),
+    if(formula.selenium_ug_serving_calculated >= 0.01,
+    formula.selenium_ug_serving_calculated.round(5), if(formula.selenium_ug_serving_calculated >=
+    0.001, formula.selenium_ug_serving_calculated.round(6),
+    if(formula.selenium_ug_serving_calculated >= 0.0001,
+    formula.selenium_ug_serving_calculated.round(7), if(formula.selenium_ug_serving_calculated >=
+    0.00001, formula.selenium_ug_serving_calculated.round(8),
+    if(formula.selenium_ug_serving_calculated >= 0.000001,
+    formula.selenium_ug_serving_calculated.round(9),
+    formula.selenium_ug_serving_calculated)))))))))), null)))
+  iodine_ug_serving_calculated: note.iodine_ug_100g * note.nutrition_serving_g / 100
+  iodine_ug_serving: if(formula.serving_override_stale && note.iodine_ug_serving != null,
+    "Check serving weight", if(file.hasProperty("iodine_ug_serving"), note.iodine_ug_serving,
+    if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 &&
+    note.iodine_ug_100g != null && note.iodine_ug_100g_qualifier == null &&
+    note.iodine_ug_serving_qualifier == null, if(formula.iodine_ug_serving_calculated >= 1000,
+    formula.iodine_ug_serving_calculated.round(0), if(formula.iodine_ug_serving_calculated >=
+    100, formula.iodine_ug_serving_calculated.round(1), if(formula.iodine_ug_serving_calculated
+    >= 10, formula.iodine_ug_serving_calculated.round(2), if(formula.iodine_ug_serving_calculated
+    >= 1, formula.iodine_ug_serving_calculated.round(3), if(formula.iodine_ug_serving_calculated
+    >= 0.1, formula.iodine_ug_serving_calculated.round(4),
+    if(formula.iodine_ug_serving_calculated >= 0.01,
+    formula.iodine_ug_serving_calculated.round(5), if(formula.iodine_ug_serving_calculated >=
+    0.001, formula.iodine_ug_serving_calculated.round(6), if(formula.iodine_ug_serving_calculated
+    >= 0.0001, formula.iodine_ug_serving_calculated.round(7),
+    if(formula.iodine_ug_serving_calculated >= 0.00001,
+    formula.iodine_ug_serving_calculated.round(8), if(formula.iodine_ug_serving_calculated >=
+    0.000001, formula.iodine_ug_serving_calculated.round(9),
+    formula.iodine_ug_serving_calculated)))))))))), null)))
 properties:
   note.aip_review_status:
     displayName: AIP review
@@ -53,6 +1250,550 @@ properties:
     displayName: Fiber source override
   note.fat_g_100g_source:
     displayName: Fat source override
+  note.energy_kcal_100g_qualifier:
+    displayName: Calories / 100 g qualifier
+  note.energy_kcal_serving:
+    displayName: Calories / serving
+  note.protein_g_100g_qualifier:
+    displayName: Protein g / 100 g qualifier
+  note.protein_g_serving:
+    displayName: Protein g / serving
+  note.protein_g_serving_qualifier:
+    displayName: Protein g / serving qualifier
+  note.carbohydrate_g_100g:
+    displayName: Carbohydrate by difference g / 100 g
+  note.carbohydrate_g_100g_qualifier:
+    displayName: Carbohydrate by difference g / 100 g qualifier
+  note.carbohydrate_g_serving:
+    displayName: Carbohydrate by difference g / serving
+  note.carbohydrate_g_serving_qualifier:
+    displayName: Carbohydrate by difference g / serving qualifier
+  note.carbohydrate_g_100g_source:
+    displayName: Carbohydrate by difference g source override
+  note.fiber_g_100g_qualifier:
+    displayName: Fiber g / 100 g qualifier
+  note.fiber_g_serving:
+    displayName: Fiber g / serving
+  note.fiber_g_serving_qualifier:
+    displayName: Fiber g / serving qualifier
+  note.sugars_g_100g:
+    displayName: Total sugars g / 100 g
+  note.sugars_g_100g_qualifier:
+    displayName: Total sugars g / 100 g qualifier
+  note.sugars_g_serving:
+    displayName: Total sugars g / serving
+  note.sugars_g_serving_qualifier:
+    displayName: Total sugars g / serving qualifier
+  note.sugars_g_100g_source:
+    displayName: Total sugars g source override
+  note.added_sugars_g_100g:
+    displayName: Added sugars g / 100 g
+  note.added_sugars_g_100g_qualifier:
+    displayName: Added sugars g / 100 g qualifier
+  note.added_sugars_g_serving:
+    displayName: Added sugars g / serving
+  note.added_sugars_g_serving_qualifier:
+    displayName: Added sugars g / serving qualifier
+  note.added_sugars_g_100g_source:
+    displayName: Added sugars g source override
+  note.fat_g_100g_qualifier:
+    displayName: Total fat g / 100 g qualifier
+  note.fat_g_serving:
+    displayName: Total fat g / serving
+  note.fat_g_serving_qualifier:
+    displayName: Total fat g / serving qualifier
+  note.saturated_fat_g_100g:
+    displayName: Saturated fat g / 100 g
+  note.saturated_fat_g_100g_qualifier:
+    displayName: Saturated fat g / 100 g qualifier
+  note.saturated_fat_g_serving:
+    displayName: Saturated fat g / serving
+  note.saturated_fat_g_serving_qualifier:
+    displayName: Saturated fat g / serving qualifier
+  note.saturated_fat_g_100g_source:
+    displayName: Saturated fat g source override
+  note.monounsaturated_fat_g_100g:
+    displayName: Monounsaturated fat g / 100 g
+  note.monounsaturated_fat_g_100g_qualifier:
+    displayName: Monounsaturated fat g / 100 g qualifier
+  note.monounsaturated_fat_g_serving:
+    displayName: Monounsaturated fat g / serving
+  note.monounsaturated_fat_g_serving_qualifier:
+    displayName: Monounsaturated fat g / serving qualifier
+  note.monounsaturated_fat_g_100g_source:
+    displayName: Monounsaturated fat g source override
+  note.polyunsaturated_fat_g_100g:
+    displayName: Polyunsaturated fat g / 100 g
+  note.polyunsaturated_fat_g_100g_qualifier:
+    displayName: Polyunsaturated fat g / 100 g qualifier
+  note.polyunsaturated_fat_g_serving:
+    displayName: Polyunsaturated fat g / serving
+  note.polyunsaturated_fat_g_serving_qualifier:
+    displayName: Polyunsaturated fat g / serving qualifier
+  note.polyunsaturated_fat_g_100g_source:
+    displayName: Polyunsaturated fat g source override
+  note.cholesterol_mg_100g:
+    displayName: Cholesterol mg / 100 g
+  note.cholesterol_mg_100g_qualifier:
+    displayName: Cholesterol mg / 100 g qualifier
+  note.cholesterol_mg_serving:
+    displayName: Cholesterol mg / serving
+  note.cholesterol_mg_serving_qualifier:
+    displayName: Cholesterol mg / serving qualifier
+  note.cholesterol_mg_100g_source:
+    displayName: Cholesterol mg source override
+  note.ala_g_100g:
+    displayName: ALA g / 100 g
+  note.ala_g_100g_qualifier:
+    displayName: ALA g / 100 g qualifier
+  note.ala_g_serving:
+    displayName: ALA g / serving
+  note.ala_g_serving_qualifier:
+    displayName: ALA g / serving qualifier
+  note.ala_g_100g_source:
+    displayName: ALA g source override
+  note.epa_g_100g:
+    displayName: EPA g / 100 g
+  note.epa_g_100g_qualifier:
+    displayName: EPA g / 100 g qualifier
+  note.epa_g_serving:
+    displayName: EPA g / serving
+  note.epa_g_serving_qualifier:
+    displayName: EPA g / serving qualifier
+  note.epa_g_100g_source:
+    displayName: EPA g source override
+  note.dha_g_100g:
+    displayName: DHA g / 100 g
+  note.dha_g_100g_qualifier:
+    displayName: DHA g / 100 g qualifier
+  note.dha_g_serving:
+    displayName: DHA g / serving
+  note.dha_g_serving_qualifier:
+    displayName: DHA g / serving qualifier
+  note.dha_g_100g_source:
+    displayName: DHA g source override
+  note.vitamin_a_rae_ug_100g:
+    displayName: Vitamin A µg RAE / 100 g
+  note.vitamin_a_rae_ug_100g_qualifier:
+    displayName: Vitamin A µg RAE / 100 g qualifier
+  note.vitamin_a_rae_ug_serving:
+    displayName: Vitamin A µg RAE / serving
+  note.vitamin_a_rae_ug_serving_qualifier:
+    displayName: Vitamin A µg RAE / serving qualifier
+  note.vitamin_a_rae_ug_100g_source:
+    displayName: Vitamin A µg RAE source override
+  note.vitamin_c_mg_100g:
+    displayName: Vitamin C mg / 100 g
+  note.vitamin_c_mg_100g_qualifier:
+    displayName: Vitamin C mg / 100 g qualifier
+  note.vitamin_c_mg_serving:
+    displayName: Vitamin C mg / serving
+  note.vitamin_c_mg_serving_qualifier:
+    displayName: Vitamin C mg / serving qualifier
+  note.vitamin_c_mg_100g_source:
+    displayName: Vitamin C mg source override
+  note.vitamin_d_d2_d3_ug_100g:
+    displayName: Vitamin D D2+D3 µg / 100 g
+  note.vitamin_d_d2_d3_ug_100g_qualifier:
+    displayName: Vitamin D D2+D3 µg / 100 g qualifier
+  note.vitamin_d_d2_d3_ug_serving:
+    displayName: Vitamin D D2+D3 µg / serving
+  note.vitamin_d_d2_d3_ug_serving_qualifier:
+    displayName: Vitamin D D2+D3 µg / serving qualifier
+  note.vitamin_d_d2_d3_ug_100g_source:
+    displayName: Vitamin D D2+D3 µg source override
+  note.vitamin_e_alpha_tocopherol_mg_100g:
+    displayName: Vitamin E alpha-tocopherol mg / 100 g
+  note.vitamin_e_alpha_tocopherol_mg_100g_qualifier:
+    displayName: Vitamin E alpha-tocopherol mg / 100 g qualifier
+  note.vitamin_e_alpha_tocopherol_mg_serving:
+    displayName: Vitamin E alpha-tocopherol mg / serving
+  note.vitamin_e_alpha_tocopherol_mg_serving_qualifier:
+    displayName: Vitamin E alpha-tocopherol mg / serving qualifier
+  note.vitamin_e_alpha_tocopherol_mg_100g_source:
+    displayName: Vitamin E alpha-tocopherol mg source override
+  note.vitamin_k_phylloquinone_ug_100g:
+    displayName: Vitamin K phylloquinone µg / 100 g
+  note.vitamin_k_phylloquinone_ug_100g_qualifier:
+    displayName: Vitamin K phylloquinone µg / 100 g qualifier
+  note.vitamin_k_phylloquinone_ug_serving:
+    displayName: Vitamin K phylloquinone µg / serving
+  note.vitamin_k_phylloquinone_ug_serving_qualifier:
+    displayName: Vitamin K phylloquinone µg / serving qualifier
+  note.vitamin_k_phylloquinone_ug_100g_source:
+    displayName: Vitamin K phylloquinone µg source override
+  note.thiamin_b1_mg_100g:
+    displayName: Thiamin B1 mg / 100 g
+  note.thiamin_b1_mg_100g_qualifier:
+    displayName: Thiamin B1 mg / 100 g qualifier
+  note.thiamin_b1_mg_serving:
+    displayName: Thiamin B1 mg / serving
+  note.thiamin_b1_mg_serving_qualifier:
+    displayName: Thiamin B1 mg / serving qualifier
+  note.thiamin_b1_mg_100g_source:
+    displayName: Thiamin B1 mg source override
+  note.riboflavin_b2_mg_100g:
+    displayName: Riboflavin B2 mg / 100 g
+  note.riboflavin_b2_mg_100g_qualifier:
+    displayName: Riboflavin B2 mg / 100 g qualifier
+  note.riboflavin_b2_mg_serving:
+    displayName: Riboflavin B2 mg / serving
+  note.riboflavin_b2_mg_serving_qualifier:
+    displayName: Riboflavin B2 mg / serving qualifier
+  note.riboflavin_b2_mg_100g_source:
+    displayName: Riboflavin B2 mg source override
+  note.niacin_b3_mg_100g:
+    displayName: Niacin B3 mg / 100 g
+  note.niacin_b3_mg_100g_qualifier:
+    displayName: Niacin B3 mg / 100 g qualifier
+  note.niacin_b3_mg_serving:
+    displayName: Niacin B3 mg / serving
+  note.niacin_b3_mg_serving_qualifier:
+    displayName: Niacin B3 mg / serving qualifier
+  note.niacin_b3_mg_100g_source:
+    displayName: Niacin B3 mg source override
+  note.pantothenic_acid_b5_mg_100g:
+    displayName: Pantothenic acid B5 mg / 100 g
+  note.pantothenic_acid_b5_mg_100g_qualifier:
+    displayName: Pantothenic acid B5 mg / 100 g qualifier
+  note.pantothenic_acid_b5_mg_serving:
+    displayName: Pantothenic acid B5 mg / serving
+  note.pantothenic_acid_b5_mg_serving_qualifier:
+    displayName: Pantothenic acid B5 mg / serving qualifier
+  note.pantothenic_acid_b5_mg_100g_source:
+    displayName: Pantothenic acid B5 mg source override
+  note.vitamin_b6_mg_100g:
+    displayName: Vitamin B6 mg / 100 g
+  note.vitamin_b6_mg_100g_qualifier:
+    displayName: Vitamin B6 mg / 100 g qualifier
+  note.vitamin_b6_mg_serving:
+    displayName: Vitamin B6 mg / serving
+  note.vitamin_b6_mg_serving_qualifier:
+    displayName: Vitamin B6 mg / serving qualifier
+  note.vitamin_b6_mg_100g_source:
+    displayName: Vitamin B6 mg source override
+  note.folate_dfe_ug_100g:
+    displayName: Folate µg DFE / 100 g
+  note.folate_dfe_ug_100g_qualifier:
+    displayName: Folate µg DFE / 100 g qualifier
+  note.folate_dfe_ug_serving:
+    displayName: Folate µg DFE / serving
+  note.folate_dfe_ug_serving_qualifier:
+    displayName: Folate µg DFE / serving qualifier
+  note.folate_dfe_ug_100g_source:
+    displayName: Folate µg DFE source override
+  note.vitamin_b12_ug_100g:
+    displayName: Vitamin B12 µg / 100 g
+  note.vitamin_b12_ug_100g_qualifier:
+    displayName: Vitamin B12 µg / 100 g qualifier
+  note.vitamin_b12_ug_serving:
+    displayName: Vitamin B12 µg / serving
+  note.vitamin_b12_ug_serving_qualifier:
+    displayName: Vitamin B12 µg / serving qualifier
+  note.vitamin_b12_ug_100g_source:
+    displayName: Vitamin B12 µg source override
+  note.choline_mg_100g:
+    displayName: Choline mg / 100 g
+  note.choline_mg_100g_qualifier:
+    displayName: Choline mg / 100 g qualifier
+  note.choline_mg_serving:
+    displayName: Choline mg / serving
+  note.choline_mg_serving_qualifier:
+    displayName: Choline mg / serving qualifier
+  note.choline_mg_100g_source:
+    displayName: Choline mg source override
+  note.calcium_mg_100g:
+    displayName: Calcium mg / 100 g
+  note.calcium_mg_100g_qualifier:
+    displayName: Calcium mg / 100 g qualifier
+  note.calcium_mg_serving:
+    displayName: Calcium mg / serving
+  note.calcium_mg_serving_qualifier:
+    displayName: Calcium mg / serving qualifier
+  note.calcium_mg_100g_source:
+    displayName: Calcium mg source override
+  note.iron_mg_100g:
+    displayName: Iron mg / 100 g
+  note.iron_mg_100g_qualifier:
+    displayName: Iron mg / 100 g qualifier
+  note.iron_mg_serving:
+    displayName: Iron mg / serving
+  note.iron_mg_serving_qualifier:
+    displayName: Iron mg / serving qualifier
+  note.iron_mg_100g_source:
+    displayName: Iron mg source override
+  note.magnesium_mg_100g:
+    displayName: Magnesium mg / 100 g
+  note.magnesium_mg_100g_qualifier:
+    displayName: Magnesium mg / 100 g qualifier
+  note.magnesium_mg_serving:
+    displayName: Magnesium mg / serving
+  note.magnesium_mg_serving_qualifier:
+    displayName: Magnesium mg / serving qualifier
+  note.magnesium_mg_100g_source:
+    displayName: Magnesium mg source override
+  note.phosphorus_mg_100g:
+    displayName: Phosphorus mg / 100 g
+  note.phosphorus_mg_100g_qualifier:
+    displayName: Phosphorus mg / 100 g qualifier
+  note.phosphorus_mg_serving:
+    displayName: Phosphorus mg / serving
+  note.phosphorus_mg_serving_qualifier:
+    displayName: Phosphorus mg / serving qualifier
+  note.phosphorus_mg_100g_source:
+    displayName: Phosphorus mg source override
+  note.potassium_mg_100g:
+    displayName: Potassium mg / 100 g
+  note.potassium_mg_100g_qualifier:
+    displayName: Potassium mg / 100 g qualifier
+  note.potassium_mg_serving:
+    displayName: Potassium mg / serving
+  note.potassium_mg_serving_qualifier:
+    displayName: Potassium mg / serving qualifier
+  note.potassium_mg_100g_source:
+    displayName: Potassium mg source override
+  note.sodium_mg_100g:
+    displayName: Sodium mg / 100 g
+  note.sodium_mg_100g_qualifier:
+    displayName: Sodium mg / 100 g qualifier
+  note.sodium_mg_serving:
+    displayName: Sodium mg / serving
+  note.sodium_mg_serving_qualifier:
+    displayName: Sodium mg / serving qualifier
+  note.sodium_mg_100g_source:
+    displayName: Sodium mg source override
+  note.zinc_mg_100g:
+    displayName: Zinc mg / 100 g
+  note.zinc_mg_100g_qualifier:
+    displayName: Zinc mg / 100 g qualifier
+  note.zinc_mg_serving:
+    displayName: Zinc mg / serving
+  note.zinc_mg_serving_qualifier:
+    displayName: Zinc mg / serving qualifier
+  note.zinc_mg_100g_source:
+    displayName: Zinc mg source override
+  note.copper_mg_100g:
+    displayName: Copper mg / 100 g
+  note.copper_mg_100g_qualifier:
+    displayName: Copper mg / 100 g qualifier
+  note.copper_mg_serving:
+    displayName: Copper mg / serving
+  note.copper_mg_serving_qualifier:
+    displayName: Copper mg / serving qualifier
+  note.copper_mg_100g_source:
+    displayName: Copper mg source override
+  note.manganese_mg_100g:
+    displayName: Manganese mg / 100 g
+  note.manganese_mg_100g_qualifier:
+    displayName: Manganese mg / 100 g qualifier
+  note.manganese_mg_serving:
+    displayName: Manganese mg / serving
+  note.manganese_mg_serving_qualifier:
+    displayName: Manganese mg / serving qualifier
+  note.manganese_mg_100g_source:
+    displayName: Manganese mg source override
+  note.selenium_ug_100g:
+    displayName: Selenium µg / 100 g
+  note.selenium_ug_100g_qualifier:
+    displayName: Selenium µg / 100 g qualifier
+  note.selenium_ug_serving:
+    displayName: Selenium µg / serving
+  note.selenium_ug_serving_qualifier:
+    displayName: Selenium µg / serving qualifier
+  note.selenium_ug_100g_source:
+    displayName: Selenium µg source override
+  note.iodine_ug_100g:
+    displayName: Iodine µg / 100 g
+  note.iodine_ug_100g_qualifier:
+    displayName: Iodine µg / 100 g qualifier
+  note.iodine_ug_serving:
+    displayName: Iodine µg / serving
+  note.iodine_ug_serving_qualifier:
+    displayName: Iodine µg / serving qualifier
+  note.iodine_ug_100g_source:
+    displayName: Iodine µg source override
+  note.water_g_100g:
+    displayName: Water g / 100 g
+  note.water_g_100g_qualifier:
+    displayName: Water g / 100 g qualifier
+  note.water_g_serving:
+    displayName: Water g / serving
+  note.water_g_serving_qualifier:
+    displayName: Water g / serving qualifier
+  note.energy_atwater_general_kcal_100g:
+    displayName: Alternative Atwater general kcal / 100 g
+  note.energy_atwater_general_kcal_serving:
+    displayName: Alternative Atwater general kcal / serving
+  note.folate_total_ug_100g:
+    displayName: Total folate µg (not DFE) / 100 g
+  note.folate_total_ug_serving:
+    displayName: Total folate µg (not DFE) / serving
+  note.carbohydrate_label_g_100g:
+    displayName: Label carbohydrate g / 100 g
+  note.carbohydrate_label_g_100g_qualifier:
+    displayName: Label carbohydrate g / 100 g qualifier
+  note.carbohydrate_label_g_serving:
+    displayName: Label carbohydrate g / serving
+  note.carbohydrate_label_g_serving_qualifier:
+    displayName: Label carbohydrate g / serving qualifier
+  note.carbohydrate_unspecified_g_100g:
+    displayName: Carbohydrate g (unspecified definition) / 100 g
+  note.carbohydrate_unspecified_g_100g_qualifier:
+    displayName: Carbohydrate g (unspecified definition) / 100 g qualifier
+  note.carbohydrate_unspecified_g_serving:
+    displayName: Carbohydrate g (unspecified definition) / serving
+  note.carbohydrate_unspecified_g_serving_qualifier:
+    displayName: Carbohydrate g (unspecified definition) / serving qualifier
+  note.carbohydrate_uk_label_g_100g:
+    displayName: UK label carbohydrate g / 100 g
+  note.carbohydrate_uk_label_g_serving:
+    displayName: UK label carbohydrate g / serving
+  note.salt_label_g_100g:
+    displayName: Label salt g / 100 g
+  note.salt_label_g_serving:
+    displayName: Label salt g / serving
+  note.xylitol_g_100g:
+    displayName: Declared xylitol g / 100 g
+  note.xylitol_g_serving:
+    displayName: Declared xylitol g / serving
+  note.mannitol_g_100g:
+    displayName: Declared mannitol g / 100 g
+  note.mannitol_g_serving:
+    displayName: Declared mannitol g / serving
+  note.carbohydrate_cofid_g_100g:
+    displayName: CoFID carbohydrate g / 100 g
+  note.carbohydrate_cofid_g_100g_qualifier:
+    displayName: CoFID carbohydrate g / 100 g qualifier
+  note.carbohydrate_cofid_g_serving:
+    displayName: CoFID carbohydrate g / serving
+  note.carbohydrate_cofid_g_serving_qualifier:
+    displayName: CoFID carbohydrate g / serving qualifier
+  note.vitamin_a_re_ug_100g:
+    displayName: Vitamin A µg RE (not RAE) / 100 g
+  note.vitamin_a_re_ug_serving:
+    displayName: Vitamin A µg RE (not RAE) / serving
+  note.vitamin_d_cofid_ug_100g:
+    displayName: CoFID total vitamin D µg / 100 g
+  note.vitamin_d_cofid_ug_serving:
+    displayName: CoFID total vitamin D µg / serving
+  note.vitamin_e_equivalents_mg_100g:
+    displayName: Vitamin E equivalents mg / 100 g
+  note.vitamin_e_equivalents_mg_100g_qualifier:
+    displayName: Vitamin E equivalents mg / 100 g qualifier
+  note.vitamin_e_equivalents_mg_serving:
+    displayName: Vitamin E equivalents mg / serving
+  note.vitamin_e_equivalents_mg_serving_qualifier:
+    displayName: Vitamin E equivalents mg / serving qualifier
+  note.pantothenate_calcium_mg_100g:
+    displayName: Calcium D-pantothenate mg / 100 g
+  note.pantothenate_calcium_mg_serving:
+    displayName: Calcium D-pantothenate mg / serving
+  note.nutrition_serving_g:
+    displayName: Reference serving g
+  note.nutrition_serving_ml:
+    displayName: Reference serving mL
+  formula.energy_kcal_serving:
+    displayName: Calories / serving
+  formula.protein_g_serving:
+    displayName: Protein g / serving
+  formula.carbohydrate_g_serving:
+    displayName: Carbohydrate by difference g / serving
+  formula.fiber_g_serving:
+    displayName: Fiber g / serving
+  formula.sugars_g_serving:
+    displayName: Total sugars g / serving
+  formula.added_sugars_g_serving:
+    displayName: Added sugars g / serving
+  formula.fat_g_serving:
+    displayName: Total fat g / serving
+  formula.water_g_serving:
+    displayName: Water g / serving
+  formula.carbohydrate_label_g_serving:
+    displayName: Label carbohydrate g / serving
+  formula.carbohydrate_unspecified_g_serving:
+    displayName: Carbohydrate g (unspecified definition) / serving
+  formula.carbohydrate_uk_label_g_serving:
+    displayName: UK label carbohydrate g / serving
+  formula.carbohydrate_cofid_g_serving:
+    displayName: CoFID carbohydrate g / serving
+  formula.salt_label_g_serving:
+    displayName: Label salt g / serving
+  formula.xylitol_g_serving:
+    displayName: Declared xylitol g / serving
+  formula.mannitol_g_serving:
+    displayName: Declared mannitol g / serving
+  formula.saturated_fat_g_serving:
+    displayName: Saturated fat g / serving
+  formula.monounsaturated_fat_g_serving:
+    displayName: Monounsaturated fat g / serving
+  formula.polyunsaturated_fat_g_serving:
+    displayName: Polyunsaturated fat g / serving
+  formula.cholesterol_mg_serving:
+    displayName: Cholesterol mg / serving
+  formula.ala_g_serving:
+    displayName: ALA g / serving
+  formula.epa_g_serving:
+    displayName: EPA g / serving
+  formula.dha_g_serving:
+    displayName: DHA g / serving
+  formula.vitamin_a_rae_ug_serving:
+    displayName: Vitamin A µg RAE / serving
+  formula.vitamin_c_mg_serving:
+    displayName: Vitamin C mg / serving
+  formula.vitamin_d_d2_d3_ug_serving:
+    displayName: Vitamin D D2+D3 µg / serving
+  formula.vitamin_e_alpha_tocopherol_mg_serving:
+    displayName: Vitamin E alpha-tocopherol mg / serving
+  formula.vitamin_k_phylloquinone_ug_serving:
+    displayName: Vitamin K phylloquinone µg / serving
+  formula.thiamin_b1_mg_serving:
+    displayName: Thiamin B1 mg / serving
+  formula.riboflavin_b2_mg_serving:
+    displayName: Riboflavin B2 mg / serving
+  formula.niacin_b3_mg_serving:
+    displayName: Niacin B3 mg / serving
+  formula.pantothenic_acid_b5_mg_serving:
+    displayName: Pantothenic acid B5 mg / serving
+  formula.vitamin_b6_mg_serving:
+    displayName: Vitamin B6 mg / serving
+  formula.folate_dfe_ug_serving:
+    displayName: Folate µg DFE / serving
+  formula.vitamin_b12_ug_serving:
+    displayName: Vitamin B12 µg / serving
+  formula.choline_mg_serving:
+    displayName: Choline mg / serving
+  formula.folate_total_ug_serving:
+    displayName: Total folate µg (not DFE) / serving
+  formula.vitamin_a_re_ug_serving:
+    displayName: Vitamin A µg RE (not RAE) / serving
+  formula.vitamin_d_cofid_ug_serving:
+    displayName: CoFID total vitamin D µg / serving
+  formula.vitamin_e_equivalents_mg_serving:
+    displayName: Vitamin E equivalents mg / serving
+  formula.pantothenate_calcium_mg_serving:
+    displayName: Calcium D-pantothenate mg / serving
+  formula.calcium_mg_serving:
+    displayName: Calcium mg / serving
+  formula.iron_mg_serving:
+    displayName: Iron mg / serving
+  formula.magnesium_mg_serving:
+    displayName: Magnesium mg / serving
+  formula.phosphorus_mg_serving:
+    displayName: Phosphorus mg / serving
+  formula.potassium_mg_serving:
+    displayName: Potassium mg / serving
+  formula.sodium_mg_serving:
+    displayName: Sodium mg / serving
+  formula.zinc_mg_serving:
+    displayName: Zinc mg / serving
+  formula.copper_mg_serving:
+    displayName: Copper mg / serving
+  formula.manganese_mg_serving:
+    displayName: Manganese mg / serving
+  formula.selenium_ug_serving:
+    displayName: Selenium µg / serving
+  formula.iodine_ug_serving:
+    displayName: Iodine µg / serving
 views:
   - type: table
     name: Ingredients
@@ -95,15 +1836,19 @@ views:
       - nutrition_profile_type
       - nutrition_publication_date
       - nutrition_record_id
-      - nutrition_reviewed_on
-      - nutrition_serving_ml
-      - nutrition_serving_g
-      - nutrition_source
-      - protein_g_100g_source
-      - tags
       - title
       - type
+      - tags
+      - nutrition_serving_ml
+      - nutrition_serving_g
+      - nutrition_reviewed_on
+      - nutrition_source
+      - protein_g_100g_source
     sort:
+      - property: nutrition_publication_date
+        direction: ASC
+      - property: energy_kcal_100g_source
+        direction: ASC
       - property: aip_modified_status
         direction: ASC
       - property: aip_core_status
@@ -274,6 +2019,97 @@ views:
       - protein_g_100g
       - fiber_g_100g
       - fat_g_100g
+      - energy_kcal_100g_qualifier
+      - protein_g_100g_qualifier
+      - carbohydrate_g_100g
+      - carbohydrate_g_100g_qualifier
+      - fiber_g_100g_qualifier
+      - sugars_g_100g
+      - sugars_g_100g_qualifier
+      - added_sugars_g_100g
+      - added_sugars_g_100g_qualifier
+      - fat_g_100g_qualifier
+      - saturated_fat_g_100g
+      - saturated_fat_g_100g_qualifier
+      - monounsaturated_fat_g_100g
+      - monounsaturated_fat_g_100g_qualifier
+      - polyunsaturated_fat_g_100g
+      - polyunsaturated_fat_g_100g_qualifier
+      - cholesterol_mg_100g
+      - cholesterol_mg_100g_qualifier
+      - ala_g_100g
+      - ala_g_100g_qualifier
+      - epa_g_100g
+      - epa_g_100g_qualifier
+      - dha_g_100g
+      - dha_g_100g_qualifier
+      - vitamin_a_rae_ug_100g
+      - vitamin_a_rae_ug_100g_qualifier
+      - vitamin_c_mg_100g
+      - vitamin_c_mg_100g_qualifier
+      - vitamin_d_d2_d3_ug_100g
+      - vitamin_d_d2_d3_ug_100g_qualifier
+      - vitamin_e_alpha_tocopherol_mg_100g
+      - vitamin_e_alpha_tocopherol_mg_100g_qualifier
+      - vitamin_k_phylloquinone_ug_100g
+      - vitamin_k_phylloquinone_ug_100g_qualifier
+      - thiamin_b1_mg_100g
+      - thiamin_b1_mg_100g_qualifier
+      - riboflavin_b2_mg_100g
+      - riboflavin_b2_mg_100g_qualifier
+      - niacin_b3_mg_100g
+      - niacin_b3_mg_100g_qualifier
+      - pantothenic_acid_b5_mg_100g
+      - pantothenic_acid_b5_mg_100g_qualifier
+      - vitamin_b6_mg_100g
+      - vitamin_b6_mg_100g_qualifier
+      - folate_dfe_ug_100g
+      - folate_dfe_ug_100g_qualifier
+      - vitamin_b12_ug_100g
+      - vitamin_b12_ug_100g_qualifier
+      - choline_mg_100g
+      - choline_mg_100g_qualifier
+      - calcium_mg_100g
+      - calcium_mg_100g_qualifier
+      - iron_mg_100g
+      - iron_mg_100g_qualifier
+      - magnesium_mg_100g
+      - magnesium_mg_100g_qualifier
+      - phosphorus_mg_100g
+      - phosphorus_mg_100g_qualifier
+      - potassium_mg_100g
+      - potassium_mg_100g_qualifier
+      - sodium_mg_100g
+      - sodium_mg_100g_qualifier
+      - zinc_mg_100g
+      - zinc_mg_100g_qualifier
+      - copper_mg_100g
+      - copper_mg_100g_qualifier
+      - manganese_mg_100g
+      - manganese_mg_100g_qualifier
+      - selenium_ug_100g
+      - selenium_ug_100g_qualifier
+      - iodine_ug_100g
+      - iodine_ug_100g_qualifier
+      - water_g_100g
+      - water_g_100g_qualifier
+      - energy_atwater_general_kcal_100g
+      - folate_total_ug_100g
+      - carbohydrate_label_g_100g
+      - carbohydrate_label_g_100g_qualifier
+      - carbohydrate_unspecified_g_100g
+      - carbohydrate_unspecified_g_100g_qualifier
+      - carbohydrate_uk_label_g_100g
+      - salt_label_g_100g
+      - xylitol_g_100g
+      - mannitol_g_100g
+      - carbohydrate_cofid_g_100g
+      - carbohydrate_cofid_g_100g_qualifier
+      - vitamin_a_re_ug_100g
+      - vitamin_d_cofid_ug_100g
+      - vitamin_e_equivalents_mg_100g
+      - vitamin_e_equivalents_mg_100g_qualifier
+      - pantothenate_calcium_mg_100g
     sort:
       - property: file.name
         direction: ASC
@@ -291,6 +2127,131 @@ views:
       - fiber_g_100g_source
       - fat_g_100g
       - fat_g_100g_source
+      - energy_kcal_100g_qualifier
+      - protein_g_100g_qualifier
+      - carbohydrate_g_100g
+      - carbohydrate_g_100g_qualifier
+      - carbohydrate_g_100g_source
+      - fiber_g_100g_qualifier
+      - sugars_g_100g
+      - sugars_g_100g_qualifier
+      - sugars_g_100g_source
+      - added_sugars_g_100g
+      - added_sugars_g_100g_qualifier
+      - added_sugars_g_100g_source
+      - fat_g_100g_qualifier
+      - saturated_fat_g_100g
+      - saturated_fat_g_100g_qualifier
+      - saturated_fat_g_100g_source
+      - monounsaturated_fat_g_100g
+      - monounsaturated_fat_g_100g_qualifier
+      - monounsaturated_fat_g_100g_source
+      - polyunsaturated_fat_g_100g
+      - polyunsaturated_fat_g_100g_qualifier
+      - polyunsaturated_fat_g_100g_source
+      - cholesterol_mg_100g
+      - cholesterol_mg_100g_qualifier
+      - cholesterol_mg_100g_source
+      - ala_g_100g
+      - ala_g_100g_qualifier
+      - ala_g_100g_source
+      - epa_g_100g
+      - epa_g_100g_qualifier
+      - epa_g_100g_source
+      - dha_g_100g
+      - dha_g_100g_qualifier
+      - dha_g_100g_source
+      - vitamin_a_rae_ug_100g
+      - vitamin_a_rae_ug_100g_qualifier
+      - vitamin_a_rae_ug_100g_source
+      - vitamin_c_mg_100g
+      - vitamin_c_mg_100g_qualifier
+      - vitamin_c_mg_100g_source
+      - vitamin_d_d2_d3_ug_100g
+      - vitamin_d_d2_d3_ug_100g_qualifier
+      - vitamin_d_d2_d3_ug_100g_source
+      - vitamin_e_alpha_tocopherol_mg_100g
+      - vitamin_e_alpha_tocopherol_mg_100g_qualifier
+      - vitamin_e_alpha_tocopherol_mg_100g_source
+      - vitamin_k_phylloquinone_ug_100g
+      - vitamin_k_phylloquinone_ug_100g_qualifier
+      - vitamin_k_phylloquinone_ug_100g_source
+      - thiamin_b1_mg_100g
+      - thiamin_b1_mg_100g_qualifier
+      - thiamin_b1_mg_100g_source
+      - riboflavin_b2_mg_100g
+      - riboflavin_b2_mg_100g_qualifier
+      - riboflavin_b2_mg_100g_source
+      - niacin_b3_mg_100g
+      - niacin_b3_mg_100g_qualifier
+      - niacin_b3_mg_100g_source
+      - pantothenic_acid_b5_mg_100g
+      - pantothenic_acid_b5_mg_100g_qualifier
+      - pantothenic_acid_b5_mg_100g_source
+      - vitamin_b6_mg_100g
+      - vitamin_b6_mg_100g_qualifier
+      - vitamin_b6_mg_100g_source
+      - folate_dfe_ug_100g
+      - folate_dfe_ug_100g_qualifier
+      - folate_dfe_ug_100g_source
+      - vitamin_b12_ug_100g
+      - vitamin_b12_ug_100g_qualifier
+      - vitamin_b12_ug_100g_source
+      - choline_mg_100g
+      - choline_mg_100g_qualifier
+      - choline_mg_100g_source
+      - calcium_mg_100g
+      - calcium_mg_100g_qualifier
+      - calcium_mg_100g_source
+      - iron_mg_100g
+      - iron_mg_100g_qualifier
+      - iron_mg_100g_source
+      - magnesium_mg_100g
+      - magnesium_mg_100g_qualifier
+      - magnesium_mg_100g_source
+      - phosphorus_mg_100g
+      - phosphorus_mg_100g_qualifier
+      - phosphorus_mg_100g_source
+      - potassium_mg_100g
+      - potassium_mg_100g_qualifier
+      - potassium_mg_100g_source
+      - sodium_mg_100g
+      - sodium_mg_100g_qualifier
+      - sodium_mg_100g_source
+      - zinc_mg_100g
+      - zinc_mg_100g_qualifier
+      - zinc_mg_100g_source
+      - copper_mg_100g
+      - copper_mg_100g_qualifier
+      - copper_mg_100g_source
+      - manganese_mg_100g
+      - manganese_mg_100g_qualifier
+      - manganese_mg_100g_source
+      - selenium_ug_100g
+      - selenium_ug_100g_qualifier
+      - selenium_ug_100g_source
+      - iodine_ug_100g
+      - iodine_ug_100g_qualifier
+      - iodine_ug_100g_source
+      - water_g_100g
+      - water_g_100g_qualifier
+      - energy_atwater_general_kcal_100g
+      - folate_total_ug_100g
+      - carbohydrate_label_g_100g
+      - carbohydrate_label_g_100g_qualifier
+      - carbohydrate_unspecified_g_100g
+      - carbohydrate_unspecified_g_100g_qualifier
+      - carbohydrate_uk_label_g_100g
+      - salt_label_g_100g
+      - xylitol_g_100g
+      - mannitol_g_100g
+      - carbohydrate_cofid_g_100g
+      - carbohydrate_cofid_g_100g_qualifier
+      - vitamin_a_re_ug_100g
+      - vitamin_d_cofid_ug_100g
+      - vitamin_e_equivalents_mg_100g
+      - vitamin_e_equivalents_mg_100g_qualifier
+      - pantothenate_calcium_mg_100g
     sort:
       - property: file.name
         direction: ASC
@@ -636,5 +2597,268 @@ views:
     sort:
       - property: aip_core_status
         direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Macros and Sugars / 100 g
+    order:
+      - formula.ingredient
+      - nutrition_form
+      - energy_kcal_100g
+      - energy_kcal_100g_qualifier
+      - protein_g_100g
+      - protein_g_100g_qualifier
+      - carbohydrate_g_100g
+      - carbohydrate_g_100g_qualifier
+      - fiber_g_100g
+      - fiber_g_100g_qualifier
+      - sugars_g_100g
+      - sugars_g_100g_qualifier
+      - added_sugars_g_100g
+      - added_sugars_g_100g_qualifier
+      - fat_g_100g
+      - fat_g_100g_qualifier
+      - water_g_100g
+      - water_g_100g_qualifier
+      - carbohydrate_label_g_100g
+      - carbohydrate_label_g_100g_qualifier
+      - carbohydrate_unspecified_g_100g
+      - carbohydrate_unspecified_g_100g_qualifier
+      - carbohydrate_uk_label_g_100g
+      - carbohydrate_cofid_g_100g
+      - carbohydrate_cofid_g_100g_qualifier
+      - salt_label_g_100g
+      - xylitol_g_100g
+      - mannitol_g_100g
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Macros and Sugars / Serving
+    order:
+      - formula.ingredient
+      - nutrition_form
+      - nutrition_serving_g
+      - nutrition_serving_ml
+      - formula.energy_kcal_serving
+      - formula.protein_g_serving
+      - protein_g_serving_qualifier
+      - formula.carbohydrate_g_serving
+      - carbohydrate_g_serving_qualifier
+      - formula.fiber_g_serving
+      - fiber_g_serving_qualifier
+      - formula.sugars_g_serving
+      - sugars_g_serving_qualifier
+      - formula.added_sugars_g_serving
+      - added_sugars_g_serving_qualifier
+      - formula.fat_g_serving
+      - fat_g_serving_qualifier
+      - formula.water_g_serving
+      - water_g_serving_qualifier
+      - formula.carbohydrate_label_g_serving
+      - carbohydrate_label_g_serving_qualifier
+      - formula.carbohydrate_unspecified_g_serving
+      - carbohydrate_unspecified_g_serving_qualifier
+      - formula.carbohydrate_uk_label_g_serving
+      - formula.carbohydrate_cofid_g_serving
+      - carbohydrate_cofid_g_serving_qualifier
+      - formula.salt_label_g_serving
+      - formula.xylitol_g_serving
+      - formula.mannitol_g_serving
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Fats / 100 g
+    order:
+      - formula.ingredient
+      - nutrition_form
+      - fat_g_100g
+      - fat_g_100g_qualifier
+      - saturated_fat_g_100g
+      - saturated_fat_g_100g_qualifier
+      - monounsaturated_fat_g_100g
+      - monounsaturated_fat_g_100g_qualifier
+      - polyunsaturated_fat_g_100g
+      - polyunsaturated_fat_g_100g_qualifier
+      - cholesterol_mg_100g
+      - cholesterol_mg_100g_qualifier
+      - ala_g_100g
+      - ala_g_100g_qualifier
+      - epa_g_100g
+      - epa_g_100g_qualifier
+      - dha_g_100g
+      - dha_g_100g_qualifier
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Fats / Serving
+    order:
+      - formula.ingredient
+      - nutrition_form
+      - nutrition_serving_g
+      - nutrition_serving_ml
+      - formula.fat_g_serving
+      - fat_g_serving_qualifier
+      - formula.saturated_fat_g_serving
+      - saturated_fat_g_serving_qualifier
+      - formula.monounsaturated_fat_g_serving
+      - monounsaturated_fat_g_serving_qualifier
+      - formula.polyunsaturated_fat_g_serving
+      - polyunsaturated_fat_g_serving_qualifier
+      - formula.cholesterol_mg_serving
+      - cholesterol_mg_serving_qualifier
+      - formula.ala_g_serving
+      - ala_g_serving_qualifier
+      - formula.epa_g_serving
+      - epa_g_serving_qualifier
+      - formula.dha_g_serving
+      - dha_g_serving_qualifier
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Vitamins / 100 g
+    order:
+      - formula.ingredient
+      - nutrition_form
+      - vitamin_a_rae_ug_100g
+      - vitamin_a_rae_ug_100g_qualifier
+      - vitamin_c_mg_100g
+      - vitamin_c_mg_100g_qualifier
+      - vitamin_d_d2_d3_ug_100g
+      - vitamin_d_d2_d3_ug_100g_qualifier
+      - vitamin_e_alpha_tocopherol_mg_100g
+      - vitamin_e_alpha_tocopherol_mg_100g_qualifier
+      - vitamin_k_phylloquinone_ug_100g
+      - vitamin_k_phylloquinone_ug_100g_qualifier
+      - thiamin_b1_mg_100g
+      - thiamin_b1_mg_100g_qualifier
+      - riboflavin_b2_mg_100g
+      - riboflavin_b2_mg_100g_qualifier
+      - niacin_b3_mg_100g
+      - niacin_b3_mg_100g_qualifier
+      - pantothenic_acid_b5_mg_100g
+      - pantothenic_acid_b5_mg_100g_qualifier
+      - vitamin_b6_mg_100g
+      - vitamin_b6_mg_100g_qualifier
+      - folate_dfe_ug_100g
+      - folate_dfe_ug_100g_qualifier
+      - vitamin_b12_ug_100g
+      - vitamin_b12_ug_100g_qualifier
+      - choline_mg_100g
+      - choline_mg_100g_qualifier
+      - folate_total_ug_100g
+      - vitamin_a_re_ug_100g
+      - vitamin_d_cofid_ug_100g
+      - vitamin_e_equivalents_mg_100g
+      - vitamin_e_equivalents_mg_100g_qualifier
+      - pantothenate_calcium_mg_100g
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Vitamins / Serving
+    order:
+      - formula.ingredient
+      - nutrition_form
+      - nutrition_serving_g
+      - nutrition_serving_ml
+      - formula.vitamin_a_rae_ug_serving
+      - vitamin_a_rae_ug_serving_qualifier
+      - formula.vitamin_c_mg_serving
+      - vitamin_c_mg_serving_qualifier
+      - formula.vitamin_d_d2_d3_ug_serving
+      - vitamin_d_d2_d3_ug_serving_qualifier
+      - formula.vitamin_e_alpha_tocopherol_mg_serving
+      - vitamin_e_alpha_tocopherol_mg_serving_qualifier
+      - formula.vitamin_k_phylloquinone_ug_serving
+      - vitamin_k_phylloquinone_ug_serving_qualifier
+      - formula.thiamin_b1_mg_serving
+      - thiamin_b1_mg_serving_qualifier
+      - formula.riboflavin_b2_mg_serving
+      - riboflavin_b2_mg_serving_qualifier
+      - formula.niacin_b3_mg_serving
+      - niacin_b3_mg_serving_qualifier
+      - formula.pantothenic_acid_b5_mg_serving
+      - pantothenic_acid_b5_mg_serving_qualifier
+      - formula.vitamin_b6_mg_serving
+      - vitamin_b6_mg_serving_qualifier
+      - formula.folate_dfe_ug_serving
+      - folate_dfe_ug_serving_qualifier
+      - formula.vitamin_b12_ug_serving
+      - vitamin_b12_ug_serving_qualifier
+      - formula.choline_mg_serving
+      - choline_mg_serving_qualifier
+      - formula.folate_total_ug_serving
+      - formula.vitamin_a_re_ug_serving
+      - formula.vitamin_d_cofid_ug_serving
+      - formula.vitamin_e_equivalents_mg_serving
+      - vitamin_e_equivalents_mg_serving_qualifier
+      - formula.pantothenate_calcium_mg_serving
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Minerals / 100 g
+    order:
+      - formula.ingredient
+      - nutrition_form
+      - calcium_mg_100g
+      - calcium_mg_100g_qualifier
+      - iron_mg_100g
+      - iron_mg_100g_qualifier
+      - magnesium_mg_100g
+      - magnesium_mg_100g_qualifier
+      - phosphorus_mg_100g
+      - phosphorus_mg_100g_qualifier
+      - potassium_mg_100g
+      - potassium_mg_100g_qualifier
+      - sodium_mg_100g
+      - sodium_mg_100g_qualifier
+      - zinc_mg_100g
+      - zinc_mg_100g_qualifier
+      - copper_mg_100g
+      - copper_mg_100g_qualifier
+      - manganese_mg_100g
+      - manganese_mg_100g_qualifier
+      - selenium_ug_100g
+      - selenium_ug_100g_qualifier
+      - iodine_ug_100g
+      - iodine_ug_100g_qualifier
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Minerals / Serving
+    order:
+      - formula.ingredient
+      - nutrition_form
+      - nutrition_serving_g
+      - nutrition_serving_ml
+      - formula.calcium_mg_serving
+      - calcium_mg_serving_qualifier
+      - formula.iron_mg_serving
+      - iron_mg_serving_qualifier
+      - formula.magnesium_mg_serving
+      - magnesium_mg_serving_qualifier
+      - formula.phosphorus_mg_serving
+      - phosphorus_mg_serving_qualifier
+      - formula.potassium_mg_serving
+      - potassium_mg_serving_qualifier
+      - formula.sodium_mg_serving
+      - sodium_mg_serving_qualifier
+      - formula.zinc_mg_serving
+      - zinc_mg_serving_qualifier
+      - formula.copper_mg_serving
+      - copper_mg_serving_qualifier
+      - formula.manganese_mg_serving
+      - manganese_mg_serving_qualifier
+      - formula.selenium_ug_serving
+      - selenium_ug_serving_qualifier
+      - formula.iodine_ug_serving
+      - iodine_ug_serving_qualifier
+    sort:
       - property: file.name
         direction: ASC

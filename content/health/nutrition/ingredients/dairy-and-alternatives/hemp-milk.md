@@ -17,6 +17,72 @@ tags:
 aliases:
   - "health/nutrition/ingredients/hemp-milk"
 aip_core_status: excluded
+energy_kcal_serving: 60
+protein_g_serving: 3
+carbohydrate_label_g_serving: 1
+fiber_g_serving: 0
+sugars_g_serving: null
+sugars_g_serving_qualifier: <1
+added_sugars_g_serving: 0
+fat_g_serving: 5
+saturated_fat_g_serving: 0.5
+monounsaturated_fat_g_serving: null
+monounsaturated_fat_g_serving_qualifier: Not reported
+polyunsaturated_fat_g_serving: null
+polyunsaturated_fat_g_serving_qualifier: Not reported
+cholesterol_mg_serving: 0
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_serving: null
+epa_g_serving_qualifier: Not reported
+dha_g_serving: null
+dha_g_serving_qualifier: Not reported
+vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving_qualifier: Not reported
+vitamin_c_mg_serving: null
+vitamin_c_mg_serving_qualifier: Not reported
+vitamin_d_d2_d3_ug_serving: 2
+vitamin_e_alpha_tocopherol_mg_serving: null
+vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
+vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+thiamin_b1_mg_serving: null
+thiamin_b1_mg_serving_qualifier: Not reported
+riboflavin_b2_mg_serving: null
+riboflavin_b2_mg_serving_qualifier: Not reported
+niacin_b3_mg_serving: null
+niacin_b3_mg_serving_qualifier: Not reported
+pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving_qualifier: Not reported
+vitamin_b6_mg_serving: null
+vitamin_b6_mg_serving_qualifier: Not reported
+folate_dfe_ug_serving: null
+folate_dfe_ug_serving_qualifier: Not reported
+vitamin_b12_ug_serving: null
+vitamin_b12_ug_serving_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_serving: 290
+iron_mg_serving: 1.4
+magnesium_mg_serving: 50
+phosphorus_mg_serving: null
+phosphorus_mg_serving_qualifier: Not reported
+potassium_mg_serving: 90
+sodium_mg_serving: 120
+zinc_mg_serving: null
+zinc_mg_serving_qualifier: Not reported
+copper_mg_serving: null
+copper_mg_serving_qualifier: Not reported
+manganese_mg_serving: null
+manganese_mg_serving_qualifier: Not reported
+selenium_ug_serving: null
+selenium_ug_serving_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_serving: null
+water_g_serving_qualifier: Not reported
+carbohydrate_label_g_label: Total carbohydrate (g), label
+nutrition_table_basis: Per 1 cup (240 mL), label
 ---
 
 Unsweetened beverage reference; separate from [[health/nutrition/ingredients/seeds/hemp|hemp seeds]].
@@ -27,47 +93,7 @@ Unsweetened beverage reference; separate from [[health/nutrition/ingredients/see
 
 No serving mass or density was established, so no per-100-g values are calculated. Rounded label zeros and the `<1 g` sugar qualifier are retained. Unlisted nutrients remain `Not reported`; the ALA marketing claim is not converted to a numeric amount.
 
-| Nutrient | Per 1 cup (240 mL), label |
-| --- | --- |
-| Energy (kcal) | 60 |
-| Protein (g) | 3 |
-| Total carbohydrate (g), label | 1 |
-| Dietary fiber (g) | 0 |
-| Total sugars (g) | <1 |
-| Added sugars (g) | 0 |
-| Total fat (g) | 5 |
-| Saturated fat (g) | 0.5 |
-| Monounsaturated fat (g) | Not reported |
-| Polyunsaturated fat (g) | Not reported |
-| Cholesterol (mg) | 0 |
-| ALA (g) | Not reported |
-| EPA (g) | Not reported |
-| DHA (g) | Not reported |
-| Vitamin A (µg RAE) | Not reported |
-| Vitamin C (mg) | Not reported |
-| Vitamin D, D2 + D3 (µg) | 2 |
-| Vitamin E, alpha-tocopherol (mg) | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported |
-| Thiamin/B1 (mg) | Not reported |
-| Riboflavin/B2 (mg) | Not reported |
-| Niacin/B3 (mg) | Not reported |
-| Pantothenic acid/B5 (mg) | Not reported |
-| Vitamin B6 (mg) | Not reported |
-| Folate (µg DFE) | Not reported |
-| Vitamin B12 (µg) | Not reported |
-| Choline (mg) | Not reported |
-| Calcium (mg) | 290 |
-| Iron (mg) | 1.4 |
-| Magnesium (mg) | 50 |
-| Phosphorus (mg) | Not reported |
-| Potassium (mg) | 90 |
-| Sodium (mg) | 120 |
-| Zinc (mg) | Not reported |
-| Copper (mg) | Not reported |
-| Manganese (mg) | Not reported |
-| Selenium (µg) | Not reported |
-| Iodine (µg) | Not reported |
-| Water (g) | Not reported |
+![[health/nutrition/nutrients/Nutrients.base#Serving Only]]
 
 ## Source comparisons and disagreements
 

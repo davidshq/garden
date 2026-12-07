@@ -16,6 +16,7 @@ nutrition_source: "https://fdc.nal.usda.gov/food-details/168412/nutrients"
 nutrition_checked_on: "2026-12-06"
 nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
 nutrition_serving_g: 50
+nutrition_calculate_servings: true
 energy_kcal_100g: 17.0
 protein_g_100g: 1.25
 fiber_g_100g: 3.1
@@ -24,6 +25,52 @@ tags:
   - nutrition
 aip_core_status: allowed
 smoothie_status: candidate
+carbohydrate_g_100g: 3.35
+sugars_g_100g: 0.25
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.048
+monounsaturated_fat_g_100g: 0.004
+polyunsaturated_fat_g_100g: 0.087
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 108
+vitamin_c_mg_100g: 6.5
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.44
+vitamin_k_phylloquinone_ug_100g: 231
+thiamin_b1_mg_100g: 0.08
+riboflavin_b2_mg_100g: 0.075
+niacin_b3_mg_100g: 0.4
+pantothenic_acid_b5_mg_100g: 0.9
+vitamin_b6_mg_100g: 0.02
+folate_dfe_ug_100g: 142
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 16.8
+calcium_mg_100g: 52
+iron_mg_100g: 0.83
+magnesium_mg_100g: 15
+phosphorus_mg_100g: 28
+potassium_mg_100g: 314
+sodium_mg_100g: 22
+zinc_mg_100g: 0.79
+copper_mg_100g: 0.099
+manganese_mg_100g: 0.42
+selenium_ug_100g: 0.2
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 93.8
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 cup, chopped (50 g), calculated
 ---
 
 Raw endive reference. USDA lists ½ cup chopped as 25 g; the 1-cup column doubles that weight. This is separate from [[health/nutrition/ingredients/vegetables/chicory|chicory]].
@@ -34,47 +81,7 @@ Raw endive reference. USDA lists ½ cup chopped as 25 g; the 1-cup column double
 
 Values are per 100 g edible food; serving values are calculated from the unrounded source amounts. Missing entries are `Not reported`; a reported zero is retained. Unspecified 18:3 is not treated as ALA. See [[health/nutrition/nutrition-methodology|nutrition methodology]].
 
-| Nutrient | Per 100 g | Per 1 cup, chopped (50 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 17 | 8.5 |
-| Protein (g) | 1.25 | 0.625 |
-| Total carbohydrate, by difference (g) | 3.35 | 1.675 |
-| Dietary fiber (g) | 3.1 | 1.55 |
-| Total sugars (g) | 0.25 | 0.125 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.2 | 0.1 |
-| Saturated fat (g) | 0.048 | 0.024 |
-| Monounsaturated fat (g) | 0.004 | 0.002 |
-| Polyunsaturated fat (g) | 0.087 | 0.0435 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 108 | 54 |
-| Vitamin C (mg) | 6.5 | 3.25 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.44 | 0.22 |
-| Vitamin K, phylloquinone (µg) | 231 | 115.5 |
-| Thiamin/B1 (mg) | 0.08 | 0.04 |
-| Riboflavin/B2 (mg) | 0.075 | 0.0375 |
-| Niacin/B3 (mg) | 0.4 | 0.2 |
-| Pantothenic acid/B5 (mg) | 0.9 | 0.45 |
-| Vitamin B6 (mg) | 0.02 | 0.01 |
-| Folate (µg DFE) | 142 | 71 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 16.8 | 8.4 |
-| Calcium (mg) | 52 | 26 |
-| Iron (mg) | 0.83 | 0.415 |
-| Magnesium (mg) | 15 | 7.5 |
-| Phosphorus (mg) | 28 | 14 |
-| Potassium (mg) | 314 | 157 |
-| Sodium (mg) | 22 | 11 |
-| Zinc (mg) | 0.79 | 0.395 |
-| Copper (mg) | 0.099 | 0.0495 |
-| Manganese (mg) | 0.42 | 0.21 |
-| Selenium (µg) | 0.2 | 0.1 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 93.8 | 46.9 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Source comparisons and disagreements
 

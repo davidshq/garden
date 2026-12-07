@@ -17,6 +17,8 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/173044/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 55
+nutrition_serving_override_g: 55
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 68
 protein_g_100g: 2.55
@@ -32,6 +34,55 @@ aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/guava
 smoothie_status: candidate
+carbohydrate_g_100g: 14.3
+sugars_g_100g: 8.92
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.272
+monounsaturated_fat_g_100g: 0.087
+polyunsaturated_fat_g_100g: 0.401
+polyunsaturated_fat_g_serving: 0.2205
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 31
+vitamin_c_mg_100g: 228
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.73
+vitamin_k_phylloquinone_ug_100g: 2.6
+thiamin_b1_mg_100g: 0.067
+riboflavin_b2_mg_100g: 0.04
+niacin_b3_mg_100g: 1.08
+pantothenic_acid_b5_mg_100g: 0.451
+pantothenic_acid_b5_mg_serving: 0.248
+vitamin_b6_mg_100g: 0.11
+folate_dfe_ug_100g: 49
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 7.6
+calcium_mg_100g: 18
+iron_mg_100g: 0.26
+magnesium_mg_100g: 22
+phosphorus_mg_100g: 40
+potassium_mg_100g: 417
+potassium_mg_serving: 229.3
+sodium_mg_100g: 2
+zinc_mg_100g: 0.23
+copper_mg_100g: 0.23
+manganese_mg_100g: 0.15
+selenium_ug_100g: 0.6
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 80.8
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1  fruit, without refuse (USDA record) (55 g), calculated
 ---
 
 ## Nutrients
@@ -42,47 +93,7 @@ Source: [USDA FoodData Central 173044](https://fdc.nal.usda.gov/food-details/173
 
 Serving: 1  fruit, without refuse (USDA record), **55 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 1  fruit, without refuse (USDA record) (55 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 68 | 37.4 |
-| Protein (g) | 2.55 | 1.403 |
-| Total carbohydrate, by difference (g) | 14.3 | 7.865 |
-| Dietary fiber (g) | 5.4 | 2.97 |
-| Total sugars (g) | 8.92 | 4.906 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.95 | 0.5225 |
-| Saturated fat (g) | 0.272 | 0.1496 |
-| Monounsaturated fat (g) | 0.087 | 0.04785 |
-| Polyunsaturated fat (g) | 0.401 | 0.2205 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 31 | 17.05 |
-| Vitamin C (mg) | 228 | 125.4 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.73 | 0.4015 |
-| Vitamin K, phylloquinone (µg) | 2.6 | 1.43 |
-| Thiamin/B1 (mg) | 0.067 | 0.03685 |
-| Riboflavin/B2 (mg) | 0.04 | 0.022 |
-| Niacin/B3 (mg) | 1.08 | 0.594 |
-| Pantothenic acid/B5 (mg) | 0.451 | 0.248 |
-| Vitamin B6 (mg) | 0.11 | 0.0605 |
-| Folate (µg DFE) | 49 | 26.95 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 7.6 | 4.18 |
-| Calcium (mg) | 18 | 9.9 |
-| Iron (mg) | 0.26 | 0.143 |
-| Magnesium (mg) | 22 | 12.1 |
-| Phosphorus (mg) | 40 | 22 |
-| Potassium (mg) | 417 | 229.3 |
-| Sodium (mg) | 2 | 1.1 |
-| Zinc (mg) | 0.23 | 0.1265 |
-| Copper (mg) | 0.23 | 0.1265 |
-| Manganese (mg) | 0.15 | 0.0825 |
-| Selenium (µg) | 0.6 | 0.33 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 80.8 | 44.44 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Source comparisons and disagreements
 

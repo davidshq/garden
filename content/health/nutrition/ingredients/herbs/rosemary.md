@@ -17,6 +17,8 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/173473/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 1.7
+nutrition_serving_override_g: 1.7
+nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 energy_kcal_100g: 131
 protein_g_100g: 3.31
@@ -37,6 +39,66 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/rosemary
 smoothie_status: candidate
+carbohydrate_g_100g: 20.7
+sugars_g_100g: 0.4
+sugars_g_100g_source: AFCD F007716
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F007716
+saturated_fat_g_100g: 2.84
+monounsaturated_fat_g_100g: 1.16
+polyunsaturated_fat_g_100g: 0.901
+cholesterol_mg_100g: 0
+ala_g_100g: 0.4
+ala_g_100g_source: AFCD F007716
+epa_g_100g: 0
+epa_g_100g_source: AFCD F007716
+dha_g_100g: 0
+dha_g_100g_source: AFCD F007716
+vitamin_a_rae_ug_100g: 146
+vitamin_c_mg_100g: 21.8
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.9
+vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F007716
+vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
+vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+thiamin_b1_mg_100g: 0.036
+riboflavin_b2_mg_100g: 0.152
+niacin_b3_mg_100g: 0.912
+pantothenic_acid_b5_mg_100g: 0.804
+vitamin_b6_mg_100g: 0.336
+folate_dfe_ug_100g: 109
+vitamin_b12_ug_100g: 0
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 317
+iron_mg_100g: 6.65
+iron_mg_serving: 0.113
+magnesium_mg_100g: 91
+phosphorus_mg_100g: 66
+potassium_mg_100g: 668
+sodium_mg_100g: 26
+zinc_mg_100g: 0.93
+copper_mg_100g: 0.301
+manganese_mg_100g: 0.96
+selenium_ug_100g: 1
+selenium_ug_100g_source: COFID 13-892
+iodine_ug_100g: 6.6
+iodine_ug_100g_source: AFCD F007716
+water_g_100g: 67.8
+sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+dha_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+selenium_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 tbsp (USDA record) (1.7 g), calculated
 ---
 
 ## Nutrients
@@ -47,52 +109,14 @@ Source: [USDA FoodData Central 173473](https://fdc.nal.usda.gov/food-details/173
 
 Serving: 1 tbsp (USDA record), **1.7 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 1 tbsp (USDA record) (1.7 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 131 | 2.227 |
-| Protein (g) | 3.31 | 0.05627 |
-| Total carbohydrate, by difference (g) | 20.7 | 0.3519 |
-| Dietary fiber (g) | 14.1 | 0.2397 |
-| Total sugars (g)[^nutrient-gap-afcd-F007716] | 0.4 | 0.0068 |
-| Added sugars (g)[^nutrient-gap-afcd-F007716] | 0 | 0 |
-| Total fat (g) | 5.86 | 0.09962 |
-| Saturated fat (g) | 2.84 | 0.04828 |
-| Monounsaturated fat (g) | 1.16 | 0.01972 |
-| Polyunsaturated fat (g) | 0.901 | 0.01532 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F007716] | 0.4 | 0.0068 |
-| EPA (g)[^nutrient-gap-afcd-F007716] | 0 | 0 |
-| DHA (g)[^nutrient-gap-afcd-F007716] | 0 | 0 |
-| Vitamin A (µg RAE) | 146 | 2.482 |
-| Vitamin C (mg) | 21.8 | 0.3706 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-afcd-F007716] | 0.9 | 0.0153 |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | 0.036 | 0.000612 |
-| Riboflavin/B2 (mg) | 0.152 | 0.002584 |
-| Niacin/B3 (mg) | 0.912 | 0.0155 |
-| Pantothenic acid/B5 (mg) | 0.804 | 0.01367 |
-| Vitamin B6 (mg) | 0.336 | 0.005712 |
-| Folate (µg DFE) | 109 | 1.853 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 317 | 5.389 |
-| Iron (mg) | 6.65 | 0.113 |
-| Magnesium (mg) | 91 | 1.547 |
-| Phosphorus (mg) | 66 | 1.122 |
-| Potassium (mg) | 668 | 11.36 |
-| Sodium (mg) | 26 | 0.442 |
-| Zinc (mg) | 0.93 | 0.01581 |
-| Copper (mg) | 0.301 | 0.005117 |
-| Manganese (mg) | 0.96 | 0.01632 |
-| Selenium (µg)[^nutrient-gap-cofid-13-892] | 1 | 0.017 |
-| Iodine (µg)[^nutrient-gap-afcd-F007716] | 6.6 | 0.1122 |
-| Water (g) | 67.8 | 1.153 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F007716], [^nutrient-gap-cofid-13-892].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F007716]: [AFCD F007716](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Rosemary, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-cofid-13-892]: [COFID 13-892](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Rosemary, fresh; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

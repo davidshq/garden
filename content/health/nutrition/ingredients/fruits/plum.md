@@ -17,6 +17,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/169949/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 151
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 46
 protein_g_100g: 0.7
@@ -37,6 +38,52 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/plum
 smoothie_status: candidate
+carbohydrate_g_100g: 11.4
+sugars_g_100g: 9.92
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F006832
+saturated_fat_g_100g: 0.017
+monounsaturated_fat_g_100g: 0.134
+polyunsaturated_fat_g_100g: 0.044
+cholesterol_mg_100g: 0
+ala_g_100g: 0
+ala_g_100g_source: AFCD F006832
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 17
+vitamin_c_mg_100g: 9.5
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.26
+vitamin_k_phylloquinone_ug_100g: 6.4
+thiamin_b1_mg_100g: 0.028
+riboflavin_b2_mg_100g: 0.026
+niacin_b3_mg_100g: 0.417
+pantothenic_acid_b5_mg_100g: 0.135
+vitamin_b6_mg_100g: 0.029
+folate_dfe_ug_100g: 5
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 1.9
+calcium_mg_100g: 6
+iron_mg_100g: 0.17
+magnesium_mg_100g: 7
+phosphorus_mg_100g: 16
+potassium_mg_100g: 157
+sodium_mg_100g: 0
+zinc_mg_100g: 0.1
+copper_mg_100g: 0.057
+manganese_mg_100g: 0.052
+selenium_ug_100g: 0
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Trace (CoFID)
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Trace (CoFID)
+iodine_ug_100g_source: COFID 14-372
+water_g_100g: 87.2
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1  NLEA serving (USDA record) (151 g), calculated
 ---
 
 ## Nutrients
@@ -47,52 +94,14 @@ Source: [USDA FoodData Central 169949](https://fdc.nal.usda.gov/food-details/169
 
 Serving: 1  NLEA serving (USDA record), **151 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 1  NLEA serving (USDA record) (151 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 46 | 69.46 |
-| Protein (g) | 0.7 | 1.057 |
-| Total carbohydrate, by difference (g) | 11.4 | 17.21 |
-| Dietary fiber (g) | 1.4 | 2.114 |
-| Total sugars (g) | 9.92 | 14.98 |
-| Added sugars (g)[^nutrient-gap-afcd-F006832] | 0 | 0 |
-| Total fat (g) | 0.28 | 0.4228 |
-| Saturated fat (g) | 0.017 | 0.02567 |
-| Monounsaturated fat (g) | 0.134 | 0.2023 |
-| Polyunsaturated fat (g) | 0.044 | 0.06644 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F006832] | 0 | 0 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 17 | 25.67 |
-| Vitamin C (mg) | 9.5 | 14.35 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.26 | 0.3926 |
-| Vitamin K, phylloquinone (µg) | 6.4 | 9.664 |
-| Thiamin/B1 (mg) | 0.028 | 0.04228 |
-| Riboflavin/B2 (mg) | 0.026 | 0.03926 |
-| Niacin/B3 (mg) | 0.417 | 0.6297 |
-| Pantothenic acid/B5 (mg) | 0.135 | 0.2039 |
-| Vitamin B6 (mg) | 0.029 | 0.04379 |
-| Folate (µg DFE) | 5 | 7.55 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 1.9 | 2.869 |
-| Calcium (mg) | 6 | 9.06 |
-| Iron (mg) | 0.17 | 0.2567 |
-| Magnesium (mg) | 7 | 10.57 |
-| Phosphorus (mg) | 16 | 24.16 |
-| Potassium (mg) | 157 | 237.1 |
-| Sodium (mg) | 0 | 0 |
-| Zinc (mg) | 0.1 | 0.151 |
-| Copper (mg) | 0.057 | 0.08607 |
-| Manganese (mg) | 0.052 | 0.07852 |
-| Selenium (µg) | 0 | 0 |
-| Iodine (µg)[^nutrient-gap-cofid-14-372] | Trace (CoFID) | Trace (CoFID) |
-| Water (g) | 87.2 | 131.7 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F006832], [^nutrient-gap-cofid-14-372].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F006832]: [AFCD F006832](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Plum, unpeeled, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-cofid-14-372]: [COFID 14-372](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Plums, dessert, flesh and skin, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

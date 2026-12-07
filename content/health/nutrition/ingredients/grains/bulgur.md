@@ -16,6 +16,8 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2710820/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 45
+nutrition_serving_override_g: 45
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 nutrition_fdc_id: 2710820
@@ -39,6 +41,93 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/bulgur
 
+carbohydrate_g_100g: 75.9
+sugars_g_100g: 0.41
+sugars_g_100g_source: USDA 170688
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F001929
+saturated_fat_g_100g: 0.232
+saturated_fat_g_100g_source: USDA 170688
+monounsaturated_fat_g_100g: 0.173
+monounsaturated_fat_g_100g_source: USDA 170688
+polyunsaturated_fat_g_100g: 0.541
+polyunsaturated_fat_g_100g_source: USDA 170688
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 170688
+ala_g_100g: 0.05
+ala_g_100g_source: AFCD F001929
+epa_g_100g: 0
+epa_g_100g_source: USDA 170688
+dha_g_100g: 0
+dha_g_100g_source: USDA 170688
+vitamin_a_rae_ug_100g: 0
+vitamin_a_rae_ug_100g_source: USDA 170688
+vitamin_c_mg_100g: 0
+vitamin_c_mg_100g_source: USDA 170688
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 170688
+vitamin_e_alpha_tocopherol_mg_100g: 0.06
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 170688
+vitamin_k_phylloquinone_ug_100g: 1.9
+vitamin_k_phylloquinone_ug_100g_source: USDA 170688
+thiamin_b1_mg_100g: 0.226
+riboflavin_b2_mg_100g: 0.115
+riboflavin_b2_mg_100g_source: USDA 170688
+niacin_b3_mg_100g: 5.18
+pantothenic_acid_b5_mg_100g: 1.04
+pantothenic_acid_b5_mg_100g_source: USDA 170688
+vitamin_b6_mg_100g: 0.223
+vitamin_b6_mg_serving: 0.1003
+folate_dfe_ug_100g: 27
+folate_dfe_ug_100g_source: USDA 170688
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 170688
+choline_mg_100g: 28.1
+choline_mg_serving: 12.64
+choline_mg_100g_source: USDA 170688
+calcium_mg_100g: 34.1
+iron_mg_100g: 2.62
+magnesium_mg_100g: 119
+phosphorus_mg_100g: 312
+potassium_mg_100g: 358
+sodium_mg_100g: 2.18
+zinc_mg_100g: 2.15
+copper_mg_100g: 0.377
+copper_mg_serving: 0.1696
+manganese_mg_100g: 2.64
+selenium_ug_100g: 2.3
+selenium_ug_100g_source: USDA 170688
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Trace (CoFID)
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Trace (CoFID)
+iodine_ug_100g_source: COFID 11-904
+water_g_100g: 8.48
+energy_atwater_general_kcal_100g: 372
+energy_kcal_label: Energy, Atwater specific factors (kcal)
+sugars_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+saturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+monounsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+polyunsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+cholesterol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+dha_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+vitamin_a_rae_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+vitamin_c_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+vitamin_d_d2_d3_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+vitamin_k_phylloquinone_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+riboflavin_b2_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+pantothenic_acid_b5_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+selenium_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrients
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per USDA reference amount (45 g), calculated
 ---
 
 ## Nutrients
@@ -49,53 +138,14 @@ Source: [USDA 2710820](https://fdc.nal.usda.gov/food-details/2710820/nutrients),
 
 Serving: USDA reference amount, **45 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per USDA reference amount (45 g), calculated |
-| --- | --- | --- |
-| Energy, Atwater specific factors (kcal) | 349 | 157.1 |
-| Protein (g) | 11.8 | 5.31 |
-| Total carbohydrate, by difference (g) | 75.9 | 34.16 |
-| Dietary fiber (g) | 11.7 | 5.265 |
-| Total sugars (g)[^nutrient-gap-usda-170688] | 0.41 | 0.1845 |
-| Added sugars (g)[^nutrient-gap-afcd-F001929] | 0 | 0 |
-| Total fat (g) | 2.42 | 1.089 |
-| Saturated fat (g)[^nutrient-gap-usda-170688] | 0.232 | 0.1044 |
-| Monounsaturated fat (g)[^nutrient-gap-usda-170688] | 0.173 | 0.07785 |
-| Polyunsaturated fat (g)[^nutrient-gap-usda-170688] | 0.541 | 0.2435 |
-| Cholesterol (mg)[^nutrient-gap-usda-170688] | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F001929] | 0.05 | 0.0225 |
-| EPA (g)[^nutrient-gap-usda-170688] | 0 | 0 |
-| DHA (g)[^nutrient-gap-usda-170688] | 0 | 0 |
-| Vitamin A (µg RAE)[^nutrient-gap-usda-170688] | 0 | 0 |
-| Vitamin C (mg)[^nutrient-gap-usda-170688] | 0 | 0 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-170688] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-170688] | 0.06 | 0.027 |
-| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-170688] | 1.9 | 0.855 |
-| Thiamin/B1 (mg) | 0.226 | 0.1017 |
-| Riboflavin/B2 (mg)[^nutrient-gap-usda-170688] | 0.115 | 0.05175 |
-| Niacin/B3 (mg) | 5.18 | 2.331 |
-| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-170688] | 1.04 | 0.468 |
-| Vitamin B6 (mg) | 0.223 | 0.1003 |
-| Folate (µg DFE)[^nutrient-gap-usda-170688] | 27 | 12.15 |
-| Vitamin B12 (µg)[^nutrient-gap-usda-170688] | 0 | 0 |
-| Choline (mg)[^nutrient-gap-usda-170688] | 28.1 | 12.64 |
-| Calcium (mg) | 34.1 | 15.35 |
-| Iron (mg) | 2.62 | 1.179 |
-| Magnesium (mg) | 119 | 53.55 |
-| Phosphorus (mg) | 312 | 140.4 |
-| Potassium (mg) | 358 | 161.1 |
-| Sodium (mg) | 2.18 | 0.981 |
-| Zinc (mg) | 2.15 | 0.9675 |
-| Copper (mg) | 0.377 | 0.1696 |
-| Manganese (mg) | 2.64 | 1.188 |
-| Selenium (µg)[^nutrient-gap-usda-170688] | 2.3 | 1.035 |
-| Iodine (µg)[^nutrient-gap-cofid-11-904] | Trace (CoFID) | Trace (CoFID) |
-| Water (g) | 8.48 | 3.816 |
-| Energy, Atwater general factors (kcal; alternative) | 372 | 167.4 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-170688], [^nutrient-gap-afcd-F001929], [^nutrient-gap-cofid-11-904].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-usda-170688]: [USDA 170688](https://fdc.nal.usda.gov/food-details/170688/nutrients), Bulgur, dry; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-afcd-F001929]: [AFCD F001929](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Bulgur, uncooked; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

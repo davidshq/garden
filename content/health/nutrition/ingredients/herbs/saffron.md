@@ -17,6 +17,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170934/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 0.7
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 310
 protein_g_100g: 11.4
@@ -34,6 +35,66 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/saffron
 smoothie_status: candidate
+carbohydrate_g_100g: 65.4
+sugars_g_100g: 42.4
+sugars_g_100g_source: COFID 13-852
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 1.59
+monounsaturated_fat_g_100g: 0.429
+polyunsaturated_fat_g_100g: 2.07
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 27
+vitamin_c_mg_100g: 80.8
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: null
+vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_serving: null
+vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
+vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
+vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+thiamin_b1_mg_100g: 0.115
+riboflavin_b2_mg_100g: 0.267
+niacin_b3_mg_100g: 1.46
+pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g_qualifier: Not reported
+pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving_qualifier: Not reported
+vitamin_b6_mg_100g: 1.01
+folate_dfe_ug_100g: 93
+vitamin_b12_ug_100g: 0
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 111
+iron_mg_100g: 11.1
+magnesium_mg_100g: 264
+phosphorus_mg_100g: 252
+potassium_mg_100g: 1720
+sodium_mg_100g: 148
+zinc_mg_100g: 1.09
+copper_mg_100g: 0.328
+manganese_mg_100g: 28.4
+selenium_ug_100g: 5.6
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 11.9
+sugars_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 tsp (USDA record) (0.7 g), calculated
 ---
 
 ## Nutrients
@@ -44,52 +105,14 @@ Source: [USDA FoodData Central 170934](https://fdc.nal.usda.gov/food-details/170
 
 Serving: 1 tsp (USDA record), **0.7 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 1 tsp (USDA record) (0.7 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 310 | 2.17 |
-| Protein (g) | 11.4 | 0.0798 |
-| Total carbohydrate, by difference (g) | 65.4 | 0.4578 |
-| Dietary fiber (g) | 3.9 | 0.0273 |
-| Total sugars (g)[^nutrient-gap-cofid-13-852] | 42.4 | 0.2968 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 5.85 | 0.04095 |
-| Saturated fat (g) | 1.59 | 0.01113 |
-| Monounsaturated fat (g) | 0.429 | 0.003003 |
-| Polyunsaturated fat (g) | 2.07 | 0.01449 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 27 | 0.189 |
-| Vitamin C (mg) | 80.8 | 0.5656 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | 0.115 | 0.000805 |
-| Riboflavin/B2 (mg) | 0.267 | 0.001869 |
-| Niacin/B3 (mg) | 1.46 | 0.01022 |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | 1.01 | 0.00707 |
-| Folate (µg DFE) | 93 | 0.651 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 111 | 0.777 |
-| Iron (mg) | 11.1 | 0.0777 |
-| Magnesium (mg) | 264 | 1.848 |
-| Phosphorus (mg) | 252 | 1.764 |
-| Potassium (mg) | 1720 | 12.04 |
-| Sodium (mg) | 148 | 1.036 |
-| Zinc (mg) | 1.09 | 0.00763 |
-| Copper (mg) | 0.328 | 0.002296 |
-| Manganese (mg) | 28.4 | 0.1988 |
-| Selenium (µg) | 5.6 | 0.0392 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 11.9 | 0.0833 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-cofid-13-852].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-cofid-13-852]: [COFID 13-852](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Saffron; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

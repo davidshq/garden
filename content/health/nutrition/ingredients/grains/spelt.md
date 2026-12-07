@@ -16,6 +16,7 @@ nutrition_dataset: "SR Legacy; April 2018"
 nutrition_source: https://fdc.nal.usda.gov/food-details/169745/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 174.0
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
 nutrition_fdc_id: 169745
@@ -40,6 +41,56 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/spelt
+carbohydrate_g_100g: 70.2
+sugars_g_100g: 6.82
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F008745
+saturated_fat_g_100g: 0.406
+monounsaturated_fat_g_100g: 0.445
+polyunsaturated_fat_g_100g: 1.26
+cholesterol_mg_100g: 0
+ala_g_100g: 0.065
+epa_g_100g: 0
+epa_g_100g_source: AFCD F008745
+dha_g_100g: 0
+dha_g_100g_source: AFCD F008745
+vitamin_a_rae_ug_100g: 0
+vitamin_c_mg_100g: 0
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: AFCD F008745
+vitamin_e_alpha_tocopherol_mg_100g: 0.79
+vitamin_k_phylloquinone_ug_100g: 3.6
+thiamin_b1_mg_100g: 0.364
+riboflavin_b2_mg_100g: 0.113
+niacin_b3_mg_100g: 6.84
+pantothenic_acid_b5_mg_100g: 1.07
+vitamin_b6_mg_100g: 0.23
+folate_dfe_ug_100g: 45
+vitamin_b12_ug_100g: 0
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 27
+iron_mg_100g: 4.44
+magnesium_mg_100g: 136
+phosphorus_mg_100g: 401
+potassium_mg_100g: 388
+sodium_mg_100g: 8
+zinc_mg_100g: 3.28
+copper_mg_100g: 0.511
+manganese_mg_100g: 2.98
+selenium_ug_100g: 11.7
+iodine_ug_100g: 1.3
+iodine_ug_100g_source: AFCD F008745
+water_g_100g: 11
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+dha_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+vitamin_d_d2_d3_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 cup (174 g), calculated
 ---
 
 ## Nutrients
@@ -50,52 +101,14 @@ Source: [USDA 169745](https://fdc.nal.usda.gov/food-details/169745/nutrients), S
 
 Serving: 1 cup, **174 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 cup (174 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 338 | 588.1 |
-| Protein (g) | 14.6 | 25.4 |
-| Total carbohydrate, by difference (g) | 70.2 | 122.1 |
-| Dietary fiber (g) | 10.7 | 18.62 |
-| Total sugars (g) | 6.82 | 11.87 |
-| Added sugars (g)[^nutrient-gap-afcd-F008745] | 0 | 0 |
-| Total fat (g) | 2.43 | 4.228 |
-| Saturated fat (g) | 0.406 | 0.7064 |
-| Monounsaturated fat (g) | 0.445 | 0.7743 |
-| Polyunsaturated fat (g) | 1.26 | 2.192 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | 0.065 | 0.1131 |
-| EPA (g)[^nutrient-gap-afcd-F008745] | 0 | 0 |
-| DHA (g)[^nutrient-gap-afcd-F008745] | 0 | 0 |
-| Vitamin A (µg RAE) | 0 | 0 |
-| Vitamin C (mg) | 0 | 0 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-afcd-F008745] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.79 | 1.375 |
-| Vitamin K, phylloquinone (µg) | 3.6 | 6.264 |
-| Thiamin/B1 (mg) | 0.364 | 0.6334 |
-| Riboflavin/B2 (mg) | 0.113 | 0.1966 |
-| Niacin/B3 (mg) | 6.84 | 11.9 |
-| Pantothenic acid/B5 (mg) | 1.07 | 1.862 |
-| Vitamin B6 (mg) | 0.23 | 0.4002 |
-| Folate (µg DFE) | 45 | 78.3 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 27 | 46.98 |
-| Iron (mg) | 4.44 | 7.726 |
-| Magnesium (mg) | 136 | 236.6 |
-| Phosphorus (mg) | 401 | 697.7 |
-| Potassium (mg) | 388 | 675.1 |
-| Sodium (mg) | 8 | 13.92 |
-| Zinc (mg) | 3.28 | 5.707 |
-| Copper (mg) | 0.511 | 0.8891 |
-| Manganese (mg) | 2.98 | 5.185 |
-| Selenium (µg) | 11.7 | 20.36 |
-| Iodine (µg)[^nutrient-gap-afcd-F008745] | 1.3 | 2.262 |
-| Water (g) | 11 | 19.14 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F008745].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F008745]: [AFCD F008745](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Spelt, uncooked; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

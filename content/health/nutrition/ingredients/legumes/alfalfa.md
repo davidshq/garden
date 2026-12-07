@@ -17,6 +17,8 @@ nutrition_dataset: "SR Legacy; April 2018"
 nutrition_source: https://fdc.nal.usda.gov/food-details/168384/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 33.0
+nutrition_serving_override_g: 33
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 23.0
 protein_g_100g: 3.99
@@ -39,6 +41,50 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/alfalfa
+carbohydrate_g_100g: 2.1
+sugars_g_100g: 0.2
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F008803
+saturated_fat_g_100g: 0.069
+monounsaturated_fat_g_100g: 0.056
+polyunsaturated_fat_g_100g: 0.409
+cholesterol_mg_100g: 0
+ala_g_100g: 0
+ala_g_100g_source: AFCD F008803
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 8
+vitamin_c_mg_100g: 8.2
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.02
+vitamin_k_phylloquinone_ug_100g: 30.5
+vitamin_k_phylloquinone_ug_serving: 10.06
+thiamin_b1_mg_100g: 0.076
+riboflavin_b2_mg_100g: 0.126
+niacin_b3_mg_100g: 0.481
+pantothenic_acid_b5_mg_100g: 0.563
+vitamin_b6_mg_100g: 0.034
+folate_dfe_ug_100g: 36
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 14.4
+calcium_mg_100g: 32
+iron_mg_100g: 0.96
+magnesium_mg_100g: 27
+phosphorus_mg_100g: 70
+potassium_mg_100g: 79
+sodium_mg_100g: 6
+zinc_mg_100g: 0.92
+copper_mg_100g: 0.157
+manganese_mg_100g: 0.188
+selenium_ug_100g: 0.6
+iodine_ug_100g: 0
+iodine_ug_100g_source: AFCD F008803
+water_g_100g: 92.8
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1  cup (USDA record) (33 g), calculated
 ---
 
 ## Reason for deferring
@@ -57,52 +103,14 @@ Source: [USDA FoodData Central 168384](https://fdc.nal.usda.gov/food-details/168
 
 Serving: 1  cup (USDA record), **33 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 1  cup (USDA record) (33 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 23 | 7.59 |
-| Protein (g) | 3.99 | 1.317 |
-| Total carbohydrate, by difference (g) | 2.1 | 0.693 |
-| Dietary fiber (g) | 1.9 | 0.627 |
-| Total sugars (g) | 0.2 | 0.066 |
-| Added sugars (g)[^nutrient-gap-afcd-F008803] | 0 | 0 |
-| Total fat (g) | 0.69 | 0.2277 |
-| Saturated fat (g) | 0.069 | 0.02277 |
-| Monounsaturated fat (g) | 0.056 | 0.01848 |
-| Polyunsaturated fat (g) | 0.409 | 0.135 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F008803] | 0 | 0 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 8 | 2.64 |
-| Vitamin C (mg) | 8.2 | 2.706 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.02 | 0.0066 |
-| Vitamin K, phylloquinone (µg) | 30.5 | 10.06 |
-| Thiamin/B1 (mg) | 0.076 | 0.02508 |
-| Riboflavin/B2 (mg) | 0.126 | 0.04158 |
-| Niacin/B3 (mg) | 0.481 | 0.1587 |
-| Pantothenic acid/B5 (mg) | 0.563 | 0.1858 |
-| Vitamin B6 (mg) | 0.034 | 0.01122 |
-| Folate (µg DFE) | 36 | 11.88 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 14.4 | 4.752 |
-| Calcium (mg) | 32 | 10.56 |
-| Iron (mg) | 0.96 | 0.3168 |
-| Magnesium (mg) | 27 | 8.91 |
-| Phosphorus (mg) | 70 | 23.1 |
-| Potassium (mg) | 79 | 26.07 |
-| Sodium (mg) | 6 | 1.98 |
-| Zinc (mg) | 0.92 | 0.3036 |
-| Copper (mg) | 0.157 | 0.05181 |
-| Manganese (mg) | 0.188 | 0.06204 |
-| Selenium (µg) | 0.6 | 0.198 |
-| Iodine (µg)[^nutrient-gap-afcd-F008803] | 0 | 0 |
-| Water (g) | 92.8 | 30.62 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F008803].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F008803]: [AFCD F008803](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Sprout, alfalfa, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

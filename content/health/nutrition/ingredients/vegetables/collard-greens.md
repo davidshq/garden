@@ -17,6 +17,8 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2685574/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 85
+nutrition_serving_override_g: 85
+nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 energy_kcal_100g: 38.8
 protein_g_100g: 2.97
@@ -37,6 +39,98 @@ aliases:
   - health/nutrition/ingredients/collard-greens
 aip_food_groups:
   - Vegetables
+carbohydrate_g_100g: 7.02
+sugars_g_100g: 0.46
+sugars_g_100g_source: USDA 170406
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.055
+saturated_fat_g_100g_source: USDA 170406
+monounsaturated_fat_g_100g: 0.03
+monounsaturated_fat_g_100g_source: USDA 170406
+polyunsaturated_fat_g_100g: 0.201
+polyunsaturated_fat_g_100g_source: USDA 170406
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 170406
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+epa_g_100g_source: USDA 170406
+dha_g_100g: 0
+dha_g_100g_source: USDA 170406
+vitamin_a_rae_ug_100g: 251
+vitamin_a_rae_ug_serving: 213.3
+vitamin_a_rae_ug_100g_source: USDA 170406
+vitamin_c_mg_100g: 89.4
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 170406
+vitamin_e_alpha_tocopherol_mg_100g: 2.26
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 170406
+vitamin_k_phylloquinone_ug_100g: 437
+vitamin_k_phylloquinone_ug_serving: 371.4
+vitamin_k_phylloquinone_ug_100g_source: USDA 170406
+thiamin_b1_mg_100g: 0.054
+thiamin_b1_mg_100g_source: USDA 170406
+riboflavin_b2_mg_100g: 0.13
+riboflavin_b2_mg_100g_source: USDA 170406
+niacin_b3_mg_100g: 0.742
+niacin_b3_mg_100g_source: USDA 170406
+pantothenic_acid_b5_mg_100g: 0.267
+pantothenic_acid_b5_mg_100g_source: USDA 170406
+vitamin_b6_mg_100g: 0.165
+vitamin_b6_mg_100g_source: USDA 170406
+folate_dfe_ug_100g: 129
+folate_dfe_ug_100g_source: USDA 170406
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 170406
+choline_mg_100g: 23.2
+choline_mg_100g_source: USDA 170406
+calcium_mg_100g: 276
+iron_mg_100g: 0.75
+magnesium_mg_100g: 49.5
+phosphorus_mg_100g: 45
+potassium_mg_100g: 410
+sodium_mg_100g: 18.4
+zinc_mg_100g: 0.459
+zinc_mg_serving: 0.3901
+copper_mg_100g: 0.111
+manganese_mg_100g: 0.872
+selenium_ug_100g: 1.3
+selenium_ug_100g_source: USDA 170406
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 87.5
+folate_total_ug_100g: 168
+energy_atwater_general_kcal_100g: 46.9
+energy_kcal_label: Energy, Atwater specific factors (kcal)
+sugars_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+saturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+monounsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+polyunsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+cholesterol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+epa_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+dha_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+vitamin_a_rae_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+vitamin_d_d2_d3_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+vitamin_k_phylloquinone_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+thiamin_b1_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+riboflavin_b2_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+niacin_b3_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+pantothenic_acid_b5_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+vitamin_b6_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+selenium_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170406/nutrients
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per USDA reference amount (USDA record) (85 g), calculated
 ---
 
 ## Nutrients
@@ -47,54 +141,14 @@ Source: [USDA FoodData Central 2685574](https://fdc.nal.usda.gov/food-details/26
 
 Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (85 g), calculated |
-| --- | --- | --- |
-| Energy, Atwater specific factors (kcal) | 38.8 | 32.98 |
-| Protein (g) | 2.97 | 2.525 |
-| Total carbohydrate, by difference (g) | 7.02 | 5.967 |
-| Dietary fiber (g) | 3.82 | 3.247 |
-| Total sugars (g)[^nutrient-gap-usda-170406] | 0.46 | 0.391 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.77 | 0.6545 |
-| Saturated fat (g)[^nutrient-gap-usda-170406] | 0.055 | 0.04675 |
-| Monounsaturated fat (g)[^nutrient-gap-usda-170406] | 0.03 | 0.0255 |
-| Polyunsaturated fat (g)[^nutrient-gap-usda-170406] | 0.201 | 0.1709 |
-| Cholesterol (mg)[^nutrient-gap-usda-170406] | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g)[^nutrient-gap-usda-170406] | 0 | 0 |
-| DHA (g)[^nutrient-gap-usda-170406] | 0 | 0 |
-| Vitamin A (µg RAE)[^nutrient-gap-usda-170406] | 251 | 213.3 |
-| Vitamin C (mg) | 89.4 | 75.99 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-170406] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-170406] | 2.26 | 1.921 |
-| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-170406] | 437 | 371.4 |
-| Thiamin/B1 (mg)[^nutrient-gap-usda-170406] | 0.054 | 0.0459 |
-| Riboflavin/B2 (mg)[^nutrient-gap-usda-170406] | 0.13 | 0.1105 |
-| Niacin/B3 (mg)[^nutrient-gap-usda-170406] | 0.742 | 0.6307 |
-| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-170406] | 0.267 | 0.227 |
-| Vitamin B6 (mg)[^nutrient-gap-usda-170406] | 0.165 | 0.1403 |
-| Folate (µg DFE)[^nutrient-gap-usda-170406] | 129 | 109.7 |
-| Vitamin B12 (µg)[^nutrient-gap-usda-170406] | 0 | 0 |
-| Choline (mg)[^nutrient-gap-usda-170406] | 23.2 | 19.72 |
-| Calcium (mg) | 276 | 234.6 |
-| Iron (mg) | 0.75 | 0.6375 |
-| Magnesium (mg) | 49.5 | 42.08 |
-| Phosphorus (mg) | 45 | 38.25 |
-| Potassium (mg) | 410 | 348.5 |
-| Sodium (mg) | 18.4 | 15.64 |
-| Zinc (mg) | 0.459 | 0.3901 |
-| Copper (mg) | 0.111 | 0.09435 |
-| Manganese (mg) | 0.872 | 0.7412 |
-| Selenium (µg)[^nutrient-gap-usda-170406] | 1.3 | 1.105 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 87.5 | 74.38 |
-| Folate, total (µg; not DFE) | 168 | 142.8 |
-| Energy, Atwater general factors (kcal; alternative) | 46.9 | 39.87 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-170406].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-usda-170406]: [USDA 170406](https://fdc.nal.usda.gov/food-details/170406/nutrients), Collards, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

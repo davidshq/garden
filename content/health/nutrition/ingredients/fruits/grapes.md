@@ -17,6 +17,7 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2346412/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 140
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 77.2
 protein_g_100g: 0.914
@@ -33,6 +34,115 @@ aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/grapes
 smoothie_status: candidate
+carbohydrate_g_100g: 20.2
+fiber_g_100g: null
+fiber_g_100g_qualifier: Not reported
+fiber_g_serving: null
+fiber_g_serving_qualifier: Not reported
+sugars_g_100g: 17.3
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: null
+saturated_fat_g_100g_qualifier: Not reported
+saturated_fat_g_serving: null
+saturated_fat_g_serving_qualifier: Not reported
+monounsaturated_fat_g_100g: null
+monounsaturated_fat_g_100g_qualifier: Not reported
+monounsaturated_fat_g_serving: null
+monounsaturated_fat_g_serving_qualifier: Not reported
+polyunsaturated_fat_g_100g: null
+polyunsaturated_fat_g_100g_qualifier: Not reported
+polyunsaturated_fat_g_serving: null
+polyunsaturated_fat_g_serving_qualifier: Not reported
+cholesterol_mg_100g: null
+cholesterol_mg_100g_qualifier: Not reported
+cholesterol_mg_serving: null
+cholesterol_mg_serving_qualifier: Not reported
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: null
+epa_g_100g_qualifier: Not reported
+epa_g_serving: null
+epa_g_serving_qualifier: Not reported
+dha_g_100g: null
+dha_g_100g_qualifier: Not reported
+dha_g_serving: null
+dha_g_serving_qualifier: Not reported
+vitamin_a_rae_ug_100g: null
+vitamin_a_rae_ug_100g_qualifier: Not reported
+vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving_qualifier: Not reported
+vitamin_c_mg_100g: 3.31
+vitamin_d_d2_d3_ug_100g: null
+vitamin_d_d2_d3_ug_100g_qualifier: Not reported
+vitamin_d_d2_d3_ug_serving: null
+vitamin_d_d2_d3_ug_serving_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_100g: null
+vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_serving: null
+vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
+vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
+vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+thiamin_b1_mg_100g: null
+thiamin_b1_mg_100g_qualifier: Not reported
+thiamin_b1_mg_serving: null
+thiamin_b1_mg_serving_qualifier: Not reported
+riboflavin_b2_mg_100g: null
+riboflavin_b2_mg_100g_qualifier: Not reported
+riboflavin_b2_mg_serving: null
+riboflavin_b2_mg_serving_qualifier: Not reported
+niacin_b3_mg_100g: null
+niacin_b3_mg_100g_qualifier: Not reported
+niacin_b3_mg_serving: null
+niacin_b3_mg_serving_qualifier: Not reported
+pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g_qualifier: Not reported
+pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving_qualifier: Not reported
+vitamin_b6_mg_100g: null
+vitamin_b6_mg_100g_qualifier: Not reported
+vitamin_b6_mg_serving: null
+vitamin_b6_mg_serving_qualifier: Not reported
+folate_dfe_ug_100g: null
+folate_dfe_ug_100g_qualifier: Not reported
+folate_dfe_ug_serving: null
+folate_dfe_ug_serving_qualifier: Not reported
+vitamin_b12_ug_100g: null
+vitamin_b12_ug_100g_qualifier: Not reported
+vitamin_b12_ug_serving: null
+vitamin_b12_ug_serving_qualifier: Not reported
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 10.2
+iron_mg_100g: 0.162
+magnesium_mg_100g: 8.56
+phosphorus_mg_100g: 24.9
+potassium_mg_100g: 229
+sodium_mg_100g: 7
+zinc_mg_100g: 0.036
+copper_mg_100g: 0.081
+manganese_mg_100g: 0.098
+selenium_ug_100g: null
+selenium_ug_100g_qualifier: Not reported
+selenium_ug_serving: null
+selenium_ug_serving_qualifier: Not reported
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 78.2
+energy_atwater_general_kcal_100g: 85.9
+energy_kcal_label: Energy, Atwater specific factors (kcal)
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per USDA reference amount (USDA record) (140 g), calculated
 ---
 
 ## Nutrients
@@ -43,48 +153,7 @@ Source: [USDA FoodData Central 2346412](https://fdc.nal.usda.gov/food-details/23
 
 Serving: USDA reference amount (USDA record), **140 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (140 g), calculated |
-| --- | --- | --- |
-| Energy, Atwater specific factors (kcal) | 77.2 | 108.1 |
-| Protein (g) | 0.914 | 1.28 |
-| Total carbohydrate, by difference (g) | 20.2 | 28.28 |
-| Dietary fiber (g) | Not reported | Not reported |
-| Total sugars (g) | 17.3 | 24.22 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.164 | 0.2296 |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
-| Vitamin C (mg) | 3.31 | 4.634 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | Not reported | Not reported |
-| Riboflavin/B2 (mg) | Not reported | Not reported |
-| Niacin/B3 (mg) | Not reported | Not reported |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | Not reported | Not reported |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 10.2 | 14.28 |
-| Iron (mg) | 0.162 | 0.2268 |
-| Magnesium (mg) | 8.56 | 11.98 |
-| Phosphorus (mg) | 24.9 | 34.86 |
-| Potassium (mg) | 229 | 320.6 |
-| Sodium (mg) | 7 | 9.8 |
-| Zinc (mg) | 0.036 | 0.0504 |
-| Copper (mg) | 0.081 | 0.1134 |
-| Manganese (mg) | 0.098 | 0.1372 |
-| Selenium (µg) | Not reported | Not reported |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 78.2 | 109.5 |
-| Energy, Atwater general factors (kcal; alternative) | 85.9 | 120.3 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Source comparisons and disagreements
 

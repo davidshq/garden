@@ -16,6 +16,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170920/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 2
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 170920
@@ -31,6 +32,55 @@ aip_core_status: reintroduction - 1
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/celery-seed
+carbohydrate_g_100g: 41.4
+sugars_g_100g: 0.67
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 2.19
+monounsaturated_fat_g_100g: 15.9
+polyunsaturated_fat_g_100g: 3.72
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 3
+vitamin_c_mg_100g: 17.1
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 1.07
+vitamin_k_phylloquinone_ug_100g: 0
+thiamin_b1_mg_100g: 0.34
+riboflavin_b2_mg_100g: 0.29
+niacin_b3_mg_100g: 3.06
+pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g_qualifier: Not reported
+pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving_qualifier: Not reported
+vitamin_b6_mg_100g: 0.89
+folate_dfe_ug_100g: 10
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 24.7
+calcium_mg_100g: 1770
+iron_mg_100g: 44.9
+magnesium_mg_100g: 440
+phosphorus_mg_100g: 547
+potassium_mg_100g: 1400
+sodium_mg_100g: 160
+zinc_mg_100g: 6.93
+copper_mg_100g: 1.37
+manganese_mg_100g: 7.57
+selenium_ug_100g: 12.1
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 6.04
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 tsp (2 g), calculated
 ---
 
 ## Nutrients
@@ -41,47 +91,7 @@ Source: [USDA 170920](https://fdc.nal.usda.gov/food-details/170920/nutrients), S
 
 Serving: 1 tsp, **2 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 tsp (2 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 392 | 7.84 |
-| Protein (g) | 18.1 | 0.362 |
-| Total carbohydrate, by difference (g) | 41.4 | 0.828 |
-| Dietary fiber (g) | 11.8 | 0.236 |
-| Total sugars (g) | 0.67 | 0.0134 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 25.3 | 0.506 |
-| Saturated fat (g) | 2.19 | 0.0438 |
-| Monounsaturated fat (g) | 15.9 | 0.318 |
-| Polyunsaturated fat (g) | 3.72 | 0.0744 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 3 | 0.06 |
-| Vitamin C (mg) | 17.1 | 0.342 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 1.07 | 0.0214 |
-| Vitamin K, phylloquinone (µg) | 0 | 0 |
-| Thiamin/B1 (mg) | 0.34 | 0.0068 |
-| Riboflavin/B2 (mg) | 0.29 | 0.0058 |
-| Niacin/B3 (mg) | 3.06 | 0.0612 |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | 0.89 | 0.0178 |
-| Folate (µg DFE) | 10 | 0.2 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 24.7 | 0.494 |
-| Calcium (mg) | 1770 | 35.4 |
-| Iron (mg) | 44.9 | 0.898 |
-| Magnesium (mg) | 440 | 8.8 |
-| Phosphorus (mg) | 547 | 10.94 |
-| Potassium (mg) | 1400 | 28 |
-| Sodium (mg) | 160 | 3.2 |
-| Zinc (mg) | 6.93 | 0.1386 |
-| Copper (mg) | 1.37 | 0.0274 |
-| Manganese (mg) | 7.57 | 0.1514 |
-| Selenium (µg) | 12.1 | 0.242 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 6.04 | 0.1208 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Source comparisons and disagreements
 

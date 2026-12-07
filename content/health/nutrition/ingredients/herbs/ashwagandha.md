@@ -28,6 +28,159 @@ aip_modified_status: reintroduction - 2
 aliases:
   - health/nutrition/ingredients/ashwagandha
 
+energy_kcal_serving: 5
+protein_g_100g: null
+protein_g_100g_qualifier: Not reported
+protein_g_serving: null
+protein_g_serving_qualifier: Not reported
+carbohydrate_label_g_100g: 95.24
+carbohydrate_label_g_serving: 2
+fiber_g_100g: null
+fiber_g_100g_qualifier: <47.62
+fiber_g_serving: null
+fiber_g_serving_qualifier: <1
+sugars_g_100g: null
+sugars_g_100g_qualifier: Not reported
+sugars_g_serving: null
+sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+fat_g_100g: null
+fat_g_100g_qualifier: Not reported
+fat_g_serving: null
+fat_g_serving_qualifier: Not reported
+saturated_fat_g_100g: null
+saturated_fat_g_100g_qualifier: Not reported
+saturated_fat_g_serving: null
+saturated_fat_g_serving_qualifier: Not reported
+monounsaturated_fat_g_100g: null
+monounsaturated_fat_g_100g_qualifier: Not reported
+monounsaturated_fat_g_serving: null
+monounsaturated_fat_g_serving_qualifier: Not reported
+polyunsaturated_fat_g_100g: null
+polyunsaturated_fat_g_100g_qualifier: Not reported
+polyunsaturated_fat_g_serving: null
+polyunsaturated_fat_g_serving_qualifier: Not reported
+cholesterol_mg_100g: null
+cholesterol_mg_100g_qualifier: Not reported
+cholesterol_mg_serving: null
+cholesterol_mg_serving_qualifier: Not reported
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: null
+epa_g_100g_qualifier: Not reported
+epa_g_serving: null
+epa_g_serving_qualifier: Not reported
+dha_g_100g: null
+dha_g_100g_qualifier: Not reported
+dha_g_serving: null
+dha_g_serving_qualifier: Not reported
+vitamin_a_rae_ug_100g: null
+vitamin_a_rae_ug_100g_qualifier: Not reported
+vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving_qualifier: Not reported
+vitamin_c_mg_100g: null
+vitamin_c_mg_100g_qualifier: Not reported
+vitamin_c_mg_serving: null
+vitamin_c_mg_serving_qualifier: Not reported
+vitamin_d_d2_d3_ug_100g: null
+vitamin_d_d2_d3_ug_100g_qualifier: Not reported
+vitamin_d_d2_d3_ug_serving: null
+vitamin_d_d2_d3_ug_serving_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_100g: null
+vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_serving: null
+vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
+vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
+vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+thiamin_b1_mg_100g: null
+thiamin_b1_mg_100g_qualifier: Not reported
+thiamin_b1_mg_serving: null
+thiamin_b1_mg_serving_qualifier: Not reported
+riboflavin_b2_mg_100g: null
+riboflavin_b2_mg_100g_qualifier: Not reported
+riboflavin_b2_mg_serving: null
+riboflavin_b2_mg_serving_qualifier: Not reported
+niacin_b3_mg_100g: null
+niacin_b3_mg_100g_qualifier: Not reported
+niacin_b3_mg_serving: null
+niacin_b3_mg_serving_qualifier: Not reported
+pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g_qualifier: Not reported
+pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving_qualifier: Not reported
+vitamin_b6_mg_100g: null
+vitamin_b6_mg_100g_qualifier: Not reported
+vitamin_b6_mg_serving: null
+vitamin_b6_mg_serving_qualifier: Not reported
+folate_dfe_ug_100g: null
+folate_dfe_ug_100g_qualifier: Not reported
+folate_dfe_ug_serving: null
+folate_dfe_ug_serving_qualifier: Not reported
+vitamin_b12_ug_100g: null
+vitamin_b12_ug_100g_qualifier: Not reported
+vitamin_b12_ug_serving: null
+vitamin_b12_ug_serving_qualifier: Not reported
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: null
+calcium_mg_100g_qualifier: Not reported
+calcium_mg_serving: null
+calcium_mg_serving_qualifier: Not reported
+iron_mg_100g: null
+iron_mg_100g_qualifier: Not reported
+iron_mg_serving: null
+iron_mg_serving_qualifier: Not reported
+magnesium_mg_100g: null
+magnesium_mg_100g_qualifier: Not reported
+magnesium_mg_serving: null
+magnesium_mg_serving_qualifier: Not reported
+phosphorus_mg_100g: null
+phosphorus_mg_100g_qualifier: Not reported
+phosphorus_mg_serving: null
+phosphorus_mg_serving_qualifier: Not reported
+potassium_mg_100g: null
+potassium_mg_100g_qualifier: Not reported
+potassium_mg_serving: null
+potassium_mg_serving_qualifier: Not reported
+sodium_mg_100g: null
+sodium_mg_100g_qualifier: Not reported
+sodium_mg_serving: null
+sodium_mg_serving_qualifier: Not reported
+zinc_mg_100g: null
+zinc_mg_100g_qualifier: Not reported
+zinc_mg_serving: null
+zinc_mg_serving_qualifier: Not reported
+copper_mg_100g: null
+copper_mg_100g_qualifier: Not reported
+copper_mg_serving: null
+copper_mg_serving_qualifier: Not reported
+manganese_mg_100g: null
+manganese_mg_100g_qualifier: Not reported
+manganese_mg_serving: null
+manganese_mg_serving_qualifier: Not reported
+selenium_ug_100g: null
+selenium_ug_100g_qualifier: Not reported
+selenium_ug_serving: null
+selenium_ug_serving_qualifier: Not reported
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: null
+water_g_100g_qualifier: Not reported
+water_g_serving: null
+water_g_serving_qualifier: Not reported
+nutrition_table_basis: Per 100 g, calculated from label
+nutrition_serving_description: Per reference serving (2.1 g), label unless specified
 ---
 
 ## Nutrients
@@ -38,47 +191,7 @@ Source: [Frontier Co-op / HerbsPro label transcription](https://wholesale.fronti
 
 Serving mass: **2.1 g**, as declared in this reference. Label zeros and qualifiers are retained. Per-100-g values are calculated from rounded label amounts and are not an analytical assay; `Not reported` is not zero. Carbohydrate is shown as declared on the label without assuming a by-difference definition. The reference serving is not a recommendation to consume it.
 
-| Nutrient | Per 100 g, calculated from label | Per reference serving (2.1 g), label unless specified |
-| --- | --- | --- |
-| Energy (kcal) | 238.1 | 5 |
-| Protein (g) | Not reported | Not reported |
-| Total carbohydrate, label (g) | 95.24 | 2 |
-| Dietary fiber (g) | <47.62 | <1 |
-| Total sugars (g) | Not reported | Not reported |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | Not reported | Not reported |
-| Saturated fat (g) | Not reported | Not reported |
-| Monounsaturated fat (g) | Not reported | Not reported |
-| Polyunsaturated fat (g) | Not reported | Not reported |
-| Cholesterol (mg) | Not reported | Not reported |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
-| Vitamin C (mg) | Not reported | Not reported |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | Not reported | Not reported |
-| Riboflavin/B2 (mg) | Not reported | Not reported |
-| Niacin/B3 (mg) | Not reported | Not reported |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | Not reported | Not reported |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | Not reported | Not reported |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | Not reported | Not reported |
-| Iron (mg) | Not reported | Not reported |
-| Magnesium (mg) | Not reported | Not reported |
-| Phosphorus (mg) | Not reported | Not reported |
-| Potassium (mg) | Not reported | Not reported |
-| Sodium (mg) | Not reported | Not reported |
-| Zinc (mg) | Not reported | Not reported |
-| Copper (mg) | Not reported | Not reported |
-| Manganese (mg) | Not reported | Not reported |
-| Selenium (µg) | Not reported | Not reported |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | Not reported | Not reported |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Source comparisons and disagreements
 

@@ -16,6 +16,7 @@ nutrition_dataset: CoFID 2021
 nutrition_source: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 30
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 10
 protein_g_100g: 1.9
@@ -36,6 +37,77 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/watercress
 smoothie_status: candidate
+carbohydrate_g_100g: 1.29
+carbohydrate_g_100g_source: USDA 170068
+sugars_g_100g: null
+sugars_g_100g_qualifier: Trace (CoFID)
+sugars_g_serving: null
+sugars_g_serving_qualifier: Trace (CoFID)
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F009532
+saturated_fat_g_100g: 0.09
+monounsaturated_fat_g_100g: 0.03
+polyunsaturated_fat_g_100g: 0.12
+cholesterol_mg_100g: 0
+ala_g_100g: 0
+ala_g_100g_source: AFCD F009532
+epa_g_100g: 0
+epa_g_100g_source: USDA 170068
+dha_g_100g: 0
+dha_g_100g_source: USDA 170068
+vitamin_a_rae_ug_100g: 160
+vitamin_a_rae_ug_100g_source: USDA 170068
+vitamin_c_mg_100g: 62
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 170068
+vitamin_e_alpha_tocopherol_mg_100g: 1
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 170068
+vitamin_k_phylloquinone_ug_100g: 315
+thiamin_b1_mg_100g: 0.16
+riboflavin_b2_mg_100g: 0.06
+niacin_b3_mg_100g: 0.3
+pantothenic_acid_b5_mg_100g: 0.31
+pantothenic_acid_b5_mg_100g_source: USDA 170068
+vitamin_b6_mg_100g: 0.23
+folate_dfe_ug_100g: 9
+folate_dfe_ug_100g_source: USDA 170068
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 9
+choline_mg_100g_source: USDA 170068
+calcium_mg_100g: 138
+iron_mg_100g: 0.72
+magnesium_mg_100g: 16
+phosphorus_mg_100g: 61
+potassium_mg_100g: 300
+sodium_mg_100g: 37
+zinc_mg_100g: 0.5
+copper_mg_100g: 0.05
+manganese_mg_100g: 0.34
+selenium_ug_100g: 1
+iodine_ug_100g: 7
+water_g_100g: 94.8
+carbohydrate_cofid_g_100g: null
+carbohydrate_cofid_g_100g_qualifier: Trace (CoFID)
+carbohydrate_cofid_g_serving: null
+carbohydrate_cofid_g_serving_qualifier: Trace (CoFID)
+vitamin_a_re_ug_100g: 265
+vitamin_d_cofid_ug_100g: 0
+vitamin_e_equivalents_mg_100g: 1.46
+folate_total_ug_100g: 43
+pantothenate_calcium_mg_100g: 0.1
+carbohydrate_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170068/nutrients
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170068/nutrients
+dha_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170068/nutrients
+vitamin_a_rae_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170068/nutrients
+vitamin_d_d2_d3_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170068/nutrients
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170068/nutrients
+pantothenic_acid_b5_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170068/nutrients
+folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170068/nutrients
+choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170068/nutrients
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per illustrative weighed portion (30 g), calculated
 ---
 
 ## Nutrients
@@ -46,58 +118,14 @@ Source: [CoFID 2021](https://www.gov.uk/government/publications/composition-of-f
 
 Serving: illustrative weighed portion, **30 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per illustrative weighed portion (30 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 10 | 3 |
-| Protein (g) | 1.9 | 0.57 |
-| Total carbohydrate, by difference (g)[^nutrient-gap-usda-170068] | 1.29 | 0.387 |
-| Dietary fiber (g) | 1.5 | 0.45 |
-| Total sugars (g) | Trace (CoFID) | Trace (CoFID) |
-| Added sugars (g)[^nutrient-gap-afcd-F009532] | 0 | 0 |
-| Total fat (g) | 0.3 | 0.09 |
-| Saturated fat (g) | 0.09 | 0.027 |
-| Monounsaturated fat (g) | 0.03 | 0.009 |
-| Polyunsaturated fat (g) | 0.12 | 0.036 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F009532] | 0 | 0 |
-| EPA (g)[^nutrient-gap-usda-170068] | 0 | 0 |
-| DHA (g)[^nutrient-gap-usda-170068] | 0 | 0 |
-| Vitamin A (µg RAE)[^nutrient-gap-usda-170068] | 160 | 48 |
-| Vitamin C (mg) | 62 | 18.6 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-170068] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-170068] | 1 | 0.3 |
-| Vitamin K, phylloquinone (µg) | 315 | 94.5 |
-| Thiamin/B1 (mg) | 0.16 | 0.048 |
-| Riboflavin/B2 (mg) | 0.06 | 0.018 |
-| Niacin/B3 (mg) | 0.3 | 0.09 |
-| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-170068] | 0.31 | 0.093 |
-| Vitamin B6 (mg) | 0.23 | 0.069 |
-| Folate (µg DFE)[^nutrient-gap-usda-170068] | 9 | 2.7 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg)[^nutrient-gap-usda-170068] | 9 | 2.7 |
-| Calcium (mg) | 138 | 41.4 |
-| Iron (mg) | 0.72 | 0.216 |
-| Magnesium (mg) | 16 | 4.8 |
-| Phosphorus (mg) | 61 | 18.3 |
-| Potassium (mg) | 300 | 90 |
-| Sodium (mg) | 37 | 11.1 |
-| Zinc (mg) | 0.5 | 0.15 |
-| Copper (mg) | 0.05 | 0.015 |
-| Manganese (mg) | 0.34 | 0.102 |
-| Selenium (µg) | 1 | 0.3 |
-| Iodine (µg) | 7 | 2.1 |
-| Water (g) | 94.8 | 28.44 |
-| Carbohydrate, CoFID definition (g) | Trace (CoFID) | Trace (CoFID) |
-| Vitamin A, retinol equivalents (µg RE; not RAE) | 265 | 79.5 |
-| Vitamin D, CoFID total (µg) | 0 | 0 |
-| Vitamin E (mg alpha-tocopherol equivalents) | 1.46 | 0.438 |
-| Folate, total (µg; not DFE) | 43 | 12.9 |
-| Pantothenate, calcium D-pantothenate basis (mg) | 0.1 | 0.03 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-170068], [^nutrient-gap-afcd-F009532].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-usda-170068]: [USDA 170068](https://fdc.nal.usda.gov/food-details/170068/nutrients), Watercress, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-afcd-F009532]: [AFCD F009532](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Watercress, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

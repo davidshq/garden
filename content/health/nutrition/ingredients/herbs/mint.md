@@ -16,6 +16,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/173475/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 11.4
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 173475
@@ -32,6 +33,73 @@ aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/mint
 smoothie_status: candidate
+carbohydrate_g_100g: 8.41
+sugars_g_100g: null
+sugars_g_100g_qualifier: Not reported
+sugars_g_serving: null
+sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.191
+monounsaturated_fat_g_100g: 0.025
+polyunsaturated_fat_g_100g: 0.394
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: null
+epa_g_100g_qualifier: Not reported
+epa_g_serving: null
+epa_g_serving_qualifier: Not reported
+dha_g_100g: null
+dha_g_100g_qualifier: Not reported
+dha_g_serving: null
+dha_g_serving_qualifier: Not reported
+vitamin_a_rae_ug_100g: 203
+vitamin_c_mg_100g: 13.3
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: null
+vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_serving: null
+vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
+vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
+vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+thiamin_b1_mg_100g: 0.078
+riboflavin_b2_mg_100g: 0.175
+niacin_b3_mg_100g: 0.948
+pantothenic_acid_b5_mg_100g: 0.25
+vitamin_b6_mg_100g: 0.158
+folate_dfe_ug_100g: 105
+vitamin_b12_ug_100g: 0
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 199
+iron_mg_100g: 11.9
+magnesium_mg_100g: 63
+phosphorus_mg_100g: 60
+potassium_mg_100g: 458
+sodium_mg_100g: 30
+zinc_mg_100g: 1.09
+copper_mg_100g: 0.24
+manganese_mg_100g: 1.12
+selenium_ug_100g: null
+selenium_ug_100g_qualifier: Not reported
+selenium_ug_serving: null
+selenium_ug_serving_qualifier: Not reported
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 85.6
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 2 tbsp (11.4 g), calculated
 ---
 
 ## Nutrients
@@ -42,47 +110,7 @@ Source: [USDA 173475](https://fdc.nal.usda.gov/food-details/173475/nutrients), S
 
 Serving: 2 tbsp, **11.4 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 2 tbsp (11.4 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 44 | 5.016 |
-| Protein (g) | 3.29 | 0.3751 |
-| Total carbohydrate, by difference (g) | 8.41 | 0.9587 |
-| Dietary fiber (g) | 6.8 | 0.7752 |
-| Total sugars (g) | Not reported | Not reported |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.73 | 0.08322 |
-| Saturated fat (g) | 0.191 | 0.02177 |
-| Monounsaturated fat (g) | 0.025 | 0.00285 |
-| Polyunsaturated fat (g) | 0.394 | 0.04492 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | 203 | 23.14 |
-| Vitamin C (mg) | 13.3 | 1.516 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | 0.078 | 0.008892 |
-| Riboflavin/B2 (mg) | 0.175 | 0.01995 |
-| Niacin/B3 (mg) | 0.948 | 0.1081 |
-| Pantothenic acid/B5 (mg) | 0.25 | 0.0285 |
-| Vitamin B6 (mg) | 0.158 | 0.01801 |
-| Folate (µg DFE) | 105 | 11.97 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 199 | 22.69 |
-| Iron (mg) | 11.9 | 1.357 |
-| Magnesium (mg) | 63 | 7.182 |
-| Phosphorus (mg) | 60 | 6.84 |
-| Potassium (mg) | 458 | 52.21 |
-| Sodium (mg) | 30 | 3.42 |
-| Zinc (mg) | 1.09 | 0.1243 |
-| Copper (mg) | 0.24 | 0.02736 |
-| Manganese (mg) | 1.12 | 0.1277 |
-| Selenium (µg) | Not reported | Not reported |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 85.6 | 9.758 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Source comparisons and disagreements
 

@@ -16,6 +16,7 @@ nutrition_dataset: CoFID 2021
 nutrition_source: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 100
+nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 nutrition_energy_method: CoFID calculation
 energy_kcal_100g: 16
@@ -31,6 +32,96 @@ aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/runner-beans
 
+carbohydrate_g_100g: null
+carbohydrate_g_100g_qualifier: Not reported
+carbohydrate_g_serving: null
+carbohydrate_g_serving_qualifier: Not reported
+sugars_g_100g: 1.6
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.1
+monounsaturated_fat_g_100g: null
+monounsaturated_fat_g_100g_qualifier: Trace (CoFID)
+monounsaturated_fat_g_serving: null
+monounsaturated_fat_g_serving_qualifier: Trace (CoFID)
+polyunsaturated_fat_g_100g: 0.3
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: null
+epa_g_100g_qualifier: Not reported
+epa_g_serving: null
+epa_g_serving_qualifier: Not reported
+dha_g_100g: null
+dha_g_100g_qualifier: Not reported
+dha_g_serving: null
+dha_g_serving_qualifier: Not reported
+vitamin_a_rae_ug_100g: null
+vitamin_a_rae_ug_100g_qualifier: Not reported
+vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving_qualifier: Not reported
+vitamin_c_mg_100g: 2
+vitamin_d_d2_d3_ug_100g: null
+vitamin_d_d2_d3_ug_100g_qualifier: Not reported
+vitamin_d_d2_d3_ug_serving: null
+vitamin_d_d2_d3_ug_serving_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_100g: null
+vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_serving: null
+vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
+vitamin_k_phylloquinone_ug_100g: 26
+thiamin_b1_mg_100g: 0.05
+riboflavin_b2_mg_100g: 0.02
+niacin_b3_mg_100g: null
+niacin_b3_mg_100g_qualifier: Trace (CoFID)
+niacin_b3_mg_serving: null
+niacin_b3_mg_serving_qualifier: Trace (CoFID)
+pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g_qualifier: Not reported
+pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving_qualifier: Not reported
+vitamin_b6_mg_100g: 0.04
+folate_dfe_ug_100g: null
+folate_dfe_ug_100g_qualifier: Not reported
+folate_dfe_ug_serving: null
+folate_dfe_ug_serving_qualifier: Not reported
+vitamin_b12_ug_100g: 0
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 18
+iron_mg_100g: 0.44
+magnesium_mg_100g: 11
+phosphorus_mg_100g: 22
+potassium_mg_100g: 103
+sodium_mg_100g: null
+sodium_mg_100g_qualifier: Trace (CoFID)
+sodium_mg_serving: null
+sodium_mg_serving_qualifier: Trace (CoFID)
+zinc_mg_100g: 0.12
+copper_mg_100g: 0.02
+manganese_mg_100g: 0.13
+selenium_ug_100g: null
+selenium_ug_100g_qualifier: Trace (CoFID)
+selenium_ug_serving: null
+selenium_ug_serving_qualifier: Trace (CoFID)
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Trace (CoFID)
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Trace (CoFID)
+water_g_100g: 94.2
+carbohydrate_cofid_g_100g: 1.9
+vitamin_a_re_ug_100g: 12
+vitamin_d_cofid_ug_100g: 0
+vitamin_e_equivalents_mg_100g: 0.23
+folate_total_ug_100g: 42
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per weighed reference portion (chosen for comparison) (100 g), calculated
 ---
 
 ## Nutrients
@@ -41,52 +132,7 @@ Source: [CoFID 13-654](https://www.gov.uk/government/publications/composition-of
 
 Serving: weighed reference portion (chosen for comparison), **100 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per weighed reference portion (chosen for comparison) (100 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 16 | 16 |
-| Protein (g) | 1.1 | 1.1 |
-| Total carbohydrate, by difference (g) | Not reported | Not reported |
-| Dietary fiber (g) | 2.2 | 2.2 |
-| Total sugars (g) | 1.6 | 1.6 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.5 | 0.5 |
-| Saturated fat (g) | 0.1 | 0.1 |
-| Monounsaturated fat (g) | Trace (CoFID) | Trace (CoFID) |
-| Polyunsaturated fat (g) | 0.3 | 0.3 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
-| Vitamin C (mg) | 2 | 2 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg) | 26 | 26 |
-| Thiamin/B1 (mg) | 0.05 | 0.05 |
-| Riboflavin/B2 (mg) | 0.02 | 0.02 |
-| Niacin/B3 (mg) | Trace (CoFID) | Trace (CoFID) |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | 0.04 | 0.04 |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 18 | 18 |
-| Iron (mg) | 0.44 | 0.44 |
-| Magnesium (mg) | 11 | 11 |
-| Phosphorus (mg) | 22 | 22 |
-| Potassium (mg) | 103 | 103 |
-| Sodium (mg) | Trace (CoFID) | Trace (CoFID) |
-| Zinc (mg) | 0.12 | 0.12 |
-| Copper (mg) | 0.02 | 0.02 |
-| Manganese (mg) | 0.13 | 0.13 |
-| Selenium (µg) | Trace (CoFID) | Trace (CoFID) |
-| Iodine (µg) | Trace (CoFID) | Trace (CoFID) |
-| Water (g) | 94.2 | 94.2 |
-| Carbohydrate, CoFID definition (g) | 1.9 | 1.9 |
-| Vitamin A, retinol equivalents (µg RE; not RAE) | 12 | 12 |
-| Vitamin D, CoFID total (µg) | 0 | 0 |
-| Vitamin E (mg alpha-tocopherol equivalents) | 0.23 | 0.23 |
-| Folate, total (µg; not DFE) | 42 | 42 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Source comparisons and disagreements
 

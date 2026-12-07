@@ -17,6 +17,7 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/327357/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 140
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 39
 protein_g_100g: 1.06
@@ -36,6 +37,62 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/nectarines
 smoothie_status: candidate
+carbohydrate_g_100g: 9.18
+sugars_g_100g: 7.89
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0
+monounsaturated_fat_g_100g: 0
+polyunsaturated_fat_g_100g: 0
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 169914
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 21
+vitamin_c_mg_100g: 2.9
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 169914
+vitamin_e_alpha_tocopherol_mg_100g: 0.61
+vitamin_k_phylloquinone_ug_100g: 2
+thiamin_b1_mg_100g: 0.034
+riboflavin_b2_mg_100g: 0.027
+niacin_b3_mg_100g: 1.12
+pantothenic_acid_b5_mg_100g: 0.185
+vitamin_b6_mg_100g: 0.025
+folate_dfe_ug_100g: 5
+folate_dfe_ug_100g_source: USDA 169914
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 169914
+choline_mg_100g: 6.2
+choline_mg_100g_source: USDA 169914
+calcium_mg_100g: 2
+iron_mg_100g: 0.3
+magnesium_mg_100g: 8.8
+phosphorus_mg_100g: 26
+potassium_mg_100g: 131
+sodium_mg_100g: 13
+zinc_mg_100g: 0.21
+copper_mg_100g: 0.082
+manganese_mg_100g: 0.047
+selenium_ug_100g: 0
+iodine_ug_100g: 3
+iodine_ug_100g_source: COFID 14-380
+water_g_100g: 89
+folate_total_ug_100g: 6
+cholesterol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169914/nutrients
+vitamin_d_d2_d3_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169914/nutrients
+folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169914/nutrients
+vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169914/nutrients
+choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169914/nutrients
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per USDA reference amount (USDA record) (140 g), calculated
 ---
 
 ## Nutrients
@@ -46,53 +103,14 @@ Source: [USDA FoodData Central 327357](https://fdc.nal.usda.gov/food-details/327
 
 Serving: USDA reference amount (USDA record), **140 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (140 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 39 | 54.6 |
-| Protein (g) | 1.06 | 1.484 |
-| Total carbohydrate, by difference (g) | 9.18 | 12.85 |
-| Dietary fiber (g) | 1.5 | 2.1 |
-| Total sugars (g) | 7.89 | 11.05 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.28 | 0.392 |
-| Saturated fat (g) | 0 | 0 |
-| Monounsaturated fat (g) | 0 | 0 |
-| Polyunsaturated fat (g) | 0 | 0 |
-| Cholesterol (mg)[^nutrient-gap-usda-169914] | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 21 | 29.4 |
-| Vitamin C (mg) | 2.9 | 4.06 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-169914] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.61 | 0.854 |
-| Vitamin K, phylloquinone (µg) | 2 | 2.8 |
-| Thiamin/B1 (mg) | 0.034 | 0.0476 |
-| Riboflavin/B2 (mg) | 0.027 | 0.0378 |
-| Niacin/B3 (mg) | 1.12 | 1.568 |
-| Pantothenic acid/B5 (mg) | 0.185 | 0.259 |
-| Vitamin B6 (mg) | 0.025 | 0.035 |
-| Folate (µg DFE)[^nutrient-gap-usda-169914] | 5 | 7 |
-| Vitamin B12 (µg)[^nutrient-gap-usda-169914] | 0 | 0 |
-| Choline (mg)[^nutrient-gap-usda-169914] | 6.2 | 8.68 |
-| Calcium (mg) | 2 | 2.8 |
-| Iron (mg) | 0.3 | 0.42 |
-| Magnesium (mg) | 8.8 | 12.32 |
-| Phosphorus (mg) | 26 | 36.4 |
-| Potassium (mg) | 131 | 183.4 |
-| Sodium (mg) | 13 | 18.2 |
-| Zinc (mg) | 0.21 | 0.294 |
-| Copper (mg) | 0.082 | 0.1148 |
-| Manganese (mg) | 0.047 | 0.0658 |
-| Selenium (µg) | 0 | 0 |
-| Iodine (µg)[^nutrient-gap-cofid-14-380] | 3 | 4.2 |
-| Water (g) | 89 | 124.6 |
-| Folate, total (µg; not DFE) | 6 | 8.4 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-169914], [^nutrient-gap-cofid-14-380].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-usda-169914]: [USDA 169914](https://fdc.nal.usda.gov/food-details/169914/nutrients), Nectarines, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-cofid-14-380]: [COFID 14-380](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Nectarines, flesh and skin, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

@@ -16,6 +16,8 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170010/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 63
+nutrition_serving_override_g: 63
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 170010
@@ -37,6 +39,50 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/snow-peas
 
+carbohydrate_g_100g: 7.55
+carbohydrate_g_serving: 4.756
+sugars_g_100g: 4
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F008373
+saturated_fat_g_100g: 0.039
+monounsaturated_fat_g_100g: 0.021
+polyunsaturated_fat_g_100g: 0.089
+cholesterol_mg_100g: 0
+ala_g_100g: 0
+ala_g_100g_source: AFCD F008373
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 54
+vitamin_c_mg_100g: 60
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.39
+vitamin_k_phylloquinone_ug_100g: 25
+thiamin_b1_mg_100g: 0.15
+riboflavin_b2_mg_100g: 0.08
+niacin_b3_mg_100g: 0.6
+pantothenic_acid_b5_mg_100g: 0.75
+vitamin_b6_mg_100g: 0.16
+folate_dfe_ug_100g: 42
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 17.4
+calcium_mg_100g: 43
+iron_mg_100g: 2.08
+magnesium_mg_100g: 24
+phosphorus_mg_100g: 53
+potassium_mg_100g: 200
+sodium_mg_100g: 4
+zinc_mg_100g: 0.27
+copper_mg_100g: 0.079
+manganese_mg_100g: 0.244
+selenium_ug_100g: 0.7
+iodine_ug_100g: 0
+iodine_ug_100g_source: AFCD F008373
+water_g_100g: 88.9
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 cup, whole (63 g), calculated
 ---
 
 ## Nutrients
@@ -47,52 +93,14 @@ Source: [USDA 170010](https://fdc.nal.usda.gov/food-details/170010/nutrients), S
 
 Serving: 1 cup, whole, **63 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 cup, whole (63 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 42 | 26.46 |
-| Protein (g) | 2.8 | 1.764 |
-| Total carbohydrate, by difference (g) | 7.55 | 4.756 |
-| Dietary fiber (g) | 2.6 | 1.638 |
-| Total sugars (g) | 4 | 2.52 |
-| Added sugars (g)[^nutrient-gap-afcd-F008373] | 0 | 0 |
-| Total fat (g) | 0.2 | 0.126 |
-| Saturated fat (g) | 0.039 | 0.02457 |
-| Monounsaturated fat (g) | 0.021 | 0.01323 |
-| Polyunsaturated fat (g) | 0.089 | 0.05607 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F008373] | 0 | 0 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 54 | 34.02 |
-| Vitamin C (mg) | 60 | 37.8 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.39 | 0.2457 |
-| Vitamin K, phylloquinone (µg) | 25 | 15.75 |
-| Thiamin/B1 (mg) | 0.15 | 0.0945 |
-| Riboflavin/B2 (mg) | 0.08 | 0.0504 |
-| Niacin/B3 (mg) | 0.6 | 0.378 |
-| Pantothenic acid/B5 (mg) | 0.75 | 0.4725 |
-| Vitamin B6 (mg) | 0.16 | 0.1008 |
-| Folate (µg DFE) | 42 | 26.46 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 17.4 | 10.96 |
-| Calcium (mg) | 43 | 27.09 |
-| Iron (mg) | 2.08 | 1.31 |
-| Magnesium (mg) | 24 | 15.12 |
-| Phosphorus (mg) | 53 | 33.39 |
-| Potassium (mg) | 200 | 126 |
-| Sodium (mg) | 4 | 2.52 |
-| Zinc (mg) | 0.27 | 0.1701 |
-| Copper (mg) | 0.079 | 0.04977 |
-| Manganese (mg) | 0.244 | 0.1537 |
-| Selenium (µg) | 0.7 | 0.441 |
-| Iodine (µg)[^nutrient-gap-afcd-F008373] | 0 | 0 |
-| Water (g) | 88.9 | 56.01 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F008373].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F008373]: [AFCD F008373](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Snow pea, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

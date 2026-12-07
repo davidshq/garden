@@ -17,6 +17,7 @@ nutrition_dataset: SR Legacy; downloaded 2026-12-05
 nutrition_source: https://fdc.nal.usda.gov/food-details/170173/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 15
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 197
 protein_g_100g: 2.02
@@ -38,6 +39,63 @@ fiber_g_100g_source: COFID 14-889
 aliases:
   - health/nutrition/ingredients/coconut-milk
 smoothie_status: candidate
+carbohydrate_g_100g: 2.81
+sugars_g_100g: 2
+sugars_g_100g_source: COFID 14-889
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F002991
+saturated_fat_g_100g: 18.9
+monounsaturated_fat_g_100g: 0.907
+polyunsaturated_fat_g_100g: 0.233
+cholesterol_mg_100g: 0
+ala_g_100g: 0
+ala_g_100g_source: AFCD F002991
+epa_g_100g: 0
+epa_g_100g_source: AFCD F002991
+dha_g_100g: 0
+dha_g_100g_source: AFCD F002991
+vitamin_a_rae_ug_100g: 0
+vitamin_c_mg_100g: 1
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.2
+vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F002991
+vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
+vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+thiamin_b1_mg_100g: 0.022
+riboflavin_b2_mg_100g: 0
+niacin_b3_mg_100g: 0.637
+pantothenic_acid_b5_mg_100g: 0.153
+vitamin_b6_mg_100g: 0.028
+folate_dfe_ug_100g: 14
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 8.5
+calcium_mg_100g: 18
+iron_mg_100g: 3.3
+magnesium_mg_100g: 46
+phosphorus_mg_100g: 96
+potassium_mg_100g: 220
+sodium_mg_100g: 13
+zinc_mg_100g: 0.56
+copper_mg_100g: 0.223
+manganese_mg_100g: 0.768
+selenium_ug_100g: 0
+selenium_ug_100g_source: AFCD F002991
+iodine_ug_100g: 2
+iodine_ug_100g_source: AFCD F002991
+water_g_100g: 72.9
+fiber_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+sugars_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+dha_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+selenium_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 tbsp (15 g), calculated
 ---
 
 ## Nutrients
@@ -48,52 +106,14 @@ Source: [USDA FoodData Central 170173](https://fdc.nal.usda.gov/food-details/170
 
 Values refer to edible food. Serving values are calculated from the unrounded source amounts. `Not reported` is missing data; reported zero is retained and does not establish an analytical absence. No untyped 18:3 fatty acid is relabeled as ALA. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 tbsp (15 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 197 | 29.55 |
-| Protein (g) | 2.02 | 0.303 |
-| Total carbohydrate, by difference (g) | 2.81 | 0.4215 |
-| Dietary fiber (g)[^nutrient-gap-cofid-14-889] | 0.4 | 0.06 |
-| Total sugars (g)[^nutrient-gap-cofid-14-889] | 2 | 0.3 |
-| Added sugars (g)[^nutrient-gap-afcd-F002991] | 0 | 0 |
-| Total fat (g) | 21.3 | 3.195 |
-| Saturated fat (g) | 18.9 | 2.835 |
-| Monounsaturated fat (g) | 0.907 | 0.1361 |
-| Polyunsaturated fat (g) | 0.233 | 0.03495 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F002991] | 0 | 0 |
-| EPA (g)[^nutrient-gap-afcd-F002991] | 0 | 0 |
-| DHA (g)[^nutrient-gap-afcd-F002991] | 0 | 0 |
-| Vitamin A (µg RAE) | 0 | 0 |
-| Vitamin C (mg) | 1 | 0.15 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-afcd-F002991] | 0.2 | 0.03 |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | 0.022 | 0.0033 |
-| Riboflavin/B2 (mg) | 0 | 0 |
-| Niacin/B3 (mg) | 0.637 | 0.09555 |
-| Pantothenic acid/B5 (mg) | 0.153 | 0.02295 |
-| Vitamin B6 (mg) | 0.028 | 0.0042 |
-| Folate (µg DFE) | 14 | 2.1 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 8.5 | 1.275 |
-| Calcium (mg) | 18 | 2.7 |
-| Iron (mg) | 3.3 | 0.495 |
-| Magnesium (mg) | 46 | 6.9 |
-| Phosphorus (mg) | 96 | 14.4 |
-| Potassium (mg) | 220 | 33 |
-| Sodium (mg) | 13 | 1.95 |
-| Zinc (mg) | 0.56 | 0.084 |
-| Copper (mg) | 0.223 | 0.03345 |
-| Manganese (mg) | 0.768 | 0.1152 |
-| Selenium (µg)[^nutrient-gap-afcd-F002991] | 0 | 0 |
-| Iodine (µg)[^nutrient-gap-afcd-F002991] | 2 | 0.3 |
-| Water (g) | 72.9 | 10.94 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-cofid-14-889], [^nutrient-gap-afcd-F002991].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-cofid-14-889]: [COFID 14-889](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Coconut milk, retail; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-afcd-F002991]: [AFCD F002991](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Coconut, milk, canned, regular fat; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

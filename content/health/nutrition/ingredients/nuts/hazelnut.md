@@ -16,6 +16,7 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2515375/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 30
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 nutrition_fdc_id: 2515375
@@ -38,6 +39,91 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/hazelnut
+carbohydrate_g_100g: 26.5
+sugars_g_100g: 4.34
+sugars_g_100g_source: USDA 170581
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F006098
+saturated_fat_g_100g: 4.46
+saturated_fat_g_100g_source: USDA 170581
+monounsaturated_fat_g_100g: 45.7
+monounsaturated_fat_g_100g_source: USDA 170581
+polyunsaturated_fat_g_100g: 7.92
+polyunsaturated_fat_g_100g_source: USDA 170581
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 170581
+ala_g_100g: 0.12
+ala_g_100g_source: AFCD F006098
+epa_g_100g: 0
+epa_g_100g_source: USDA 170581
+dha_g_100g: 0
+dha_g_100g_source: USDA 170581
+vitamin_a_rae_ug_100g: 1
+vitamin_a_rae_ug_100g_source: USDA 170581
+vitamin_c_mg_100g: 6.3
+vitamin_c_mg_100g_source: USDA 170581
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 170581
+vitamin_e_alpha_tocopherol_mg_100g: 15
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 170581
+vitamin_k_phylloquinone_ug_100g: 14.2
+vitamin_k_phylloquinone_ug_100g_source: USDA 170581
+thiamin_b1_mg_100g: 0.643
+thiamin_b1_mg_100g_source: USDA 170581
+riboflavin_b2_mg_100g: 0.113
+riboflavin_b2_mg_100g_source: USDA 170581
+niacin_b3_mg_100g: 1.8
+niacin_b3_mg_100g_source: USDA 170581
+pantothenic_acid_b5_mg_100g: 0.918
+pantothenic_acid_b5_mg_100g_source: USDA 170581
+vitamin_b6_mg_100g: 0.563
+vitamin_b6_mg_100g_source: USDA 170581
+folate_dfe_ug_100g: 113
+folate_dfe_ug_100g_source: USDA 170581
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 170581
+choline_mg_100g: 45.6
+choline_mg_100g_source: USDA 170581
+calcium_mg_100g: 135
+iron_mg_100g: 3.46
+magnesium_mg_100g: 156
+phosphorus_mg_100g: 321
+potassium_mg_100g: 636
+sodium_mg_100g: 0
+zinc_mg_100g: 2.33
+copper_mg_100g: 1.41
+manganese_mg_100g: 6.06
+selenium_ug_100g: 0
+iodine_ug_100g: 17
+iodine_ug_100g_source: COFID 14-874
+water_g_100g: 4.31
+energy_atwater_general_kcal_100g: 641
+energy_kcal_label: Energy, Atwater specific factors (kcal)
+sugars_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+saturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+monounsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+polyunsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+cholesterol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+dha_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+vitamin_a_rae_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+vitamin_c_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+vitamin_d_d2_d3_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+vitamin_k_phylloquinone_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+thiamin_b1_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+riboflavin_b2_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+niacin_b3_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+pantothenic_acid_b5_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+vitamin_b6_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170581/nutrients
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per USDA reference amount (30 g), calculated
 ---
 
 ## Nutrients
@@ -48,53 +134,14 @@ Source: [USDA 2515375](https://fdc.nal.usda.gov/food-details/2515375/nutrients),
 
 Serving: USDA reference amount, **30 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per USDA reference amount (30 g), calculated |
-| --- | --- | --- |
-| Energy, Atwater specific factors (kcal) | 602 | 180.6 |
-| Protein (g) | 13.5 | 4.05 |
-| Total carbohydrate, by difference (g) | 26.5 | 7.95 |
-| Dietary fiber (g) | 8.41 | 2.523 |
-| Total sugars (g)[^nutrient-gap-usda-170581] | 4.34 | 1.302 |
-| Added sugars (g)[^nutrient-gap-afcd-F006098] | 0 | 0 |
-| Total fat (g) | 53.5 | 16.05 |
-| Saturated fat (g)[^nutrient-gap-usda-170581] | 4.46 | 1.338 |
-| Monounsaturated fat (g)[^nutrient-gap-usda-170581] | 45.7 | 13.71 |
-| Polyunsaturated fat (g)[^nutrient-gap-usda-170581] | 7.92 | 2.376 |
-| Cholesterol (mg)[^nutrient-gap-usda-170581] | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F006098] | 0.12 | 0.036 |
-| EPA (g)[^nutrient-gap-usda-170581] | 0 | 0 |
-| DHA (g)[^nutrient-gap-usda-170581] | 0 | 0 |
-| Vitamin A (µg RAE)[^nutrient-gap-usda-170581] | 1 | 0.3 |
-| Vitamin C (mg)[^nutrient-gap-usda-170581] | 6.3 | 1.89 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-170581] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-170581] | 15 | 4.5 |
-| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-170581] | 14.2 | 4.26 |
-| Thiamin/B1 (mg)[^nutrient-gap-usda-170581] | 0.643 | 0.1929 |
-| Riboflavin/B2 (mg)[^nutrient-gap-usda-170581] | 0.113 | 0.0339 |
-| Niacin/B3 (mg)[^nutrient-gap-usda-170581] | 1.8 | 0.54 |
-| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-170581] | 0.918 | 0.2754 |
-| Vitamin B6 (mg)[^nutrient-gap-usda-170581] | 0.563 | 0.1689 |
-| Folate (µg DFE)[^nutrient-gap-usda-170581] | 113 | 33.9 |
-| Vitamin B12 (µg)[^nutrient-gap-usda-170581] | 0 | 0 |
-| Choline (mg)[^nutrient-gap-usda-170581] | 45.6 | 13.68 |
-| Calcium (mg) | 135 | 40.5 |
-| Iron (mg) | 3.46 | 1.038 |
-| Magnesium (mg) | 156 | 46.8 |
-| Phosphorus (mg) | 321 | 96.3 |
-| Potassium (mg) | 636 | 190.8 |
-| Sodium (mg) | 0 | 0 |
-| Zinc (mg) | 2.33 | 0.699 |
-| Copper (mg) | 1.41 | 0.423 |
-| Manganese (mg) | 6.06 | 1.818 |
-| Selenium (µg) | 0 | 0 |
-| Iodine (µg)[^nutrient-gap-cofid-14-874] | 17 | 5.1 |
-| Water (g) | 4.31 | 1.293 |
-| Energy, Atwater general factors (kcal; alternative) | 641 | 192.3 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-170581], [^nutrient-gap-afcd-F006098], [^nutrient-gap-cofid-14-874].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-usda-170581]: [USDA 170581](https://fdc.nal.usda.gov/food-details/170581/nutrients), Nuts, hazelnuts or filberts; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-afcd-F006098]: [AFCD F006098](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, hazelnut, raw, unsalted; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

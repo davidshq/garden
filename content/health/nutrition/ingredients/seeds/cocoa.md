@@ -16,6 +16,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/169593/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 5.4
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 169593
@@ -36,6 +37,49 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/cocoa
+carbohydrate_g_100g: 57.9
+sugars_g_100g: 1.75
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F002980
+saturated_fat_g_100g: 8.07
+monounsaturated_fat_g_100g: 4.57
+polyunsaturated_fat_g_100g: 0.44
+cholesterol_mg_100g: 0
+ala_g_100g: 0.04
+ala_g_100g_source: AFCD F002980
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 0
+vitamin_c_mg_100g: 0
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.1
+vitamin_k_phylloquinone_ug_100g: 2.5
+thiamin_b1_mg_100g: 0.078
+riboflavin_b2_mg_100g: 0.241
+niacin_b3_mg_100g: 2.18
+pantothenic_acid_b5_mg_100g: 0.254
+vitamin_b6_mg_100g: 0.118
+folate_dfe_ug_100g: 32
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 12
+calcium_mg_100g: 128
+iron_mg_100g: 13.9
+magnesium_mg_100g: 499
+phosphorus_mg_100g: 734
+potassium_mg_100g: 1520
+sodium_mg_100g: 21
+zinc_mg_100g: 6.81
+copper_mg_100g: 3.79
+manganese_mg_100g: 3.84
+selenium_ug_100g: 14.3
+iodine_ug_100g: 4
+iodine_ug_100g_source: AFCD F002980
+water_g_100g: 3
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 tbsp (5.4 g), calculated
 ---
 
 ## Nutrients
@@ -46,52 +90,14 @@ Source: [USDA 169593](https://fdc.nal.usda.gov/food-details/169593/nutrients), S
 
 Serving: 1 tbsp, **5.4 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 tbsp (5.4 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 228 | 12.31 |
-| Protein (g) | 19.6 | 1.058 |
-| Total carbohydrate, by difference (g) | 57.9 | 3.127 |
-| Dietary fiber (g) | 37 | 1.998 |
-| Total sugars (g) | 1.75 | 0.0945 |
-| Added sugars (g)[^nutrient-gap-afcd-F002980] | 0 | 0 |
-| Total fat (g) | 13.7 | 0.7398 |
-| Saturated fat (g) | 8.07 | 0.4358 |
-| Monounsaturated fat (g) | 4.57 | 0.2468 |
-| Polyunsaturated fat (g) | 0.44 | 0.02376 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F002980] | 0.04 | 0.00216 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 0 | 0 |
-| Vitamin C (mg) | 0 | 0 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.1 | 0.0054 |
-| Vitamin K, phylloquinone (µg) | 2.5 | 0.135 |
-| Thiamin/B1 (mg) | 0.078 | 0.004212 |
-| Riboflavin/B2 (mg) | 0.241 | 0.01301 |
-| Niacin/B3 (mg) | 2.18 | 0.1177 |
-| Pantothenic acid/B5 (mg) | 0.254 | 0.01372 |
-| Vitamin B6 (mg) | 0.118 | 0.006372 |
-| Folate (µg DFE) | 32 | 1.728 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 12 | 0.648 |
-| Calcium (mg) | 128 | 6.912 |
-| Iron (mg) | 13.9 | 0.7506 |
-| Magnesium (mg) | 499 | 26.95 |
-| Phosphorus (mg) | 734 | 39.64 |
-| Potassium (mg) | 1520 | 82.08 |
-| Sodium (mg) | 21 | 1.134 |
-| Zinc (mg) | 6.81 | 0.3677 |
-| Copper (mg) | 3.79 | 0.2047 |
-| Manganese (mg) | 3.84 | 0.2074 |
-| Selenium (µg) | 14.3 | 0.7722 |
-| Iodine (µg)[^nutrient-gap-afcd-F002980] | 4 | 0.216 |
-| Water (g) | 3 | 0.162 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F002980].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F002980]: [AFCD F002980](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Cocoa powder; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

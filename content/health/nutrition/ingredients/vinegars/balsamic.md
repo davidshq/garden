@@ -16,6 +16,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/172241/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 16
+nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 172241
@@ -38,6 +39,87 @@ fiber_g_100g_source: AFCD F009499
 aliases:
   - health/nutrition/ingredients/balsamic
 smoothie_status: candidate
+carbohydrate_g_100g: 17
+sugars_g_100g: 15
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F009499
+saturated_fat_g_100g: 0
+monounsaturated_fat_g_100g: 0
+monounsaturated_fat_g_100g_source: AFCD F009499
+polyunsaturated_fat_g_100g: 0
+polyunsaturated_fat_g_100g_source: AFCD F009499
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: AFCD F009499
+ala_g_100g: 0
+ala_g_100g_source: AFCD F009499
+epa_g_100g: 0
+epa_g_100g_source: AFCD F009499
+dha_g_100g: 0
+dha_g_100g_source: AFCD F009499
+vitamin_a_rae_ug_100g: 0
+vitamin_c_mg_100g: 0
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: AFCD F009499
+vitamin_e_alpha_tocopherol_mg_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F009499
+vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
+vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+thiamin_b1_mg_100g: 0
+thiamin_b1_mg_100g_source: AFCD F009499
+riboflavin_b2_mg_100g: 0
+riboflavin_b2_mg_100g_source: AFCD F009499
+niacin_b3_mg_100g: 0
+niacin_b3_mg_100g_source: AFCD F009499
+pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g_qualifier: Not reported
+pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving_qualifier: Not reported
+vitamin_b6_mg_100g: 0
+vitamin_b6_mg_100g_source: AFCD F009499
+folate_dfe_ug_100g: 0
+folate_dfe_ug_100g_source: AFCD F009499
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: AFCD F009499
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 27
+iron_mg_100g: 0.72
+magnesium_mg_100g: 12
+phosphorus_mg_100g: 19
+potassium_mg_100g: 112
+sodium_mg_100g: 23
+zinc_mg_100g: 0.08
+copper_mg_100g: 0.026
+manganese_mg_100g: 0.131
+selenium_ug_100g: 0
+selenium_ug_100g_source: AFCD F009499
+iodine_ug_100g: 0.2
+iodine_ug_100g_source: AFCD F009499
+water_g_100g: 76.4
+fiber_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+monounsaturated_fat_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+polyunsaturated_fat_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+cholesterol_mg_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+dha_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+vitamin_d_d2_d3_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+thiamin_b1_mg_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+riboflavin_b2_mg_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+niacin_b3_mg_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+vitamin_b6_mg_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+folate_dfe_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+vitamin_b12_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+selenium_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 tbsp (16 g), calculated
 ---
 
 ## Nutrients
@@ -48,52 +130,14 @@ Source: [USDA 172241](https://fdc.nal.usda.gov/food-details/172241/nutrients), S
 
 Serving: 1 tbsp, **16 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 tbsp (16 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 88 | 14.08 |
-| Protein (g) | 0.49 | 0.0784 |
-| Total carbohydrate, by difference (g) | 17 | 2.72 |
-| Dietary fiber (g)[^nutrient-gap-afcd-F009499] | 2.1 | 0.336 |
-| Total sugars (g) | 15 | 2.4 |
-| Added sugars (g)[^nutrient-gap-afcd-F009499] | 0 | 0 |
-| Total fat (g) | 0 | 0 |
-| Saturated fat (g) | 0 | 0 |
-| Monounsaturated fat (g)[^nutrient-gap-afcd-F009499] | 0 | 0 |
-| Polyunsaturated fat (g)[^nutrient-gap-afcd-F009499] | 0 | 0 |
-| Cholesterol (mg)[^nutrient-gap-afcd-F009499] | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F009499] | 0 | 0 |
-| EPA (g)[^nutrient-gap-afcd-F009499] | 0 | 0 |
-| DHA (g)[^nutrient-gap-afcd-F009499] | 0 | 0 |
-| Vitamin A (µg RAE) | 0 | 0 |
-| Vitamin C (mg) | 0 | 0 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-afcd-F009499] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-afcd-F009499] | 0 | 0 |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg)[^nutrient-gap-afcd-F009499] | 0 | 0 |
-| Riboflavin/B2 (mg)[^nutrient-gap-afcd-F009499] | 0 | 0 |
-| Niacin/B3 (mg)[^nutrient-gap-afcd-F009499] | 0 | 0 |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg)[^nutrient-gap-afcd-F009499] | 0 | 0 |
-| Folate (µg DFE)[^nutrient-gap-afcd-F009499] | 0 | 0 |
-| Vitamin B12 (µg)[^nutrient-gap-afcd-F009499] | 0 | 0 |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 27 | 4.32 |
-| Iron (mg) | 0.72 | 0.1152 |
-| Magnesium (mg) | 12 | 1.92 |
-| Phosphorus (mg) | 19 | 3.04 |
-| Potassium (mg) | 112 | 17.92 |
-| Sodium (mg) | 23 | 3.68 |
-| Zinc (mg) | 0.08 | 0.0128 |
-| Copper (mg) | 0.026 | 0.00416 |
-| Manganese (mg) | 0.131 | 0.02096 |
-| Selenium (µg)[^nutrient-gap-afcd-F009499] | 0 | 0 |
-| Iodine (µg)[^nutrient-gap-afcd-F009499] | 0.2 | 0.032 |
-| Water (g) | 76.4 | 12.22 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F009499].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F009499]: [AFCD F009499](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Vinegar, balsamic; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

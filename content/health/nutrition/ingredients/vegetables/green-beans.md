@@ -19,6 +19,8 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2346400/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 85
+nutrition_serving_override_g: 85
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 33.6
 protein_g_100g: 1.97
@@ -41,6 +43,87 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/green-beans
 
+carbohydrate_g_100g: 7.41
+fiber_g_serving: 2.558
+sugars_g_100g: 2.33
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F000431
+saturated_fat_g_100g: 0.05
+saturated_fat_g_100g_source: USDA 169961
+monounsaturated_fat_g_100g: 0.01
+monounsaturated_fat_g_100g_source: USDA 169961
+polyunsaturated_fat_g_100g: 0.113
+polyunsaturated_fat_g_100g_source: USDA 169961
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 169961
+ala_g_100g: 0
+ala_g_100g_source: AFCD F000431
+epa_g_100g: 0
+epa_g_100g_source: USDA 169961
+dha_g_100g: 0
+dha_g_100g_source: USDA 169961
+vitamin_a_rae_ug_100g: 35
+vitamin_a_rae_ug_100g_source: USDA 169961
+vitamin_c_mg_100g: 12.2
+vitamin_c_mg_100g_source: USDA 169961
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 169961
+vitamin_e_alpha_tocopherol_mg_100g: 0.41
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 169961
+vitamin_k_phylloquinone_ug_100g: 43.9
+vitamin_k_phylloquinone_ug_serving: 37.31
+thiamin_b1_mg_100g: 0.06
+riboflavin_b2_mg_100g: 0.104
+riboflavin_b2_mg_100g_source: USDA 169961
+niacin_b3_mg_100g: 0.731
+niacin_b3_mg_serving: 0.6213
+pantothenic_acid_b5_mg_100g: 0.225
+pantothenic_acid_b5_mg_100g_source: USDA 169961
+vitamin_b6_mg_100g: 0.121
+vitamin_b6_mg_serving: 0.1028
+folate_dfe_ug_100g: 33
+folate_dfe_ug_100g_source: USDA 169961
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 169961
+choline_mg_100g: 15.3
+choline_mg_100g_source: USDA 169961
+calcium_mg_100g: 40
+iron_mg_100g: 0.652
+magnesium_mg_100g: 28.2
+phosphorus_mg_100g: 41.2
+potassium_mg_100g: 290
+sodium_mg_100g: 0
+zinc_mg_100g: 0.35
+copper_mg_100g: 0.098
+manganese_mg_100g: 0.332
+selenium_ug_100g: 0.6
+selenium_ug_100g_source: USDA 169961
+iodine_ug_100g: 2
+iodine_ug_100g_source: COFID 13-514
+water_g_100g: 89.7
+energy_atwater_general_kcal_100g: 40
+energy_kcal_label: Energy, Atwater specific factors (kcal)
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+saturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169961/nutrients
+monounsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169961/nutrients
+polyunsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169961/nutrients
+cholesterol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169961/nutrients
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169961/nutrients
+dha_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169961/nutrients
+vitamin_a_rae_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169961/nutrients
+vitamin_c_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169961/nutrients
+vitamin_d_d2_d3_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169961/nutrients
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169961/nutrients
+riboflavin_b2_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169961/nutrients
+pantothenic_acid_b5_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169961/nutrients
+folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169961/nutrients
+vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169961/nutrients
+choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169961/nutrients
+selenium_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169961/nutrients
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per USDA reference amount (USDA record) (85 g), calculated
 ---
 
 ## Notes
@@ -57,53 +140,14 @@ Source: [USDA FoodData Central 2346400](https://fdc.nal.usda.gov/food-details/23
 
 Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (85 g), calculated |
-| --- | --- | --- |
-| Energy, Atwater specific factors (kcal) | 33.6 | 28.56 |
-| Protein (g) | 1.97 | 1.674 |
-| Total carbohydrate, by difference (g) | 7.41 | 6.299 |
-| Dietary fiber (g) | 3.01 | 2.558 |
-| Total sugars (g) | 2.33 | 1.981 |
-| Added sugars (g)[^nutrient-gap-afcd-F000431] | 0 | 0 |
-| Total fat (g) | 0.275 | 0.2338 |
-| Saturated fat (g)[^nutrient-gap-usda-169961] | 0.05 | 0.0425 |
-| Monounsaturated fat (g)[^nutrient-gap-usda-169961] | 0.01 | 0.0085 |
-| Polyunsaturated fat (g)[^nutrient-gap-usda-169961] | 0.113 | 0.09605 |
-| Cholesterol (mg)[^nutrient-gap-usda-169961] | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F000431] | 0 | 0 |
-| EPA (g)[^nutrient-gap-usda-169961] | 0 | 0 |
-| DHA (g)[^nutrient-gap-usda-169961] | 0 | 0 |
-| Vitamin A (µg RAE)[^nutrient-gap-usda-169961] | 35 | 29.75 |
-| Vitamin C (mg)[^nutrient-gap-usda-169961] | 12.2 | 10.37 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-169961] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-169961] | 0.41 | 0.3485 |
-| Vitamin K, phylloquinone (µg) | 43.9 | 37.31 |
-| Thiamin/B1 (mg) | 0.06 | 0.051 |
-| Riboflavin/B2 (mg)[^nutrient-gap-usda-169961] | 0.104 | 0.0884 |
-| Niacin/B3 (mg) | 0.731 | 0.6213 |
-| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-169961] | 0.225 | 0.1913 |
-| Vitamin B6 (mg) | 0.121 | 0.1028 |
-| Folate (µg DFE)[^nutrient-gap-usda-169961] | 33 | 28.05 |
-| Vitamin B12 (µg)[^nutrient-gap-usda-169961] | 0 | 0 |
-| Choline (mg)[^nutrient-gap-usda-169961] | 15.3 | 13.01 |
-| Calcium (mg) | 40 | 34 |
-| Iron (mg) | 0.652 | 0.5542 |
-| Magnesium (mg) | 28.2 | 23.97 |
-| Phosphorus (mg) | 41.2 | 35.02 |
-| Potassium (mg) | 290 | 246.5 |
-| Sodium (mg) | 0 | 0 |
-| Zinc (mg) | 0.35 | 0.2975 |
-| Copper (mg) | 0.098 | 0.0833 |
-| Manganese (mg) | 0.332 | 0.2822 |
-| Selenium (µg)[^nutrient-gap-usda-169961] | 0.6 | 0.51 |
-| Iodine (µg)[^nutrient-gap-cofid-13-514] | 2 | 1.7 |
-| Water (g) | 89.7 | 76.25 |
-| Energy, Atwater general factors (kcal; alternative) | 40 | 34 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F000431], [^nutrient-gap-usda-169961], [^nutrient-gap-cofid-13-514].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F000431]: [AFCD F000431](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Bean, green, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-usda-169961]: [USDA 169961](https://fdc.nal.usda.gov/food-details/169961/nutrients), Beans, snap, green, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

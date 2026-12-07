@@ -17,6 +17,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/169205/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 128
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 47
 protein_g_100g: 3.27
@@ -37,6 +38,49 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/artichoke
 smoothie_status: candidate
+carbohydrate_g_100g: 10.5
+sugars_g_100g: 0.99
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F000144
+saturated_fat_g_100g: 0.036
+monounsaturated_fat_g_100g: 0.005
+polyunsaturated_fat_g_100g: 0.064
+cholesterol_mg_100g: 0
+ala_g_100g: 0
+ala_g_100g_source: AFCD F000144
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 1
+vitamin_c_mg_100g: 11.7
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.19
+vitamin_k_phylloquinone_ug_100g: 14.8
+thiamin_b1_mg_100g: 0.072
+riboflavin_b2_mg_100g: 0.066
+niacin_b3_mg_100g: 1.05
+pantothenic_acid_b5_mg_100g: 0.338
+vitamin_b6_mg_100g: 0.116
+folate_dfe_ug_100g: 68
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 34.4
+calcium_mg_100g: 44
+iron_mg_100g: 1.28
+magnesium_mg_100g: 60
+phosphorus_mg_100g: 90
+potassium_mg_100g: 370
+sodium_mg_100g: 94
+zinc_mg_100g: 0.49
+copper_mg_100g: 0.231
+manganese_mg_100g: 0.256
+selenium_ug_100g: 0.2
+iodine_ug_100g: 0
+iodine_ug_100g_source: AFCD F000144
+water_g_100g: 84.9
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1  artichoke, medium (USDA record) (128 g), calculated
 ---
 
 ## Nutrients
@@ -47,52 +91,14 @@ Source: [USDA FoodData Central 169205](https://fdc.nal.usda.gov/food-details/169
 
 Serving: 1  artichoke, medium (USDA record), **128 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 1  artichoke, medium (USDA record) (128 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 47 | 60.16 |
-| Protein (g) | 3.27 | 4.186 |
-| Total carbohydrate, by difference (g) | 10.5 | 13.44 |
-| Dietary fiber (g) | 5.4 | 6.912 |
-| Total sugars (g) | 0.99 | 1.267 |
-| Added sugars (g)[^nutrient-gap-afcd-F000144] | 0 | 0 |
-| Total fat (g) | 0.15 | 0.192 |
-| Saturated fat (g) | 0.036 | 0.04608 |
-| Monounsaturated fat (g) | 0.005 | 0.0064 |
-| Polyunsaturated fat (g) | 0.064 | 0.08192 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F000144] | 0 | 0 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 1 | 1.28 |
-| Vitamin C (mg) | 11.7 | 14.98 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.19 | 0.2432 |
-| Vitamin K, phylloquinone (µg) | 14.8 | 18.94 |
-| Thiamin/B1 (mg) | 0.072 | 0.09216 |
-| Riboflavin/B2 (mg) | 0.066 | 0.08448 |
-| Niacin/B3 (mg) | 1.05 | 1.344 |
-| Pantothenic acid/B5 (mg) | 0.338 | 0.4326 |
-| Vitamin B6 (mg) | 0.116 | 0.1485 |
-| Folate (µg DFE) | 68 | 87.04 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 34.4 | 44.03 |
-| Calcium (mg) | 44 | 56.32 |
-| Iron (mg) | 1.28 | 1.638 |
-| Magnesium (mg) | 60 | 76.8 |
-| Phosphorus (mg) | 90 | 115.2 |
-| Potassium (mg) | 370 | 473.6 |
-| Sodium (mg) | 94 | 120.3 |
-| Zinc (mg) | 0.49 | 0.6272 |
-| Copper (mg) | 0.231 | 0.2957 |
-| Manganese (mg) | 0.256 | 0.3277 |
-| Selenium (µg) | 0.2 | 0.256 |
-| Iodine (µg)[^nutrient-gap-afcd-F000144] | 0 | 0 |
-| Water (g) | 84.9 | 108.7 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F000144].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F000144]: [AFCD F000144](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Artichoke, globe, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

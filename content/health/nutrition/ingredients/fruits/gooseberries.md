@@ -16,6 +16,8 @@ nutrition_dataset: "SR Legacy; April 2018"
 nutrition_source: https://fdc.nal.usda.gov/food-details/173030/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 150.0
+nutrition_serving_override_g: 150
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
 nutrition_fdc_id: 173030
@@ -34,6 +36,66 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/gooseberries
 smoothie_status: candidate
+carbohydrate_g_100g: 10.2
+sugars_g_100g: 3
+sugars_g_100g_source: COFID 14-100
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.038
+monounsaturated_fat_g_100g: 0.051
+polyunsaturated_fat_g_100g: 0.317
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 15
+vitamin_c_mg_100g: 27.7
+vitamin_d_d2_d3_ug_100g: null
+vitamin_d_d2_d3_ug_100g_qualifier: Not reported
+vitamin_d_d2_d3_ug_serving: null
+vitamin_d_d2_d3_ug_serving_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_100g: 0.37
+vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
+vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+thiamin_b1_mg_100g: 0.04
+riboflavin_b2_mg_100g: 0.03
+niacin_b3_mg_100g: 0.3
+pantothenic_acid_b5_mg_100g: 0.286
+vitamin_b6_mg_100g: 0.08
+folate_dfe_ug_100g: 6
+vitamin_b12_ug_100g: 0
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 25
+iron_mg_100g: 0.31
+magnesium_mg_100g: 10
+phosphorus_mg_100g: 27
+potassium_mg_100g: 198
+sodium_mg_100g: 1
+zinc_mg_100g: 0.12
+copper_mg_100g: 0.07
+manganese_mg_100g: 0.144
+selenium_ug_100g: 0.6
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Trace (CoFID)
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Trace (CoFID)
+iodine_ug_100g_source: COFID 14-100
+water_g_100g: 87.9
+water_g_serving: 131.8
+sugars_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 cup (150 g), calculated
 ---
 
 ## Nutrients
@@ -44,52 +106,14 @@ Source: [USDA 173030](https://fdc.nal.usda.gov/food-details/173030/nutrients), S
 
 Serving: 1 cup, **150 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 cup (150 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 44 | 66 |
-| Protein (g) | 0.88 | 1.32 |
-| Total carbohydrate, by difference (g) | 10.2 | 15.3 |
-| Dietary fiber (g) | 4.3 | 6.45 |
-| Total sugars (g)[^nutrient-gap-cofid-14-100] | 3 | 4.5 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.58 | 0.87 |
-| Saturated fat (g) | 0.038 | 0.057 |
-| Monounsaturated fat (g) | 0.051 | 0.0765 |
-| Polyunsaturated fat (g) | 0.317 | 0.4755 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 15 | 22.5 |
-| Vitamin C (mg) | 27.7 | 41.55 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | 0.37 | 0.555 |
-| Vitamin K, phylloquinone (µg) | Not reported | Not reported |
-| Thiamin/B1 (mg) | 0.04 | 0.06 |
-| Riboflavin/B2 (mg) | 0.03 | 0.045 |
-| Niacin/B3 (mg) | 0.3 | 0.45 |
-| Pantothenic acid/B5 (mg) | 0.286 | 0.429 |
-| Vitamin B6 (mg) | 0.08 | 0.12 |
-| Folate (µg DFE) | 6 | 9 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 25 | 37.5 |
-| Iron (mg) | 0.31 | 0.465 |
-| Magnesium (mg) | 10 | 15 |
-| Phosphorus (mg) | 27 | 40.5 |
-| Potassium (mg) | 198 | 297 |
-| Sodium (mg) | 1 | 1.5 |
-| Zinc (mg) | 0.12 | 0.18 |
-| Copper (mg) | 0.07 | 0.105 |
-| Manganese (mg) | 0.144 | 0.216 |
-| Selenium (µg) | 0.6 | 0.9 |
-| Iodine (µg)[^nutrient-gap-cofid-14-100] | Trace (CoFID) | Trace (CoFID) |
-| Water (g) | 87.9 | 131.8 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-cofid-14-100].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-cofid-14-100]: [COFID 14-100](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Gooseberries, cooking, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

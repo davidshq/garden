@@ -17,6 +17,7 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2747665/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 100
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 19.6
 protein_g_100g: 0.656
@@ -39,6 +40,87 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/radish
 smoothie_status: candidate
+carbohydrate_g_100g: 4.06
+sugars_g_100g: 2.64
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F007606
+saturated_fat_g_100g: 0.032
+saturated_fat_g_100g_source: USDA 169276
+monounsaturated_fat_g_100g: 0.017
+monounsaturated_fat_g_100g_source: USDA 169276
+polyunsaturated_fat_g_100g: 0.048
+polyunsaturated_fat_g_100g_source: USDA 169276
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 169276
+ala_g_100g: 0
+ala_g_100g_source: AFCD F007606
+epa_g_100g: 0
+epa_g_100g_source: USDA 169276
+dha_g_100g: 0
+dha_g_100g_source: USDA 169276
+vitamin_a_rae_ug_100g: 0
+vitamin_a_rae_ug_100g_source: USDA 169276
+vitamin_c_mg_100g: 17.8
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 169276
+vitamin_e_alpha_tocopherol_mg_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 169276
+vitamin_k_phylloquinone_ug_100g: 0
+thiamin_b1_mg_100g: 0.012
+thiamin_b1_mg_100g_source: USDA 169276
+riboflavin_b2_mg_100g: 0.039
+riboflavin_b2_mg_100g_source: USDA 169276
+niacin_b3_mg_100g: 0.254
+niacin_b3_mg_100g_source: USDA 169276
+pantothenic_acid_b5_mg_100g: 0.165
+pantothenic_acid_b5_mg_100g_source: USDA 169276
+vitamin_b6_mg_100g: 0.071
+vitamin_b6_mg_100g_source: USDA 169276
+folate_dfe_ug_100g: 25
+folate_dfe_ug_100g_source: USDA 169276
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 169276
+choline_mg_100g: 6.5
+choline_mg_100g_source: USDA 169276
+calcium_mg_100g: 21.5
+iron_mg_100g: 0
+magnesium_mg_100g: 8.94
+phosphorus_mg_100g: 17.9
+potassium_mg_100g: 198
+sodium_mg_100g: 51.2
+zinc_mg_100g: 0.104
+copper_mg_100g: 0.002
+manganese_mg_100g: 0.07
+selenium_ug_100g: 0.6
+selenium_ug_100g_source: USDA 169276
+iodine_ug_100g: 1
+iodine_ug_100g_source: COFID 13-656
+water_g_100g: 94.7
+folate_total_ug_100g: 63.2
+energy_kcal_label: Energy, Atwater general factors (kcal)
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+saturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+monounsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+polyunsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+cholesterol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+dha_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+vitamin_a_rae_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+vitamin_d_d2_d3_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+thiamin_b1_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+riboflavin_b2_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+niacin_b3_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+pantothenic_acid_b5_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+vitamin_b6_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+selenium_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169276/nutrients
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference) (100 g), calculated
 ---
 
 ## Nutrients
@@ -49,53 +131,14 @@ Source: [USDA FoodData Central 2747665](https://fdc.nal.usda.gov/food-details/27
 
 Serving: weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference), **100 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference) (100 g), calculated |
-| --- | --- | --- |
-| Energy, Atwater general factors (kcal) | 19.6 | 19.6 |
-| Protein (g) | 0.656 | 0.656 |
-| Total carbohydrate, by difference (g) | 4.06 | 4.06 |
-| Dietary fiber (g) | 1.31 | 1.31 |
-| Total sugars (g) | 2.64 | 2.64 |
-| Added sugars (g)[^nutrient-gap-afcd-F007606] | 0 | 0 |
-| Total fat (g) | 0.083 | 0.083 |
-| Saturated fat (g)[^nutrient-gap-usda-169276] | 0.032 | 0.032 |
-| Monounsaturated fat (g)[^nutrient-gap-usda-169276] | 0.017 | 0.017 |
-| Polyunsaturated fat (g)[^nutrient-gap-usda-169276] | 0.048 | 0.048 |
-| Cholesterol (mg)[^nutrient-gap-usda-169276] | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F007606] | 0 | 0 |
-| EPA (g)[^nutrient-gap-usda-169276] | 0 | 0 |
-| DHA (g)[^nutrient-gap-usda-169276] | 0 | 0 |
-| Vitamin A (µg RAE)[^nutrient-gap-usda-169276] | 0 | 0 |
-| Vitamin C (mg) | 17.8 | 17.8 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-169276] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-169276] | 0 | 0 |
-| Vitamin K, phylloquinone (µg) | 0 | 0 |
-| Thiamin/B1 (mg)[^nutrient-gap-usda-169276] | 0.012 | 0.012 |
-| Riboflavin/B2 (mg)[^nutrient-gap-usda-169276] | 0.039 | 0.039 |
-| Niacin/B3 (mg)[^nutrient-gap-usda-169276] | 0.254 | 0.254 |
-| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-169276] | 0.165 | 0.165 |
-| Vitamin B6 (mg)[^nutrient-gap-usda-169276] | 0.071 | 0.071 |
-| Folate (µg DFE)[^nutrient-gap-usda-169276] | 25 | 25 |
-| Vitamin B12 (µg)[^nutrient-gap-usda-169276] | 0 | 0 |
-| Choline (mg)[^nutrient-gap-usda-169276] | 6.5 | 6.5 |
-| Calcium (mg) | 21.5 | 21.5 |
-| Iron (mg) | 0 | 0 |
-| Magnesium (mg) | 8.94 | 8.94 |
-| Phosphorus (mg) | 17.9 | 17.9 |
-| Potassium (mg) | 198 | 198 |
-| Sodium (mg) | 51.2 | 51.2 |
-| Zinc (mg) | 0.104 | 0.104 |
-| Copper (mg) | 0.002 | 0.002 |
-| Manganese (mg) | 0.07 | 0.07 |
-| Selenium (µg)[^nutrient-gap-usda-169276] | 0.6 | 0.6 |
-| Iodine (µg)[^nutrient-gap-cofid-13-656] | 1 | 1 |
-| Water (g) | 94.7 | 94.7 |
-| Folate, total (µg; not DFE) | 63.2 | 63.2 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F007606], [^nutrient-gap-usda-169276], [^nutrient-gap-cofid-13-656].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F007606]: [AFCD F007606](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Radish, red skinned, unpeeled, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-usda-169276]: [USDA 169276](https://fdc.nal.usda.gov/food-details/169276/nutrients), Radishes, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

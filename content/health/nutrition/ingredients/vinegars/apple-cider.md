@@ -16,6 +16,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/173469/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 5
+nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 173469
@@ -32,6 +33,52 @@ aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/apple-cider
 smoothie_status: candidate
+carbohydrate_g_100g: 0.93
+sugars_g_100g: 0.4
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0
+monounsaturated_fat_g_100g: 0
+polyunsaturated_fat_g_100g: 0
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 0
+vitamin_c_mg_100g: 0
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0
+vitamin_k_phylloquinone_ug_100g: 0
+thiamin_b1_mg_100g: 0
+riboflavin_b2_mg_100g: 0
+niacin_b3_mg_100g: 0
+pantothenic_acid_b5_mg_100g: 0
+vitamin_b6_mg_100g: 0
+folate_dfe_ug_100g: 0
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 0
+calcium_mg_100g: 7
+iron_mg_100g: 0.2
+magnesium_mg_100g: 5
+phosphorus_mg_100g: 8
+potassium_mg_100g: 73
+sodium_mg_100g: 5
+zinc_mg_100g: 0.04
+copper_mg_100g: 0.008
+manganese_mg_100g: 0.249
+selenium_ug_100g: 0.1
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 93.8
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 tsp (5 g), calculated
 ---
 
 ## Nutrients
@@ -42,47 +89,7 @@ Source: [USDA 173469](https://fdc.nal.usda.gov/food-details/173469/nutrients), S
 
 Serving: 1 tsp, **5 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 tsp (5 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 21 | 1.05 |
-| Protein (g) | 0 | 0 |
-| Total carbohydrate, by difference (g) | 0.93 | 0.0465 |
-| Dietary fiber (g) | 0 | 0 |
-| Total sugars (g) | 0.4 | 0.02 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0 | 0 |
-| Saturated fat (g) | 0 | 0 |
-| Monounsaturated fat (g) | 0 | 0 |
-| Polyunsaturated fat (g) | 0 | 0 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 0 | 0 |
-| Vitamin C (mg) | 0 | 0 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0 | 0 |
-| Vitamin K, phylloquinone (µg) | 0 | 0 |
-| Thiamin/B1 (mg) | 0 | 0 |
-| Riboflavin/B2 (mg) | 0 | 0 |
-| Niacin/B3 (mg) | 0 | 0 |
-| Pantothenic acid/B5 (mg) | 0 | 0 |
-| Vitamin B6 (mg) | 0 | 0 |
-| Folate (µg DFE) | 0 | 0 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 0 | 0 |
-| Calcium (mg) | 7 | 0.35 |
-| Iron (mg) | 0.2 | 0.01 |
-| Magnesium (mg) | 5 | 0.25 |
-| Phosphorus (mg) | 8 | 0.4 |
-| Potassium (mg) | 73 | 3.65 |
-| Sodium (mg) | 5 | 0.25 |
-| Zinc (mg) | 0.04 | 0.002 |
-| Copper (mg) | 0.008 | 0.0004 |
-| Manganese (mg) | 0.249 | 0.01245 |
-| Selenium (µg) | 0.1 | 0.005 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 93.8 | 4.69 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Source comparisons and disagreements
 

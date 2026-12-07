@@ -19,6 +19,7 @@ nutrition_dataset: SR Legacy; downloaded 2026-12-05
 nutrition_source: https://fdc.nal.usda.gov/food-details/169231/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 2
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 80
 protein_g_100g: 1.82
@@ -38,6 +39,49 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/ginger
+carbohydrate_g_100g: 17.8
+sugars_g_100g: 1.7
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F004213
+saturated_fat_g_100g: 0.203
+monounsaturated_fat_g_100g: 0.154
+polyunsaturated_fat_g_100g: 0.154
+cholesterol_mg_100g: 0
+ala_g_100g: 0
+ala_g_100g_source: AFCD F004213
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 0
+vitamin_c_mg_100g: 5
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.26
+vitamin_k_phylloquinone_ug_100g: 0.1
+thiamin_b1_mg_100g: 0.025
+riboflavin_b2_mg_100g: 0.034
+niacin_b3_mg_100g: 0.75
+pantothenic_acid_b5_mg_100g: 0.203
+vitamin_b6_mg_100g: 0.16
+folate_dfe_ug_100g: 11
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 28.8
+calcium_mg_100g: 16
+iron_mg_100g: 0.6
+magnesium_mg_100g: 43
+phosphorus_mg_100g: 34
+potassium_mg_100g: 415
+sodium_mg_100g: 13
+zinc_mg_100g: 0.34
+copper_mg_100g: 0.226
+manganese_mg_100g: 0.229
+selenium_ug_100g: 0.7
+iodine_ug_100g: 0
+iodine_ug_100g_source: AFCD F004213
+water_g_100g: 78.9
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 tsp (2 g), calculated
 ---
 
 ## Recorded nutrition
@@ -61,52 +105,14 @@ Source: [USDA FoodData Central 169231](https://fdc.nal.usda.gov/food-details/169
 
 Values refer to edible food. Serving values are calculated from the unrounded source amounts. `Not reported` is missing data; reported zero is retained and does not establish an analytical absence. No untyped 18:3 fatty acid is relabeled as ALA. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 tsp (2 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 80 | 1.6 |
-| Protein (g) | 1.82 | 0.0364 |
-| Total carbohydrate, by difference (g) | 17.8 | 0.356 |
-| Dietary fiber (g) | 2 | 0.04 |
-| Total sugars (g) | 1.7 | 0.034 |
-| Added sugars (g)[^nutrient-gap-afcd-F004213] | 0 | 0 |
-| Total fat (g) | 0.75 | 0.015 |
-| Saturated fat (g) | 0.203 | 0.00406 |
-| Monounsaturated fat (g) | 0.154 | 0.00308 |
-| Polyunsaturated fat (g) | 0.154 | 0.00308 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F004213] | 0 | 0 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 0 | 0 |
-| Vitamin C (mg) | 5 | 0.1 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.26 | 0.0052 |
-| Vitamin K, phylloquinone (µg) | 0.1 | 0.002 |
-| Thiamin/B1 (mg) | 0.025 | 0.0005 |
-| Riboflavin/B2 (mg) | 0.034 | 0.00068 |
-| Niacin/B3 (mg) | 0.75 | 0.015 |
-| Pantothenic acid/B5 (mg) | 0.203 | 0.00406 |
-| Vitamin B6 (mg) | 0.16 | 0.0032 |
-| Folate (µg DFE) | 11 | 0.22 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 28.8 | 0.576 |
-| Calcium (mg) | 16 | 0.32 |
-| Iron (mg) | 0.6 | 0.012 |
-| Magnesium (mg) | 43 | 0.86 |
-| Phosphorus (mg) | 34 | 0.68 |
-| Potassium (mg) | 415 | 8.3 |
-| Sodium (mg) | 13 | 0.26 |
-| Zinc (mg) | 0.34 | 0.0068 |
-| Copper (mg) | 0.226 | 0.00452 |
-| Manganese (mg) | 0.229 | 0.00458 |
-| Selenium (µg) | 0.7 | 0.014 |
-| Iodine (µg)[^nutrient-gap-afcd-F004213] | 0 | 0 |
-| Water (g) | 78.9 | 1.578 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F004213].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F004213]: [AFCD F004213](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Ginger, peeled, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

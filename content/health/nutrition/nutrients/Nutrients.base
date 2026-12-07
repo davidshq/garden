@@ -1,0 +1,152 @@
+filters:
+  and:
+    - file.inFolder("health/nutrition/nutrients")
+    - note.type == "nutrient"
+formulas:
+  nutrient: if(this[note.nutrient_property + "_label"], this[note.nutrient_property + "_label"], note.title)
+  per_100g: if(this[note.nutrient_property + "_100g_qualifier"], this[note.nutrient_property +
+    "_100g_qualifier"], if(formula.per_100g_raw >= 1000, formula.per_100g_raw.round(0),
+    if(formula.per_100g_raw >= 100, formula.per_100g_raw.round(1), if(formula.per_100g_raw >= 10,
+    formula.per_100g_raw.round(2), if(formula.per_100g_raw >= 1, formula.per_100g_raw.round(3),
+    if(formula.per_100g_raw >= 0.1, formula.per_100g_raw.round(4), if(formula.per_100g_raw >= 0.01,
+    formula.per_100g_raw.round(5), if(formula.per_100g_raw >= 0.001, formula.per_100g_raw.round(6),
+    if(formula.per_100g_raw >= 0.0001, formula.per_100g_raw.round(7), if(formula.per_100g_raw >=
+    0.00001, formula.per_100g_raw.round(8), if(formula.per_100g_raw >= 0.000001,
+    formula.per_100g_raw.round(9), formula.per_100g_raw)))))))))))
+  per_serving: if(formula.serving_override_stale && formula.per_serving_explicit != null,
+    "Check serving weight", if(this[note.nutrient_property + "_serving_qualifier"], this[note.nutrient_property +
+    "_serving_qualifier"], if(formula.per_serving_raw >= 1000, formula.per_serving_raw.round(0),
+    if(formula.per_serving_raw >= 100, formula.per_serving_raw.round(1), if(formula.per_serving_raw
+    >= 10, formula.per_serving_raw.round(2), if(formula.per_serving_raw >= 1,
+    formula.per_serving_raw.round(3), if(formula.per_serving_raw >= 0.1,
+    formula.per_serving_raw.round(4), if(formula.per_serving_raw >= 0.01,
+    formula.per_serving_raw.round(5), if(formula.per_serving_raw >= 0.001,
+    formula.per_serving_raw.round(6), if(formula.per_serving_raw >= 0.0001,
+    formula.per_serving_raw.round(7), if(formula.per_serving_raw >= 0.00001,
+    formula.per_serving_raw.round(8), if(formula.per_serving_raw >= 0.000001,
+    formula.per_serving_raw.round(9), formula.per_serving_raw))))))))))))
+  source: if(this[note.nutrient_property + "_100g_source"], link(this[note.nutrient_property +
+    "_100g_source_url"], this[note.nutrient_property + "_100g_source"]), link(this.nutrition_source,
+    "Main source"))
+  cocoa_nutrient: if(this["profile_70_cocoa_" + note.nutrient_property + "_label"],
+    this["profile_70_cocoa_" + note.nutrient_property + "_label"], note.title)
+  cocoa_100g: if(this["profile_70_cocoa_" + note.nutrient_property + "_100g_qualifier"],
+    this["profile_70_cocoa_" + note.nutrient_property + "_100g_qualifier"],
+    if(formula.cocoa_100g_raw >= 1000, formula.cocoa_100g_raw.round(0), if(formula.cocoa_100g_raw >=
+    100, formula.cocoa_100g_raw.round(1), if(formula.cocoa_100g_raw >= 10,
+    formula.cocoa_100g_raw.round(2), if(formula.cocoa_100g_raw >= 1,
+    formula.cocoa_100g_raw.round(3), if(formula.cocoa_100g_raw >= 0.1,
+    formula.cocoa_100g_raw.round(4), if(formula.cocoa_100g_raw >= 0.01,
+    formula.cocoa_100g_raw.round(5), if(formula.cocoa_100g_raw >= 0.001,
+    formula.cocoa_100g_raw.round(6), if(formula.cocoa_100g_raw >= 0.0001,
+    formula.cocoa_100g_raw.round(7), if(formula.cocoa_100g_raw >= 0.00001,
+    formula.cocoa_100g_raw.round(8), if(formula.cocoa_100g_raw >= 0.000001,
+    formula.cocoa_100g_raw.round(9), formula.cocoa_100g_raw)))))))))))
+  cocoa_serving: if(this["profile_70_cocoa_" + note.nutrient_property + "_serving_qualifier"],
+    this["profile_70_cocoa_" + note.nutrient_property + "_serving_qualifier"],
+    if(formula.cocoa_serving_raw >= 1000, formula.cocoa_serving_raw.round(0),
+    if(formula.cocoa_serving_raw >= 100, formula.cocoa_serving_raw.round(1),
+    if(formula.cocoa_serving_raw >= 10, formula.cocoa_serving_raw.round(2),
+    if(formula.cocoa_serving_raw >= 1, formula.cocoa_serving_raw.round(3),
+    if(formula.cocoa_serving_raw >= 0.1, formula.cocoa_serving_raw.round(4),
+    if(formula.cocoa_serving_raw >= 0.01, formula.cocoa_serving_raw.round(5),
+    if(formula.cocoa_serving_raw >= 0.001, formula.cocoa_serving_raw.round(6),
+    if(formula.cocoa_serving_raw >= 0.0001, formula.cocoa_serving_raw.round(7),
+    if(formula.cocoa_serving_raw >= 0.00001, formula.cocoa_serving_raw.round(8),
+    if(formula.cocoa_serving_raw >= 0.000001, formula.cocoa_serving_raw.round(9),
+    formula.cocoa_serving_raw)))))))))))
+  serving_source: if(this[note.nutrient_property + "_serving_source"], link(this[note.nutrient_property + "_serving_source_url"], this[note.nutrient_property + "_serving_source"]), link(this.nutrition_source, "Main source"))
+  cocoa_source: link(this.profile_70_cocoa_source, "70% cocoa label")
+  per_100g_raw: this[note.nutrient_property + "_100g"]
+  per_serving_explicit: this[note.nutrient_property + "_serving"]
+  serving_override_stale: >-
+    (this.nutrition_calculate_servings == true || this.nutrition_serving_override_g != null) &&
+    (this.nutrition_serving_override_g == null || this.nutrition_serving_override_g != this.nutrition_serving_g)
+  per_serving_raw: >-
+    if(this.file.hasProperty(note.nutrient_property + "_serving"),
+    formula.per_serving_explicit,
+    if(this.nutrition_calculate_servings == true && this.nutrition_serving_g > 0 &&
+    formula.per_100g_raw != null && this[note.nutrient_property + "_100g_qualifier"] == null &&
+    this[note.nutrient_property + "_serving_qualifier"] == null,
+    formula.per_100g_raw * this.nutrition_serving_g / 100, null))
+  cocoa_100g_raw: this["profile_70_cocoa_" + note.nutrient_property + "_100g"]
+  cocoa_serving_raw: this["profile_70_cocoa_" + note.nutrient_property + "_serving"]
+properties:
+  note.title:
+    displayName: Nutrient
+  formula.nutrient:
+    displayName: Nutrient
+  formula.per_100g:
+    displayName: Per 100 g
+  formula.per_serving:
+    displayName: Per reference serving
+  formula.serving_source:
+    displayName: Source
+  formula.source:
+    displayName: Source
+  formula.cocoa_nutrient:
+    displayName: Nutrient
+  formula.cocoa_100g:
+    displayName: Per 100 g
+  formula.cocoa_serving:
+    displayName: Per reference serving
+  formula.cocoa_source:
+    displayName: Source
+views:
+  - type: table
+    name: Nutrient Definitions
+    order:
+      - title
+    sort:
+      - property: nutrient_order
+        direction: ASC
+  - type: table
+    name: Per Ingredient
+    filters:
+      and:
+        - this.file.hasProperty("" + note.nutrient_property + "_100g")
+    order:
+      - formula.nutrient
+      - formula.per_100g
+      - formula.per_serving
+      - formula.source
+    sort:
+      - property: nutrient_order
+        direction: ASC
+  - type: table
+    name: Per 100 g
+    filters:
+      and:
+        - this.file.hasProperty("" + note.nutrient_property + "_100g")
+    order:
+      - formula.nutrient
+      - formula.per_100g
+      - formula.source
+    sort:
+      - property: nutrient_order
+        direction: ASC
+  - type: table
+    name: 70% Cocoa
+    filters:
+      and:
+        - this.file.hasProperty("profile_70_cocoa_" + note.nutrient_property + "_100g")
+    order:
+      - formula.cocoa_nutrient
+      - formula.cocoa_100g
+      - formula.cocoa_serving
+      - formula.cocoa_source
+    sort:
+      - property: nutrient_order
+        direction: ASC
+  - type: table
+    name: Serving Only
+    filters:
+      and:
+        - this.file.hasProperty(note.nutrient_property + "_serving")
+    order:
+      - formula.nutrient
+      - formula.per_serving
+      - formula.serving_source
+    sort:
+      - property: nutrient_order
+        direction: ASC

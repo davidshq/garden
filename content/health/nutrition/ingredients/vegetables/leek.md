@@ -17,6 +17,8 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2727584/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 85
+nutrition_serving_override_g: 85
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 protein_g_100g: 1.47
 fiber_g_100g: 3
@@ -38,6 +40,95 @@ fat_g_100g_source: USDA 169246
 aliases:
   - health/nutrition/ingredients/leek
 smoothie_status: candidate
+carbohydrate_g_100g: 14.2
+carbohydrate_g_100g_source: USDA 169246
+sugars_g_100g: 3.15
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.04
+saturated_fat_g_100g_source: USDA 169246
+monounsaturated_fat_g_100g: 0.004
+monounsaturated_fat_g_100g_source: USDA 169246
+polyunsaturated_fat_g_100g: 0.166
+polyunsaturated_fat_g_100g_source: USDA 169246
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 169246
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+epa_g_100g_source: USDA 169246
+dha_g_100g: 0
+dha_g_100g_source: USDA 169246
+vitamin_a_rae_ug_100g: 83
+vitamin_a_rae_ug_100g_source: USDA 169246
+vitamin_c_mg_100g: 12
+vitamin_c_mg_100g_source: USDA 169246
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 169246
+vitamin_e_alpha_tocopherol_mg_100g: 0.92
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 169246
+vitamin_k_phylloquinone_ug_100g: 47
+vitamin_k_phylloquinone_ug_100g_source: USDA 169246
+thiamin_b1_mg_100g: 0.06
+thiamin_b1_mg_100g_source: USDA 169246
+riboflavin_b2_mg_100g: 0.03
+riboflavin_b2_mg_100g_source: USDA 169246
+niacin_b3_mg_100g: 0.4
+niacin_b3_mg_100g_source: USDA 169246
+pantothenic_acid_b5_mg_100g: 0.14
+pantothenic_acid_b5_mg_100g_source: USDA 169246
+vitamin_b6_mg_100g: 0.208
+folate_dfe_ug_100g: 64
+folate_dfe_ug_100g_source: USDA 169246
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 169246
+choline_mg_100g: 9.5
+choline_mg_100g_source: USDA 169246
+calcium_mg_100g: 51.4
+iron_mg_100g: 0.761
+magnesium_mg_100g: 15.7
+phosphorus_mg_100g: 34.6
+potassium_mg_100g: 319
+potassium_mg_serving: 271.1
+sodium_mg_100g: 17.7
+sodium_mg_serving: 15.04
+zinc_mg_100g: 0.293
+copper_mg_100g: 0.057
+manganese_mg_100g: 0.124
+selenium_ug_100g: 1
+selenium_ug_100g_source: USDA 169246
+iodine_ug_100g: 2
+iodine_ug_100g_source: COFID 13-624
+water_g_100g: 87.4
+energy_kcal_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+carbohydrate_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+saturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+monounsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+polyunsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+cholesterol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+epa_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+dha_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+vitamin_a_rae_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+vitamin_c_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+vitamin_d_d2_d3_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+vitamin_k_phylloquinone_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+thiamin_b1_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+riboflavin_b2_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+niacin_b3_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+pantothenic_acid_b5_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+selenium_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169246/nutrients
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per USDA reference amount (USDA record) (85 g), calculated
 ---
 
 ## Nutrients
@@ -48,52 +139,14 @@ Source: [USDA FoodData Central 2727584](https://fdc.nal.usda.gov/food-details/27
 
 Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (85 g), calculated |
-| --- | --- | --- |
-| Energy (kcal)[^nutrient-gap-usda-169246] | 61 | 51.85 |
-| Protein (g) | 1.47 | 1.25 |
-| Total carbohydrate, by difference (g)[^nutrient-gap-usda-169246] | 14.2 | 12.07 |
-| Dietary fiber (g) | 3 | 2.55 |
-| Total sugars (g) | 3.15 | 2.678 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g)[^nutrient-gap-usda-169246] | 0.3 | 0.255 |
-| Saturated fat (g)[^nutrient-gap-usda-169246] | 0.04 | 0.034 |
-| Monounsaturated fat (g)[^nutrient-gap-usda-169246] | 0.004 | 0.0034 |
-| Polyunsaturated fat (g)[^nutrient-gap-usda-169246] | 0.166 | 0.1411 |
-| Cholesterol (mg)[^nutrient-gap-usda-169246] | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g)[^nutrient-gap-usda-169246] | 0 | 0 |
-| DHA (g)[^nutrient-gap-usda-169246] | 0 | 0 |
-| Vitamin A (µg RAE)[^nutrient-gap-usda-169246] | 83 | 70.55 |
-| Vitamin C (mg)[^nutrient-gap-usda-169246] | 12 | 10.2 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-169246] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-169246] | 0.92 | 0.782 |
-| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-169246] | 47 | 39.95 |
-| Thiamin/B1 (mg)[^nutrient-gap-usda-169246] | 0.06 | 0.051 |
-| Riboflavin/B2 (mg)[^nutrient-gap-usda-169246] | 0.03 | 0.0255 |
-| Niacin/B3 (mg)[^nutrient-gap-usda-169246] | 0.4 | 0.34 |
-| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-169246] | 0.14 | 0.119 |
-| Vitamin B6 (mg) | 0.208 | 0.1768 |
-| Folate (µg DFE)[^nutrient-gap-usda-169246] | 64 | 54.4 |
-| Vitamin B12 (µg)[^nutrient-gap-usda-169246] | 0 | 0 |
-| Choline (mg)[^nutrient-gap-usda-169246] | 9.5 | 8.075 |
-| Calcium (mg) | 51.4 | 43.69 |
-| Iron (mg) | 0.761 | 0.6469 |
-| Magnesium (mg) | 15.7 | 13.35 |
-| Phosphorus (mg) | 34.6 | 29.41 |
-| Potassium (mg) | 319 | 271.1 |
-| Sodium (mg) | 17.7 | 15.04 |
-| Zinc (mg) | 0.293 | 0.249 |
-| Copper (mg) | 0.057 | 0.04845 |
-| Manganese (mg) | 0.124 | 0.1054 |
-| Selenium (µg)[^nutrient-gap-usda-169246] | 1 | 0.85 |
-| Iodine (µg)[^nutrient-gap-cofid-13-624] | 2 | 1.7 |
-| Water (g) | 87.4 | 74.29 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-169246], [^nutrient-gap-cofid-13-624].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-usda-169246]: [USDA 169246](https://fdc.nal.usda.gov/food-details/169246/nutrients), Leeks, (bulb and lower leaf-portion), raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-cofid-13-624]: [COFID 13-624](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Leeks, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

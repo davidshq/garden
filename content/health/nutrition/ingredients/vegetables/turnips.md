@@ -17,6 +17,7 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2747674/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 100
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 34
 protein_g_100g: 0.953
@@ -39,6 +40,85 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/turnips
 smoothie_status: candidate
+carbohydrate_g_100g: 7.27
+sugars_g_100g: 5.09
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F009340
+saturated_fat_g_100g: 0.011
+saturated_fat_g_100g_source: USDA 170465
+monounsaturated_fat_g_100g: 0.006
+monounsaturated_fat_g_100g_source: USDA 170465
+polyunsaturated_fat_g_100g: 0.053
+polyunsaturated_fat_g_100g_source: USDA 170465
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 170465
+ala_g_100g: 0
+ala_g_100g_source: AFCD F009340
+epa_g_100g: 0
+epa_g_100g_source: USDA 170465
+dha_g_100g: 0
+dha_g_100g_source: USDA 170465
+vitamin_a_rae_ug_100g: 0
+vitamin_a_rae_ug_100g_source: USDA 170465
+vitamin_c_mg_100g: 26.8
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 170465
+vitamin_e_alpha_tocopherol_mg_100g: 0.03
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 170465
+vitamin_k_phylloquinone_ug_100g: 0
+thiamin_b1_mg_100g: 0.04
+thiamin_b1_mg_100g_source: USDA 170465
+riboflavin_b2_mg_100g: 0.03
+riboflavin_b2_mg_100g_source: USDA 170465
+niacin_b3_mg_100g: 0.4
+niacin_b3_mg_100g_source: USDA 170465
+pantothenic_acid_b5_mg_100g: 0.2
+pantothenic_acid_b5_mg_100g_source: USDA 170465
+vitamin_b6_mg_100g: 0.118
+folate_dfe_ug_100g: 15
+folate_dfe_ug_100g_source: USDA 170465
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 170465
+choline_mg_100g: 11.1
+choline_mg_100g_source: USDA 170465
+calcium_mg_100g: 32.7
+iron_mg_100g: 0
+magnesium_mg_100g: 10.4
+phosphorus_mg_100g: 31.3
+potassium_mg_100g: 262
+sodium_mg_100g: 12.8
+zinc_mg_100g: 0.156
+copper_mg_100g: 0.022
+manganese_mg_100g: 0.068
+selenium_ug_100g: 0.7
+selenium_ug_100g_source: USDA 170465
+iodine_ug_100g: 0.4
+iodine_ug_100g_source: AFCD F009340
+water_g_100g: 91
+folate_total_ug_100g: 60.2
+energy_kcal_label: Energy, Atwater general factors (kcal)
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+saturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170465/nutrients
+monounsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170465/nutrients
+polyunsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170465/nutrients
+cholesterol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170465/nutrients
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170465/nutrients
+dha_g_100g_source_url: https://fdc.nal.usda.gov/food-details/170465/nutrients
+vitamin_a_rae_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170465/nutrients
+vitamin_d_d2_d3_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170465/nutrients
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170465/nutrients
+thiamin_b1_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170465/nutrients
+riboflavin_b2_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170465/nutrients
+niacin_b3_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170465/nutrients
+pantothenic_acid_b5_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170465/nutrients
+folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170465/nutrients
+vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170465/nutrients
+choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170465/nutrients
+selenium_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170465/nutrients
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference) (100 g), calculated
 ---
 
 ## Nutrients
@@ -49,53 +129,14 @@ Source: [USDA FoodData Central 2747674](https://fdc.nal.usda.gov/food-details/27
 
 Serving: weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference), **100 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference) (100 g), calculated |
-| --- | --- | --- |
-| Energy, Atwater general factors (kcal) | 34 | 34 |
-| Protein (g) | 0.953 | 0.953 |
-| Total carbohydrate, by difference (g) | 7.27 | 7.27 |
-| Dietary fiber (g) | 1.92 | 1.92 |
-| Total sugars (g) | 5.09 | 5.09 |
-| Added sugars (g)[^nutrient-gap-afcd-F009340] | 0 | 0 |
-| Total fat (g) | 0.119 | 0.119 |
-| Saturated fat (g)[^nutrient-gap-usda-170465] | 0.011 | 0.011 |
-| Monounsaturated fat (g)[^nutrient-gap-usda-170465] | 0.006 | 0.006 |
-| Polyunsaturated fat (g)[^nutrient-gap-usda-170465] | 0.053 | 0.053 |
-| Cholesterol (mg)[^nutrient-gap-usda-170465] | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F009340] | 0 | 0 |
-| EPA (g)[^nutrient-gap-usda-170465] | 0 | 0 |
-| DHA (g)[^nutrient-gap-usda-170465] | 0 | 0 |
-| Vitamin A (µg RAE)[^nutrient-gap-usda-170465] | 0 | 0 |
-| Vitamin C (mg) | 26.8 | 26.8 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-170465] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-170465] | 0.03 | 0.03 |
-| Vitamin K, phylloquinone (µg) | 0 | 0 |
-| Thiamin/B1 (mg)[^nutrient-gap-usda-170465] | 0.04 | 0.04 |
-| Riboflavin/B2 (mg)[^nutrient-gap-usda-170465] | 0.03 | 0.03 |
-| Niacin/B3 (mg)[^nutrient-gap-usda-170465] | 0.4 | 0.4 |
-| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-170465] | 0.2 | 0.2 |
-| Vitamin B6 (mg) | 0.118 | 0.118 |
-| Folate (µg DFE)[^nutrient-gap-usda-170465] | 15 | 15 |
-| Vitamin B12 (µg)[^nutrient-gap-usda-170465] | 0 | 0 |
-| Choline (mg)[^nutrient-gap-usda-170465] | 11.1 | 11.1 |
-| Calcium (mg) | 32.7 | 32.7 |
-| Iron (mg) | 0 | 0 |
-| Magnesium (mg) | 10.4 | 10.4 |
-| Phosphorus (mg) | 31.3 | 31.3 |
-| Potassium (mg) | 262 | 262 |
-| Sodium (mg) | 12.8 | 12.8 |
-| Zinc (mg) | 0.156 | 0.156 |
-| Copper (mg) | 0.022 | 0.022 |
-| Manganese (mg) | 0.068 | 0.068 |
-| Selenium (µg)[^nutrient-gap-usda-170465] | 0.7 | 0.7 |
-| Iodine (µg)[^nutrient-gap-afcd-F009340] | 0.4 | 0.4 |
-| Water (g) | 91 | 91 |
-| Folate, total (µg; not DFE) | 60.2 | 60.2 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F009340], [^nutrient-gap-usda-170465].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F009340]: [AFCD F009340](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Turnip, white, peeled, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-usda-170465]: [USDA 170465](https://fdc.nal.usda.gov/food-details/170465/nutrients), Turnips, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

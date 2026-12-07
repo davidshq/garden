@@ -17,6 +17,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/168424/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 16
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 27
 protein_g_100g: 1.7
@@ -37,6 +38,49 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/kohlrabi
 smoothie_status: candidate
+carbohydrate_g_100g: 6.2
+sugars_g_100g: 2.6
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F004820
+saturated_fat_g_100g: 0.013
+monounsaturated_fat_g_100g: 0.007
+polyunsaturated_fat_g_100g: 0.048
+cholesterol_mg_100g: 0
+ala_g_100g: 0
+ala_g_100g_source: AFCD F004820
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 2
+vitamin_c_mg_100g: 62
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.48
+vitamin_k_phylloquinone_ug_100g: 0.1
+thiamin_b1_mg_100g: 0.05
+riboflavin_b2_mg_100g: 0.02
+niacin_b3_mg_100g: 0.4
+pantothenic_acid_b5_mg_100g: 0.165
+vitamin_b6_mg_100g: 0.15
+folate_dfe_ug_100g: 16
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 12.3
+calcium_mg_100g: 24
+iron_mg_100g: 0.4
+magnesium_mg_100g: 19
+phosphorus_mg_100g: 46
+potassium_mg_100g: 350
+sodium_mg_100g: 20
+zinc_mg_100g: 0.03
+copper_mg_100g: 0.129
+manganese_mg_100g: 0.139
+selenium_ug_100g: 0.7
+iodine_ug_100g: 1
+iodine_ug_100g_source: COFID 13-261
+water_g_100g: 91
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1  slice (USDA record) (16 g), calculated
 ---
 
 ## Nutrients
@@ -47,52 +91,14 @@ Source: [USDA FoodData Central 168424](https://fdc.nal.usda.gov/food-details/168
 
 Serving: 1  slice (USDA record), **16 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 1  slice (USDA record) (16 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 27 | 4.32 |
-| Protein (g) | 1.7 | 0.272 |
-| Total carbohydrate, by difference (g) | 6.2 | 0.992 |
-| Dietary fiber (g) | 3.6 | 0.576 |
-| Total sugars (g) | 2.6 | 0.416 |
-| Added sugars (g)[^nutrient-gap-afcd-F004820] | 0 | 0 |
-| Total fat (g) | 0.1 | 0.016 |
-| Saturated fat (g) | 0.013 | 0.00208 |
-| Monounsaturated fat (g) | 0.007 | 0.00112 |
-| Polyunsaturated fat (g) | 0.048 | 0.00768 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F004820] | 0 | 0 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 2 | 0.32 |
-| Vitamin C (mg) | 62 | 9.92 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.48 | 0.0768 |
-| Vitamin K, phylloquinone (µg) | 0.1 | 0.016 |
-| Thiamin/B1 (mg) | 0.05 | 0.008 |
-| Riboflavin/B2 (mg) | 0.02 | 0.0032 |
-| Niacin/B3 (mg) | 0.4 | 0.064 |
-| Pantothenic acid/B5 (mg) | 0.165 | 0.0264 |
-| Vitamin B6 (mg) | 0.15 | 0.024 |
-| Folate (µg DFE) | 16 | 2.56 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 12.3 | 1.968 |
-| Calcium (mg) | 24 | 3.84 |
-| Iron (mg) | 0.4 | 0.064 |
-| Magnesium (mg) | 19 | 3.04 |
-| Phosphorus (mg) | 46 | 7.36 |
-| Potassium (mg) | 350 | 56 |
-| Sodium (mg) | 20 | 3.2 |
-| Zinc (mg) | 0.03 | 0.0048 |
-| Copper (mg) | 0.129 | 0.02064 |
-| Manganese (mg) | 0.139 | 0.02224 |
-| Selenium (µg) | 0.7 | 0.112 |
-| Iodine (µg)[^nutrient-gap-cofid-13-261] | 1 | 0.16 |
-| Water (g) | 91 | 14.56 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F004820], [^nutrient-gap-cofid-13-261].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F004820]: [AFCD F004820](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Kohlrabi, peeled, fresh, raw; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 [^nutrient-gap-cofid-13-261]: [COFID 13-261](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Kohl rabi, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.

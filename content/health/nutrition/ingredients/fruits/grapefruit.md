@@ -17,6 +17,7 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2758977/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 100
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 fiber_g_100g: 0.652
 nutrition_energy_method: Supplementary COFID 14-384; CoFID calculation
@@ -39,6 +40,102 @@ fat_g_100g_source: COFID 14-384
 aliases:
   - health/nutrition/ingredients/grapefruit
 smoothie_status: candidate
+carbohydrate_g_100g: null
+carbohydrate_g_100g_qualifier: Not reported
+carbohydrate_g_serving: null
+carbohydrate_g_serving_qualifier: Not reported
+sugars_g_100g: 7.98
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.07
+saturated_fat_g_100g_source: COFID 14-384
+monounsaturated_fat_g_100g: 0.07
+monounsaturated_fat_g_100g_source: COFID 14-384
+polyunsaturated_fat_g_100g: 0.12
+polyunsaturated_fat_g_100g_source: COFID 14-384
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: COFID 14-384
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: null
+epa_g_100g_qualifier: Not reported
+epa_g_serving: null
+epa_g_serving_qualifier: Not reported
+dha_g_100g: null
+dha_g_100g_qualifier: Not reported
+dha_g_serving: null
+dha_g_serving_qualifier: Not reported
+vitamin_a_rae_ug_100g: null
+vitamin_a_rae_ug_100g_qualifier: Not reported
+vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving_qualifier: Not reported
+vitamin_c_mg_100g: 38
+vitamin_d_d2_d3_ug_100g: null
+vitamin_d_d2_d3_ug_100g_qualifier: Not reported
+vitamin_d_d2_d3_ug_serving: null
+vitamin_d_d2_d3_ug_serving_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_100g: null
+vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_serving: null
+vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
+vitamin_k_phylloquinone_ug_100g: 0.01
+vitamin_k_phylloquinone_ug_100g_source: COFID 14-384
+thiamin_b1_mg_100g: 0.062
+riboflavin_b2_mg_100g: 0.1
+niacin_b3_mg_100g: 0.257
+pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g_qualifier: Not reported
+pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving_qualifier: Not reported
+vitamin_b6_mg_100g: 0.06
+folate_dfe_ug_100g: null
+folate_dfe_ug_100g_qualifier: Not reported
+folate_dfe_ug_serving: null
+folate_dfe_ug_serving_qualifier: Not reported
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: COFID 14-384
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 21.4
+iron_mg_100g: 0
+magnesium_mg_100g: 9.58
+phosphorus_mg_100g: 20.1
+potassium_mg_100g: 156
+sodium_mg_100g: 0
+zinc_mg_100g: 0.029
+copper_mg_100g: 0.026
+manganese_mg_100g: 0.016
+selenium_ug_100g: null
+selenium_ug_100g_qualifier: Trace (CoFID)
+selenium_ug_serving: null
+selenium_ug_serving_qualifier: Trace (CoFID)
+selenium_ug_100g_source: COFID 14-384
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Trace (CoFID)
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Trace (CoFID)
+iodine_ug_100g_source: COFID 14-384
+water_g_100g: 87.1
+folate_total_ug_100g: 22
+energy_kcal_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+protein_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+fat_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+saturated_fat_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+monounsaturated_fat_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+polyunsaturated_fat_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+cholesterol_mg_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+vitamin_k_phylloquinone_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+vitamin_b12_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+selenium_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference) (100 g), calculated
 ---
 
 ## Nutrients
@@ -49,53 +146,14 @@ Source: [USDA FoodData Central 2758977](https://fdc.nal.usda.gov/food-details/27
 
 Serving: weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference), **100 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference) (100 g), calculated |
-| --- | --- | --- |
-| Energy (kcal)[^nutrient-gap-cofid-14-384] | 34.08 | 34.08 |
-| Protein (g)[^nutrient-gap-cofid-14-384] | 0.888 | 0.888 |
-| Total carbohydrate, by difference (g) | Not reported | Not reported |
-| Dietary fiber (g) | 0.652 | 0.652 |
-| Total sugars (g) | 7.98 | 7.98 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g)[^nutrient-gap-cofid-14-384] | 0.5 | 0.5 |
-| Saturated fat (g)[^nutrient-gap-cofid-14-384] | 0.07 | 0.07 |
-| Monounsaturated fat (g)[^nutrient-gap-cofid-14-384] | 0.07 | 0.07 |
-| Polyunsaturated fat (g)[^nutrient-gap-cofid-14-384] | 0.12 | 0.12 |
-| Cholesterol (mg)[^nutrient-gap-cofid-14-384] | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE) | Not reported | Not reported |
-| Vitamin C (mg) | 38 | 38 |
-| Vitamin D, D2 + D3 (µg) | Not reported | Not reported |
-| Vitamin E, alpha-tocopherol (mg) | Not reported | Not reported |
-| Vitamin K, phylloquinone (µg)[^nutrient-gap-cofid-14-384] | 0.01 | 0.01 |
-| Thiamin/B1 (mg) | 0.062 | 0.062 |
-| Riboflavin/B2 (mg) | 0.1 | 0.1 |
-| Niacin/B3 (mg) | 0.257 | 0.257 |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | 0.06 | 0.06 |
-| Folate (µg DFE) | Not reported | Not reported |
-| Vitamin B12 (µg)[^nutrient-gap-cofid-14-384] | 0 | 0 |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 21.4 | 21.4 |
-| Iron (mg) | 0 | 0 |
-| Magnesium (mg) | 9.58 | 9.58 |
-| Phosphorus (mg) | 20.1 | 20.1 |
-| Potassium (mg) | 156 | 156 |
-| Sodium (mg) | 0 | 0 |
-| Zinc (mg) | 0.029 | 0.029 |
-| Copper (mg) | 0.026 | 0.026 |
-| Manganese (mg) | 0.016 | 0.016 |
-| Selenium (µg)[^nutrient-gap-cofid-14-384] | Trace (CoFID) | Trace (CoFID) |
-| Iodine (µg)[^nutrient-gap-cofid-14-384] | Trace (CoFID) | Trace (CoFID) |
-| Water (g) | 87.1 | 87.1 |
-| Folate, total (µg; not DFE) | 22 | 22 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-cofid-14-384].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-cofid-14-384]: [COFID 14-384](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Grapefruit, flesh only, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

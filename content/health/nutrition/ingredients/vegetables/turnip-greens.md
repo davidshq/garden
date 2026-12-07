@@ -16,6 +16,8 @@ nutrition_source: "https://fdc.nal.usda.gov/food-details/170061/nutrients"
 nutrition_checked_on: "2026-12-06"
 nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
 nutrition_serving_g: 55
+nutrition_serving_override_g: 55
+nutrition_calculate_servings: true
 energy_kcal_100g: 32.0
 protein_g_100g: 1.5
 fiber_g_100g: 3.2
@@ -24,6 +26,60 @@ tags:
   - nutrition
 aip_core_status: allowed
 smoothie_status: candidate
+carbohydrate_g_100g: 7.13
+carbohydrate_g_serving: 3.9215
+sugars_g_100g: 0.81
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.07
+monounsaturated_fat_g_100g: 0.02
+polyunsaturated_fat_g_100g: 0.12
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 579
+vitamin_a_rae_ug_serving: 318.45
+vitamin_c_mg_100g: 60
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 2.86
+vitamin_k_phylloquinone_ug_100g: 251
+vitamin_k_phylloquinone_ug_serving: 138.05
+thiamin_b1_mg_100g: 0.07
+riboflavin_b2_mg_100g: 0.1
+niacin_b3_mg_100g: 0.6
+pantothenic_acid_b5_mg_100g: 0.38
+vitamin_b6_mg_100g: 0.263
+vitamin_b6_mg_serving: 0.14465
+folate_dfe_ug_100g: 194
+vitamin_b12_ug_100g: 0
+choline_mg_100g: null
+choline_mg_100g_qualifier: Not reported
+choline_mg_serving: null
+choline_mg_serving_qualifier: Not reported
+calcium_mg_100g: 190
+iron_mg_100g: 1.1
+magnesium_mg_100g: 31
+phosphorus_mg_100g: 42
+potassium_mg_100g: 296
+sodium_mg_100g: 40
+zinc_mg_100g: 0.19
+copper_mg_100g: 0.35
+manganese_mg_100g: 0.466
+selenium_ug_100g: 1.2
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 89.7
+water_g_serving: 49.335
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 cup, chopped (55 g), calculated
 ---
 
 The edible leaves are separate from [[health/nutrition/ingredients/vegetables/turnips|turnip roots]].
@@ -34,47 +90,7 @@ The edible leaves are separate from [[health/nutrition/ingredients/vegetables/tu
 
 Values are per 100 g edible food; serving values are calculated from the unrounded source amounts. Missing entries are `Not reported`; a reported zero is retained. Unspecified 18:3 is not treated as ALA. See [[health/nutrition/nutrition-methodology|nutrition methodology]].
 
-| Nutrient | Per 100 g | Per 1 cup, chopped (55 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 32 | 17.6 |
-| Protein (g) | 1.5 | 0.825 |
-| Total carbohydrate, by difference (g) | 7.13 | 3.9215 |
-| Dietary fiber (g) | 3.2 | 1.76 |
-| Total sugars (g) | 0.81 | 0.4455 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.3 | 0.165 |
-| Saturated fat (g) | 0.07 | 0.0385 |
-| Monounsaturated fat (g) | 0.02 | 0.011 |
-| Polyunsaturated fat (g) | 0.12 | 0.066 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 579 | 318.45 |
-| Vitamin C (mg) | 60 | 33 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 2.86 | 1.573 |
-| Vitamin K, phylloquinone (µg) | 251 | 138.05 |
-| Thiamin/B1 (mg) | 0.07 | 0.0385 |
-| Riboflavin/B2 (mg) | 0.1 | 0.055 |
-| Niacin/B3 (mg) | 0.6 | 0.33 |
-| Pantothenic acid/B5 (mg) | 0.38 | 0.209 |
-| Vitamin B6 (mg) | 0.263 | 0.14465 |
-| Folate (µg DFE) | 194 | 106.7 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | Not reported | Not reported |
-| Calcium (mg) | 190 | 104.5 |
-| Iron (mg) | 1.1 | 0.605 |
-| Magnesium (mg) | 31 | 17.05 |
-| Phosphorus (mg) | 42 | 23.1 |
-| Potassium (mg) | 296 | 162.8 |
-| Sodium (mg) | 40 | 22 |
-| Zinc (mg) | 0.19 | 0.1045 |
-| Copper (mg) | 0.35 | 0.1925 |
-| Manganese (mg) | 0.466 | 0.2563 |
-| Selenium (µg) | 1.2 | 0.66 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 89.7 | 49.335 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Source comparisons and disagreements
 

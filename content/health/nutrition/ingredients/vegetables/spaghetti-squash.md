@@ -17,6 +17,8 @@ nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2727579/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 85
+nutrition_serving_override_g: 85
+nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 protein_g_100g: 0.792
 fiber_g_100g: 1.4
@@ -38,6 +40,99 @@ fat_g_100g_source: USDA 169298
 aliases:
   - health/nutrition/ingredients/spaghetti-squash
 smoothie_status: candidate
+carbohydrate_g_100g: 6.91
+carbohydrate_g_serving: 5.873
+carbohydrate_g_100g_source: USDA 169298
+sugars_g_100g: 4.01
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.117
+saturated_fat_g_100g_source: USDA 169298
+monounsaturated_fat_g_100g: 0.042
+monounsaturated_fat_g_100g_source: USDA 169298
+polyunsaturated_fat_g_100g: 0.239
+polyunsaturated_fat_g_100g_source: USDA 169298
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 169298
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: null
+epa_g_100g_qualifier: Not reported
+epa_g_serving: null
+epa_g_serving_qualifier: Not reported
+dha_g_100g: null
+dha_g_100g_qualifier: Not reported
+dha_g_serving: null
+dha_g_serving_qualifier: Not reported
+vitamin_a_rae_ug_100g: 6
+vitamin_a_rae_ug_100g_source: USDA 169298
+vitamin_c_mg_100g: 5.55
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 169298
+vitamin_e_alpha_tocopherol_mg_100g: 0.13
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 169298
+vitamin_k_phylloquinone_ug_100g: 0.9
+vitamin_k_phylloquinone_ug_100g_source: USDA 169298
+thiamin_b1_mg_100g: 0.037
+thiamin_b1_mg_100g_source: USDA 169298
+riboflavin_b2_mg_100g: 0.018
+riboflavin_b2_mg_100g_source: USDA 169298
+niacin_b3_mg_100g: 0.95
+niacin_b3_mg_100g_source: USDA 169298
+pantothenic_acid_b5_mg_100g: 0.36
+pantothenic_acid_b5_mg_100g_source: USDA 169298
+vitamin_b6_mg_100g: 0.104
+folate_dfe_ug_100g: 12
+folate_dfe_ug_100g_source: USDA 169298
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 169298
+choline_mg_100g: 8.2
+choline_mg_100g_source: USDA 169298
+calcium_mg_100g: 16.6
+iron_mg_100g: 0.031
+magnesium_mg_100g: 13.3
+magnesium_mg_serving: 11.3
+phosphorus_mg_100g: 17
+potassium_mg_100g: 267
+potassium_mg_serving: 226.9
+sodium_mg_100g: 0.312
+zinc_mg_100g: 0.105
+copper_mg_100g: 0.058
+manganese_mg_100g: 0.091
+selenium_ug_100g: 0.3
+selenium_ug_100g_source: USDA 169298
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 92.8
+folate_total_ug_100g: 12.7
+folate_total_ug_serving: 10.79
+energy_kcal_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+carbohydrate_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+saturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+monounsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+polyunsaturated_fat_g_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+cholesterol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+vitamin_a_rae_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+vitamin_d_d2_d3_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+vitamin_e_alpha_tocopherol_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+vitamin_k_phylloquinone_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+thiamin_b1_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+riboflavin_b2_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+niacin_b3_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+pantothenic_acid_b5_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+selenium_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169298/nutrients
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per USDA reference amount (USDA record) (85 g), calculated
 ---
 
 ## Nutrients
@@ -48,53 +143,14 @@ Source: [USDA FoodData Central 2727579](https://fdc.nal.usda.gov/food-details/27
 
 Serving: USDA reference amount (USDA record), **85 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per USDA reference amount (USDA record) (85 g), calculated |
-| --- | --- | --- |
-| Energy (kcal)[^nutrient-gap-usda-169298] | 31 | 26.35 |
-| Protein (g) | 0.792 | 0.6732 |
-| Total carbohydrate, by difference (g)[^nutrient-gap-usda-169298] | 6.91 | 5.873 |
-| Dietary fiber (g) | 1.4 | 1.19 |
-| Total sugars (g) | 4.01 | 3.408 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g)[^nutrient-gap-usda-169298] | 0.57 | 0.4845 |
-| Saturated fat (g)[^nutrient-gap-usda-169298] | 0.117 | 0.09945 |
-| Monounsaturated fat (g)[^nutrient-gap-usda-169298] | 0.042 | 0.0357 |
-| Polyunsaturated fat (g)[^nutrient-gap-usda-169298] | 0.239 | 0.2031 |
-| Cholesterol (mg)[^nutrient-gap-usda-169298] | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | Not reported | Not reported |
-| DHA (g) | Not reported | Not reported |
-| Vitamin A (µg RAE)[^nutrient-gap-usda-169298] | 6 | 5.1 |
-| Vitamin C (mg) | 5.55 | 4.718 |
-| Vitamin D, D2 + D3 (µg)[^nutrient-gap-usda-169298] | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg)[^nutrient-gap-usda-169298] | 0.13 | 0.1105 |
-| Vitamin K, phylloquinone (µg)[^nutrient-gap-usda-169298] | 0.9 | 0.765 |
-| Thiamin/B1 (mg)[^nutrient-gap-usda-169298] | 0.037 | 0.03145 |
-| Riboflavin/B2 (mg)[^nutrient-gap-usda-169298] | 0.018 | 0.0153 |
-| Niacin/B3 (mg)[^nutrient-gap-usda-169298] | 0.95 | 0.8075 |
-| Pantothenic acid/B5 (mg)[^nutrient-gap-usda-169298] | 0.36 | 0.306 |
-| Vitamin B6 (mg) | 0.104 | 0.0884 |
-| Folate (µg DFE)[^nutrient-gap-usda-169298] | 12 | 10.2 |
-| Vitamin B12 (µg)[^nutrient-gap-usda-169298] | 0 | 0 |
-| Choline (mg)[^nutrient-gap-usda-169298] | 8.2 | 6.97 |
-| Calcium (mg) | 16.6 | 14.11 |
-| Iron (mg) | 0.031 | 0.02635 |
-| Magnesium (mg) | 13.3 | 11.3 |
-| Phosphorus (mg) | 17 | 14.45 |
-| Potassium (mg) | 267 | 226.9 |
-| Sodium (mg) | 0.312 | 0.2652 |
-| Zinc (mg) | 0.105 | 0.08925 |
-| Copper (mg) | 0.058 | 0.0493 |
-| Manganese (mg) | 0.091 | 0.07735 |
-| Selenium (µg)[^nutrient-gap-usda-169298] | 0.3 | 0.255 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 92.8 | 78.88 |
-| Folate, total (µg; not DFE) | 12.7 | 10.79 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-169298].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-usda-169298]: [USDA 169298](https://fdc.nal.usda.gov/food-details/169298/nutrients), Squash, winter, spaghetti, raw; compatible USDA Legacy food reference; collection/assay dates unknown. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

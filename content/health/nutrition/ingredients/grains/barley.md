@@ -16,6 +16,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170284/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 200
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 170284
@@ -36,6 +37,49 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/barley
+carbohydrate_g_100g: 77.7
+sugars_g_100g: 0.8
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F000379
+saturated_fat_g_100g: 0.244
+monounsaturated_fat_g_100g: 0.149
+polyunsaturated_fat_g_100g: 0.56
+cholesterol_mg_100g: 0
+ala_g_100g: 0.08
+ala_g_100g_source: AFCD F000379
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 1
+vitamin_c_mg_100g: 0
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.02
+vitamin_k_phylloquinone_ug_100g: 2.2
+thiamin_b1_mg_100g: 0.191
+riboflavin_b2_mg_100g: 0.114
+niacin_b3_mg_100g: 4.6
+pantothenic_acid_b5_mg_100g: 0.282
+vitamin_b6_mg_100g: 0.26
+folate_dfe_ug_100g: 23
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 37.8
+calcium_mg_100g: 29
+iron_mg_100g: 2.5
+magnesium_mg_100g: 79
+phosphorus_mg_100g: 221
+potassium_mg_100g: 280
+sodium_mg_100g: 9
+zinc_mg_100g: 2.13
+copper_mg_100g: 0.42
+manganese_mg_100g: 1.32
+selenium_ug_100g: 37.7
+iodine_ug_100g: 0
+iodine_ug_100g_source: AFCD F000379
+water_g_100g: 10.1
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 cup (200 g), calculated
 ---
 
 ## Nutrients
@@ -46,52 +90,14 @@ Source: [USDA 170284](https://fdc.nal.usda.gov/food-details/170284/nutrients), S
 
 Serving: 1 cup, **200 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 cup (200 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 352 | 704 |
-| Protein (g) | 9.91 | 19.82 |
-| Total carbohydrate, by difference (g) | 77.7 | 155.4 |
-| Dietary fiber (g) | 15.6 | 31.2 |
-| Total sugars (g) | 0.8 | 1.6 |
-| Added sugars (g)[^nutrient-gap-afcd-F000379] | 0 | 0 |
-| Total fat (g) | 1.16 | 2.32 |
-| Saturated fat (g) | 0.244 | 0.488 |
-| Monounsaturated fat (g) | 0.149 | 0.298 |
-| Polyunsaturated fat (g) | 0.56 | 1.12 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g)[^nutrient-gap-afcd-F000379] | 0.08 | 0.16 |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 1 | 2 |
-| Vitamin C (mg) | 0 | 0 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.02 | 0.04 |
-| Vitamin K, phylloquinone (µg) | 2.2 | 4.4 |
-| Thiamin/B1 (mg) | 0.191 | 0.382 |
-| Riboflavin/B2 (mg) | 0.114 | 0.228 |
-| Niacin/B3 (mg) | 4.6 | 9.2 |
-| Pantothenic acid/B5 (mg) | 0.282 | 0.564 |
-| Vitamin B6 (mg) | 0.26 | 0.52 |
-| Folate (µg DFE) | 23 | 46 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 37.8 | 75.6 |
-| Calcium (mg) | 29 | 58 |
-| Iron (mg) | 2.5 | 5 |
-| Magnesium (mg) | 79 | 158 |
-| Phosphorus (mg) | 221 | 442 |
-| Potassium (mg) | 280 | 560 |
-| Sodium (mg) | 9 | 18 |
-| Zinc (mg) | 2.13 | 4.26 |
-| Copper (mg) | 0.42 | 0.84 |
-| Manganese (mg) | 1.32 | 2.64 |
-| Selenium (µg) | 37.7 | 75.4 |
-| Iodine (µg)[^nutrient-gap-afcd-F000379] | 0 | 0 |
-| Water (g) | 10.1 | 20.2 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F000379].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F000379]: [AFCD F000379](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Barley, pearl, uncooked; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

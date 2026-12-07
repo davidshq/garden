@@ -16,6 +16,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/173735/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 172
+nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 173735
@@ -32,6 +33,52 @@ aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/black-beans
 
+carbohydrate_g_100g: 23.7
+sugars_g_100g: 0.32
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.139
+monounsaturated_fat_g_100g: 0.047
+polyunsaturated_fat_g_100g: 0.231
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 0
+vitamin_c_mg_100g: 0
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.87
+vitamin_k_phylloquinone_ug_100g: 3.3
+thiamin_b1_mg_100g: 0.244
+riboflavin_b2_mg_100g: 0.059
+niacin_b3_mg_100g: 0.505
+pantothenic_acid_b5_mg_100g: 0.242
+vitamin_b6_mg_100g: 0.069
+folate_dfe_ug_100g: 149
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 32.6
+calcium_mg_100g: 27
+iron_mg_100g: 2.1
+magnesium_mg_100g: 70
+phosphorus_mg_100g: 140
+potassium_mg_100g: 355
+sodium_mg_100g: 1
+zinc_mg_100g: 1.12
+copper_mg_100g: 0.209
+manganese_mg_100g: 0.444
+selenium_ug_100g: 1.2
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 65.7
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 cup (172 g), calculated
 ---
 
 ## Nutrients
@@ -42,47 +89,7 @@ Source: [USDA 173735](https://fdc.nal.usda.gov/food-details/173735/nutrients), S
 
 Serving: 1 cup, **172 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 cup (172 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 132 | 227 |
-| Protein (g) | 8.86 | 15.24 |
-| Total carbohydrate, by difference (g) | 23.7 | 40.76 |
-| Dietary fiber (g) | 8.7 | 14.96 |
-| Total sugars (g) | 0.32 | 0.5504 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.54 | 0.9288 |
-| Saturated fat (g) | 0.139 | 0.2391 |
-| Monounsaturated fat (g) | 0.047 | 0.08084 |
-| Polyunsaturated fat (g) | 0.231 | 0.3973 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 0 | 0 |
-| Vitamin C (mg) | 0 | 0 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.87 | 1.496 |
-| Vitamin K, phylloquinone (µg) | 3.3 | 5.676 |
-| Thiamin/B1 (mg) | 0.244 | 0.4197 |
-| Riboflavin/B2 (mg) | 0.059 | 0.1015 |
-| Niacin/B3 (mg) | 0.505 | 0.8686 |
-| Pantothenic acid/B5 (mg) | 0.242 | 0.4162 |
-| Vitamin B6 (mg) | 0.069 | 0.1187 |
-| Folate (µg DFE) | 149 | 256.3 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 32.6 | 56.07 |
-| Calcium (mg) | 27 | 46.44 |
-| Iron (mg) | 2.1 | 3.612 |
-| Magnesium (mg) | 70 | 120.4 |
-| Phosphorus (mg) | 140 | 240.8 |
-| Potassium (mg) | 355 | 610.6 |
-| Sodium (mg) | 1 | 1.72 |
-| Zinc (mg) | 1.12 | 1.926 |
-| Copper (mg) | 0.209 | 0.3595 |
-| Manganese (mg) | 0.444 | 0.7637 |
-| Selenium (µg) | 1.2 | 2.064 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 65.7 | 113 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Source comparisons and disagreements
 

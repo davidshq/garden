@@ -16,6 +16,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170682/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 193
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 170682
@@ -36,6 +37,51 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/amaranth
+carbohydrate_g_100g: 65.2
+sugars_g_100g: 1.69
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F000061
+saturated_fat_g_100g: 1.46
+monounsaturated_fat_g_100g: 1.68
+polyunsaturated_fat_g_100g: 2.78
+cholesterol_mg_100g: 0
+ala_g_100g: 0.042
+epa_g_100g: 0
+epa_g_100g_source: AFCD F000061
+dha_g_100g: 0
+dha_g_100g_source: AFCD F000061
+vitamin_a_rae_ug_100g: 0
+vitamin_c_mg_100g: 4.2
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 1.19
+vitamin_k_phylloquinone_ug_100g: 0
+thiamin_b1_mg_100g: 0.116
+riboflavin_b2_mg_100g: 0.2
+niacin_b3_mg_100g: 0.923
+pantothenic_acid_b5_mg_100g: 1.46
+vitamin_b6_mg_100g: 0.591
+folate_dfe_ug_100g: 82
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 69.8
+calcium_mg_100g: 159
+iron_mg_100g: 7.61
+magnesium_mg_100g: 248
+phosphorus_mg_100g: 557
+potassium_mg_100g: 508
+sodium_mg_100g: 4
+zinc_mg_100g: 2.87
+copper_mg_100g: 0.525
+manganese_mg_100g: 3.33
+selenium_ug_100g: 18.7
+iodine_ug_100g: 1
+iodine_ug_100g_source: AFCD F000061
+water_g_100g: 11.3
+added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+epa_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+dha_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1 cup (193 g), calculated
 ---
 
 ## Nutrients
@@ -46,52 +92,14 @@ Source: [USDA 170682](https://fdc.nal.usda.gov/food-details/170682/nutrients), S
 
 Serving: 1 cup, **193 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
-| Nutrient | Per 100 g | Per 1 cup (193 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 371 | 716 |
-| Protein (g) | 13.6 | 26.25 |
-| Total carbohydrate, by difference (g) | 65.2 | 125.8 |
-| Dietary fiber (g) | 6.7 | 12.93 |
-| Total sugars (g) | 1.69 | 3.262 |
-| Added sugars (g)[^nutrient-gap-afcd-F000061] | 0 | 0 |
-| Total fat (g) | 7.02 | 13.55 |
-| Saturated fat (g) | 1.46 | 2.818 |
-| Monounsaturated fat (g) | 1.68 | 3.242 |
-| Polyunsaturated fat (g) | 2.78 | 5.365 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | 0.042 | 0.08106 |
-| EPA (g)[^nutrient-gap-afcd-F000061] | 0 | 0 |
-| DHA (g)[^nutrient-gap-afcd-F000061] | 0 | 0 |
-| Vitamin A (µg RAE) | 0 | 0 |
-| Vitamin C (mg) | 4.2 | 8.106 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 1.19 | 2.297 |
-| Vitamin K, phylloquinone (µg) | 0 | 0 |
-| Thiamin/B1 (mg) | 0.116 | 0.2239 |
-| Riboflavin/B2 (mg) | 0.2 | 0.386 |
-| Niacin/B3 (mg) | 0.923 | 1.781 |
-| Pantothenic acid/B5 (mg) | 1.46 | 2.818 |
-| Vitamin B6 (mg) | 0.591 | 1.141 |
-| Folate (µg DFE) | 82 | 158.3 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 69.8 | 134.7 |
-| Calcium (mg) | 159 | 306.9 |
-| Iron (mg) | 7.61 | 14.69 |
-| Magnesium (mg) | 248 | 478.6 |
-| Phosphorus (mg) | 557 | 1075 |
-| Potassium (mg) | 508 | 980.4 |
-| Sodium (mg) | 4 | 7.72 |
-| Zinc (mg) | 2.87 | 5.539 |
-| Copper (mg) | 0.525 | 1.013 |
-| Manganese (mg) | 3.33 | 6.427 |
-| Selenium (µg) | 18.7 | 36.09 |
-| Iodine (µg)[^nutrient-gap-afcd-F000061] | 1 | 1.93 |
-| Water (g) | 11.3 | 21.81 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-afcd-F000061].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-afcd-F000061]: [AFCD F000061](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Amaranth, grain, whole, uncooked; AFCD Release 3; values include analytical, borrowed, calculated and imputed estimates, including possible imputed zeros. Vitamin D, when used, is calculated as reported D2 plus D3, excluding hydroxylated metabolites and vitamin-D equivalents. DFE is used only with reported zero folic acid. Energy, when used, is the reported fibre-inclusive kJ divided by 4.184. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

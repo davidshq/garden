@@ -17,6 +17,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/173933/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 248
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 46
 protein_g_100g: 0.1
@@ -33,6 +34,54 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aip_food_groups:
   - Fruits
+carbohydrate_g_100g: 11.3
+sugars_g_100g: 9.62
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.022
+monounsaturated_fat_g_100g: 0.006
+polyunsaturated_fat_g_100g: 0.039
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 0
+vitamin_c_mg_100g: 0.9
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.01
+vitamin_k_phylloquinone_ug_100g: 0
+thiamin_b1_mg_100g: 0.021
+riboflavin_b2_mg_100g: 0.017
+niacin_b3_mg_100g: 0.073
+pantothenic_acid_b5_mg_100g: 0.049
+vitamin_b6_mg_100g: 0.018
+folate_dfe_ug_100g: 0
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 1.8
+calcium_mg_100g: 8
+iron_mg_100g: 0.12
+magnesium_mg_100g: 5
+phosphorus_mg_100g: 7
+potassium_mg_100g: 101
+sodium_mg_100g: 4
+zinc_mg_100g: 0.02
+copper_mg_100g: 0.012
+manganese_mg_100g: 0.074
+selenium_ug_100g: 0.1
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Trace (CoFID)
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Trace (CoFID)
+iodine_ug_100g_source: COFID 14-331
+water_g_100g: 88.2
+iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1  cup (USDA record) (248 g), calculated
 ---
 
 ## Product prices
@@ -51,52 +100,14 @@ Source: [USDA FoodData Central 173933](https://fdc.nal.usda.gov/food-details/173
 
 Serving: 1  cup (USDA record), **248 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 1  cup (USDA record) (248 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 46 | 114.1 |
-| Protein (g) | 0.1 | 0.248 |
-| Total carbohydrate, by difference (g) | 11.3 | 28.02 |
-| Dietary fiber (g) | 0.2 | 0.496 |
-| Total sugars (g) | 9.62 | 23.86 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.13 | 0.3224 |
-| Saturated fat (g) | 0.022 | 0.05456 |
-| Monounsaturated fat (g) | 0.006 | 0.01488 |
-| Polyunsaturated fat (g) | 0.039 | 0.09672 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 0 | 0 |
-| Vitamin C (mg) | 0.9 | 2.232 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.01 | 0.0248 |
-| Vitamin K, phylloquinone (µg) | 0 | 0 |
-| Thiamin/B1 (mg) | 0.021 | 0.05208 |
-| Riboflavin/B2 (mg) | 0.017 | 0.04216 |
-| Niacin/B3 (mg) | 0.073 | 0.181 |
-| Pantothenic acid/B5 (mg) | 0.049 | 0.1215 |
-| Vitamin B6 (mg) | 0.018 | 0.04464 |
-| Folate (µg DFE) | 0 | 0 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 1.8 | 4.464 |
-| Calcium (mg) | 8 | 19.84 |
-| Iron (mg) | 0.12 | 0.2976 |
-| Magnesium (mg) | 5 | 12.4 |
-| Phosphorus (mg) | 7 | 17.36 |
-| Potassium (mg) | 101 | 250.5 |
-| Sodium (mg) | 4 | 9.92 |
-| Zinc (mg) | 0.02 | 0.0496 |
-| Copper (mg) | 0.012 | 0.02976 |
-| Manganese (mg) | 0.074 | 0.1835 |
-| Selenium (µg) | 0.1 | 0.248 |
-| Iodine (µg)[^nutrient-gap-cofid-14-331] | Trace (CoFID) | Trace (CoFID) |
-| Water (g) | 88.2 | 218.7 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-cofid-14-331].
 
 
-Rows with source footnotes fill previously unavailable values from the named
-reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Unmarked values are unchanged.
+Rows with supplementary source labels fill previously unavailable values from
+the named reference. This table combines those sources with the original primary profile;
+it is not a single measured sample. Previously recorded values are unchanged.
 
 [^nutrient-gap-cofid-14-331]: [COFID 14-331](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Apple juice, clear, ambient and chilled; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
 

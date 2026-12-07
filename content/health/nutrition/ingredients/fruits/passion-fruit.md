@@ -17,6 +17,7 @@ nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/169108/nutrients
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 18
+nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 energy_kcal_100g: 97
 protein_g_100g: 2.2
@@ -32,6 +33,58 @@ aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/passion-fruit
 smoothie_status: candidate
+carbohydrate_g_100g: 23.4
+sugars_g_100g: 11.2
+added_sugars_g_100g: null
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving: null
+added_sugars_g_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.059
+monounsaturated_fat_g_100g: 0.086
+polyunsaturated_fat_g_100g: 0.411
+cholesterol_mg_100g: 0
+ala_g_100g: null
+ala_g_100g_qualifier: Not reported
+ala_g_serving: null
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+dha_g_100g: 0
+vitamin_a_rae_ug_100g: 64
+vitamin_c_mg_100g: 30
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g: 0.02
+vitamin_k_phylloquinone_ug_100g: 0.7
+thiamin_b1_mg_100g: 0
+riboflavin_b2_mg_100g: 0.13
+niacin_b3_mg_100g: 1.5
+pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g_qualifier: Not reported
+pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving_qualifier: Not reported
+vitamin_b6_mg_100g: 0.1
+folate_dfe_ug_100g: 14
+vitamin_b12_ug_100g: 0
+choline_mg_100g: 7.6
+calcium_mg_100g: 12
+iron_mg_100g: 1.6
+magnesium_mg_100g: 29
+phosphorus_mg_100g: 68
+potassium_mg_100g: 348
+sodium_mg_100g: 28
+zinc_mg_100g: 0.1
+copper_mg_100g: 0.086
+manganese_mg_100g: null
+manganese_mg_100g_qualifier: Not reported
+manganese_mg_serving: null
+manganese_mg_serving_qualifier: Not reported
+selenium_ug_100g: 0.6
+iodine_ug_100g: null
+iodine_ug_100g_qualifier: Not reported
+iodine_ug_serving: null
+iodine_ug_serving_qualifier: Not reported
+water_g_100g: 72.9
+nutrition_table_basis: Per 100 g
+nutrition_serving_description: Per 1  fruit without refuse (USDA record) (18 g), calculated
 ---
 
 ## Nutrients
@@ -42,47 +95,7 @@ Source: [USDA FoodData Central 169108](https://fdc.nal.usda.gov/food-details/169
 
 Serving: 1  fruit without refuse (USDA record), **18 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
 
-| Nutrient | Per 100 g | Per 1  fruit without refuse (USDA record) (18 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 97 | 17.46 |
-| Protein (g) | 2.2 | 0.396 |
-| Total carbohydrate, by difference (g) | 23.4 | 4.212 |
-| Dietary fiber (g) | 10.4 | 1.872 |
-| Total sugars (g) | 11.2 | 2.016 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 0.7 | 0.126 |
-| Saturated fat (g) | 0.059 | 0.01062 |
-| Monounsaturated fat (g) | 0.086 | 0.01548 |
-| Polyunsaturated fat (g) | 0.411 | 0.07398 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 64 | 11.52 |
-| Vitamin C (mg) | 30 | 5.4 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 0.02 | 0.0036 |
-| Vitamin K, phylloquinone (µg) | 0.7 | 0.126 |
-| Thiamin/B1 (mg) | 0 | 0 |
-| Riboflavin/B2 (mg) | 0.13 | 0.0234 |
-| Niacin/B3 (mg) | 1.5 | 0.27 |
-| Pantothenic acid/B5 (mg) | Not reported | Not reported |
-| Vitamin B6 (mg) | 0.1 | 0.018 |
-| Folate (µg DFE) | 14 | 2.52 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 7.6 | 1.368 |
-| Calcium (mg) | 12 | 2.16 |
-| Iron (mg) | 1.6 | 0.288 |
-| Magnesium (mg) | 29 | 5.22 |
-| Phosphorus (mg) | 68 | 12.24 |
-| Potassium (mg) | 348 | 62.64 |
-| Sodium (mg) | 28 | 5.04 |
-| Zinc (mg) | 0.1 | 0.018 |
-| Copper (mg) | 0.086 | 0.01548 |
-| Manganese (mg) | Not reported | Not reported |
-| Selenium (µg) | 0.6 | 0.108 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 72.9 | 13.12 |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Source comparisons and disagreements
 
