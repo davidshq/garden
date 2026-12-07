@@ -33,34 +33,34 @@ aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/anise
 carbohydrate_g_100g: 50
-sugars_g_100g: null
+sugars_g_100g:
 sugars_g_100g_qualifier: Not reported
-sugars_g_serving: null
+sugars_g_serving:
 sugars_g_serving_qualifier: Not reported
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 0.586
 monounsaturated_fat_g_100g: 9.78
 polyunsaturated_fat_g_100g: 3.15
 cholesterol_mg_100g: 0
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
 epa_g_100g: 0
 dha_g_100g: 0
 vitamin_a_rae_ug_100g: 16
 vitamin_c_mg_100g: 21
 vitamin_d_d2_d3_ug_100g: 0
-vitamin_e_alpha_tocopherol_mg_100g: null
+vitamin_e_alpha_tocopherol_mg_100g:
 vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_serving: null
+vitamin_e_alpha_tocopherol_mg_serving:
 vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
-vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g:
 vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
 thiamin_b1_mg_100g: 0.34
 riboflavin_b2_mg_100g: 0.29
@@ -69,9 +69,9 @@ pantothenic_acid_b5_mg_100g: 0.797
 vitamin_b6_mg_100g: 0.65
 folate_dfe_ug_100g: 10
 vitamin_b12_ug_100g: 0
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 646
 iron_mg_100g: 37
@@ -83,13 +83,14 @@ zinc_mg_100g: 5.3
 copper_mg_100g: 0.91
 manganese_mg_100g: 2.3
 selenium_ug_100g: 5
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 9.54
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per 1 tbsp, whole (6.7 g), calculated
+smoothie_status: candidate
 ---
 
 ## Nutrients

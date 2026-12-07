@@ -10,6 +10,7 @@ tags:
 aip_food_groups:
   - Eggs
 aip_core_status: reintroduction - 2
+smoothie_status: candidate
 ---
 
 Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Eggs**.

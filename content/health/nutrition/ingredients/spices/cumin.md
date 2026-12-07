@@ -34,17 +34,17 @@ aliases:
   - health/nutrition/ingredients/cumin
 carbohydrate_g_100g: 44.2
 sugars_g_100g: 2.25
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 1.54
 monounsaturated_fat_g_100g: 14
 polyunsaturated_fat_g_100g: 3.28
 cholesterol_mg_100g: 0
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
 epa_g_100g: 0
 dha_g_100g: 0
@@ -56,9 +56,9 @@ vitamin_k_phylloquinone_ug_100g: 5.4
 thiamin_b1_mg_100g: 0.628
 riboflavin_b2_mg_100g: 0.327
 niacin_b3_mg_100g: 4.58
-pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g:
 pantothenic_acid_b5_mg_100g_qualifier: Not reported
-pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving:
 pantothenic_acid_b5_mg_serving_qualifier: Not reported
 vitamin_b6_mg_100g: 0.435
 folate_dfe_ug_100g: 10
@@ -74,13 +74,14 @@ zinc_mg_100g: 4.8
 copper_mg_100g: 0.867
 manganese_mg_100g: 3.33
 selenium_ug_100g: 5.2
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 8.06
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per 1 tsp, whole (2.1 g), calculated
+smoothie_status: candidate
 ---
 
 ## Nutrients

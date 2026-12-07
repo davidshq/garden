@@ -112,6 +112,7 @@ selenium_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170182/nutrie
 iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per USDA reference amount (30 g), calculated
+smoothie_status: candidate
 ---
 
 ## Nutrients

@@ -66,9 +66,9 @@ vitamin_d_d2_d3_ug_100g: 0
 vitamin_d_d2_d3_ug_100g_source: USDA 170184
 vitamin_e_alpha_tocopherol_mg_100g: 2.86
 vitamin_e_alpha_tocopherol_mg_100g_source: USDA 170184
-vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g:
 vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
 thiamin_b1_mg_100g: 0.87
 thiamin_b1_mg_100g_source: USDA 170184
@@ -84,9 +84,9 @@ folate_dfe_ug_100g: 51
 folate_dfe_ug_100g_source: USDA 170184
 vitamin_b12_ug_100g: 0
 vitamin_b12_ug_100g_source: USDA 170184
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 117
 iron_mg_100g: 3.46
@@ -126,6 +126,7 @@ vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170184/nut
 iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per USDA reference amount (30 g), calculated
+smoothie_status: candidate
 ---
 
 ## Nutrients

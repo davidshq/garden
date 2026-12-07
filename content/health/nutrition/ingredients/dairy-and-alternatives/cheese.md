@@ -12,6 +12,7 @@ aliases:
 aip_food_groups:
   - Dairy
 aip_core_status: reintroduction - 3
+smoothie_status: deferred
 ---
 
 Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Cheese**.

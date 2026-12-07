@@ -82,9 +82,9 @@ folate_dfe_ug_100g: 25
 folate_dfe_ug_100g_source: USDA 170162
 vitamin_b12_ug_100g: 0
 vitamin_b12_ug_100g_source: USDA 170162
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 42
 iron_mg_100g: 5.99
@@ -125,6 +125,7 @@ vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170162/nut
 iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per USDA reference amount (30 g), calculated
+smoothie_status: deferred
 ---
 
 ## Nutrients

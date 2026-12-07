@@ -30,78 +30,77 @@ aip_core_status: reintroduction - 1
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/sugar-snap-peas
-
-carbohydrate_g_100g: null
+carbohydrate_g_100g:
 carbohydrate_g_100g_qualifier: Not reported
-carbohydrate_g_serving: null
+carbohydrate_g_serving:
 carbohydrate_g_serving_qualifier: Not reported
-fiber_g_100g: null
+fiber_g_100g:
 fiber_g_100g_qualifier: Not reported
-fiber_g_serving: null
+fiber_g_serving:
 fiber_g_serving_qualifier: Not reported
 sugars_g_100g: 3.7
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
-saturated_fat_g_100g: null
+saturated_fat_g_100g:
 saturated_fat_g_100g_qualifier: Not reported
-saturated_fat_g_serving: null
+saturated_fat_g_serving:
 saturated_fat_g_serving_qualifier: Not reported
-monounsaturated_fat_g_100g: null
+monounsaturated_fat_g_100g:
 monounsaturated_fat_g_100g_qualifier: Not reported
-monounsaturated_fat_g_serving: null
+monounsaturated_fat_g_serving:
 monounsaturated_fat_g_serving_qualifier: Not reported
-polyunsaturated_fat_g_100g: null
+polyunsaturated_fat_g_100g:
 polyunsaturated_fat_g_100g_qualifier: Not reported
-polyunsaturated_fat_g_serving: null
+polyunsaturated_fat_g_serving:
 polyunsaturated_fat_g_serving_qualifier: Not reported
 cholesterol_mg_100g: 0
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
-epa_g_100g: null
+epa_g_100g:
 epa_g_100g_qualifier: Not reported
-epa_g_serving: null
+epa_g_serving:
 epa_g_serving_qualifier: Not reported
-dha_g_100g: null
+dha_g_100g:
 dha_g_100g_qualifier: Not reported
-dha_g_serving: null
+dha_g_serving:
 dha_g_serving_qualifier: Not reported
-vitamin_a_rae_ug_100g: null
+vitamin_a_rae_ug_100g:
 vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving:
 vitamin_a_rae_ug_serving_qualifier: Not reported
 vitamin_c_mg_100g: 32
-vitamin_d_d2_d3_ug_100g: null
+vitamin_d_d2_d3_ug_100g:
 vitamin_d_d2_d3_ug_100g_qualifier: Not reported
-vitamin_d_d2_d3_ug_serving: null
+vitamin_d_d2_d3_ug_serving:
 vitamin_d_d2_d3_ug_serving_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_100g: null
+vitamin_e_alpha_tocopherol_mg_100g:
 vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_serving: null
+vitamin_e_alpha_tocopherol_mg_serving:
 vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
-vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g:
 vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
 thiamin_b1_mg_100g: 0.17
 riboflavin_b2_mg_100g: 0.14
 niacin_b3_mg_100g: 0.7
-pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g:
 pantothenic_acid_b5_mg_100g_qualifier: Not reported
-pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving:
 pantothenic_acid_b5_mg_serving_qualifier: Not reported
 vitamin_b6_mg_100g: 0.18
-folate_dfe_ug_100g: null
+folate_dfe_ug_100g:
 folate_dfe_ug_100g_qualifier: Not reported
-folate_dfe_ug_serving: null
+folate_dfe_ug_serving:
 folate_dfe_ug_serving_qualifier: Not reported
 vitamin_b12_ug_100g: 0
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 54
 iron_mg_100g: 0.8
@@ -112,25 +111,26 @@ sodium_mg_100g: 4
 zinc_mg_100g: 0.6
 copper_mg_100g: 0.1
 manganese_mg_100g: 0.4
-selenium_ug_100g: null
+selenium_ug_100g:
 selenium_ug_100g_qualifier: Trace (CoFID)
-selenium_ug_serving: null
+selenium_ug_serving:
 selenium_ug_serving_qualifier: Trace (CoFID)
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 87.1
 carbohydrate_cofid_g_100g: 5
 vitamin_a_re_ug_100g: 33
 vitamin_d_cofid_ug_100g: 0
-vitamin_e_equivalents_mg_100g: null
+vitamin_e_equivalents_mg_100g:
 vitamin_e_equivalents_mg_100g_qualifier: Not reported
-vitamin_e_equivalents_mg_serving: null
+vitamin_e_equivalents_mg_serving:
 vitamin_e_equivalents_mg_serving_qualifier: Not reported
 folate_total_ug_100g: 7
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per weighed reference portion (chosen for comparison) (100 g), calculated
+smoothie_status: candidate
 ---
 
 ## Nutrients

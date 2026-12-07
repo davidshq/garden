@@ -10,6 +10,7 @@ nutrition_comparison_status: pending
 tags:
   - nutrition
 aip_core_status: reintroduction - 1
+smoothie_status: deferred
 ---
 
 ## Recorded AIP assessment

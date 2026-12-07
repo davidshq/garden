@@ -39,7 +39,6 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/pine-nuts
-
 carbohydrate_g_100g: 18.6
 sugars_g_100g: 3.59
 sugars_g_100g_source: USDA 170591
@@ -119,6 +118,7 @@ selenium_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170591/nutrie
 iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per USDA reference amount (30 g), calculated
+smoothie_status: candidate
 ---
 
 ## Nutrients

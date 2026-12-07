@@ -39,7 +39,6 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/macadamia-nuts
-
 carbohydrate_g_100g: 24.1
 sugars_g_100g: 4.57
 sugars_g_100g_source: USDA 170178
@@ -67,9 +66,9 @@ vitamin_d_d2_d3_ug_100g: 0
 vitamin_d_d2_d3_ug_100g_source: USDA 170178
 vitamin_e_alpha_tocopherol_mg_100g: 0.54
 vitamin_e_alpha_tocopherol_mg_100g_source: USDA 170178
-vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g:
 vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
 thiamin_b1_mg_100g: 1.2
 thiamin_b1_mg_100g_source: USDA 170178
@@ -85,9 +84,9 @@ folate_dfe_ug_100g: 11
 folate_dfe_ug_100g_source: USDA 170178
 vitamin_b12_ug_100g: 0
 vitamin_b12_ug_100g_source: USDA 170178
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 52.7
 iron_mg_100g: 1.88
@@ -127,6 +126,7 @@ vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170178/nut
 iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per USDA reference amount (30 g), calculated
+smoothie_status: candidate
 ---
 
 ## Nutrients

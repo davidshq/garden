@@ -35,18 +35,18 @@ aliases:
   - health/nutrition/ingredients/mustard
 carbohydrate_g_100g: 28.1
 sugars_g_100g: 6.79
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 1.99
 monounsaturated_fat_g_100g: 22.5
 monounsaturated_fat_g_serving: 1.417
 polyunsaturated_fat_g_100g: 10.1
 cholesterol_mg_100g: 0
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
 epa_g_100g: 0
 dha_g_100g: 0
@@ -73,13 +73,14 @@ zinc_mg_100g: 6.08
 copper_mg_100g: 0.645
 manganese_mg_100g: 2.45
 selenium_ug_100g: 208
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 5.27
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per 1 tbsp (6.3 g), calculated
+smoothie_status: candidate
 ---
 
 ## Nutrients

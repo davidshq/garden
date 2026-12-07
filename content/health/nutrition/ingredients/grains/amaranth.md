@@ -82,6 +82,7 @@ dha_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrie
 iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per 1 cup (193 g), calculated
+smoothie_status: deferred
 ---
 
 ## Nutrients

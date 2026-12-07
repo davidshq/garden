@@ -57,9 +57,9 @@ vitamin_k_phylloquinone_ug_100g: 0
 thiamin_b1_mg_100g: 0.346
 riboflavin_b2_mg_100g: 0.057
 niacin_b3_mg_100g: 1.3
-pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g:
 pantothenic_acid_b5_mg_100g_qualifier: Not reported
-pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving:
 pantothenic_acid_b5_mg_serving_qualifier: Not reported
 vitamin_b6_mg_100g: 0.16
 folate_dfe_ug_100g: 76
@@ -83,6 +83,7 @@ ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrie
 iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per 1 tbsp (7 g), calculated
+smoothie_status: candidate
 ---
 
 ## Nutrients

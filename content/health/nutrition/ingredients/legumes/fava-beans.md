@@ -33,20 +33,19 @@ aip_core_status: reintroduction - 4
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/fava-beans
-
 carbohydrate_g_100g: 19.6
 sugars_g_100g: 1.82
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 0.066
 monounsaturated_fat_g_100g: 0.079
 polyunsaturated_fat_g_100g: 0.164
 cholesterol_mg_100g: 0
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
 epa_g_100g: 0
 dha_g_100g: 0
@@ -73,14 +72,15 @@ zinc_mg_100g: 1.01
 copper_mg_100g: 0.259
 manganese_mg_100g: 0.421
 selenium_ug_100g: 2.6
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 71.5
 water_g_serving: 121.5
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per 1 cup (170 g), calculated
+smoothie_status: deferred
 ---
 
 ## Nutrients

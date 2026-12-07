@@ -40,7 +40,6 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/bulgur
-
 carbohydrate_g_100g: 75.9
 sugars_g_100g: 0.41
 sugars_g_100g_source: USDA 170688
@@ -97,9 +96,9 @@ copper_mg_serving: 0.1696
 manganese_mg_100g: 2.64
 selenium_ug_100g: 2.3
 selenium_ug_100g_source: USDA 170688
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Trace (CoFID)
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 11-904
 water_g_100g: 8.48
@@ -128,6 +127,7 @@ selenium_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/170688/nutrie
 iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per USDA reference amount (45 g), calculated
+smoothie_status: deferred
 ---
 
 ## Nutrients

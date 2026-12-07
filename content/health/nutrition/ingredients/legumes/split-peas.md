@@ -37,7 +37,6 @@ nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/split-peas
-
 carbohydrate_g_100g: 21.1
 sugars_g_100g: 2.9
 added_sugars_g_100g: 0
@@ -81,6 +80,7 @@ ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrie
 iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per 1 tbsp (12.2 g), calculated
+smoothie_status: deferred
 ---
 
 ## Nutrients

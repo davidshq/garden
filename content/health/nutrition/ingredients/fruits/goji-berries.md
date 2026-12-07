@@ -53,18 +53,18 @@ epa_g_100g: 0
 epa_g_100g_source: AFCD F004244
 dha_g_100g: 0
 dha_g_100g_source: AFCD F004244
-vitamin_a_rae_ug_100g: null
+vitamin_a_rae_ug_100g:
 vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving:
 vitamin_a_rae_ug_serving_qualifier: Not reported
 vitamin_c_mg_100g: 48.4
 vitamin_d_d2_d3_ug_100g: 0
 vitamin_d_d2_d3_ug_100g_source: AFCD F004244
 vitamin_e_alpha_tocopherol_mg_100g: 2.4
 vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F004244
-vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g:
 vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
 thiamin_b1_mg_100g: 0
 thiamin_b1_mg_100g_source: AFCD F004244
@@ -80,9 +80,9 @@ folate_dfe_ug_100g: 66
 folate_dfe_ug_100g_source: AFCD F004244
 vitamin_b12_ug_100g: 0
 vitamin_b12_ug_100g_source: AFCD F004244
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 190
 iron_mg_100g: 6.8
@@ -129,6 +129,7 @@ selenium_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-
 iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per 5 tbsp (28 g), calculated
+smoothie_status: deferred
 ---
 
 ## Nutrients

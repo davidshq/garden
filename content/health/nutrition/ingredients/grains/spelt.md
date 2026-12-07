@@ -9,16 +9,16 @@ aip_food_groups:
 nutrient_status: needs-review
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Spelt, uncooked"
+nutrition_form: Spelt, uncooked
 nutrition_provider: USDA
 nutrition_record_id: "169745"
-nutrition_dataset: "SR Legacy; April 2018"
+nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/169745/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 174.0
+nutrition_serving_g: 174
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_fdc_id: 169745
 energy_kcal_100g: 338
 protein_g_100g: 14.6
@@ -30,10 +30,6 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: excluded
 aip_modified_status: excluded
-
-
-
-
 nutrition_afcd_id: F008745
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
@@ -67,9 +63,9 @@ pantothenic_acid_b5_mg_100g: 1.07
 vitamin_b6_mg_100g: 0.23
 folate_dfe_ug_100g: 45
 vitamin_b12_ug_100g: 0
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 27
 iron_mg_100g: 4.44
@@ -91,6 +87,7 @@ vitamin_d_d2_d3_ug_100g_source_url: https://www.foodstandards.gov.au/science-dat
 iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per 1 cup (174 g), calculated
+smoothie_status: deferred
 ---
 
 ## Nutrients

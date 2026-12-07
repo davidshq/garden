@@ -83,6 +83,7 @@ ala_g_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrie
 iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per 1 cup (145 g), calculated
+smoothie_status: candidate
 ---
 
 ## Nutrients

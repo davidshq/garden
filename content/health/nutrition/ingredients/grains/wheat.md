@@ -37,17 +37,17 @@ aliases:
   - health/nutrition/ingredients/wheat
 carbohydrate_g_100g: 71.2
 sugars_g_100g: 0.41
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 0.269
 monounsaturated_fat_g_100g: 0.2
 polyunsaturated_fat_g_100g: 0.627
 cholesterol_mg_100g: 0
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
 epa_g_100g: 0
 dha_g_100g: 0
@@ -74,13 +74,14 @@ zinc_mg_100g: 2.65
 copper_mg_100g: 0.434
 manganese_mg_100g: 3.98
 selenium_ug_100g: 70.7
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 13.1
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per 1 cup (192 g), calculated
+smoothie_status: deferred
 ---
 
 ## Nutrients

@@ -40,13 +40,13 @@ nutrition_profile_type: multisource-reference
 aliases:
   - health/nutrition/ingredients/millet
 carbohydrate_g_100g: 74.4
-sugars_g_100g: null
+sugars_g_100g:
 sugars_g_100g_qualifier: Not reported
-sugars_g_serving: null
+sugars_g_serving:
 sugars_g_serving_qualifier: Not reported
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 0.723
 saturated_fat_g_100g_source: USDA 169702
@@ -56,17 +56,17 @@ polyunsaturated_fat_g_100g: 2.13
 polyunsaturated_fat_g_100g_source: USDA 169702
 cholesterol_mg_100g: 0
 cholesterol_mg_100g_source: USDA 169702
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
-epa_g_100g: null
+epa_g_100g:
 epa_g_100g_qualifier: Not reported
-epa_g_serving: null
+epa_g_serving:
 epa_g_serving_qualifier: Not reported
-dha_g_100g: null
+dha_g_100g:
 dha_g_100g_qualifier: Not reported
-dha_g_serving: null
+dha_g_serving:
 dha_g_serving_qualifier: Not reported
 vitamin_a_rae_ug_100g: 0
 vitamin_a_rae_ug_100g_source: USDA 169702
@@ -88,9 +88,9 @@ folate_dfe_ug_100g: 85
 folate_dfe_ug_100g_source: USDA 169702
 vitamin_b12_ug_100g: 0
 vitamin_b12_ug_100g_source: USDA 169702
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 9.1
 iron_mg_100g: 2.53
@@ -102,9 +102,9 @@ zinc_mg_100g: 2.26
 copper_mg_100g: 0.488
 manganese_mg_100g: 0.924
 selenium_ug_100g: 23.1
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 10.2
 energy_atwater_general_kcal_100g: 376
@@ -123,6 +123,7 @@ folate_dfe_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169702/nutr
 vitamin_b12_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/169702/nutrients
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per weighed reference portion (chosen for comparison) (100 g), calculated
+smoothie_status: deferred
 ---
 
 ## Nutrients

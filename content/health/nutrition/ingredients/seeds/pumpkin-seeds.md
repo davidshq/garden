@@ -9,21 +9,21 @@ aip_food_groups:
 nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
-nutrition_form: "Seeds, pumpkin seeds (pepitas), raw"
+nutrition_form: Seeds, pumpkin seeds (pepitas), raw
 nutrition_provider: USDA
 nutrition_record_id: "2515380"
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2515380/nutrients
 nutrition_checked_on: 2026-12-05
-nutrition_serving_g: 30.0
+nutrition_serving_g: 30
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
-nutrition_energy_method: "Atwater specific factors"
+nutrition_energy_method: Atwater specific factors
 nutrition_fdc_id: 2515380
 energy_kcal_100g: 515
 protein_g_100g: 29.9
 fiber_g_100g: 5.08
-fat_g_100g: 40.0
+fat_g_100g: 40
 nutrition_reviewed_on: 2026-12-05
 nutrition_acquisition_start: 2022-10-21
 nutrition_acquisition_end: 2022-10-28
@@ -32,10 +32,6 @@ aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroducti
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 2
 aip_modified_status: allowed
-
-
-
-
 nutrition_afcd_id: F008212
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
@@ -128,6 +124,7 @@ choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/170556/nutrien
 iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per USDA reference amount (30 g), calculated
+smoothie_status: candidate
 ---
 
 ## Nutrients

@@ -36,44 +36,44 @@ nutrition_afcd_checked_on: 2026-12-05
 aliases:
   - health/nutrition/ingredients/chestnuts
 carbohydrate_g_100g: 44.2
-fiber_g_100g: null
+fiber_g_100g:
 fiber_g_100g_qualifier: Not reported
-fiber_g_serving: null
+fiber_g_serving:
 fiber_g_serving_qualifier: Not reported
-sugars_g_100g: null
+sugars_g_100g:
 sugars_g_100g_qualifier: Not reported
-sugars_g_serving: null
+sugars_g_serving:
 sugars_g_serving_qualifier: Not reported
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 0.235
 monounsaturated_fat_g_100g: 0.43
 polyunsaturated_fat_g_100g: 0.493
 cholesterol_mg_100g: 0
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
-epa_g_100g: null
+epa_g_100g:
 epa_g_100g_qualifier: Not reported
-epa_g_serving: null
+epa_g_serving:
 epa_g_serving_qualifier: Not reported
-dha_g_100g: null
+dha_g_100g:
 dha_g_100g_qualifier: Not reported
-dha_g_serving: null
+dha_g_serving:
 dha_g_serving_qualifier: Not reported
 vitamin_a_rae_ug_100g: 1
 vitamin_c_mg_100g: 40.2
 vitamin_d_d2_d3_ug_100g: 0
-vitamin_e_alpha_tocopherol_mg_100g: null
+vitamin_e_alpha_tocopherol_mg_100g:
 vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_serving: null
+vitamin_e_alpha_tocopherol_mg_serving:
 vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
-vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g:
 vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
 thiamin_b1_mg_100g: 0.144
 riboflavin_b2_mg_100g: 0.016
@@ -82,9 +82,9 @@ pantothenic_acid_b5_mg_100g: 0.476
 vitamin_b6_mg_100g: 0.352
 folate_dfe_ug_100g: 58
 vitamin_b12_ug_100g: 0
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 19
 calcium_mg_serving: 5.386
@@ -96,17 +96,18 @@ sodium_mg_100g: 2
 zinc_mg_100g: 0.49
 copper_mg_100g: 0.418
 manganese_mg_100g: 0.336
-selenium_ug_100g: null
+selenium_ug_100g:
 selenium_ug_100g_qualifier: Not reported
-selenium_ug_serving: null
+selenium_ug_serving:
 selenium_ug_serving_qualifier: Not reported
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 52
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per 1 oz (28.35 g), calculated
+smoothie_status: candidate
 ---
 
 ## Nutrients

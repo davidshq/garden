@@ -124,6 +124,7 @@ choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/172430/nutrien
 iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per USDA reference amount (30 g), calculated
+smoothie_status: deferred
 ---
 
 ## Nutrients

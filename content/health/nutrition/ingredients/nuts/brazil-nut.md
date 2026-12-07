@@ -58,9 +58,9 @@ epa_g_100g: 0
 epa_g_100g_source: AFCD F006087
 dha_g_100g: 0
 dha_g_100g_source: AFCD F006087
-vitamin_a_rae_ug_100g: null
+vitamin_a_rae_ug_100g:
 vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving:
 vitamin_a_rae_ug_serving_qualifier: Not reported
 vitamin_c_mg_100g: 0
 vitamin_c_mg_100g_source: COFID 14-871
@@ -68,9 +68,9 @@ vitamin_d_d2_d3_ug_100g: 0
 vitamin_d_d2_d3_ug_100g_source: AFCD F006087
 vitamin_e_alpha_tocopherol_mg_100g: 4.6
 vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F006087
-vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g:
 vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
 thiamin_b1_mg_100g: 0.67
 thiamin_b1_mg_100g_source: COFID 14-871
@@ -86,9 +86,9 @@ folate_dfe_ug_100g: 22
 folate_dfe_ug_100g_source: AFCD F006087
 vitamin_b12_ug_100g: 0
 vitamin_b12_ug_100g_source: COFID 14-871
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 168
 iron_mg_100g: 2.47
@@ -127,6 +127,7 @@ vitamin_b12_ug_100g_source_url: https://www.gov.uk/government/publications/compo
 iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per USDA reference amount (30 g), calculated
+smoothie_status: candidate
 ---
 
 ## Nutrients
