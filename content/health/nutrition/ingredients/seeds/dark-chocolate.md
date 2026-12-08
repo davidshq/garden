@@ -2,7 +2,7 @@
 title: "Dark Chocolate"
 type: "ingredient"
 category: "seed"
-aip_review_status: "pending"
+aip_review_status: reviewed
 nutrient_status: "partial"
 nutrition_comparison_status: "pending"
 nutrition_form: "Lindt Excellence 85% cocoa, UK label"
@@ -321,6 +321,10 @@ nutrition_table_basis: Per 100 g, label
 nutrition_serving_description: Per 1.5 oz (42.525 g), calculated
 profile_70_cocoa_nutrition_table_basis: Per 100 g, label
 profile_70_cocoa_nutrition_serving_description: Per 1.5 oz (42.525 g), calculated
+aip_reviewed_on: 2026-12-07
+aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
+aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
+aip_modified_status: unknown
 ---
 
 Separate label examples cover **85% cocoa** and **70% cocoa**. These are individual UK formulations within the Fuhrman table’s 85–100% and 65–80% ranges; neither represents an entire range. They are separate from [[health/nutrition/ingredients/seeds/cocoa|unsweetened cocoa powder]].
@@ -349,7 +353,18 @@ The 70% and 85% labels describe different formulations, not conflicting analyses
 
 ## Recorded AIP assessment
 
-Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment; Core/Modified protocol review is pending.
+Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
+
+## Current protocol review — December 7, 2026
+
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
+
+| Protocol | Elimination assessment | Reintroduction stage |
+| --- | --- | --- |
+| Core | excluded | Not assigned |
+| Modified | unknown | Not assigned |
+
+The Modified guide includes chocolate. The named [85%](https://www.lindt.co.uk/lindt-excellence-dark-85-chocolate-bar-100g?___store=en_gb&bvstate=pg%3A2%2Fct%3Ar) and [70%](https://www.lindt.co.uk/lindt-excellence-dark-70-bar-100g-10?___store=en_gb) UK bars contain added sugar. [Autoimmune Wellness distinguishes chocolate from refined sugar in its ingredient guidance](https://autoimmunewellness.com/whats-in-whats-out-on-aip-answers-to-tricky-foods/), so the general chocolate allowance does not settle both sweetened formulations.
 
 ## Fuhrman NIQ
 

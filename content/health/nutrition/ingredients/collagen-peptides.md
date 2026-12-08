@@ -23,9 +23,9 @@ nutrition_energy_method: Manufacturer label (rounded)
 nutrition_reviewed_on: 2026-12-05
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
-aip_reviewed_on: 2026-12-05
-aip_core_status: unknown
-aip_modified_status: unknown
+aip_reviewed_on: 2026-12-07
+aip_core_status: allowed
+aip_modified_status: allowed
 aip_food_groups:
   - Protein
 
@@ -218,16 +218,16 @@ Reviewed the named label or CoFID reference recorded above. A publication, websi
 
 No screened difference is treated as proof of independent agreement. Missing nutrients and unmatched food forms remain evidence limits, not measured zeros.
 
-## Current protocol review — December 5, 2026
+## Current protocol review — December 7, 2026
 
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) and [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/). These record the publishers' food-list rules, not clinical proof of safety, efficacy or personal tolerance.
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
 
-| Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
+| Protocol | Elimination assessment | Reintroduction stage |
 | --- | --- | --- |
-| Core | unknown | Not assigned |
-| Modified | unknown | Not assigned |
+| Core | allowed | Not assigned |
+| Modified | allowed | Not assigned |
 
-The selected guides do not specifically assess the recorded branded collagen formulations and additives; no blanket product allowance is inferred.
+The [manufacturer’s comparison sheet](https://www.vitalproteins.com/cdn/shop/t/1526/assets/SingleIngredient_ComparisonChart_FINAL.pdf?v=40161692486218672461769014323#page=1) identifies one ingredient, bovine hide collagen peptides. [Sarah Ballantyne’s Core AIP resource](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=28) names this product, and both current protocols include beef. This is an ingredient-based assessment for the unflavored single-ingredient reference.
 
 ## AFCD follow-up — December 5, 2026
 

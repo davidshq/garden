@@ -28,9 +28,9 @@ fat_g_100g: 100
 nutrition_reviewed_on: 2026-12-05
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
-aip_reviewed_on: 2026-12-05
-aip_core_status: unknown
-aip_modified_status: unknown
+aip_reviewed_on: 2026-12-07
+aip_core_status: excluded
+aip_modified_status: allowed
 nutrition_afcd_id: F006159
 nutrition_afcd_derivation: Analysed
 nutrition_afcd_checked_on: 2026-12-05
@@ -117,16 +117,16 @@ Reviewed the selected SR Legacy record and the current Foundation catalogue. Ret
 
 No screened difference is treated as proof of independent agreement. Missing nutrients and unmatched food forms remain evidence limits, not measured zeros.
 
-## Current protocol review — December 5, 2026
+## Current protocol review — December 7, 2026
 
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) and [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/). These record the publishers' food-list rules, not clinical proof of safety, efficacy or personal tolerance.
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
 
-| Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
+| Protocol | Elimination assessment | Reintroduction stage |
 | --- | --- | --- |
-| Core | unknown | Not assigned |
-| Modified | unknown | Not assigned |
+| Core | excluded | Not assigned |
+| Modified | allowed | Not assigned |
 
-The original seed/oil meaning is unresolved. The Core list explicitly excludes canola oil; the Modified seed/oil wording does not establish this exact source bullet. No seed-to-oil classification is inferred.
+This review applies to the named canola oil reference. The Core elimination list excludes it by name. [Mickey Trescott explicitly clarified that the Modified protocol includes seed and vegetable oils](https://autoimmunewellness.com/announcing-modified-aip-a-2024-update-to-the-autoimmune-protocol/), in response to a question naming canola oil.
 
 ## AFCD follow-up — December 5, 2026
 

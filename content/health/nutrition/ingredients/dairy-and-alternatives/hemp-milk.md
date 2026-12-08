@@ -2,7 +2,7 @@
 title: "Hemp Milk"
 type: "ingredient"
 category: "non-dairy"
-aip_review_status: "pending"
+aip_review_status: reviewed
 nutrient_status: "partial"
 nutrition_comparison_status: "single-source"
 nutrition_form: "Pacific Foods Unsweetened Original Hemp Milk"
@@ -83,6 +83,10 @@ water_g_serving: null
 water_g_serving_qualifier: Not reported
 carbohydrate_label_g_label: Total carbohydrate (g), label
 nutrition_table_basis: Per 1 cup (240 mL), label
+aip_reviewed_on: 2026-12-07
+aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
+aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
+aip_modified_status: excluded
 ---
 
 Unsweetened beverage reference; separate from [[health/nutrition/ingredients/seeds/hemp|hemp seeds]].
@@ -101,7 +105,18 @@ The [Whole Foods retailer listing](https://www.wholefoodsmarket.com/grocery/prod
 
 ## Recorded AIP assessment
 
-Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment; Core/Modified protocol review is pending.
+Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
+
+## Current protocol review — December 7, 2026
+
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
+
+| Protocol | Elimination assessment | Reintroduction stage |
+| --- | --- | --- |
+| Core | excluded | Not assigned |
+| Modified | excluded | Not assigned |
+
+Modified AIP includes hemp seeds, but the [Pacific Foods ingredient panel](https://www.pacificfoods.com/products/pacific-foods/hemp-unsweetened-original-beverage/) lists xanthan gum and natural flavoring. The Modified elimination guide excludes both.
 
 ## Fuhrman NIQ
 

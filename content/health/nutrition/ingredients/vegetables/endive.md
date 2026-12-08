@@ -2,7 +2,7 @@
 title: "Endive"
 type: "ingredient"
 category: "vegetable"
-aip_review_status: "pending"
+aip_review_status: reviewed
 nutrient_status: "partial"
 nutrition_comparison_status: "pending"
 nutrition_basis_g: 100
@@ -71,6 +71,10 @@ iodine_ug_serving_qualifier: Not reported
 water_g_100g: 93.8
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per 1 cup, chopped (50 g), calculated
+aip_reviewed_on: 2026-12-07
+aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
+aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
+aip_modified_status: allowed
 ---
 
 Raw endive reference. USDA lists ½ cup chopped as 25 g; the 1-cup column doubles that weight. This is separate from [[health/nutrition/ingredients/vegetables/chicory|chicory]].
@@ -89,7 +93,18 @@ Retained SR Legacy provisionally because no matching raw/product-form entry was 
 
 ## Recorded AIP assessment
 
-Listed as AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment; Core/Modified protocol review is pending.
+Listed as AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
+
+## Current protocol review — December 7, 2026
+
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
+
+| Protocol | Elimination assessment | Reintroduction stage |
+| --- | --- | --- |
+| Core | allowed | Not assigned |
+| Modified | allowed | Not assigned |
+
+Endive falls under the leafy vegetables included in both elimination lists.
 
 ## Fuhrman NIQ
 

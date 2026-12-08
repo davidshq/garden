@@ -27,9 +27,10 @@ fat_g_100g: 0.16
 nutrition_reviewed_on: 2026-12-05
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
-aip_reviewed_on: 2026-12-05
-aip_core_status: unknown
-aip_modified_status: unknown
+aip_reviewed_on: 2026-12-07
+aip_core_status: allowed
+aip_modified_status: allowed
+smoothie_status: candidate
 aliases:
   - health/nutrition/ingredients/seaweed
 carbohydrate_g_100g: 12.3
@@ -122,16 +123,16 @@ CoFID provenance was checked for 13-338. The cited UK analytical/literature sour
 
 Reviewed **3 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. No averaging or gap-filling was performed.
 
-## Current protocol review — December 5, 2026
+## Current protocol review — December 7, 2026
 
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) and [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/). These record the publishers' food-list rules, not clinical proof of safety, efficacy or personal tolerance.
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
 
-| Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
+| Protocol | Elimination assessment | Reintroduction stage |
 | --- | --- | --- |
-| Core | unknown | Not assigned |
-| Modified | unknown | Not assigned |
+| Core | allowed | Not assigned |
+| Modified | allowed | Not assigned |
 
-The guides include named sea vegetables; this note uses Irish moss as a composition reference. The broad source name does not establish species or assess thickeners/carrageenan and other derived products.
+Both protocols include sea vegetables as a food group. The FAO identifies raw Irish moss as an edible seaweed, so the assessment applies to the whole sea vegetable in this note. The elimination guides separately exclude extracted carrageenan used as an additive. [AIP elimination overview](https://autoimmunewellness.com/aip-elimination-phase-core-modified/) · [FAO Irish moss reference](https://www.fao.org/4/y4765e/y4765e0b.htm)
 
 ## AFCD follow-up — December 5, 2026
 

@@ -33,8 +33,8 @@ tags:
   - nutrition
 aliases:
   - "Button mushrooms"
-aip_core_status: unknown
-aip_review_status: pending
+aip_core_status: allowed
+aip_review_status: reviewed
 energy_kcal_serving: 21.16
 carbohydrate_g_100g: 4.08
 sugars_g_100g: 1.98
@@ -113,6 +113,10 @@ choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/169251/nutrien
 iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per USDA reference amount (USDA record) (85 g), calculated
+aip_reviewed_on: 2026-12-07
+aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
+aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
+aip_modified_status: allowed
 ---
 
 White button mushrooms are one of the products recorded in the [[health/nutrition/h-n-mushrooms#Options|mushroom options]]. The existing nutrient reference is specifically white button.
@@ -175,6 +179,17 @@ Checked the selected Foundation record and the [official October 2026 CSV metada
 CoFID provenance was checked for 13-505. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
 
 Reviewed **10 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
+
+## Current protocol review — December 7, 2026
+
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
+
+| Protocol | Elimination assessment | Reintroduction stage |
+| --- | --- | --- |
+| Core | allowed | Not assigned |
+| Modified | allowed | Not assigned |
+
+Both elimination lists include edible mushrooms. [Sarah Ballantyne’s edible fungi list](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=13) identifies this culinary variety. This assessment covers the plain edible mushroom.
 
 ## AFCD follow-up — December 5, 2026
 

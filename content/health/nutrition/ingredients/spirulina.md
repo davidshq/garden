@@ -24,8 +24,8 @@ fat_g_100g: 0.0
 nutrition_reviewed_on: 2026-12-05
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
-aip_reviewed_on: 2026-12-05
-aip_core_status: unknown
+aip_reviewed_on: 2026-12-07
+aip_core_status: excluded
 aip_modified_status: unknown
 energy_kcal_serving: 15
 protein_g_serving: 2
@@ -263,16 +263,16 @@ Reviewed the named label or CoFID reference recorded above. A publication, websi
 
 No screened difference is treated as proof of independent agreement. Missing nutrients and unmatched food forms remain evidence limits, not measured zeros.
 
-## Current protocol review — December 5, 2026
+## Current protocol review — December 7, 2026
 
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) and [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/). These record the publishers' food-list rules, not clinical proof of safety, efficacy or personal tolerance.
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
 
-| Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
+| Protocol | Elimination assessment | Reintroduction stage |
 | --- | --- | --- |
-| Core | unknown | Not assigned |
+| Core | excluded | Not assigned |
 | Modified | unknown | Not assigned |
 
-This product/strain is not specifically assessed in the selected protocol guides; absence does not establish allowance.
+[Sarah Ballantyne’s Core AIP food list](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=16) explicitly excludes this algae supplement. The current Modified guides give no specific ruling or reintroduction stage for it.
 
 ## AFCD follow-up — December 5, 2026
 

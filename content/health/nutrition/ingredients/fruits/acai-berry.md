@@ -25,7 +25,7 @@ fat_g_100g: 4.5
 nutrition_reviewed_on: 2026-12-05
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
-aip_reviewed_on: 2026-12-05
+aip_reviewed_on: 2026-12-07
 aip_core_status: unknown
 aip_modified_status: unknown
 aliases:
@@ -188,16 +188,16 @@ Reviewed the named label or CoFID reference recorded above. A publication, websi
 
 No screened difference is treated as proof of independent agreement. Missing nutrients and unmatched food forms remain evidence limits, not measured zeros.
 
-## Current protocol review — December 5, 2026
+## Current protocol review — December 7, 2026
 
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) and [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/). These record the publishers' food-list rules, not clinical proof of safety, efficacy or personal tolerance.
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
 
-| Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
+| Protocol | Elimination assessment | Reintroduction stage |
 | --- | --- | --- |
 | Core | unknown | Not assigned |
 | Modified | unknown | Not assigned |
 
-Plain acai appears in both fruit lists; the recorded reference includes guarana and cane sugar. The guide does not explicitly assess this formulation; plain-fruit status is not assigned to the blend.
+Both elimination lists include plain açaí. The [Pitaya Foods formula](https://www.pitayafoods.com/products/organic-acai-traditional-smoothie-packs) adds cane sugar and guarana. [Autoimmune Wellness distinguishes refined sugar from the preferred sweeteners](https://autoimmunewellness.com/whats-in-whats-out-on-aip-answers-to-tricky-foods/). The label does not specify the sugar processing or the guarana plant part, and the guides give no determination for this blend.
 
 ## AFCD follow-up — December 5, 2026
 

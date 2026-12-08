@@ -24,9 +24,9 @@ fat_g_100g: 3.5294117647058822
 nutrition_reviewed_on: 2026-12-05
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
-aip_reviewed_on: 2026-12-05
-aip_core_status: unknown
-aip_modified_status: unknown
+aip_reviewed_on: 2026-12-07
+aip_core_status: excluded
+aip_modified_status: excluded
 aliases:
   - health/nutrition/ingredients/coconut-yogurt
 energy_kcal_serving: 90
@@ -182,16 +182,16 @@ Reviewed the named label or CoFID reference recorded above. A publication, websi
 
 No screened difference is treated as proof of independent agreement. Missing nutrients and unmatched food forms remain evidence limits, not measured zeros.
 
-## Current protocol review — December 5, 2026
+## Current protocol review — December 7, 2026
 
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) and [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/). These record the publishers' food-list rules, not clinical proof of safety, efficacy or personal tolerance.
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
 
-| Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
+| Protocol | Elimination assessment | Reintroduction stage |
 | --- | --- | --- |
-| Core | unknown | Not assigned |
-| Modified | unknown | Not assigned |
+| Core | excluded | Not assigned |
+| Modified | excluded | Not assigned |
 
-Plain non-dairy fermented food and a branded fortified yogurt are not interchangeable. The selected reference contains rice starch and locust bean gum; a broad source-list allowance does not verify this product.
+The [So Delicious ingredient panel](https://www.sodeliciousdairyfree.com/dairy-free-foods/dairy-free-yogurt-alternatives/coconutmilk-yogurt/unsweetened-plain/) lists rice starch and locust bean gum. The Core grain rule covers rice starch. Both guides exclude processed additives such as emulsifying gums. [Autoimmune Wellness specifically addresses the gum in this yogurt](https://autoimmunewellness.com/whats-in-whats-out-on-aip-answers-to-tricky-foods/).
 
 ## AFCD follow-up — December 5, 2026
 

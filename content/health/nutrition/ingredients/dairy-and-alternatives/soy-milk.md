@@ -2,7 +2,7 @@
 title: "Soy Milk"
 type: "ingredient"
 category: "non-dairy"
-aip_review_status: "pending"
+aip_review_status: reviewed
 nutrient_status: "partial"
 nutrition_comparison_status: "pending"
 nutrition_basis_g: 100
@@ -69,6 +69,10 @@ water_g_100g: 92.4
 folate_total_ug_100g: 19.7
 energy_kcal_label: Energy, Atwater specific factors (kcal)
 nutrition_table_basis: Per 100 g
+aip_reviewed_on: 2026-12-07
+aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
+aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
+aip_modified_status: excluded
 ---
 
 Unsweetened, plain, shelf-stable beverage reference. This is separate from [[health/nutrition/ingredients/legumes/soy-beans|soy beans]]. Brand, fortification and refrigeration can change the profile.
@@ -89,7 +93,18 @@ Selected the Foundation record for the specified unsweetened shelf-stable form. 
 
 ## Recorded AIP assessment
 
-Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment; Core/Modified protocol review is pending.
+Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
+
+## Current protocol review — December 7, 2026
+
+[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
+
+| Protocol | Elimination assessment | Reintroduction stage |
+| --- | --- | --- |
+| Core | excluded | Not assigned |
+| Modified | excluded | Not assigned |
+
+The Modified elimination list specifically excludes soy milk. Its reintroduction guide assigns soy milk no stage.
 
 ## Fuhrman NIQ
 
