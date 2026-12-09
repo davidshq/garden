@@ -22,12 +22,9 @@ energy_kcal_100g: 1
 protein_g_100g: 0.12
 fiber_g_100g: 0
 fat_g_100g: 0.02
-nutrition_reviewed_on: 2026-12-05
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 2
 aip_modified_status: allowed
-nutrition_gap_filled_on: 2026-12-05
-nutrition_profile_type: multisource-reference
 carbohydrate_g_100g: 0
 sugars_g_100g: 0
 added_sugars_g_100g:
@@ -70,9 +67,6 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 17-833
 water_g_100g: 99.4
-iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
-nutrition_table_basis: Per 100 g
-nutrition_serving_description: Per 1 cup (8 fl oz) (237 g), calculated
 smoothie_status: deferred
 ---
 
@@ -80,26 +74,19 @@ smoothie_status: deferred
 
 Reference profile: **Beverages, coffee, brewed, prepared with tap water**. Brewed black coffee prepared with water is the reference. Roast, extraction and concentration differ; not ground beans or instant powder. No volume-to-mass density is inferred.
 
-Source: [USDA 171890](https://fdc.nal.usda.gov/food-details/171890/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019; this is not a measurement date. Underlying sample dates are recorded in the research review below where available; an unknown date remains unknown.
+Source: [USDA 171890](https://fdc.nal.usda.gov/food-details/171890/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
 
-Serving: 1 cup (8 fl oz), **237 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
+Serving: 1 cup (8 fl oz), **237 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 Supplementary sources: [^nutrient-gap-cofid-17-833].
 
+[^nutrient-gap-cofid-17-833]: [COFID 17-833](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Coffee, infusion, average; CoFID 2021.
 
-Rows with supplementary source labels fill previously unavailable values from
-the named reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Previously recorded values are unchanged.
+## Source comparisons
 
-[^nutrient-gap-cofid-17-833]: [COFID 17-833](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Coffee, infusion, average; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
-
-## Source comparisons and disagreements
-
-[CoFID 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), **17-833: Coffee, infusion, average**. Scope: As consumed, average of strong and weak infusions. Listed provenance: LGC, Alcoholic beverages, soft drinks and tea and coffee survey, 1983-1984; Vitamin K1 from Bolton-Smith et al Br.J. Nutr. 83, 2000; sugars updated 2014. Component-level independence is not established solely by the database name.
-
-Screened 14 compatible numeric measures; 10 cross the editorial screen (over 20% relative to the primary value, or zero versus positive). Differences are other minus primary and use the reference serving above; this is not statistical significance. Incompatible carbohydrate, energy, vitamin A/E, folate and B5 definitions, trace qualifiers and missing values are excluded.
+[CoFID 2021 17-833](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Coffee, infusion, average. Rows differing more than 20% from the primary profile, or zero versus positive:
 
 | Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
 | --- | --- | --- | --- | --- | --- |
@@ -114,31 +101,8 @@ Screened 14 compatible numeric measures; 10 cross the editorial screen (over 20%
 | Potassium (mg) | 49 | 92 | 43 | +87.8% | 101.9 |
 | Manganese (mg) | 0.023 | 0.05 | 0.027 | +117.4% | 0.06399 |
 
-**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. Conflicting values are not averaged. Supplementary values for previously missing rows are individually sourced in the nutrient table. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
-
 ## Recorded AIP assessment
 
 Source placements: Coffee (S2) in Nuts and Seeds. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
 
-## Nutrition evidence review — December 5, 2026
-
-Reviewed the selected SR Legacy record and the current Foundation catalogue. Retention is provisional for the named form; a different preparation or variety is not a replacement. The downloaded Legacy record does not establish the underlying collection/assay dates. Those dates remain **unknown**, rather than being assigned the 2018 release or 2019 publication date.
-
-CoFID provenance was checked for 17-833. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
-
-Reviewed **10 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
-
-## Current protocol review — December 5, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) and [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/). These record the publishers' food-list rules, not clinical proof of safety, efficacy or personal tolerance.
-
-| Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
-| --- | --- | --- |
-| Core | reintroduction | 2 |
-| Modified | allowed | Not assigned |
-
 Core guide distinguishes occasional coffee (stage 1) from daily coffee (stage 2); the structured stage uses daily frequency. Modified includes coffee among seeds.
-
-## AFCD follow-up — December 5, 2026
-
-Screened the [Australian Food Composition Database Release 3 catalogue](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files). No sufficiently matched food/form or exact branded formulation was selected. A related species, different preparation or generic food is not independent confirmation of this reference. The source gap remains open; no AFCD value is imported into the primary profile.

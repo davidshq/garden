@@ -23,14 +23,7 @@ Confirm the species and product form before selecting a nutrient reference. Keep
 
 A nutrient profile for this variety and preparation has not yet been added.
 
-## Current protocol review — December 7, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | unknown | Not assigned |
-| Modified | unknown | Not assigned |
+## AIP assessment
 
 The guides cover culinary mushrooms. They give no matching rule for this supplement or extract, and the note does not establish a single finished formulation.
 

@@ -18,13 +18,4 @@ aip_modified_status: reintroduction - 1
 
 Listed at stage 1 in [[h-n-aip#Forbidden|the AIP food list]] (yolks only).
 
-## Current protocol review — December 7, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | Excluded during elimination | 1 |
-| Modified | Excluded during elimination | 1 |
-
 Yolks alone enter at stage 1 under both protocols. Eggs are excluded during both elimination phases.

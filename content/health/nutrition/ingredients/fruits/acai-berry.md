@@ -23,7 +23,6 @@ energy_kcal_100g: 100.0
 protein_g_100g: 1.0
 fiber_g_100g: 3.0
 fat_g_100g: 4.5
-nutrition_reviewed_on: 2026-12-05
 aip_reviewed_on: 2026-12-07
 aip_core_status: unknown
 aip_modified_status: unknown
@@ -155,8 +154,6 @@ water_g_100g: null
 water_g_100g_qualifier: Not reported
 water_g_serving: null
 water_g_serving_qualifier: Not reported
-nutrition_table_basis: Per 100 g, calculated from label
-nutrition_serving_description: Per reference serving (100 g), label unless specified
 ---
 
 ## Product prices
@@ -177,27 +174,6 @@ Serving mass: **100 g**, as declared in this reference. Label zeros and qualifie
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-## Source comparisons and disagreements
-
-No independent matching laboratory profile was established. Manufacturer pages, archived labels and retailer copies of the same panel are one underlying source; generic-food micronutrients are not added to the label profile. The exact purchased lot, formulation currency and missing micronutrients remain unverified.
-
-## Nutrition evidence review — December 5, 2026
-
-Reviewed the named label or CoFID reference recorded above. A publication, website access, label modification or database release date is not an underlying measurement date. The assay date is **unknown** unless specifically identified above; manufacturer panels are rounded label evidence, not independent full laboratory profiles.
-
-No screened difference is treated as proof of independent agreement. Missing nutrients and unmatched food forms remain evidence limits, not measured zeros.
-
-## Current protocol review — December 7, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | unknown | Not assigned |
-| Modified | unknown | Not assigned |
+## AIP assessment
 
 Both elimination lists include plain açaí. The [Pitaya Foods formula](https://www.pitayafoods.com/products/organic-acai-traditional-smoothie-packs) adds cane sugar and guarana. [Autoimmune Wellness distinguishes refined sugar from the preferred sweeteners](https://autoimmunewellness.com/whats-in-whats-out-on-aip-answers-to-tricky-foods/). The label does not specify the sugar processing or the guarana plant part, and the guides give no determination for this blend.
-
-## AFCD follow-up — December 5, 2026
-
-Screened the [Australian Food Composition Database Release 3 catalogue](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files). No sufficiently matched food/form or exact branded formulation was selected. A related species, different preparation or generic food is not independent confirmation of this reference. The source gap remains open; no AFCD value is imported into the primary profile.

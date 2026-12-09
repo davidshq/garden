@@ -19,14 +19,9 @@ nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 fiber_g_100g: 0.652
 nutrition_energy_method: Supplementary COFID 14-384; CoFID calculation
-nutrition_reviewed_on: 2026-12-05
-nutrition_acquisition_start: 2025-06-16
-nutrition_acquisition_end: 2025-06-16
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
-nutrition_gap_filled_on: 2026-12-05
-nutrition_profile_type: multisource-reference
 energy_kcal_100g: 34.077
 energy_kcal_100g_source: COFID 14-384
 protein_g_100g: 0.888
@@ -119,45 +114,25 @@ iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 14-384
 water_g_100g: 87.1
 folate_total_ug_100g: 22
-energy_kcal_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
-protein_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
-fat_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
-saturated_fat_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
-monounsaturated_fat_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
-polyunsaturated_fat_g_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
-cholesterol_mg_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
-vitamin_k_phylloquinone_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
-vitamin_b12_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
-selenium_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
-iodine_ug_100g_source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
-nutrition_table_basis: Per 100 g
-nutrition_serving_description: Per weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference) (100 g), calculated
 ---
 
 ## Nutrients
 
 Reference profile: **Grapefruit, raw**. Raw edible grapefruit flesh. UK averaged grapefruit may differ by flesh color and cultivar; not grapefruit juice.
 
-Source: [USDA FoodData Central 2758977](https://fdc.nal.usda.gov/food-details/2758977/nutrients), Foundation; October 2026; record published 4/30/2026; checked December 5, 2026. Publication is not measurement date; underlying sample/analysis dates remain unverified.
+Source: [USDA FoodData Central 2758977](https://fdc.nal.usda.gov/food-details/2758977/nutrients), Foundation; October 2026; record published 4/30/2026; checked December 5, 2026.
 
-Serving: weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference), **100 g**. Values refer to edible food; serving amounts are calculated from unrounded source values. Reported zeros and missing measures are kept distinct. See [[health/nutrition/nutrition-methodology|source and calculation rules]].
+Serving: weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference), **100 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 Supplementary sources: [^nutrient-gap-cofid-14-384].
 
+[^nutrient-gap-cofid-14-384]: [COFID 14-384](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Grapefruit, flesh only, raw; CoFID 2021.
 
-Rows with supplementary source labels fill previously unavailable values from
-the named reference. This table combines those sources with the original primary profile;
-it is not a single measured sample. Previously recorded values are unchanged.
+## Source comparisons
 
-[^nutrient-gap-cofid-14-384]: [COFID 14-384](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Grapefruit, flesh only, raw; CoFID 2021; nutrient-specific analytical/borrowed/imputed provenance as recorded in the source. Per 100 g edible food; serving values calculated from the unrounded source. Accessed December 5, 2026.
-
-## Source comparisons and disagreements
-
-[CoFID 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), **14-384: Grapefruit, flesh only, raw**. Scope: 11 samples, imported, pink, red and white. Listed provenance: PHE, Nutrient analysis of fresh and processed fruit and vegetables with respect to fibre, 2017. Original component-level independence has not yet been verified.
-
-Screened 17 compatible numeric measures: protein, fat/fatty-acid totals, sugars, fiber, B/C vitamins, minerals and water where both sources report them. The table flags differences above 20% relative to the primary value and zero-versus-positive results, with absolute and serving impact. This is not statistical significance. Energy/carbohydrate systems, vitamin A/E expressions and folate definitions are not assumed interchangeable; `Tr`, `N` and blanks are not zero. Food/variety differences described above also limit comparison.
+[CoFID 2021 14-384](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Grapefruit, flesh only, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
 
 | Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
 | --- | --- | --- | --- | --- | --- |
@@ -170,40 +145,13 @@ Screened 17 compatible numeric measures: protein, fat/fatty-acid totals, sugars,
 | Copper (mg) | 0.026 | 0.04 | 0.014 | +53.8% | 0.014 |
 | Manganese (mg) | 0.016 | 0.03 | 0.014 | +87.5% | 0.014 |
 
-CoFID reports pantothenate on a calcium D-pantothenate basis, separately from USDA pantothenic acid. No percentage comparison or conversion is assumed.
-
 | Source measure | Per 100 g | Per reference serving, calculated |
 | --- | --- | --- |
 | CoFID 14-384, calcium D-pantothenate (mg) | 0.31 | 0.31 |
 
-**Profile decision and remaining research:** Use this Foundation reference for the explicitly named form. The underlying sampling dates and representativeness still need review; Foundation publication does not establish that every value is newer or more applicable than the alternative. Previously missing rows now identify any compatible supplementary reference with a source footnote. Differences remain unresolved: they may reflect variety, preparation/edible part, sampling or analytical methods, rather than food changes over time.
-
 ## Recorded AIP assessment
 
 The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
-
-## Nutrition evidence review — December 5, 2026
-
-Checked the selected Foundation record and the [official October 2026 CSV metadata](https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_csv_2026-10-29.zip). Its 4 linked sample records lead to 4 market/agricultural acquisition records; 0 sample links have no matched acquisition entry in these tables. Known acquisition dates span **2025-06-16 to 2025-06-16**. These are collection dates, not assay dates for every nutrient or a claim that every component was measured in that interval. Reported nutrient derivations: Analytical: 23; Summed: 1. Analytical, calculated and imputed values are not one uniformly measured sample.
-
-CoFID provenance was checked for 14-384. The cited UK analytical/literature sources differ in sampling context; independence of every component is not established by the database name. Years in a report citation describe that source, not necessarily the collection date or all nutrients. Source dates and attribution remain visible in the comparison above.
-
-Reviewed **8 flagged comparison rows**. Outcome: **unresolved**. Named food-form, cultivar, edible-part and method limitations above prevent attributing the differences to a single cause; without matched samples and original assays, neither source is rejected. The existing absolute and serving differences remain the record of magnitude. Conflicting values are not averaged; supplementary nutrient rows are individually sourced.
-
-## Current protocol review — December 5, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) and [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/). These record the publishers' food-list rules, not clinical proof of safety, efficacy or personal tolerance.
-
-| Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
-| --- | --- | --- |
-| Core | allowed | Not assigned |
-| Modified | allowed | Not assigned |
-
-Assessment applies to the named plain food/form; added ingredients can change applicability.
-
-## AFCD follow-up — December 5, 2026
-
-Screened the [Australian Food Composition Database Release 3 catalogue](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files). No sufficiently matched food/form or exact branded formulation was selected. A related species, different preparation or generic food is not independent confirmation of this reference. The source gap remains open; no AFCD value is imported into the primary profile.
 
 ## Fuhrman NIQ
 

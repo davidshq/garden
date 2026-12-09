@@ -318,10 +318,6 @@ profile_70_cocoa_carbohydrate_uk_label_g_100g: 34
 profile_70_cocoa_carbohydrate_uk_label_g_serving: 14.459
 profile_70_cocoa_salt_label_g_100g: 0.1
 profile_70_cocoa_salt_label_g_serving: 0.042525
-nutrition_table_basis: Per 100 g, label
-nutrition_serving_description: Per 1.5 oz (42.525 g), calculated
-profile_70_cocoa_nutrition_table_basis: Per 100 g, label
-profile_70_cocoa_nutrition_serving_description: Per 1.5 oz (42.525 g), calculated
 aip_reviewed_on: 2026-12-07
 aip_modified_status: unknown
 smoothie_status: candidate
@@ -347,22 +343,9 @@ Manufacturer labels checked December 6, 2026; label publication and underlying a
 
 UK-label carbohydrate is retained separately from USDA carbohydrate by difference. Salt is not entered as sodium. Unlisted nutrients are `Not reported`; generic USDA values are not spliced into either branded label.
 
-## Source comparisons and disagreements
-
-The 70% and 85% labels describe different formulations, not conflicting analyses of one food. No independent matched-product analysis has been established. A profile for 100% cocoa chocolate remains separate research; the 85% label is not extrapolated to it. Base comparison properties use only the 85% UK label.
-
 ## Recorded AIP assessment
 
 Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
-
-## Current protocol review — December 7, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | excluded | Not assigned |
-| Modified | unknown | Not assigned |
 
 The Modified guide includes chocolate. The named [85%](https://www.lindt.co.uk/lindt-excellence-dark-85-chocolate-bar-100g?___store=en_gb&bvstate=pg%3A2%2Fct%3Ar) and [70%](https://www.lindt.co.uk/lindt-excellence-dark-70-bar-100g-10?___store=en_gb) UK bars contain added sugar. [Autoimmune Wellness distinguishes chocolate from refined sugar in its ingredient guidance](https://autoimmunewellness.com/whats-in-whats-out-on-aip-answers-to-tricky-foods/), so the general chocolate allowance does not settle both sweetened formulations.
 

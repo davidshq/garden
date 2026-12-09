@@ -22,7 +22,6 @@ nutrition_comparison_status: single-source
 energy_kcal_100g: 454.54545454545456
 protein_g_100g: 60.60606060606061
 fat_g_100g: 0.0
-nutrition_reviewed_on: 2026-12-05
 aip_reviewed_on: 2026-12-07
 aip_core_status: excluded
 aip_modified_status: unknown
@@ -163,8 +162,6 @@ water_g_100g: null
 water_g_100g_qualifier: Not reported
 water_g_serving: null
 water_g_serving_qualifier: Not reported
-nutrition_table_basis: Per 100 g, calculated from label
-nutrition_serving_description: Per reference serving (3.3 g), label unless specified
 ---
 
 ## Recorded nutrition
@@ -196,15 +193,11 @@ Serving mass: **3.3 g**, as declared in this reference. Label zeros and qualifie
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-## Source comparisons and disagreements
-
-No independent matching laboratory profile was established. Manufacturer pages, archived labels and retailer copies of the same panel are one underlying source; generic-food micronutrients are not added to the label profile. The exact purchased lot, formulation currency and missing micronutrients remain unverified.
-
 ## Generic dried spirulina profile (secondary)
 
 Reference profile: **Seaweed, spirulina, dried**. Generic dried spirulina is a secondary composition reference; the primary purchased-product reference is added separately. It does not verify a brand, strain or contaminant assay.
 
-Source: [USDA 170495](https://fdc.nal.usda.gov/food-details/170495/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019; this is not a measurement date. Underlying sample dates are recorded in the research review below where available; an unknown date remains unknown.
+Source: [USDA 170495](https://fdc.nal.usda.gov/food-details/170495/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
 
 Serving: 1 cup, **112 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
 
@@ -250,29 +243,7 @@ Serving: 1 cup, **112 g**. This is a composition reference, not a conversion of 
 | Iodine (µg) | Not reported | Not reported |
 | Water (g) | 4.68 | 5.242 |
 
-### Generic profile comparisons
 
-No suitably matched independent second profile was established in the reviewed USDA/CoFID records. Missing measures remain unavailable.
-
-**Profile decision:** Retain Legacy provisionally because no appropriately matched Foundation profile was selected; different preparations are not direct replacements. No alternative values are averaged or spliced into missing rows. Remaining uncertainty concerns sampling, food matching and nutrient methods; the research review below records the outcome.
-
-## Nutrition evidence review — December 5, 2026
-
-Reviewed the named label or CoFID reference recorded above. A publication, website access, label modification or database release date is not an underlying measurement date. The assay date is **unknown** unless specifically identified above; manufacturer panels are rounded label evidence, not independent full laboratory profiles.
-
-No screened difference is treated as proof of independent agreement. Missing nutrients and unmatched food forms remain evidence limits, not measured zeros.
-
-## Current protocol review — December 7, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | excluded | Not assigned |
-| Modified | unknown | Not assigned |
+## AIP assessment
 
 [Sarah Ballantyne’s Core AIP food list](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=16) groups spirulina and chlorella under **Algae** and excludes them during elimination. The current Modified guides give no specific ruling or reintroduction stage for it.
-
-## AFCD follow-up — December 5, 2026
-
-Screened the [Australian Food Composition Database Release 3 catalogue](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files). No sufficiently matched food/form or exact branded formulation was selected. A related species, different preparation or generic food is not independent confirmation of this reference. The source gap remains open; no AFCD value is imported into the primary profile.

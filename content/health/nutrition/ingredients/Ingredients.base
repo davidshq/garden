@@ -128,12 +128,6 @@ properties:
     displayName: Source comparison
   note.nutrition_source:
     displayName: Nutrition source
-  note.nutrition_acquisition_start:
-    displayName: Samples collected from
-  note.nutrition_acquisition_end:
-    displayName: Samples collected through
-  note.nutrition_reviewed_on:
-    displayName: Nutrition reviewed
   note.aip_food_groups:
     displayName: Category
   note.energy_kcal_100g:
@@ -524,10 +518,6 @@ properties:
     displayName: Water g / serving
   note.water_g_serving_qualifier:
     displayName: Water g / serving qualifier
-  note.energy_atwater_general_kcal_100g:
-    displayName: Alternative Atwater general kcal / 100 g
-  note.energy_atwater_general_kcal_serving:
-    displayName: Alternative Atwater general kcal / serving
   note.folate_total_ug_100g:
     displayName: Total folate µg (not DFE) / 100 g
   note.folate_total_ug_serving:
@@ -720,35 +710,26 @@ views:
       - energy_kcal_100g_source
       - fat_g_100g_source
       - fiber_g_100g_source
-      - nutrition_acquisition_end
-      - nutrition_acquisition_start
-      - nutrition_afcd_checked_on
-      - nutrition_afcd_derivation
-      - nutrition_afcd_id
       - nutrition_basis_g
       - nutrition_checked_on
       - nutrition_comparison_status
       - nutrition_dataset
       - nutrition_energy_method
       - nutrition_form
-      - nutrition_gap_filled_on
       - nutrition_provider
-      - nutrition_profile_type
-      - nutrition_publication_date
       - nutrition_record_id
       - title
       - type
       - tags
       - nutrition_serving_ml
       - nutrition_serving_g
-      - nutrition_reviewed_on
       - nutrition_source
       - protein_g_100g_source
     sort:
+      - property: protein_g_100g_source
+        direction: ASC
       - property: nutrition_energy_method
         direction: DESC
-      - property: nutrition_publication_date
-        direction: ASC
       - property: energy_kcal_100g_source
         direction: ASC
       - property: aip_modified_status
@@ -992,7 +973,6 @@ views:
       - iodine_ug_100g_qualifier
       - water_g_100g
       - water_g_100g_qualifier
-      - energy_atwater_general_kcal_100g
       - folate_total_ug_100g
       - carbohydrate_label_g_100g
       - carbohydrate_label_g_100g_qualifier
@@ -1134,7 +1114,6 @@ views:
       - iodine_ug_100g_source
       - water_g_100g
       - water_g_100g_qualifier
-      - energy_atwater_general_kcal_100g
       - folate_total_ug_100g
       - carbohydrate_label_g_100g
       - carbohydrate_label_g_100g_qualifier
@@ -1507,9 +1486,6 @@ views:
       - nutrition_form
       - nutrition_comparison_status
       - nutrition_source
-      - nutrition_acquisition_start
-      - nutrition_acquisition_end
-      - nutrition_reviewed_on
     sort:
       - property: file.name
         direction: ASC

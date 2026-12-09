@@ -21,7 +21,6 @@ nutrition_serving_g: 140
 nutrition_calculate_servings: true
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_comparison_status: single-source
-nutrition_reviewed_on: 2026-12-05
 energy_kcal_100g: 53
 protein_g_100g: 1.9
 fat_g_100g: 0.7
@@ -135,8 +134,6 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 85.4
-nutrition_table_basis: Per 100 g
-nutrition_serving_description: Per weighed reference portion (140 g), calculated
 smoothie_status: deferred
 ---
 
@@ -144,27 +141,10 @@ smoothie_status: deferred
 
 Reference: **Groundcherries, (cape-gooseberries or poha), raw**, [USDA SR Legacy 173043](https://fdc.nal.usda.gov/food-details/173043/nutrients), April 2018; published April 1, 2019; checked December 5, 2026. This Physalis food is separate from [[health/nutrition/ingredients/fruits/gooseberries|regular Ribes gooseberries]]. The original nightshade entry has been clarified to Cape gooseberries.
 
-Serving: an explicitly chosen weighed comparison portion, **140 g**; not a density or recipe-volume conversion. Values refer to edible fruit and are calculated from unrounded source amounts. Missing values are not zero.
+Serving: an explicitly chosen weighed comparison portion, **140 g**;
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-## Source comparisons and disagreements
-
-No matched CoFID or AFCD Cape-gooseberry profile was established. Regular gooseberries are a different species group and cannot independently confirm this reference. Legacy is retained provisionally for the named form; underlying sample/assay dates remain unknown. No other species' micronutrients are added to missing rows.
-
-## Nutrition evidence review — December 5, 2026
-
-This primary profile was previously the separately labeled secondary profile in the regular-gooseberry note. Its values and source are preserved here. Species identity is now explicit; missing composition measurements and independent evidence remain limitations.
-
-## Current protocol review — December 5, 2026
+## AIP assessment
 
 The [elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) excludes Cape gooseberries as nightshades. The [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/) lists Core stage 4 and Modified stage 2. These are the publishers' protocol rules, not personal tolerance findings.
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | reintroduction | 4 |
-| Modified | reintroduction | 2 |
-
-## AFCD follow-up — December 5, 2026
-
-Screened the [Australian Food Composition Database Release 3 catalogue](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files). No sufficiently matched food/form or exact branded formulation was selected. A related species, different preparation or generic food is not independent confirmation of this reference. The source gap remains open; no AFCD value is imported into the primary profile.

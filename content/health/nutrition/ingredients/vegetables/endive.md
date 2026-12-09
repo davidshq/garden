@@ -9,7 +9,6 @@ nutrition_form: Endive, raw
 nutrition_provider: USDA
 nutrition_record_id: "168412"
 nutrition_dataset: SR Legacy; April 2018
-nutrition_publication_date: 4/1/2019
 nutrition_source: https://fdc.nal.usda.gov/food-details/168412/nutrients
 nutrition_checked_on: 2026-12-06
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
@@ -67,8 +66,6 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 93.8
-nutrition_table_basis: Per 100 g
-nutrition_serving_description: Per 1 cup, chopped (50 g), calculated
 aip_reviewed_on: 2026-12-07
 aip_modified_status: allowed
 aip_food_groups:
@@ -79,28 +76,13 @@ Raw endive reference. USDA lists ½ cup chopped as 25 g; the 1-cup column double
 
 ## Nutrients
 
-[USDA FoodData Central 168412](https://fdc.nal.usda.gov/food-details/168412/nutrients), **Endive, raw**, SR Legacy; April 2018; record published 4/1/2019. Downloaded database checked December 6, 2026. Underlying sample/assay dates have not been established.
-
-Values are per 100 g edible food; serving values are calculated from the unrounded source amounts. Missing entries are `Not reported`; a reported zero is retained. Unspecified 18:3 is not treated as ALA. See [[health/nutrition/nutrition-methodology|nutrition methodology]].
+[USDA FoodData Central 168412](https://fdc.nal.usda.gov/food-details/168412/nutrients), **Endive, raw**, SR Legacy; April 2018; record published 4/1/2019. Downloaded database checked December 6, 2026.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons and disagreements
-
-Retained SR Legacy provisionally because no matching raw/product-form entry was found in the downloaded October 2026 Foundation catalogue. A matched independent nutrient comparison has not been completed. Database release and publication dates do not establish measurement dates. Missing standard measures keep this profile partial.
 
 ## Recorded AIP assessment
 
 Listed as AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
-
-## Current protocol review — December 7, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | allowed | Not assigned |
-| Modified | allowed | Not assigned |
 
 Endive falls under the leafy vegetables included in both elimination lists.
 

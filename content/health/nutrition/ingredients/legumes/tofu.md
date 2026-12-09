@@ -9,7 +9,6 @@ nutrition_form: Tofu, raw, firm, prepared with calcium sulfate
 nutrition_provider: USDA
 nutrition_record_id: "172475"
 nutrition_dataset: SR Legacy; April 2018
-nutrition_publication_date: 4/1/2019
 nutrition_source: https://fdc.nal.usda.gov/food-details/172475/nutrients
 nutrition_checked_on: 2026-12-06
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
@@ -108,8 +107,6 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 69.8
 water_g_serving: 87.948
-nutrition_table_basis: Per 100 g
-nutrition_serving_description: Per ½ cup (126 g), calculated
 aip_reviewed_on: 2026-12-07
 aip_modified_status: excluded
 smoothie_status: deferred
@@ -121,28 +118,13 @@ Firm tofu prepared with calcium sulfate. Calcium content depends on coagulant an
 
 ## Nutrients
 
-[USDA FoodData Central 172475](https://fdc.nal.usda.gov/food-details/172475/nutrients), **Tofu, raw, firm, prepared with calcium sulfate**, SR Legacy; April 2018; record published 4/1/2019. Downloaded database checked December 6, 2026. Underlying sample/assay dates have not been established.
-
-Values are per 100 g edible food; serving values are calculated from the unrounded source amounts. Missing entries are `Not reported`; a reported zero is retained. Unspecified 18:3 is not treated as ALA. See [[health/nutrition/nutrition-methodology|nutrition methodology]].
+[USDA FoodData Central 172475](https://fdc.nal.usda.gov/food-details/172475/nutrients), **Tofu, raw, firm, prepared with calcium sulfate**, SR Legacy; April 2018; record published 4/1/2019. Downloaded database checked December 6, 2026.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons and disagreements
-
-Retained SR Legacy provisionally because no matching raw/product-form entry was found in the downloaded October 2026 Foundation catalogue. A matched independent nutrient comparison has not been completed. Database release and publication dates do not establish measurement dates. Missing standard measures keep this profile partial.
 
 ## Recorded AIP assessment
 
 Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
-
-## Current protocol review — December 7, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | excluded | Not assigned |
-| Modified | excluded | Not assigned |
 
 The Modified elimination list names this soy food, and its reintroduction guide assigns it no stage. The assessment covers the plain soy product.
 

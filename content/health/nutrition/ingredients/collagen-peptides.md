@@ -19,7 +19,6 @@ nutrition_comparison_status: single-source
 energy_kcal_100g: 350
 protein_g_100g: 90
 nutrition_energy_method: Manufacturer label (rounded)
-nutrition_reviewed_on: 2026-12-05
 aip_reviewed_on: 2026-12-07
 aip_core_status: allowed
 aip_modified_status: allowed
@@ -174,8 +173,6 @@ water_g_100g: null
 water_g_100g_qualifier: Not reported
 water_g_serving: null
 water_g_serving_qualifier: Not reported
-nutrition_table_basis: Per 100 g, calculated
-nutrition_serving_description: Per labeled serving (20 g)
 ---
 
 ## Product prices
@@ -205,27 +202,6 @@ The per-100-g column is calculated from the rounded label, not a laboratory assa
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-## Source comparisons and disagreements
-
-The manufacturer chart and archived product label report the same 70 kcal, 18 g protein, and 110 mg sodium for 20 g. They are two presentations of a manufacturer label, not independent chemical analyses. No independent matching full nutrient analysis was established. Confirm the actual product label before using this reference for recipe totals; a generic gelatin or different collagen formula is not substituted. Other micronutrients remain unknown.
-
-## Nutrition evidence review — December 5, 2026
-
-Reviewed the named label or CoFID reference recorded above. A publication, website access, label modification or database release date is not an underlying measurement date. The assay date is **unknown** unless specifically identified above; manufacturer panels are rounded label evidence, not independent full laboratory profiles.
-
-No screened difference is treated as proof of independent agreement. Missing nutrients and unmatched food forms remain evidence limits, not measured zeros.
-
-## Current protocol review — December 7, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | allowed | Not assigned |
-| Modified | allowed | Not assigned |
+## AIP assessment
 
 The [manufacturer’s comparison sheet](https://www.vitalproteins.com/cdn/shop/t/1526/assets/SingleIngredient_ComparisonChart_FINAL.pdf?v=40161692486218672461769014323#page=1) identifies one ingredient, bovine hide collagen peptides. [Sarah Ballantyne’s Core AIP resource](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=28) names this product, and both current protocols include beef. This is an ingredient-based assessment for the unflavored single-ingredient reference.
-
-## AFCD follow-up — December 5, 2026
-
-Screened the [Australian Food Composition Database Release 3 catalogue](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files). No sufficiently matched food/form or exact branded formulation was selected. A related species, different preparation or generic food is not independent confirmation of this reference. The source gap remains open; no AFCD value is imported into the primary profile.

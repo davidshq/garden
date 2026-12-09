@@ -18,13 +18,4 @@ aip_modified_status: allowed
 
 Listed at stage 1 in [[h-n-aip#Forbidden|the AIP food list]].
 
-## Current protocol review — December 7, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | Excluded during elimination | 1 |
-| Modified | allowed | Not assigned |
-
 The publisher includes ghee during Modified elimination and lists it at Core Stage 1.

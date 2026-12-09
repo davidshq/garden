@@ -21,14 +21,7 @@ A nutrient profile for this variety and preparation has not yet been added.
 
 Research raw, cooked, dried, and UV-treated forms separately when applicable. The existing white-button values are not assigned to this ingredient.
 
-## Current protocol review — December 7, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | allowed | Not assigned |
-| Modified | allowed | Not assigned |
+## AIP assessment
 
 Both elimination lists include edible mushrooms. [Sarah Ballantyne’s edible fungi list](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=13) identifies this culinary variety. This assessment covers the plain edible mushroom.
 

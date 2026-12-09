@@ -57,25 +57,6 @@ One cup of white button mushrooms is roughly 70 grams. Source and measurement co
 
 See [[health/nutrition/ingredients/mushrooms/white-button#Nutrients|White button mushrooms — nutrients]].
 
-## Source comparisons and disagreements
+## Source comparisons
 
-See [[health/nutrition/ingredients/mushrooms/white-button#Source comparisons and disagreements|White button mushrooms — source comparisons and disagreements]].
-
-## Nutrition evidence review — December 5, 2026
-
-See [[health/nutrition/ingredients/mushrooms/white-button#Nutrition evidence review — December 5, 2026|White button mushrooms — nutrition evidence review — december 5, 2026]].
-
-## Current protocol review — December 5, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) and [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/). These record the publishers' food-list rules, not clinical proof of safety, efficacy or personal tolerance.
-
-| Protocol | Elimination assessment | Reintroduction stage, if explicitly listed |
-| --- | --- | --- |
-| Core | allowed | Not assigned |
-| Modified | allowed | Not assigned |
-
-Assessment applies to the named plain food/form; added ingredients can change applicability.
-
-## AFCD follow-up — December 5, 2026
-
-See [[health/nutrition/ingredients/mushrooms/white-button#AFCD follow-up — December 5, 2026|White button mushrooms — afcd follow-up — december 5, 2026]].
+See [[health/nutrition/ingredients/mushrooms/white-button#Source comparisons|White button mushrooms — source comparisons]].

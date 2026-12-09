@@ -100,52 +100,65 @@ export function displayValue(value) {
   return Math.round(value * scale) / scale
 }
 
-export function checkEnergyLabels(note, file) {
-  const method = note.nutrition_energy_method
-  if (method === "Atwater specific factors" || method === "Atwater general factors") {
-    assert.equal(
-      note.energy_kcal_label,
-      `Energy, ${method} (kcal)`,
-      `${file}: primary energy label disagrees with the recorded energy method`,
+// Supplementary source labels resolve to their database URL; Nutrients.base derives the same link.
+export function supplementarySourceUrl(label) {
+  const lower = String(label).toLowerCase()
+  if (lower.startsWith("afcd"))
+    return "https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files"
+  const usda = String(label).match(/^USDA (\d+)$/)
+  if (usda) return `https://fdc.nal.usda.gov/food-details/${usda[1]}/nutrients`
+  if (lower.startsWith("cofid"))
+    return "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid"
+  return undefined
+}
+
+// Properties and sections removed in the December 2026 condensation; shared rules live in
+// nutrition-methodology.md and must not come back as per-note process records.
+export const retiredProperties = [
+  /_source_url$/,
+  /^nutrition_(afcd_id|afcd_derivation|afcd_checked_on|gap_filled_on|profile_type|reviewed_on|acquisition_start|acquisition_end|table_basis|serving_description|publication_date)$/,
+  /^(?:profile_.+_)?nutrition_(table_basis|serving_description)$/,
+  /^energy_kcal_label$/,
+  /^energy_atwater_general_kcal/,
+]
+export const retiredSections =
+  /^## (Nutrition evidence review|Current protocol review|AFCD follow-up|Source comparisons and disagreements)\b/m
+export const maxMetadataKeys = 30
+const nutrientKey =
+  /^(?:profile_.+_)?[a-z0-9_]+_(?:100g|serving)(?:_qualifier|_source|_label)?$|_label$/
+
+export function checkNoteHygiene(text, note, file) {
+  for (const key of Object.keys(note)) {
+    assert(
+      !retiredProperties.some((pattern) => pattern.test(key)),
+      `${file}: retired property ${key}; see nutrition-methodology.md`,
     )
   }
-  if (Object.hasOwn(note, "energy_atwater_general_kcal_100g")) {
-    assert.equal(
-      method,
-      "Atwater specific factors",
-      `${file}: alternative energy needs its own primary basis`,
-    )
-    assert.equal(
-      note.energy_atwater_general_kcal_label ??
-        "Energy, Atwater general factors (kcal; alternative)",
-      "Energy, Atwater general factors (kcal; alternative)",
-      `${file}: incorrect alternative energy label`,
-    )
-  }
+  const metadata = Object.keys(note).filter((key) => !nutrientKey.test(key))
+  assert(
+    metadata.length <= maxMetadataKeys,
+    `${file}: ${metadata.length} non-nutrient frontmatter keys; keep notes lean`,
+  )
+  const section = text.match(retiredSections)
+  assert(!section, `${file}: retired section "${section?.[1]}"; see nutrition-methodology.md`)
+  assert(
+    !/^## .* — (January|February|March|April|May|June|July|August|September|October|November|December) \d/m.test(
+      text,
+    ),
+    `${file}: dated review section; record dates in nutrition_checked_on or aip_reviewed_on`,
+  )
 }
 
 export function checkNutrientBasis(note, file) {
-  const prefixes = new Set([""])
-  for (const key of Object.keys(note)) {
-    const profile = key.match(/^(profile_.+_)nutrition_table_basis$/)
-    if (profile) prefixes.add(profile[1])
-  }
-  for (const prefix of prefixes) {
-    const hasPer100g = Object.keys(note).some(
-      (key) =>
-        key.endsWith("_100g") &&
-        key.startsWith(prefix) &&
-        (prefix !== "" || !key.startsWith("profile_")),
-    )
-    if (!hasPer100g) continue
-    assert(
-      note[prefix + "nutrition_table_basis"]?.startsWith("Per 100 g"),
-      `${file}: per-100-g properties require an explicit per-100-g source basis`,
-    )
-    if (note.nutrition_basis_g !== undefined) {
-      assert.equal(note.nutrition_basis_g, 100, `${file}: incompatible gram basis`)
-    }
-  }
+  const hasPer100g = Object.keys(note).some(
+    (key) => key.endsWith("_100g") && !key.startsWith("profile_"),
+  )
+  if (!hasPer100g) return
+  assert.equal(
+    note.nutrition_basis_g,
+    100,
+    `${file}: per-100-g properties require nutrition_basis_g: 100`,
+  )
 }
 
 export function check() {
@@ -174,7 +187,7 @@ export function check() {
     const fm = text.match(/^---\n([\s\S]*?)\n---\n/)
     if (!fm) continue
     const actual = YAML.parse(fm[1])
-    checkEnergyLabels(actual, file)
+    checkNoteHygiene(text, actual, file)
     checkNutrientBasis(actual, file)
     const hasServingOverride = Object.entries(actual).some(
       ([key, value]) =>
@@ -193,16 +206,8 @@ export function check() {
     }
     if (actual.nutrition_calculate_servings === true) {
       assert(
-        actual.nutrition_serving_g > 0 &&
-          /\bcalculated\b/i.test(actual.nutrition_serving_description ?? "") &&
-          !/label/i.test(
-            [
-              actual.nutrition_table_basis,
-              actual.nutrition_serving_description,
-              actual.nutrition_energy_method,
-            ].join(" "),
-          ),
-        `${file}: serving calculations require a calculated profile and a serving mass`,
+        actual.nutrition_serving_g > 0 && !/label/i.test(actual.nutrition_energy_method ?? ""),
+        `${file}: serving calculations require a serving mass and a non-label profile`,
       )
     }
     const embeds = [
@@ -327,22 +332,23 @@ export function check() {
         const label = evaluate(base.formulas[prefix ? "cocoa_nutrient" : "nutrient"], context)
         assert.equal(label, actual[id + "_label"] ?? definition.title)
         const sourceKey = id + rowBasis + "_source"
+        let expectedUrl = actual[prefix ? prefix + "source" : "nutrition_source"]
         if (Object.hasOwn(actual, sourceKey)) {
-          assert(actual[sourceKey], `${file}: blank supplementary source`)
-          assert(
-            /^https?:\/\//.test(actual[sourceKey + "_url"]),
-            `${file}: missing supplementary URL`,
-          )
+          const label = actual[sourceKey]
+          assert(label, `${file}: blank supplementary source`)
+          expectedUrl = supplementarySourceUrl(label)
+          assert(expectedUrl, `${file}: unrecognized supplementary source ${label}`)
+        }
+        if (!prefix) {
+          context.formula.source_label = evaluate(base.formulas.source_label, context)
+          context.formula.source_url = evaluate(base.formulas.source_url, context)
         }
         const source = evaluate(
           base.formulas[prefix ? "cocoa_source" : servingOnly ? "serving_source" : "source"],
           context,
         )
         assert(!isErrorValue(source), `${file}: source formula error`)
-        assert.equal(
-          source.url,
-          actual[sourceKey + "_url"] ?? actual[prefix ? prefix + "source" : "nutrition_source"],
-        )
+        assert.equal(source.url, expectedUrl, `${file}: source link ${sourceKey}`)
       }
       assert(tableRows >= 39, `${file}: incomplete row schema`)
     }

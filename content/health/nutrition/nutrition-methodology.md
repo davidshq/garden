@@ -66,9 +66,8 @@ does not identify which Atwater method produced that value.
 
 Blank nutrient-research properties mean research has not started. `partial`
 means a sourced profile still has missing standard measures; `needs-review`
-flags unresolved identity, source, or value questions. `nutrition_reviewed_on`
-records a completed source review; missing nutrients keep the profile partial or
-in need of review. No profile is marked complete solely because
+flags unresolved identity, source, or value questions. Missing nutrients keep
+the profile partial or in need of review. No profile is marked complete solely because
 a table exists. Base comparison values represent the named primary profile, including
 its energy method; use the note to assess comparability before ranking foods.
 
@@ -88,14 +87,15 @@ above describes older recorded values, which have not been silently rewritten.
 
 ## Reviewed dates and protocol fields
 
-`nutrition_acquisition_start` and `nutrition_acquisition_end` are known collection
-date ranges obtained by joining Foundation input-food IDs to sample/acquisition
-records. They are not assay dates for every nutrient. Underlying measurement dates
-are unknown unless a source establishes them; publication, database release,
-website access and label modification dates are not measurement dates. Known
-measurement dates and their evidence belong in the ingredient's research section.
-`nutrition_reviewed_on` records the review date. A completed review can still have
-missing nutrients, unresolved comparisons or limited evidence.
+Each ingredient note keeps its primary source identity in properties and a
+condensed Source comparisons section: the matched CoFID and AFCD food, the rows
+that differ more than 20% from the primary profile, and separately defined B5
+measures. The per-note evidence narratives, sample-collection date ranges and
+derivation counts written during the December 2026 research pass were removed as
+process records; `nutrition_comparison_status` summarizes the outcome. Underlying
+measurement dates are unknown unless a source establishes them; publication,
+database release, website access and label modification dates are not
+measurement dates.
 
 Independence is assessed for the matched food and individual nutrient components.
 Two databases may reuse the same measurements. USDA-derived comparisons do not
@@ -107,8 +107,8 @@ Manufacturer labels are rounded evidence, not independent full laboratory profil
 Screened differences do not prove independent agreement; missing nutrients and
 unmatched food forms remain evidence limits, not measured zeros.
 
-The Nutrition Evidence Review view shows the reference food, comparison status,
-source, collection dates and review date. Shared evidence rules live here;
+The Nutrition Evidence Review view shows the reference food, comparison status
+and source. Shared evidence rules live here;
 ingredient-specific findings remain in each ingredient note.
 
 The shared AIP references are the
@@ -187,14 +187,14 @@ Qualified or unavailable entries have a null numeric property and a companion
 limit is not stored as an exact amount. Qualifier columns appear beside the
 corresponding values in the nutrient views.
 
-Supplementary sources use the corresponding `_100g_source` and
-`_100g_source_url` properties for both columns; the source label identifies the
-existing footnote in the note, and the Base links to the source. Otherwise
-the main `nutrition_source` applies. Different nutrient definitions have separate
+Supplementary sources use the corresponding `_100g_source` property; the
+label (`AFCD F000111`, `USDA 168204`, `COFID 14-319`) identifies the footnote in
+the note, and the Base derives the link from the label. Otherwise the main
+`nutrition_source` applies. Different nutrient definitions have separate
 properties: carbohydrate by difference, label carbohydrate, UK-label carbohydrate,
 and CoFID carbohydrate; folate DFE and total folate; vitamin A RAE and RE;
 vitamin E alpha-tocopherol and equivalents; and pantothenic acid and calcium
-D-pantothenate. Alternative Atwater general energy has its own property.
+D-pantothenate.
 The separate 70% cocoa chocolate formulation uses `profile_70_cocoa_` properties
 with its own source; the main Base values remain the named 85% formulation.
 
@@ -204,10 +204,9 @@ source precision is not invented. Embedded nutrient tables round display values
 to four significant digits below 1,000 and whole units above it. Values below
 0.000001 retain their stored precision, so small positive quantities do not become
 displayed zeros. Qualifiers are displayed unchanged; rounding does not modify
-stored nutrient values. The original column descriptions are retained
-in `nutrition_table_basis` and `nutrition_serving_description` (with the profile
-prefix for an additional formulation). Nutrient labels use the shared definitions
-unless an ingredient has an explicit `_label` property.
+stored nutrient values. `nutrition_basis_g: 100` declares the per-100-g basis
+and `nutrition_energy_method` the energy basis. Nutrient labels use the shared
+definitions unless an ingredient has an explicit `_label` property.
 
 Ingredient notes embed [[health/nutrition/nutrients/Nutrients.base|Nutrients]] to
 display one nutrient per row directly from their properties. The shared nutrient

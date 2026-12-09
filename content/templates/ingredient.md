@@ -24,55 +24,18 @@ Record `nutrition_energy_method` for the primary energy value before adding
 separate from the standard nutrient definitions when they differ.
 Do not infer mass from volume without a source or measured density.
 
-| Nutrient (unit) | Per 100 g | Per serving (description; grams), calculated |
-| --- | --- | --- |
-| Energy (kcal) | Pending | Pending |
-| Protein (g) | Pending | Pending |
-| Total carbohydrate, by difference (g) | Pending | Pending |
-| Dietary fiber (g) | Pending | Pending |
-| Total sugars (g) | Pending | Pending |
-| Added sugars (g) | Pending | Pending |
-| Total fat (g) | Pending | Pending |
-| Saturated fat (g) | Pending | Pending |
-| Monounsaturated fat (g) | Pending | Pending |
-| Polyunsaturated fat (g) | Pending | Pending |
-| Cholesterol (mg) | Pending | Pending |
-| ALA (g) | Pending | Pending |
-| EPA (g) | Pending | Pending |
-| DHA (g) | Pending | Pending |
-| Vitamin A (µg RAE) | Pending | Pending |
-| Vitamin C (mg) | Pending | Pending |
-| Vitamin D, D2 + D3 (µg) | Pending | Pending |
-| Vitamin E, alpha-tocopherol (mg) | Pending | Pending |
-| Vitamin K, phylloquinone (µg) | Pending | Pending |
-| Thiamin/B1 (mg) | Pending | Pending |
-| Riboflavin/B2 (mg) | Pending | Pending |
-| Niacin/B3 (mg) | Pending | Pending |
-| Pantothenic acid/B5 (mg) | Pending | Pending |
-| Vitamin B6 (mg) | Pending | Pending |
-| Folate (µg DFE) | Pending | Pending |
-| Vitamin B12 (µg) | Pending | Pending |
-| Choline (mg) | Pending | Pending |
-| Calcium (mg) | Pending | Pending |
-| Iron (mg) | Pending | Pending |
-| Magnesium (mg) | Pending | Pending |
-| Phosphorus (mg) | Pending | Pending |
-| Potassium (mg) | Pending | Pending |
-| Sodium (mg) | Pending | Pending |
-| Zinc (mg) | Pending | Pending |
-| Copper (mg) | Pending | Pending |
-| Manganese (mg) | Pending | Pending |
-| Selenium (µg) | Pending | Pending |
-| Iodine (µg) | Pending | Pending |
-| Water (g) | Pending | Pending |
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-## Source comparisons and disagreements
+## Source comparisons
 
-Record the second source and its original provenance, compatibility of food and
-nutrient definitions, significant differences and serving impact, and the reason
-for selecting the primary profile. If no independent match is available, say so.
+Name the matched CoFID or AFCD food and list only the rows that differ more
+than 20% from the primary profile or are zero versus positive. Keep separately defined measures (CoFID
+calcium D-pantothenate) in their own table. Omit this section when no matched
+second source exists; `nutrition_comparison_status` records that.
 
 ## Recorded AIP assessment
 
-Record the original classification and its source separately from any reviewed
-Core or Modified assessment. Do not infer personal tolerance or smoothie status.
+Record the original classification and its source, plus any food-specific
+reasoning behind `aip_core_status` and `aip_modified_status`. The status
+properties themselves are the assessment; do not restate them in a table.
+Do not infer personal tolerance or smoothie status.

@@ -3,7 +3,7 @@ import fs from "node:fs"
 import test from "node:test"
 import YAML from "yaml"
 import { evaluate } from "@quartz-community/bases-page/compiler"
-import { checkEnergyLabels, checkNutrientBasis } from "./nutrition-properties.mjs"
+import { checkNoteHygiene, checkNutrientBasis } from "./nutrition-properties.mjs"
 
 const base = YAML.parse(
   fs.readFileSync("content/health/nutrition/nutrients/Nutrients.base", "utf8"),
@@ -11,11 +11,10 @@ const base = YAML.parse(
 
 test("serving-label values cannot be stored as per-100-g measurements", () => {
   const invalid = {
-    nutrition_table_basis: "Per 1 cup (240 mL), label",
     nutrition_serving_ml: 240,
     energy_kcal_100g: 60,
   }
-  assert.throws(() => checkNutrientBasis(invalid, "hemp-milk"), /per-100-g source basis/)
+  assert.throws(() => checkNutrientBasis(invalid, "hemp-milk"), /nutrition_basis_g: 100/)
   const serving = { ...invalid, energy_kcal_serving: 60 }
   delete serving.energy_kcal_100g
   assert.doesNotThrow(() => checkNutrientBasis(serving, "hemp-milk"))
@@ -47,18 +46,6 @@ test("serving-label values cannot be stored as per-100-g measurements", () => {
     false,
   )
   assert.equal(evaluate(base.formulas.per_serving, context), 60)
-})
-
-test("primary energy labels distinguish the recorded method from its alternative", () => {
-  const note = {
-    nutrition_energy_method: "Atwater specific factors",
-    energy_kcal_100g: 206,
-    energy_atwater_general_kcal_100g: 223,
-    energy_kcal_label: "Energy, Atwater general factors (kcal; alternative)",
-  }
-  assert.throws(() => checkEnergyLabels(note, "avocado"), /primary energy label disagrees/)
-  note.energy_kcal_label = "Energy, Atwater specific factors (kcal)"
-  assert.doesNotThrow(() => checkEnergyLabels(note, "avocado"))
 })
 
 test("all embedded value columns round long decimals while retaining zeros and qualifiers", () => {
@@ -168,4 +155,34 @@ test("both Bases calculate serving values and honor explicit overrides", () => {
       note.energy_kcal_serving_qualifier ?? expected,
     )
   }
+})
+
+test("retired process properties and dated review sections are rejected", () => {
+  const clean = "---\ntitle: Apples\n---\n\n## Nutrients\n\n## Source comparisons\n"
+  assert.doesNotThrow(() =>
+    checkNoteHygiene(clean, { title: "Apples", nutrition_checked_on: "2026-12-05" }, "apples"),
+  )
+  assert.throws(
+    () => checkNoteHygiene(clean, { iodine_ug_100g_source_url: "https://x" }, "apples"),
+    /retired property/,
+  )
+  assert.throws(
+    () => checkNoteHygiene(clean, { nutrition_reviewed_on: "2026-12-05" }, "apples"),
+    /retired property/,
+  )
+  assert.throws(
+    () => checkNoteHygiene(clean, { energy_atwater_general_kcal_100g: 61 }, "apples"),
+    /retired property/,
+  )
+  assert.throws(
+    () =>
+      checkNoteHygiene(clean + "\n## Nutrition evidence review — December 5, 2026\n", {}, "apples"),
+    /retired section/,
+  )
+  assert.throws(
+    () => checkNoteHygiene(clean + "\n## Second look — March 2027\n", {}, "apples"),
+    /dated review section/,
+  )
+  const bloated = Object.fromEntries(Array.from({ length: 31 }, (_, i) => [`k${i}`, i]))
+  assert.throws(() => checkNoteHygiene(clean, bloated, "apples"), /non-nutrient frontmatter keys/)
 })

@@ -24,15 +24,6 @@ An exact food/form and sourced nutrient profile have not yet been selected.
 
 Listed as not AIP compliant in the Fuhrman table.
 
-## Current protocol review — December 7, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | excluded | Not assigned |
-| Modified | excluded | Not assigned |
-
 The Modified elimination list names this soy food, and its reintroduction guide assigns it no stage. The assessment covers the plain soy product.
 
 ## Fuhrman NIQ

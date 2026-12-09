@@ -84,7 +84,6 @@ iodine_ug_serving_qualifier: Not reported
 water_g_serving:
 water_g_serving_qualifier: Not reported
 carbohydrate_label_g_label: Total carbohydrate (g), label
-nutrition_table_basis: Per 1 cup (240 mL), label
 aip_reviewed_on: 2026-12-07
 aip_modified_status: excluded
 smoothie_status: deferred
@@ -104,22 +103,9 @@ No serving mass or density was established, so no per-100-g values are calculate
 
 ![[health/nutrition/nutrients/Nutrients.base#Serving Only]]
 
-## Source comparisons and disagreements
-
-The [Whole Foods retailer listing](https://www.wholefoodsmarket.com/grocery/product/pacific-foods-original-unsweetened-hemp-nondairy-beverage-b00mfchys2), checked December 6, 2026, shows 4.5 g fat, 110 mg sodium and 282 mg calcium per cup, versus 5 g, 120 mg and 290 mg on the manufacturer page. The listings may represent different formulations or label dates; no matched batch or independent assay establishes the cause. Retain the manufacturer label as the named reference and check the purchased carton before calculating intake.
-
 ## Recorded AIP assessment
 
 Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
-
-## Current protocol review — December 7, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | excluded | Not assigned |
-| Modified | excluded | Not assigned |
 
 Modified AIP includes hemp seeds, but the [Pacific Foods ingredient panel](https://www.pacificfoods.com/products/pacific-foods/hemp-unsweetened-original-beverage/) lists xanthan gum and natural flavoring. The Modified elimination guide excludes both.
 

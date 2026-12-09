@@ -25,9 +25,15 @@ formulas:
     formula.per_serving_raw.round(7), if(formula.per_serving_raw >= 0.00001,
     formula.per_serving_raw.round(8), if(formula.per_serving_raw >= 0.000001,
     formula.per_serving_raw.round(9), formula.per_serving_raw))))))))))))
-  source: if(this[note.nutrient_property + "_100g_source"], link(this[note.nutrient_property +
-    "_100g_source_url"], this[note.nutrient_property + "_100g_source"]), link(this.nutrition_source,
-    "Main source"))
+  source: if(formula.source_label, link(formula.source_url, formula.source_label), link(this.nutrition_source, "Main source"))
+  source_label: if(this[note.nutrient_property + "_100g_source"], this[note.nutrient_property + "_100g_source"], this[note.nutrient_property + "_serving_source"])
+  source_url: if(formula.source_label.lower().startsWith("afcd"),
+    "https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files",
+    if(formula.source_label.lower().startsWith("usda"), "https://fdc.nal.usda.gov/food-details/" +
+    formula.source_label.replace("USDA ", "") + "/nutrients",
+    if(formula.source_label.lower().startsWith("cofid"),
+    "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+    this.nutrition_source)))
   cocoa_nutrient: if(this["profile_70_cocoa_" + note.nutrient_property + "_label"],
     this["profile_70_cocoa_" + note.nutrient_property + "_label"], note.title)
   cocoa_100g: if(this["profile_70_cocoa_" + note.nutrient_property + "_100g_qualifier"],
@@ -55,7 +61,7 @@ formulas:
     if(formula.cocoa_serving_raw >= 0.00001, formula.cocoa_serving_raw.round(8),
     if(formula.cocoa_serving_raw >= 0.000001, formula.cocoa_serving_raw.round(9),
     formula.cocoa_serving_raw)))))))))))
-  serving_source: if(this[note.nutrient_property + "_serving_source"], link(this[note.nutrient_property + "_serving_source_url"], this[note.nutrient_property + "_serving_source"]), link(this.nutrition_source, "Main source"))
+  serving_source: if(formula.source_label, link(formula.source_url, formula.source_label), link(this.nutrition_source, "Main source"))
   cocoa_source: link(this.profile_70_cocoa_source, "70% cocoa label")
   per_100g_raw: this[note.nutrient_property + "_100g"]
   per_serving_explicit: this[note.nutrient_property + "_serving"]

@@ -27,15 +27,6 @@ An exact food/form and sourced nutrient profile have not yet been selected.
 
 Listed as not AIP compliant in the Fuhrman table. Listed at stage 3 in [[h-n-aip#Forbidden|the AIP food list]].
 
-## Current protocol review — December 7, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | Excluded during elimination | 3 |
-| Modified | Excluded during elimination | 1 |
-
 Plain dairy yogurt is excluded during elimination and listed at Core Stage 3 and Modified Stage 1. This assessment covers the plain form.
 
 ## Fuhrman NIQ

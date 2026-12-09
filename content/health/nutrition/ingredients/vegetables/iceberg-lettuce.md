@@ -22,14 +22,7 @@ aip_modified_status: allowed
 
 A nutrient profile for iceberg lettuce has not yet been added.
 
-## Current protocol review — December 7, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | allowed | Not assigned |
-| Modified | allowed | Not assigned |
+## AIP assessment
 
 Iceberg lettuce falls under the leafy vegetables included in both elimination lists.
 

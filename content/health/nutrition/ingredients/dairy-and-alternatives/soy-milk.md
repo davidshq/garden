@@ -12,7 +12,6 @@ nutrition_form: Soy milk, unsweetened, plain, shelf stable
 nutrition_provider: USDA
 nutrition_record_id: "1999630"
 nutrition_dataset: Foundation; October 2026
-nutrition_publication_date: 10/28/2021
 nutrition_source: https://fdc.nal.usda.gov/food-details/1999630/nutrients
 nutrition_checked_on: 2026-12-06
 nutrition_energy_method: Atwater specific factors
@@ -68,8 +67,6 @@ selenium_ug_100g: 1.94
 iodine_ug_100g: 0
 water_g_100g: 92.4
 folate_total_ug_100g: 19.7
-energy_kcal_label: Energy, Atwater specific factors (kcal)
-nutrition_table_basis: Per 100 g
 aip_reviewed_on: 2026-12-07
 aip_modified_status: excluded
 smoothie_status: deferred
@@ -83,30 +80,15 @@ The [published AIP food list](https://theautoimmuneprotocol.com/aip-elimination-
 
 ## Nutrients
 
-[USDA FoodData Central 1999630](https://fdc.nal.usda.gov/food-details/1999630/nutrients), **Soy milk, unsweetened, plain, shelf stable**, Foundation; October 2026; record published 10/28/2021. Downloaded database checked December 6, 2026. Underlying sample/assay dates have not been established.
-
-Values are per 100 g edible food. Missing entries are `Not reported`; a reported zero is retained. Unspecified 18:3 is not treated as ALA. See [[health/nutrition/nutrition-methodology|nutrition methodology]].
+[USDA FoodData Central 1999630](https://fdc.nal.usda.gov/food-details/1999630/nutrients), **Soy milk, unsweetened, plain, shelf stable**, Foundation; October 2026; record published 10/28/2021. Downloaded database checked December 6, 2026.
 
 The selected record has no serving gram weight. No cup-to-gram conversion is assumed; the Fuhrman table’s 1-cup portion is not calculated here.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per 100 g]]
 
-## Source comparisons and disagreements
-
-Selected the Foundation record for the specified unsweetened shelf-stable form. A matched independent nutrient comparison has not been completed. Database release and publication dates do not establish measurement dates. Missing standard measures keep this profile partial.
-
 ## Recorded AIP assessment
 
 Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
-
-## Current protocol review — December 7, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | excluded | Not assigned |
-| Modified | excluded | Not assigned |
 
 The Modified elimination list specifically excludes soy milk. Its reintroduction guide assigns soy milk no stage.
 

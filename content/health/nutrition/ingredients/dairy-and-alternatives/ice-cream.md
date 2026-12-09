@@ -18,13 +18,4 @@ aip_modified_status: excluded
 
 Listed at stage 3 in [[h-n-aip#Forbidden|the AIP food list]].
 
-## Current protocol review — December 7, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | Excluded during elimination | 3 |
-| Modified | excluded | Not assigned |
-
 The Modified elimination list explicitly excludes dairy ice cream. The Modified reintroduction list names several dairy foods but does not assign ice cream a stage. The existing Core stage reflects the older food-list entry.

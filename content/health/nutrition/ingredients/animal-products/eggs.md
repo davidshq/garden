@@ -26,15 +26,6 @@ Listed as not AIP compliant in the Fuhrman table.
 
 The AIP food list records stage 2 for whites or whole eggs; excluded during elimination.
 
-## Current protocol review — December 7, 2026
-
-[Elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) · [Reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
-
-| Protocol | Elimination assessment | Reintroduction stage |
-| --- | --- | --- |
-| Core | Excluded during elimination | 2 |
-| Modified | Excluded during elimination | 2 |
-
 Whole eggs or egg whites enter at stage 2 under both protocols. Eggs are excluded during both elimination phases.
 
 ## Fuhrman NIQ
