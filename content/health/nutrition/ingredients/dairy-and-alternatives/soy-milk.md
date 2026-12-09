@@ -1,7 +1,6 @@
 ---
 title: Soy Milk
 type: ingredient
-category: non-dairy
 aip_food_groups:
   - Non-Dairy
   - Legumes
@@ -12,7 +11,6 @@ nutrition_basis_g: 100
 nutrition_form: Soy milk, unsweetened, plain, shelf stable
 nutrition_provider: USDA
 nutrition_record_id: "1999630"
-nutrition_fdc_id: 1999630
 nutrition_dataset: Foundation; October 2026
 nutrition_publication_date: 10/28/2021
 nutrition_source: https://fdc.nal.usda.gov/food-details/1999630/nutrients
@@ -73,8 +71,6 @@ folate_total_ug_100g: 19.7
 energy_kcal_label: Energy, Atwater specific factors (kcal)
 nutrition_table_basis: Per 100 g
 aip_reviewed_on: 2026-12-07
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_modified_status: excluded
 smoothie_status: deferred
 ---

@@ -1,7 +1,6 @@
 ---
 title: Paprika
 type: ingredient
-category: spice
 tags:
   - nutrition
 aip_food_groups:
@@ -19,14 +18,11 @@ nutrition_serving_g: 6.8
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
-nutrition_fdc_id: 171329
 energy_kcal_100g: 282
 protein_g_100g: 14.1
 fiber_g_100g: 34.9
 fat_g_100g: 12.9
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 3
 aip_modified_status: reintroduction - 1

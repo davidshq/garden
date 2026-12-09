@@ -1,7 +1,6 @@
 ---
 title: Sunflower Seeds
 type: ingredient
-category: seed
 tags:
   - nutrition
 aip_food_groups:
@@ -19,7 +18,6 @@ nutrition_serving_g: 30
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
-nutrition_fdc_id: 2515381
 energy_kcal_100g: 571
 protein_g_100g: 18.9
 fiber_g_100g: 7.22
@@ -27,8 +25,6 @@ fat_g_100g: 48.4
 nutrition_reviewed_on: 2026-12-05
 nutrition_acquisition_start: 2022-09-26
 nutrition_acquisition_end: 2022-10-07
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 2
 aip_modified_status: allowed

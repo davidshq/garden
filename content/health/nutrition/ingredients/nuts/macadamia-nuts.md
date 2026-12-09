@@ -1,7 +1,6 @@
 ---
 title: Macadamia Nuts
 type: ingredient
-category: nut
 tags:
   - nutrition
 aip_food_groups:
@@ -19,7 +18,6 @@ nutrition_serving_g: 30
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
-nutrition_fdc_id: 2515378
 energy_kcal_100g: 669
 protein_g_100g: 7.79
 fiber_g_100g: 7.56
@@ -27,8 +25,6 @@ fat_g_100g: 64.9
 nutrition_reviewed_on: 2026-12-05
 nutrition_acquisition_start: 2022-09-26
 nutrition_acquisition_end: 2022-10-11
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 2
 aip_modified_status: reintroduction - 1

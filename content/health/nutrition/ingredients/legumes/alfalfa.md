@@ -1,7 +1,6 @@
 ---
 title: Alfalfa
 type: ingredient
-category: legume
 aip_food_groups:
   - Legumes
 smoothie_status: deferred
@@ -14,7 +13,6 @@ nutrition_basis_g: 100
 nutrition_form: "Alfalfa seeds, sprouted, raw"
 nutrition_provider: USDA
 nutrition_record_id: "168384"
-nutrition_fdc_id: 168384
 nutrition_dataset: "SR Legacy; April 2018"
 nutrition_source: https://fdc.nal.usda.gov/food-details/168384/nutrients
 nutrition_checked_on: 2026-12-05
@@ -28,8 +26,6 @@ fiber_g_100g: 1.9
 fat_g_100g: 0.69
 nutrition_energy_method: "USDA reported; method unspecified"
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 1
 aip_modified_status: allowed

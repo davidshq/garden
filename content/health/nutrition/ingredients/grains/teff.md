@@ -1,7 +1,6 @@
 ---
 title: Teff
 type: ingredient
-category: grain
 tags:
   - nutrition
 aip_food_groups:
@@ -19,14 +18,11 @@ nutrition_serving_g: 193
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
-nutrition_fdc_id: 169747
 energy_kcal_100g: 367
 protein_g_100g: 13.3
 fiber_g_100g: 8
 fat_g_100g: 2.38
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 4
 aip_modified_status: reintroduction - 2

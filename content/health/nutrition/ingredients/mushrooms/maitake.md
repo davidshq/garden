@@ -1,7 +1,6 @@
 ---
 title: "Maitake mushrooms"
 type: ingredient
-category: mushroom
 aip_food_groups:
   - Mushrooms
 smoothie_status: unconfirmed
@@ -11,8 +10,6 @@ tags:
 aip_core_status: allowed
 aip_review_status: reviewed
 aip_reviewed_on: 2026-12-07
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_modified_status: allowed
 ---
 

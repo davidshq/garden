@@ -1,7 +1,6 @@
 ---
 title: Avocado
 type: ingredient
-category: fruit
 smoothie_status: excellent
 tags:
   - nutrition
@@ -14,7 +13,6 @@ nutrition_basis_g: 100
 nutrition_form: Avocado, Hass, peeled, raw
 nutrition_provider: USDA
 nutrition_record_id: "2710824"
-nutrition_fdc_id: 2710824
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2710824/nutrients
 nutrition_checked_on: 2026-12-05
@@ -28,8 +26,6 @@ nutrition_energy_method: Atwater specific factors
 nutrition_reviewed_on: 2026-12-05
 nutrition_acquisition_start: 2024-03-17
 nutrition_acquisition_end: 2024-04-08
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed

@@ -1,7 +1,6 @@
 ---
 title: Endive
 type: ingredient
-category: vegetable
 aip_review_status: reviewed
 nutrient_status: partial
 nutrition_comparison_status: pending
@@ -9,7 +8,6 @@ nutrition_basis_g: 100
 nutrition_form: Endive, raw
 nutrition_provider: USDA
 nutrition_record_id: "168412"
-nutrition_fdc_id: 168412
 nutrition_dataset: SR Legacy; April 2018
 nutrition_publication_date: 4/1/2019
 nutrition_source: https://fdc.nal.usda.gov/food-details/168412/nutrients
@@ -72,8 +70,6 @@ water_g_100g: 93.8
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per 1 cup, chopped (50 g), calculated
 aip_reviewed_on: 2026-12-07
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_modified_status: allowed
 aip_food_groups:
   - Vegetables

@@ -1,7 +1,6 @@
 ---
 title: Strawberries
 type: ingredient
-category: fruit
 smoothie_status: excellent
 tags:
   - nutrition
@@ -14,7 +13,6 @@ nutrition_basis_g: 100
 nutrition_form: Strawberries, raw
 nutrition_provider: USDA
 nutrition_record_id: "2346409"
-nutrition_fdc_id: 2346409
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2346409/nutrients
 nutrition_checked_on: 2026-12-05
@@ -28,8 +26,6 @@ nutrition_energy_method: Atwater specific factors
 nutrition_reviewed_on: 2026-12-05
 nutrition_acquisition_start: 2021-04-20
 nutrition_acquisition_end: 2022-01-12
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed

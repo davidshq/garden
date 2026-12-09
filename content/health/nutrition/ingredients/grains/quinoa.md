@@ -1,7 +1,6 @@
 ---
 title: Quinoa
 type: ingredient
-category: grain
 tags:
   - nutrition
 aip_food_groups:
@@ -19,14 +18,11 @@ nutrition_serving_g: 170
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
-nutrition_fdc_id: 168874
 energy_kcal_100g: 368
 protein_g_100g: 14.1
 fiber_g_100g: 7
 fat_g_100g: 6.07
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 4
 aip_modified_status: allowed

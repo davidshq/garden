@@ -10,7 +10,7 @@ tags:
 Food sections with ingredient notes use filtered Base tables. Food lists without
 ingredient notes remain below.
 
-`aip_food_groups` uses published AIP food-list categories, with related vegetable
+The **Category** column (`aip_food_groups`) uses published AIP food-list categories, with related vegetable
 and fruit sections combined for the existing views. Mushrooms, nuts and seeds
 have separate groups. Products can belong to multiple groups, such as Non-Dairy
 and the nut, seed or legume they derive from.
@@ -26,8 +26,8 @@ remain marked `aip_review_status: pending` until reviewed against Core guidance;
 they are not included in the reviewed-only views. Modified assessments remain
 separate and are not inferred from Core classifications.
 
-`aip_reference` identifies the external elimination guidance;
-`aip_reintroduction_reference` identifies the external reintroduction guidance.
+The shared elimination and reintroduction references are recorded in
+[[health/nutrition/nutrition-methodology#Reviewed dates and protocol fields|nutrition methodology]].
 Existing ingredient caveats still apply, including preparation and processing.
 A `reintroduction` value without a stage number means none was recorded.
 

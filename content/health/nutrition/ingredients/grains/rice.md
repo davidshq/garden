@@ -1,7 +1,6 @@
 ---
 title: Rice
 type: ingredient
-category: grain
 tags:
   - nutrition
 aip_food_groups:
@@ -20,7 +19,6 @@ nutrition_serving_override_g: 45
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
-nutrition_fdc_id: 2512381
 energy_kcal_100g: 370
 protein_g_100g: 7.04
 fiber_g_100g: 0.149
@@ -28,8 +26,6 @@ fat_g_100g: 1.03
 nutrition_reviewed_on: 2026-12-05
 nutrition_acquisition_start: 2022-06-29
 nutrition_acquisition_end: 2022-07-06
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 4
 aip_modified_status: allowed

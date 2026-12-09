@@ -1,7 +1,6 @@
 ---
 title: Romaine Lettuce
 type: ingredient
-category: vegetable
 smoothie_status: good
 tags:
   - nutrition
@@ -14,7 +13,6 @@ nutrition_basis_g: 100
 nutrition_form: Lettuce, cos or romaine, raw
 nutrition_provider: USDA
 nutrition_record_id: "746769"
-nutrition_fdc_id: 746769
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/746769/nutrients
 nutrition_checked_on: 2026-12-05
@@ -30,8 +28,6 @@ nutrition_energy_method: USDA reported; method unspecified
 nutrition_reviewed_on: 2026-12-05
 nutrition_acquisition_start: 2001-01-28
 nutrition_acquisition_end: 2009-12-02
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed

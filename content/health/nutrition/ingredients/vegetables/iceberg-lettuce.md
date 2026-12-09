@@ -1,7 +1,6 @@
 ---
 title: Iceberg Lettuce
 type: ingredient
-category: vegetable
 aip_review_status: reviewed
 aip_food_groups:
   - Vegetables
@@ -11,8 +10,6 @@ tags:
   - nutrition
 smoothie_status: candidate
 aip_reviewed_on: 2026-12-07
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_core_status: allowed
 aip_modified_status: allowed
 ---

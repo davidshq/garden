@@ -1,7 +1,6 @@
 ---
 title: Tomatillos
 type: ingredient
-category: vegetable
 tags:
   - nutrition
 aip_food_groups:
@@ -20,14 +19,11 @@ nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 nutrition_energy_method: Supplementary USDA 168566; USDA reported energy; calculation method not specified
-nutrition_fdc_id: 2727582
 protein_g_100g: 1.06
 fiber_g_100g: 1.7
 nutrition_reviewed_on: 2026-12-05
 nutrition_acquisition_start: 2024-11-08
 nutrition_acquisition_end: 2024-11-12
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 4
 aip_modified_status: reintroduction - 2

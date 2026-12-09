@@ -1,7 +1,6 @@
 ---
 title: Coffee
 type: ingredient
-category: beverage
 tags:
   - nutrition
 aip_food_groups:
@@ -19,14 +18,11 @@ nutrition_serving_g: 237
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
-nutrition_fdc_id: 171890
 energy_kcal_100g: 1
 protein_g_100g: 0.12
 fiber_g_100g: 0
 fat_g_100g: 0.02
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 2
 aip_modified_status: allowed

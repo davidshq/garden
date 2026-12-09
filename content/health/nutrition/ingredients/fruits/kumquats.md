@@ -1,7 +1,6 @@
 ---
 title: Kumquats
 type: ingredient
-category: fruit
 aip_review_status: reviewed
 nutrient_status: partial
 nutrition_comparison_status: pending
@@ -9,7 +8,6 @@ nutrition_basis_g: 100
 nutrition_form: Kumquats, raw
 nutrition_provider: USDA
 nutrition_record_id: "168154"
-nutrition_fdc_id: 168154
 nutrition_dataset: SR Legacy; April 2018
 nutrition_publication_date: 4/1/2019
 nutrition_source: https://fdc.nal.usda.gov/food-details/168154/nutrients
@@ -75,8 +73,6 @@ water_g_serving: 15.352
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per 1 fruit without refuse (19 g), calculated
 aip_reviewed_on: 2026-12-07
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_modified_status: allowed
 aip_food_groups:
   - Fruits

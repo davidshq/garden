@@ -1,7 +1,6 @@
 ---
 title: Acai Berry
 type: ingredient
-category: fruit
 aip_food_groups:
   - Fruits
 smoothie_status: good
@@ -25,8 +24,6 @@ protein_g_100g: 1.0
 fiber_g_100g: 3.0
 fat_g_100g: 4.5
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-07
 aip_core_status: unknown
 aip_modified_status: unknown

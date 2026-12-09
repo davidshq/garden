@@ -1,7 +1,6 @@
 ---
 title: Stevia
 type: ingredient
-category: sweetener
 smoothie_status: good
 tags:
   - nutrition
@@ -21,8 +20,6 @@ nutrition_serving_g: 0.045
 nutrition_energy_method: Rounded manufacturer label
 nutrition_comparison_status: single-source
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: excluded
 aip_modified_status: excluded

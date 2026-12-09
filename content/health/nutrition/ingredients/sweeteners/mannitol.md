@@ -1,7 +1,6 @@
 ---
 title: Mannitol
 type: ingredient
-category: sweetener
 aip_food_groups:
   - Artificial Sweeteners
 tags:
@@ -20,8 +19,6 @@ nutrition_energy_method: FDA mannitol factor, 1.6 kcal/g; calculated
 nutrition_comparison_status: single-source
 energy_kcal_100g: 160
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: excluded
 aip_modified_status: excluded

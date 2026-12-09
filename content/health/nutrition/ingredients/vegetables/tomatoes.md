@@ -1,7 +1,6 @@
 ---
 title: Tomatoes
 type: ingredient
-category: vegetable
 tags:
   - nutrition
 aip_food_groups:
@@ -20,7 +19,6 @@ nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
-nutrition_fdc_id: 321360
 energy_kcal_100g: 27
 protein_g_100g: 0.83
 fiber_g_100g: 2.1
@@ -28,8 +26,6 @@ fat_g_100g: 0.63
 nutrition_reviewed_on: 2026-12-05
 nutrition_acquisition_start: 2016-05-14
 nutrition_acquisition_end: 2016-05-22
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 4
 aip_modified_status: reintroduction - 2

@@ -1,7 +1,6 @@
 ---
 title: Rye
 type: ingredient
-category: grain
 tags:
   - nutrition
 aip_food_groups:
@@ -19,14 +18,11 @@ nutrition_serving_g: 169
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
-nutrition_fdc_id: 168884
 energy_kcal_100g: 338
 protein_g_100g: 10.3
 fiber_g_100g: 15.1
 fat_g_100g: 1.63
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: excluded
 aip_modified_status: excluded

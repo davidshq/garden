@@ -1,7 +1,6 @@
 ---
 title: Plain Yogurt
 type: ingredient
-category: dairy
 aip_food_groups:
   - Dairy
 aip_review_status: reviewed
@@ -14,8 +13,6 @@ aliases:
   - health/nutrition/ingredients/dairy/plain-yogurt
 aip_core_status: reintroduction - 3
 aip_reviewed_on: 2026-12-07
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_modified_status: reintroduction - 1
 smoothie_status: deferred
 ---

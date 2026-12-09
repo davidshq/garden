@@ -1,7 +1,6 @@
 ---
 title: Spirulina
 type: ingredient
-category: algae
 aip_food_groups:
   - Algae
 smoothie_status: candidate
@@ -24,8 +23,6 @@ energy_kcal_100g: 454.54545454545456
 protein_g_100g: 60.60606060606061
 fat_g_100g: 0.0
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-07
 aip_core_status: excluded
 aip_modified_status: unknown

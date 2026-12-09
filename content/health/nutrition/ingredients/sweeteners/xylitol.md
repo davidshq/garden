@@ -1,7 +1,6 @@
 ---
 title: Xylitol
 type: ingredient
-category: sweetener
 aip_food_groups:
   - Artificial Sweeteners
 tags:
@@ -22,8 +21,6 @@ energy_kcal_100g: 250
 protein_g_100g: 0
 fat_g_100g: 0
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: excluded
 aip_modified_status: excluded

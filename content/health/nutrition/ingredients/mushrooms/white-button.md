@@ -1,7 +1,6 @@
 ---
 title: "White button mushrooms"
 type: ingredient
-category: mushroom
 aip_food_groups:
   - Mushrooms
 smoothie_status: unconfirmed
@@ -10,7 +9,6 @@ nutrition_basis_g: 100
 nutrition_form: "Mushrooms, white button"
 nutrition_provider: USDA
 nutrition_record_id: "1999629"
-nutrition_fdc_id: 1999629
 nutrition_dataset: "Foundation; October 2026"
 nutrition_source: https://fdc.nal.usda.gov/food-details/1999629/nutrients
 nutrition_checked_on: 2026-12-05
@@ -116,8 +114,6 @@ iodine_ug_100g_source_url: https://www.gov.uk/government/publications/compositio
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per USDA reference amount (USDA record) (85 g), calculated
 aip_reviewed_on: 2026-12-07
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_modified_status: allowed
 ---
 

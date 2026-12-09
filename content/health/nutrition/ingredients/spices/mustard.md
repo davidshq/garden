@@ -1,7 +1,6 @@
 ---
 title: Mustard
 type: ingredient
-category: spice
 tags:
   - nutrition
 aip_food_groups:
@@ -20,14 +19,11 @@ nutrition_serving_override_g: 6.3
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
-nutrition_fdc_id: 170929
 energy_kcal_100g: 508
 protein_g_100g: 26.1
 fiber_g_100g: 12.2
 fat_g_100g: 36.2
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 1
 aip_modified_status: allowed

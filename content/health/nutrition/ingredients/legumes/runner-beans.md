@@ -1,7 +1,6 @@
 ---
 title: Runner Beans
 type: ingredient
-category: legume
 tags:
   - nutrition
 aip_food_groups:
@@ -24,8 +23,6 @@ protein_g_100g: 1.1
 fiber_g_100g: 2.2
 fat_g_100g: 0.5
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 1
 aip_modified_status: allowed

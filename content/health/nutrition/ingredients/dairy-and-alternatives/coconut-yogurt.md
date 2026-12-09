@@ -1,7 +1,6 @@
 ---
 title: Coconut Yogurt
 type: ingredient
-category: non-dairy
 aip_food_groups:
   - Non-Dairy
 tags:
@@ -22,8 +21,6 @@ energy_kcal_100g: 52.94117647058823
 fiber_g_100g: 1.1764705882352942
 fat_g_100g: 3.5294117647058822
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-07
 aip_core_status: excluded
 aip_modified_status: excluded

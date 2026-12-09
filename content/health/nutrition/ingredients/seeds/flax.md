@@ -1,7 +1,6 @@
 ---
 title: Flax
 type: ingredient
-category: seed
 tags:
   - nutrition
 aip_food_groups:
@@ -20,14 +19,11 @@ nutrition_serving_override_g: 2.5
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
-nutrition_fdc_id: 169414
 energy_kcal_100g: 534
 protein_g_100g: 18.3
 fiber_g_100g: 27.3
 fat_g_100g: 42.2
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 2
 aip_modified_status: allowed

@@ -1,7 +1,6 @@
 ---
 title: Pears
 type: ingredient
-category: fruit
 smoothie_status: unconfirmed
 tags:
   - nutrition
@@ -14,7 +13,6 @@ nutrition_basis_g: 100
 nutrition_form: Pears, raw, bartlett
 nutrition_provider: USDA
 nutrition_record_id: "746773"
-nutrition_fdc_id: 746773
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/746773/nutrients
 nutrition_checked_on: 2026-12-05
@@ -29,8 +27,6 @@ nutrition_energy_method: USDA reported; method unspecified
 nutrition_reviewed_on: 2026-12-05
 nutrition_acquisition_start: 2000-10-15
 nutrition_acquisition_end: 2001-05-21
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed

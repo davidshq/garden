@@ -1,7 +1,6 @@
 ---
 title: Cantaloupe
 type: ingredient
-category: fruit
 tags:
   - nutrition
 nutrient_status: complete
@@ -12,7 +11,6 @@ nutrition_basis_g: 100
 nutrition_form: Melons, cantaloupe, raw
 nutrition_provider: USDA
 nutrition_record_id: "746770"
-nutrition_fdc_id: 746770
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/746770/nutrients
 nutrition_checked_on: 2026-12-05
@@ -27,8 +25,6 @@ nutrition_energy_method: USDA reported energy; calculation method not specified 
 nutrition_reviewed_on: 2026-12-05
 nutrition_acquisition_start: 2000-08-27
 nutrition_acquisition_end: 2001-08-13
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed

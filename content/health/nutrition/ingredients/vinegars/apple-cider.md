@@ -1,7 +1,6 @@
 ---
 title: Apple Cider Vinegar
 type: ingredient
-category: vinegar
 tags:
   - nutrition
 aip_food_groups:
@@ -19,14 +18,11 @@ nutrition_serving_g: 5
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
-nutrition_fdc_id: 173469
 energy_kcal_100g: 21
 protein_g_100g: 0
 fiber_g_100g: 0
 fat_g_100g: 0
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed

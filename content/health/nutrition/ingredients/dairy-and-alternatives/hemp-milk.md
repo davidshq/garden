@@ -1,7 +1,6 @@
 ---
 title: Hemp Milk
 type: ingredient
-category: non-dairy
 aip_food_groups:
   - Non-Dairy
   - Seeds
@@ -87,8 +86,6 @@ water_g_serving_qualifier: Not reported
 carbohydrate_label_g_label: Total carbohydrate (g), label
 nutrition_table_basis: Per 1 cup (240 mL), label
 aip_reviewed_on: 2026-12-07
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_modified_status: excluded
 smoothie_status: deferred
 ---

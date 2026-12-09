@@ -1,7 +1,6 @@
 ---
 title: Peanut
 type: ingredient
-category: legume
 tags:
   - nutrition
 aip_food_groups:
@@ -19,7 +18,6 @@ nutrition_serving_g: 30
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
-nutrition_fdc_id: 2515376
 energy_kcal_100g: 551
 protein_g_100g: 23.2
 fiber_g_100g: 8.01
@@ -27,8 +25,6 @@ fat_g_100g: 43.3
 nutrition_reviewed_on: 2026-12-05
 nutrition_acquisition_start: 2022-10-06
 nutrition_acquisition_end: 2022-10-12
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 4
 aip_modified_status: allowed

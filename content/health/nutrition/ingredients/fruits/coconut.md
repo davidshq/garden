@@ -1,7 +1,6 @@
 ---
 title: Coconut
 type: ingredient
-category: fruit
 tags:
   - nutrition
 aip_food_groups:
@@ -20,14 +19,11 @@ nutrition_serving_g: 80
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
-nutrition_fdc_id: 170169
 energy_kcal_100g: 354
 protein_g_100g: 3.33
 fiber_g_100g: 9
 fat_g_100g: 33.5
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed

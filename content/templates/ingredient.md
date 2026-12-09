@@ -1,7 +1,7 @@
 ---
 title:
 type: ingredient
-category:
+aip_food_groups: []
 aip_core_status: unknown
 aip_modified_status: unknown
 aip_review_status: pending

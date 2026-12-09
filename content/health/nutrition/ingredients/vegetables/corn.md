@@ -1,7 +1,6 @@
 ---
 title: Corn
 type: ingredient
-category: vegetable
 smoothie_status: unconfirmed
 tags:
   - nutrition
@@ -14,7 +13,6 @@ nutrition_basis_g: 100
 nutrition_form: Corn, sweet, yellow and white kernels,  fresh, raw
 nutrition_provider: USDA
 nutrition_record_id: "2710826"
-nutrition_fdc_id: 2710826
 nutrition_dataset: Foundation; downloaded 2026-12-05
 nutrition_source: https://fdc.nal.usda.gov/food-details/2710826/nutrients
 nutrition_checked_on: 2026-12-05
@@ -30,8 +28,6 @@ nutrition_energy_method: Atwater specific factors
 nutrition_reviewed_on: 2026-12-05
 nutrition_acquisition_start: 2024-05-13
 nutrition_acquisition_end: 2024-06-12
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 4
 aip_modified_status: reintroduction - 2

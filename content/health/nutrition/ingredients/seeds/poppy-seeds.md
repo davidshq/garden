@@ -1,7 +1,6 @@
 ---
 title: Poppy Seeds
 type: ingredient
-category: seed
 tags:
   - nutrition
 nutrient_status: complete
@@ -13,7 +12,6 @@ nutrition_basis_g: 100
 nutrition_form: Spices, poppy seed
 nutrition_provider: USDA
 nutrition_record_id: "171330"
-nutrition_fdc_id: 171330
 nutrition_dataset: SR Legacy; downloaded 2026-12-05
 nutrition_source: https://fdc.nal.usda.gov/food-details/171330/nutrients
 nutrition_checked_on: 2026-12-05
@@ -26,8 +24,6 @@ fiber_g_100g: 19.5
 fat_g_100g: 41.6
 nutrition_energy_method: USDA reported; method unspecified
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 2
 aip_modified_status: allowed

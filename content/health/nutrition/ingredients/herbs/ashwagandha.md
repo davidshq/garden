@@ -1,7 +1,6 @@
 ---
 title: Ashwagandha
 type: ingredient
-category: supplement
 aip_food_groups:
   - Nightshades
 tags:
@@ -20,8 +19,6 @@ nutrition_energy_method: Rounded manufacturer label
 nutrition_comparison_status: single-source
 energy_kcal_100g: 238.09523809523807
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 4
 aip_modified_status: reintroduction - 2

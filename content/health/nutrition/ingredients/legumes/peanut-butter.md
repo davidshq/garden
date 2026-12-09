@@ -1,7 +1,6 @@
 ---
 title: Peanut Butter
 type: ingredient
-category: legume
 aip_food_groups:
   - Legumes
 aip_review_status: reviewed
@@ -11,8 +10,6 @@ tags:
   - nutrition
 aip_core_status: excluded
 aip_reviewed_on: 2026-12-07
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_modified_status: excluded
 smoothie_status: deferred
 ---

@@ -1,7 +1,6 @@
 ---
 title: Chlorella
 type: ingredient
-category: algae
 aip_food_groups:
   - Algae
 smoothie_status: candidate
@@ -24,8 +23,6 @@ energy_kcal_100g: 500.0
 protein_g_100g: 66.66666666666667
 fat_g_100g: 16.666666666666668
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-07
 aip_core_status: excluded
 aip_modified_status: unknown

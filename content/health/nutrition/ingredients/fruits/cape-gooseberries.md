@@ -1,12 +1,9 @@
 ---
 title: Cape Gooseberries
 type: ingredient
-category: fruit
 aip_food_groups:
   - Nightshades
 aip_review_status: reviewed
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 4
 aip_modified_status: reintroduction - 2
@@ -17,7 +14,6 @@ nutrition_basis_g: 100
 nutrition_form: Groundcherries, (cape-gooseberries or poha), raw
 nutrition_provider: USDA
 nutrition_record_id: "173043"
-nutrition_fdc_id: 173043
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/173043/nutrients
 nutrition_checked_on: 2026-12-05

@@ -1,7 +1,6 @@
 ---
 title: Chard
 type: ingredient
-category: vegetable
 tags:
   - nutrition
 nutrient_status: complete
@@ -12,7 +11,6 @@ nutrition_basis_g: 100
 nutrition_form: Chard, swiss, raw
 nutrition_provider: USDA
 nutrition_record_id: "169991"
-nutrition_fdc_id: 169991
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/169991/nutrients
 nutrition_checked_on: 2026-12-05
@@ -25,8 +23,6 @@ fiber_g_100g: 1.6
 fat_g_100g: 0.2
 nutrition_energy_method: USDA reported; method unspecified
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed

@@ -1,7 +1,6 @@
 ---
 title: Cheese
 type: ingredient
-category: dairy
 aip_review_status: reviewed
 nutrient_status: pending
 nutrition_comparison_status: pending
@@ -14,8 +13,6 @@ aip_food_groups:
 aip_core_status: reintroduction - 3
 smoothie_status: deferred
 aip_reviewed_on: 2026-12-07
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_modified_status: reintroduction - 1
 ---
 

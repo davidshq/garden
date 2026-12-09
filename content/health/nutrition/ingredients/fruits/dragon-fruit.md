@@ -1,7 +1,6 @@
 ---
 title: Dragon Fruit
 type: ingredient
-category: fruit
 aip_food_groups:
   - Fruits
 smoothie_status: good
@@ -25,8 +24,6 @@ protein_g_100g: 0.7142857142857143
 fiber_g_100g: 2.857142857142857
 fat_g_100g: 0.35714285714285715
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed

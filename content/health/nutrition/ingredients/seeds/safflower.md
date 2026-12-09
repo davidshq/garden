@@ -1,7 +1,6 @@
 ---
 title: Safflower
 type: ingredient
-category: seed
 tags:
   - nutrition
 aip_food_groups:
@@ -19,13 +18,10 @@ nutrition_serving_g: 28.35
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
-nutrition_fdc_id: 170558
 energy_kcal_100g: 517
 protein_g_100g: 16.2
 fat_g_100g: 38.4
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-07
 aip_core_status: excluded
 aip_modified_status: allowed

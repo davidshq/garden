@@ -1,7 +1,6 @@
 ---
 title: Bulgur
 type: ingredient
-category: grain
 tags:
   - nutrition
 aip_food_groups:
@@ -20,7 +19,6 @@ nutrition_serving_override_g: 45
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
-nutrition_fdc_id: 2710820
 energy_kcal_100g: 349
 protein_g_100g: 11.8
 fiber_g_100g: 11.7
@@ -28,8 +26,6 @@ fat_g_100g: 2.42
 nutrition_reviewed_on: 2026-12-05
 nutrition_acquisition_start: 2023-12-17
 nutrition_acquisition_end: 2024-01-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: excluded
 aip_modified_status: excluded

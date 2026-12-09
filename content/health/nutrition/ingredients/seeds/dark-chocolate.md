@@ -1,7 +1,6 @@
 ---
 title: Dark Chocolate
 type: ingredient
-category: seed
 aip_food_groups:
   - Seeds
 aip_review_status: reviewed
@@ -324,8 +323,6 @@ nutrition_serving_description: Per 1.5 oz (42.525 g), calculated
 profile_70_cocoa_nutrition_table_basis: Per 100 g, label
 profile_70_cocoa_nutrition_serving_description: Per 1.5 oz (42.525 g), calculated
 aip_reviewed_on: 2026-12-07
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_modified_status: unknown
 smoothie_status: candidate
 ---

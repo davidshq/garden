@@ -1,7 +1,6 @@
 ---
 title: Pine Nuts
 type: ingredient
-category: nut
 tags:
   - nutrition
 aip_food_groups:
@@ -19,7 +18,6 @@ nutrition_serving_g: 30
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
-nutrition_fdc_id: 2346392
 energy_kcal_100g: 643
 protein_g_100g: 15.7
 fiber_g_100g: 3.94
@@ -27,8 +25,6 @@ fat_g_100g: 61.3
 nutrition_reviewed_on: 2026-12-05
 nutrition_acquisition_start: 2022-01-31
 nutrition_acquisition_end: 2022-02-09
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 2
 aip_modified_status: reintroduction - 1

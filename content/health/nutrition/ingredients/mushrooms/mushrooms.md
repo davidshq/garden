@@ -1,7 +1,6 @@
 ---
 title: Mushrooms
 type: ingredient-group
-category: mushroom
 smoothie_status: excellent
 tags:
   - nutrition
@@ -9,8 +8,6 @@ tags:
 aip_review_status: reviewed
 aip_food_groups:
   - Vegetables
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed

@@ -1,7 +1,6 @@
 ---
 title: Parsley
 type: ingredient
-category: herb
 smoothie_status: candidate
 tags:
   - nutrition
@@ -15,7 +14,6 @@ nutrition_basis_g: 100
 nutrition_form: Parsley, fresh
 nutrition_provider: USDA
 nutrition_record_id: "170416"
-nutrition_fdc_id: 170416
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170416/nutrients
 nutrition_checked_on: 2026-12-05
@@ -28,8 +26,6 @@ fiber_g_100g: 3.3
 fat_g_100g: 0.79
 nutrition_energy_method: USDA reported; method unspecified
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed

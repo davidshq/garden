@@ -111,8 +111,15 @@ The Nutrition Evidence Review view shows the reference food, comparison status,
 source, collection dates and review date. Shared evidence rules live here;
 ingredient-specific findings remain in each ingredient note.
 
+The shared AIP references are the
+[elimination phase guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/)
+for Core and Modified elimination guidance and the
+[reintroduction phase guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/)
+for reintroduction guidance and stages. Food-specific evidence and caveats remain
+in each ingredient note.
+
 The current protocol views use `aip_core_status` and `aip_modified_status`,
-with external references and `aip_reviewed_on`. Where no Core assessment existed,
+with these shared references and `aip_reviewed_on`. Where no Core assessment existed,
 the earlier classification
 and stage were carried into the Core status with `aip_review_status: pending`.
 These entries are excluded from reviewed-only

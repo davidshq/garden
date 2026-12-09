@@ -1,7 +1,6 @@
 ---
 title: Yellow Summer Squash
 type: ingredient
-category: vegetable
 tags:
   - nutrition
 aip_food_groups:
@@ -20,7 +19,6 @@ nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
 nutrition_energy_method: Atwater specific factors
-nutrition_fdc_id: 2685569
 energy_kcal_100g: 19
 protein_g_100g: 0.891
 fiber_g_100g: 0.956
@@ -28,8 +26,6 @@ fat_g_100g: 0.135
 nutrition_reviewed_on: 2026-12-05
 nutrition_acquisition_start: 2022-02-22
 nutrition_acquisition_end: 2022-08-21
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed

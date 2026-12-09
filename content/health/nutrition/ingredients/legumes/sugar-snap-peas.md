@@ -1,7 +1,6 @@
 ---
 title: Sugar Snap Peas
 type: ingredient
-category: legume
 tags:
   - nutrition
 aip_food_groups:
@@ -23,8 +22,6 @@ energy_kcal_100g: 34
 protein_g_100g: 3.4
 fat_g_100g: 0.2
 nutrition_reviewed_on: 2026-12-05
-aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
-aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 1
 aip_modified_status: allowed
