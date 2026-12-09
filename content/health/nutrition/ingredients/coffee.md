@@ -5,7 +5,7 @@ category: beverage
 tags:
   - nutrition
 aip_food_groups:
-  - Nuts and Seeds
+  - Seeds
 nutrient_status: needs-review
 aip_review_status: reviewed
 nutrition_basis_g: 100

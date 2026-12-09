@@ -3,7 +3,7 @@ title: Ashwagandha
 type: ingredient
 category: supplement
 aip_food_groups:
-  - Nightshade Vegetables
+  - Nightshades
 tags:
   - nutrition
 nutrient_status: needs-review

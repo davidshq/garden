@@ -7,7 +7,7 @@ tags:
 nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
-  - Nuts and Seeds
+  - Seeds
   - Spices
 nutrition_basis_g: 100
 nutrition_form: Spices, poppy seed

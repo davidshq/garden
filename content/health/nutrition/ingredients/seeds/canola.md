@@ -5,7 +5,7 @@ category: seed
 tags:
   - nutrition
 aip_food_groups:
-  - Nuts and Seeds
+  - Seeds
   - Refined Vegetable Oils
 nutrient_status: complete
 aip_review_status: reviewed

@@ -5,7 +5,7 @@ category: spice
 tags:
   - nutrition
 aip_food_groups:
-  - Nightshade Vegetables
+  - Nightshades
 nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100

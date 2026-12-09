@@ -12,7 +12,7 @@ tags:
 nutrient_status: needs-review
 aip_review_status: reviewed
 aip_food_groups:
-  - Nuts and Seeds
+  - Seeds
   - Grains and Pseudo-Grains
 nutrition_basis_g: 100
 nutrition_form: Chia seeds, dry, raw

@@ -4,7 +4,7 @@ type: ingredient
 category: non-dairy
 aip_food_groups:
   - Non-Dairy
-  - Nuts and Seeds
+  - Seeds
 aip_review_status: reviewed
 nutrient_status: partial
 nutrition_comparison_status: single-source

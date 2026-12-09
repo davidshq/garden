@@ -3,7 +3,7 @@ title: Dark Chocolate
 type: ingredient
 category: seed
 aip_food_groups:
-  - Nuts and Seeds
+  - Seeds
 aip_review_status: reviewed
 nutrient_status: partial
 nutrition_comparison_status: pending

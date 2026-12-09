@@ -5,7 +5,7 @@ category: seed
 tags:
   - nutrition
 aip_food_groups:
-  - Nuts and Seeds
+  - Seeds
 nutrient_status: partial
 aip_review_status: reviewed
 nutrition_basis_g: 100

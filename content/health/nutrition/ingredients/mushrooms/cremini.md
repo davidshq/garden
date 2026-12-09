@@ -3,7 +3,7 @@ title: "Cremini mushrooms (baby bella)"
 type: ingredient
 category: mushroom
 aip_food_groups:
-  - Vegetables
+  - Mushrooms
 smoothie_status: unconfirmed
 nutrient_status: needs-research
 tags:

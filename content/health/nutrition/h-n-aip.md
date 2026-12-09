@@ -10,9 +10,10 @@ tags:
 Food sections with ingredient notes use filtered Base tables. Food lists without
 ingredient notes remain below.
 
-`aip_food_groups` uses published AIP food-list categories, with related sections
-combined for the existing views (for example, nuts and seeds). Products can belong
-to multiple groups, such as Non-Dairy and the nut, seed or legume they derive from.
+`aip_food_groups` uses published AIP food-list categories, with related vegetable
+and fruit sections combined for the existing views. Mushrooms, nuts and seeds
+have separate groups. Products can belong to multiple groups, such as Non-Dairy
+and the nut, seed or legume they derive from.
 Original source placements remain recorded in the ingredient notes. Current
 source matches and product-form limits are documented in the research ledger.
 Group membership does not determine Core or Modified AIP status; the separate
@@ -97,6 +98,8 @@ Use the Core and Modified AIP columns to check each ingredient's status.
 ![[health/nutrition/ingredients/Ingredients.base#Protein]]
 ## Vegetables
 ![[health/nutrition/ingredients/Ingredients.base#Vegetables]]
+## Mushrooms
+![[health/nutrition/ingredients/Ingredients.base#Mushrooms]]
 ## Fruits
 ![[health/nutrition/ingredients/Ingredients.base#Fruits]]
 ## Fats
@@ -122,8 +125,8 @@ Use the Core and Modified AIP columns to check each ingredient's status.
 ## Vinegars
 ![[health/nutrition/ingredients/Ingredients.base#Vinegars]]
 
-## Nightshade Vegetables
-![[health/nutrition/ingredients/Ingredients.base#Nightshade Vegetables]]
+## Nightshades
+![[health/nutrition/ingredients/Ingredients.base#Nightshades]]
 
 ## Grains and Pseudo-Grains
 ![[health/nutrition/ingredients/Ingredients.base#Grains and Pseudo-Grains]]
@@ -142,10 +145,15 @@ Use the Core and Modified AIP columns to check each ingredient's status.
 ## Refined Vegetable Oils
 ![[health/nutrition/ingredients/Ingredients.base#Refined Vegetable Oils]]
 
-## Nuts and Seeds
+## Nuts
 - Due to lectins and phytic acid
 
-![[health/nutrition/ingredients/Ingredients.base#Nuts and Seeds]]
+![[health/nutrition/ingredients/Ingredients.base#Nuts]]
+
+## Seeds
+- Due to lectins and phytic acid
+
+![[health/nutrition/ingredients/Ingredients.base#Seeds]]
 
 ## Spices
 ![[health/nutrition/ingredients/Ingredients.base#Spices]]

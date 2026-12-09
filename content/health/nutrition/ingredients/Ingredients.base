@@ -2378,10 +2378,25 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: Nuts and Seeds
+    name: Nuts
     filters:
       and:
-        - list(note.aip_food_groups).contains("Nuts and Seeds")
+        - list(note.aip_food_groups).contains("Nuts")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Seeds
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Seeds")
     order:
       - formula.ingredient
       - aip_food_groups
@@ -2397,6 +2412,22 @@ views:
     filters:
       and:
         - list(note.aip_food_groups).contains("Vegetables")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - nutrient_status
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Mushrooms
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Mushrooms")
     order:
       - formula.ingredient
       - aip_food_groups
@@ -2505,10 +2536,10 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: Nightshade Vegetables
+    name: Nightshades
     filters:
       and:
-        - list(note.aip_food_groups).contains("Nightshade Vegetables")
+        - list(note.aip_food_groups).contains("Nightshades")
     order:
       - formula.ingredient
       - aip_food_groups
