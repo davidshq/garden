@@ -32,9 +32,9 @@ smoothie_status: candidate
 carbohydrate_g_100g: 8.79
 carbohydrate_g_serving: 7.471
 sugars_g_100g: 5.1
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 0.027
 saturated_fat_g_100g_source: USDA 169145
@@ -44,9 +44,9 @@ polyunsaturated_fat_g_100g: 0.06
 polyunsaturated_fat_g_100g_source: USDA 169145
 cholesterol_mg_100g: 0
 cholesterol_mg_100g_source: USDA 169145
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
 epa_g_100g: 0
 epa_g_100g_source: USDA 169145
@@ -90,9 +90,9 @@ manganese_mg_100g: 0.257
 manganese_mg_serving: 0.2184
 selenium_ug_100g: 0.7
 selenium_ug_100g_source: USDA 169145
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 88.2
 folate_total_ug_100g: 103

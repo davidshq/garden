@@ -49,9 +49,9 @@ vitamin_c_mg_100g: 1
 vitamin_d_d2_d3_ug_100g: 0
 vitamin_e_alpha_tocopherol_mg_100g: 0.2
 vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F002991
-vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g:
 vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
 thiamin_b1_mg_100g: 0.022
 riboflavin_b2_mg_100g: 0

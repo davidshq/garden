@@ -48,9 +48,9 @@ vitamin_c_mg_100g: 160
 vitamin_d_d2_d3_ug_100g: 0
 vitamin_e_alpha_tocopherol_mg_100g: 2.8
 vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F010466
-vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g:
 vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
 thiamin_b1_mg_100g: 0.048
 riboflavin_b2_mg_100g: 0.471
@@ -59,9 +59,9 @@ pantothenic_acid_b5_mg_100g: 0.409
 vitamin_b6_mg_100g: 0.348
 folate_dfe_ug_100g: 45
 vitamin_b12_ug_100g: 0
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 405
 iron_mg_100g: 17.4

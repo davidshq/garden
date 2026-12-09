@@ -57,9 +57,9 @@ epa_g_100g: 0
 epa_g_100g_source: AFCD F008209
 dha_g_100g: 0
 dha_g_100g_source: AFCD F008209
-vitamin_a_rae_ug_100g: null
+vitamin_a_rae_ug_100g:
 vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving:
 vitamin_a_rae_ug_serving_qualifier: Not reported
 vitamin_c_mg_100g: 1.6
 vitamin_c_mg_100g_source: USDA 170554
@@ -67,9 +67,9 @@ vitamin_d_d2_d3_ug_100g: 0
 vitamin_d_d2_d3_ug_100g_source: AFCD F008209
 vitamin_e_alpha_tocopherol_mg_100g: 0.5
 vitamin_e_alpha_tocopherol_mg_100g_source: USDA 170554
-vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g:
 vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
 thiamin_b1_mg_100g: 0.5
 riboflavin_b2_mg_100g: 0.17
@@ -82,9 +82,9 @@ folate_dfe_ug_100g: 111
 folate_dfe_ug_100g_source: AFCD F008209
 vitamin_b12_ug_100g: 0
 vitamin_b12_ug_100g_source: USDA 170554
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 595
 iron_mg_100g: 6.04

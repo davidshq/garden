@@ -73,9 +73,9 @@ folate_dfe_ug_100g: 27
 folate_dfe_ug_100g_source: USDA 169295
 vitamin_b12_ug_100g: 0
 vitamin_b12_ug_100g_source: USDA 169295
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 21.7
 iron_mg_100g: 0.213

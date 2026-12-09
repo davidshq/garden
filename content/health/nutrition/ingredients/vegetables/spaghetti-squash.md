@@ -35,9 +35,9 @@ carbohydrate_g_100g: 6.91
 carbohydrate_g_serving: 5.873
 carbohydrate_g_100g_source: USDA 169298
 sugars_g_100g: 4.01
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 0.117
 saturated_fat_g_100g_source: USDA 169298
@@ -47,17 +47,17 @@ polyunsaturated_fat_g_100g: 0.239
 polyunsaturated_fat_g_100g_source: USDA 169298
 cholesterol_mg_100g: 0
 cholesterol_mg_100g_source: USDA 169298
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
-epa_g_100g: null
+epa_g_100g:
 epa_g_100g_qualifier: Not reported
-epa_g_serving: null
+epa_g_serving:
 epa_g_serving_qualifier: Not reported
-dha_g_100g: null
+dha_g_100g:
 dha_g_100g_qualifier: Not reported
-dha_g_serving: null
+dha_g_serving:
 dha_g_serving_qualifier: Not reported
 vitamin_a_rae_ug_100g: 6
 vitamin_a_rae_ug_100g_source: USDA 169298
@@ -96,9 +96,9 @@ copper_mg_100g: 0.058
 manganese_mg_100g: 0.091
 selenium_ug_100g: 0.3
 selenium_ug_100g_source: USDA 169298
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 92.8
 folate_total_ug_100g: 12.7

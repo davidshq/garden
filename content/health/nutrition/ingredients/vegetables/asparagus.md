@@ -48,9 +48,9 @@ epa_g_100g: 0
 epa_g_100g_source: AFCD F000155
 dha_g_100g: 0
 dha_g_100g_source: AFCD F000155
-vitamin_a_rae_ug_100g: null
+vitamin_a_rae_ug_100g:
 vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving:
 vitamin_a_rae_ug_serving_qualifier: Not reported
 vitamin_c_mg_100g: 9.15
 vitamin_c_mg_serving: 7.777
@@ -58,9 +58,9 @@ vitamin_d_d2_d3_ug_100g: 0
 vitamin_d_d2_d3_ug_100g_source: AFCD F000155
 vitamin_e_alpha_tocopherol_mg_100g: 0.5
 vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F000155
-vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g:
 vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
 thiamin_b1_mg_100g: 0.069
 riboflavin_b2_mg_100g: 0.06
@@ -73,9 +73,9 @@ folate_dfe_ug_100g: 99
 folate_dfe_ug_100g_source: AFCD F000155
 vitamin_b12_ug_100g: 0
 vitamin_b12_ug_100g_source: COFID 13-157
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 20.6
 iron_mg_100g: 0.444
@@ -89,9 +89,9 @@ copper_mg_100g: 0.132
 manganese_mg_100g: 0.146
 selenium_ug_100g: 1
 selenium_ug_100g_source: COFID 13-157
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Trace (CoFID)
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 13-157
 water_g_100g: 92.6

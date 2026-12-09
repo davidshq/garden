@@ -30,9 +30,9 @@ aliases:
 smoothie_status: candidate
 carbohydrate_g_100g: 1.29
 carbohydrate_g_100g_source: USDA 170068
-sugars_g_100g: null
+sugars_g_100g:
 sugars_g_100g_qualifier: Trace (CoFID)
-sugars_g_serving: null
+sugars_g_serving:
 sugars_g_serving_qualifier: Trace (CoFID)
 added_sugars_g_100g: 0
 added_sugars_g_100g_source: AFCD F009532
@@ -77,9 +77,9 @@ manganese_mg_100g: 0.34
 selenium_ug_100g: 1
 iodine_ug_100g: 7
 water_g_100g: 94.8
-carbohydrate_cofid_g_100g: null
+carbohydrate_cofid_g_100g:
 carbohydrate_cofid_g_100g_qualifier: Trace (CoFID)
-carbohydrate_cofid_g_serving: null
+carbohydrate_cofid_g_serving:
 carbohydrate_cofid_g_serving_qualifier: Trace (CoFID)
 vitamin_a_re_ug_100g: 265
 vitamin_d_cofid_ug_100g: 0

@@ -30,9 +30,9 @@ aliases:
 smoothie_status: candidate
 carbohydrate_g_100g: 33.6
 sugars_g_100g: 2.41
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 0.121
 saturated_fat_g_100g_source: USDA 168215
@@ -48,22 +48,22 @@ epa_g_100g: 0
 epa_g_100g_source: USDA 168215
 dha_g_100g: 0
 dha_g_100g_source: USDA 168215
-vitamin_a_rae_ug_100g: null
+vitamin_a_rae_ug_100g:
 vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving:
 vitamin_a_rae_ug_serving_qualifier: Not reported
 vitamin_c_mg_100g: 18.5
-vitamin_d_d2_d3_ug_100g: null
+vitamin_d_d2_d3_ug_100g:
 vitamin_d_d2_d3_ug_100g_qualifier: Not reported
-vitamin_d_d2_d3_ug_serving: null
+vitamin_d_d2_d3_ug_serving:
 vitamin_d_d2_d3_ug_serving_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_100g: null
+vitamin_e_alpha_tocopherol_mg_100g:
 vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_serving: null
+vitamin_e_alpha_tocopherol_mg_serving:
 vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
-vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g:
 vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
 thiamin_b1_mg_100g: 0.1
 thiamin_b1_mg_100g_source: USDA 168215
@@ -73,15 +73,15 @@ niacin_b3_mg_100g_source: USDA 168215
 pantothenic_acid_b5_mg_100g: 0.53
 pantothenic_acid_b5_mg_100g_source: USDA 168215
 vitamin_b6_mg_100g: 0.159
-folate_dfe_ug_100g: null
+folate_dfe_ug_100g:
 folate_dfe_ug_100g_qualifier: Not reported
-folate_dfe_ug_serving: null
+folate_dfe_ug_serving:
 folate_dfe_ug_serving_qualifier: Not reported
 vitamin_b12_ug_100g: 0
 vitamin_b12_ug_100g_source: COFID 13-323
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 4.83
 iron_mg_100g: 0.334
@@ -94,9 +94,9 @@ copper_mg_100g: 0.109
 manganese_mg_100g: 0.153
 selenium_ug_100g: 2
 selenium_ug_100g_source: COFID 13-323
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 63.6
 ---

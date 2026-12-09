@@ -31,9 +31,9 @@ fat_g_100g_source: COFID 14-296
 aliases:
   - health/nutrition/ingredients/watermelon
 smoothie_status: candidate
-carbohydrate_g_100g: null
+carbohydrate_g_100g:
 carbohydrate_g_100g_qualifier: Not reported
-carbohydrate_g_serving: null
+carbohydrate_g_serving:
 carbohydrate_g_serving_qualifier: Not reported
 sugars_g_100g: 7.2
 added_sugars_g_100g: 0
@@ -52,9 +52,9 @@ epa_g_100g: 0
 epa_g_100g_source: AFCD F005520
 dha_g_100g: 0
 dha_g_100g_source: AFCD F005520
-vitamin_a_rae_ug_100g: null
+vitamin_a_rae_ug_100g:
 vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving:
 vitamin_a_rae_ug_serving_qualifier: Not reported
 vitamin_c_mg_100g: 6.46
 vitamin_d_d2_d3_ug_100g: 0
@@ -77,9 +77,9 @@ folate_dfe_ug_100g: 0
 folate_dfe_ug_100g_source: AFCD F005520
 vitamin_b12_ug_100g: 0
 vitamin_b12_ug_100g_source: COFID 14-296
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 7.86
 iron_mg_100g: 0.021
@@ -90,14 +90,14 @@ sodium_mg_100g: 0
 zinc_mg_100g: 0.102
 copper_mg_100g: 0.046
 manganese_mg_100g: 0.068
-selenium_ug_100g: null
+selenium_ug_100g:
 selenium_ug_100g_qualifier: Trace (CoFID)
-selenium_ug_serving: null
+selenium_ug_serving:
 selenium_ug_serving_qualifier: Trace (CoFID)
 selenium_ug_100g_source: COFID 14-296
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Trace (CoFID)
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 14-296
 water_g_100g: 90.9

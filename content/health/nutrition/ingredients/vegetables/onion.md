@@ -32,14 +32,14 @@ carbohydrate_g_100g: 8.61
 sugars_g_100g: 5.82
 added_sugars_g_100g: 0
 added_sugars_g_100g_source: AFCD F006225
-saturated_fat_g_100g: null
+saturated_fat_g_100g:
 saturated_fat_g_100g_qualifier: Trace (CoFID)
-saturated_fat_g_serving: null
+saturated_fat_g_serving:
 saturated_fat_g_serving_qualifier: Trace (CoFID)
 saturated_fat_g_100g_source: COFID 13-499
-monounsaturated_fat_g_100g: null
+monounsaturated_fat_g_100g:
 monounsaturated_fat_g_100g_qualifier: Trace (CoFID)
-monounsaturated_fat_g_serving: null
+monounsaturated_fat_g_serving:
 monounsaturated_fat_g_serving_qualifier: Trace (CoFID)
 monounsaturated_fat_g_100g_source: COFID 13-499
 polyunsaturated_fat_g_100g: 0.07
@@ -52,18 +52,18 @@ epa_g_100g: 0
 epa_g_100g_source: AFCD F006225
 dha_g_100g: 0
 dha_g_100g_source: AFCD F006225
-vitamin_a_rae_ug_100g: null
+vitamin_a_rae_ug_100g:
 vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving:
 vitamin_a_rae_ug_serving_qualifier: Not reported
 vitamin_c_mg_100g: 8.2
 vitamin_d_d2_d3_ug_100g: 0
 vitamin_d_d2_d3_ug_100g_source: AFCD F006225
 vitamin_e_alpha_tocopherol_mg_100g: 0
 vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F006225
-vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g:
 vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
 thiamin_b1_mg_100g: 0.11
 thiamin_b1_mg_100g_source: COFID 13-499
@@ -79,9 +79,9 @@ folate_dfe_ug_100g: 21
 folate_dfe_ug_100g_source: AFCD F006225
 vitamin_b12_ug_100g: 0
 vitamin_b12_ug_100g_source: COFID 13-499
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 15
 iron_mg_100g: 0.28

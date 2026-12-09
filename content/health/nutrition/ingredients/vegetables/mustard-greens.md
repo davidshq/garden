@@ -30,17 +30,17 @@ aliases:
 smoothie_status: candidate
 carbohydrate_g_100g: 4.67
 sugars_g_100g: 1.32
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 0.01
 monounsaturated_fat_g_100g: 0.092
 polyunsaturated_fat_g_100g: 0.038
 cholesterol_mg_100g: 0
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
 epa_g_100g: 0
 dha_g_100g: 0
@@ -65,14 +65,14 @@ potassium_mg_100g: 384
 sodium_mg_100g: 20
 zinc_mg_100g: 0.25
 copper_mg_100g: 0.165
-manganese_mg_100g: null
+manganese_mg_100g:
 manganese_mg_100g_qualifier: Not reported
-manganese_mg_serving: null
+manganese_mg_serving:
 manganese_mg_serving_qualifier: Not reported
 selenium_ug_100g: 0.9
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 90.7
 ---

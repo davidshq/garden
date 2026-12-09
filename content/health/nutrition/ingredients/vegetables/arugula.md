@@ -31,9 +31,9 @@ aliases:
 smoothie_status: candidate
 carbohydrate_g_100g: 5.37
 carbohydrate_g_serving: 4.564
-sugars_g_100g: null
+sugars_g_100g:
 sugars_g_100g_qualifier: Trace (CoFID)
-sugars_g_serving: null
+sugars_g_serving:
 sugars_g_serving_qualifier: Trace (CoFID)
 sugars_g_100g_source: COFID 13-522
 added_sugars_g_100g: 0
@@ -41,9 +41,9 @@ added_sugars_g_100g_source: AFCD F007712
 fat_g_serving: 0.2762
 saturated_fat_g_100g: 0.07
 saturated_fat_g_100g_source: COFID 13-522
-monounsaturated_fat_g_100g: null
+monounsaturated_fat_g_100g:
 monounsaturated_fat_g_100g_qualifier: Trace (CoFID)
-monounsaturated_fat_g_serving: null
+monounsaturated_fat_g_serving:
 monounsaturated_fat_g_serving_qualifier: Trace (CoFID)
 monounsaturated_fat_g_100g_source: COFID 13-522
 polyunsaturated_fat_g_100g: 0.21
@@ -56,18 +56,18 @@ epa_g_100g: 0
 epa_g_100g_source: AFCD F007712
 dha_g_100g: 0
 dha_g_100g_source: AFCD F007712
-vitamin_a_rae_ug_100g: null
+vitamin_a_rae_ug_100g:
 vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving:
 vitamin_a_rae_ug_serving_qualifier: Not reported
 vitamin_c_mg_100g: 101
 vitamin_d_d2_d3_ug_100g: 0
 vitamin_d_d2_d3_ug_100g_source: AFCD F007712
 vitamin_e_alpha_tocopherol_mg_100g: 1.3
 vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F007712
-vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g:
 vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
 thiamin_b1_mg_100g: 0.19
 thiamin_b1_mg_100g_source: COFID 13-522
@@ -83,9 +83,9 @@ folate_dfe_ug_100g: 164
 folate_dfe_ug_100g_source: AFCD F007712
 vitamin_b12_ug_100g: 0
 vitamin_b12_ug_100g_source: COFID 13-522
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 204
 iron_mg_100g: 1.39

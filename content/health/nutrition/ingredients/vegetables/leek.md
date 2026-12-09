@@ -34,9 +34,9 @@ smoothie_status: candidate
 carbohydrate_g_100g: 14.2
 carbohydrate_g_100g_source: USDA 169246
 sugars_g_100g: 3.15
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 0.04
 saturated_fat_g_100g_source: USDA 169246
@@ -46,9 +46,9 @@ polyunsaturated_fat_g_100g: 0.166
 polyunsaturated_fat_g_100g_source: USDA 169246
 cholesterol_mg_100g: 0
 cholesterol_mg_100g_source: USDA 169246
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
 epa_g_100g: 0
 epa_g_100g_source: USDA 169246

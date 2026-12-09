@@ -63,9 +63,9 @@ zinc_mg_100g: 0.1
 copper_mg_100g: 0.057
 manganese_mg_100g: 0.052
 selenium_ug_100g: 0
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Trace (CoFID)
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 14-372
 water_g_100g: 87.2

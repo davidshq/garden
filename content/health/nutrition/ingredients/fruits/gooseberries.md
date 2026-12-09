@@ -32,30 +32,30 @@ smoothie_status: candidate
 carbohydrate_g_100g: 10.2
 sugars_g_100g: 3
 sugars_g_100g_source: COFID 14-100
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 0.038
 monounsaturated_fat_g_100g: 0.051
 polyunsaturated_fat_g_100g: 0.317
 cholesterol_mg_100g: 0
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
 epa_g_100g: 0
 dha_g_100g: 0
 vitamin_a_rae_ug_100g: 15
 vitamin_c_mg_100g: 27.7
-vitamin_d_d2_d3_ug_100g: null
+vitamin_d_d2_d3_ug_100g:
 vitamin_d_d2_d3_ug_100g_qualifier: Not reported
-vitamin_d_d2_d3_ug_serving: null
+vitamin_d_d2_d3_ug_serving:
 vitamin_d_d2_d3_ug_serving_qualifier: Not reported
 vitamin_e_alpha_tocopherol_mg_100g: 0.37
-vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g:
 vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
 thiamin_b1_mg_100g: 0.04
 riboflavin_b2_mg_100g: 0.03
@@ -64,9 +64,9 @@ pantothenic_acid_b5_mg_100g: 0.286
 vitamin_b6_mg_100g: 0.08
 folate_dfe_ug_100g: 6
 vitamin_b12_ug_100g: 0
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 25
 iron_mg_100g: 0.31
@@ -78,9 +78,9 @@ zinc_mg_100g: 0.12
 copper_mg_100g: 0.07
 manganese_mg_100g: 0.144
 selenium_ug_100g: 0.6
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Trace (CoFID)
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 14-100
 water_g_100g: 87.9

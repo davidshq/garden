@@ -31,9 +31,9 @@ aliases:
   - health/nutrition/ingredients/turmeric
 carbohydrate_g_100g: 67.1
 sugars_g_100g: 3.21
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 1.84
 monounsaturated_fat_g_100g: 0.449
@@ -65,9 +65,9 @@ zinc_mg_100g: 4.5
 copper_mg_100g: 1.3
 manganese_mg_100g: 19.8
 selenium_ug_100g: 6.2
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 12.8
 ---

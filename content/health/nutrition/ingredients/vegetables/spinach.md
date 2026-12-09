@@ -33,9 +33,9 @@ aliases:
 energy_kcal_serving: 17.59
 protein_g_serving: 2.422
 carbohydrate_g_100g: 2.41
-sugars_g_100g: null
+sugars_g_100g:
 sugars_g_100g_qualifier: Trace (CoFID)
-sugars_g_serving: null
+sugars_g_serving:
 sugars_g_serving_qualifier: Trace (CoFID)
 sugars_g_100g_source: COFID 13-521
 added_sugars_g_100g: 0
@@ -61,9 +61,9 @@ vitamin_d_d2_d3_ug_100g: 0
 vitamin_d_d2_d3_ug_100g_source: AFCD F008749
 vitamin_e_alpha_tocopherol_mg_100g: 1.9
 vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F008749
-vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g:
 vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
 thiamin_b1_mg_100g: 0.077
 riboflavin_b2_mg_100g: 0.194
@@ -76,9 +76,9 @@ folate_dfe_ug_100g: 158
 folate_dfe_ug_100g_source: AFCD F008749
 vitamin_b12_ug_100g: 0
 vitamin_b12_ug_100g_source: COFID 13-521
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 68.4
 iron_mg_100g: 1.26

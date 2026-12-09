@@ -83,9 +83,9 @@ copper_mg_100g: 0.069
 manganese_mg_100g: 0.073
 selenium_ug_100g: 0
 selenium_ug_100g_source: USDA 171719
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Trace (CoFID)
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 14-382
 water_g_100g: 82.2

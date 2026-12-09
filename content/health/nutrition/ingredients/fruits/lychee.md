@@ -31,17 +31,17 @@ aliases:
 smoothie_status: candidate
 carbohydrate_g_100g: 16.5
 sugars_g_100g: 15.2
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 0.099
 monounsaturated_fat_g_100g: 0.12
 polyunsaturated_fat_g_100g: 0.132
 cholesterol_mg_100g: 0
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
 epa_g_100g: 0
 dha_g_100g: 0
@@ -54,9 +54,9 @@ vitamin_k_phylloquinone_ug_100g: 0.4
 thiamin_b1_mg_100g: 0.011
 riboflavin_b2_mg_100g: 0.065
 niacin_b3_mg_100g: 0.603
-pantothenic_acid_b5_mg_100g: null
+pantothenic_acid_b5_mg_100g:
 pantothenic_acid_b5_mg_100g_qualifier: Not reported
-pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving:
 pantothenic_acid_b5_mg_serving_qualifier: Not reported
 vitamin_b6_mg_100g: 0.1
 folate_dfe_ug_100g: 14
@@ -72,9 +72,9 @@ zinc_mg_100g: 0.07
 copper_mg_100g: 0.148
 manganese_mg_100g: 0.055
 selenium_ug_100g: 0.6
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 81.8
 ---

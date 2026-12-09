@@ -30,18 +30,18 @@ aliases:
 smoothie_status: candidate
 carbohydrate_g_100g: 9.18
 sugars_g_100g: 7.89
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 0
 monounsaturated_fat_g_100g: 0
 polyunsaturated_fat_g_100g: 0
 cholesterol_mg_100g: 0
 cholesterol_mg_100g_source: USDA 169914
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
 epa_g_100g: 0
 dha_g_100g: 0
