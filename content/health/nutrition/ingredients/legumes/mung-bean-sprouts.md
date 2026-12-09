@@ -1,5 +1,5 @@
 ---
-title: Legume Sprouts
+title: Mung Bean Sprouts
 type: ingredient
 category: legume
 tags:
@@ -36,6 +36,7 @@ nutrition_afcd_checked_on: 2026-12-05
 nutrition_gap_filled_on: 2026-12-05
 nutrition_profile_type: multisource-reference
 aliases:
+  - health/nutrition/ingredients/legumes/legume-sprouts
   - health/nutrition/ingredients/legume-sprouts
 carbohydrate_g_100g: 5.94
 sugars_g_100g: 4.13

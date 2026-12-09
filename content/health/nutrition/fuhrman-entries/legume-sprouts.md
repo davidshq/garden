@@ -1,7 +1,7 @@
 ---
 title: Legume Sprouts — Fuhrman NIQ
 type: fuhrman-entry
-ingredient: "[[health/nutrition/ingredients/legumes/legume-sprouts|Legume Sprouts]]"
+ingredient: "[[health/nutrition/ingredients/legumes/mung-bean-sprouts|Mung Bean Sprouts]]"
 food: Bean sprouts
 serving: 1 cup
 niq: 60

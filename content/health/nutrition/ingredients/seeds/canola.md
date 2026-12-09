@@ -6,6 +6,7 @@ tags:
   - nutrition
 aip_food_groups:
   - Nuts and Seeds
+  - Refined Vegetable Oils
 nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
@@ -80,7 +81,12 @@ added_sugars_g_100g_source_url: https://www.foodstandards.gov.au/science-data/fo
 iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per 1 tsp (4.5 g), calculated
+smoothie_status: candidate
 ---
+
+## AIP source groups
+
+The named canola-oil nutrient reference is also listed under processed vegetable oils in the [published AIP food list](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/). The original Nuts and Seeds placement remains recorded.
 
 ## Nutrients
 

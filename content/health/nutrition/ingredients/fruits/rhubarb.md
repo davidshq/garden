@@ -7,7 +7,7 @@ tags:
 nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
-  - Fruits
+  - Vegetables
 nutrition_basis_g: 100
 nutrition_form: Rhubarb, stalk, raw
 nutrition_provider: USDA
@@ -123,6 +123,10 @@ iodine_ug_100g_source_url: https://www.foodstandards.gov.au/science-data/food-nu
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference) (100 g), calculated
 ---
+
+## AIP source groups
+
+The [published AIP food list](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) places rhubarb under non-starchy vegetables. The current group is Vegetables; the older Fruits placement below is historical.
 
 ## Nutrients
 

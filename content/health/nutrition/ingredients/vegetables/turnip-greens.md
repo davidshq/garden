@@ -1,24 +1,24 @@
 ---
-title: "Turnip Greens"
-type: "ingredient"
-category: "vegetable"
+title: Turnip Greens
+type: ingredient
+category: vegetable
 aip_review_status: reviewed
-nutrient_status: "partial"
-nutrition_comparison_status: "pending"
+nutrient_status: partial
+nutrition_comparison_status: pending
 nutrition_basis_g: 100
-nutrition_form: "Turnip greens, raw"
-nutrition_provider: "USDA"
+nutrition_form: Turnip greens, raw
+nutrition_provider: USDA
 nutrition_record_id: "170061"
 nutrition_fdc_id: 170061
-nutrition_dataset: "SR Legacy; April 2018"
-nutrition_publication_date: "4/1/2019"
-nutrition_source: "https://fdc.nal.usda.gov/food-details/170061/nutrients"
-nutrition_checked_on: "2026-12-06"
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_dataset: SR Legacy; April 2018
+nutrition_publication_date: 4/1/2019
+nutrition_source: https://fdc.nal.usda.gov/food-details/170061/nutrients
+nutrition_checked_on: 2026-12-06
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_serving_g: 55
 nutrition_serving_override_g: 55
 nutrition_calculate_servings: true
-energy_kcal_100g: 32.0
+energy_kcal_100g: 32
 protein_g_100g: 1.5
 fiber_g_100g: 3.2
 fat_g_100g: 0.3
@@ -29,17 +29,17 @@ smoothie_status: candidate
 carbohydrate_g_100g: 7.13
 carbohydrate_g_serving: 3.9215
 sugars_g_100g: 0.81
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 0.07
 monounsaturated_fat_g_100g: 0.02
 polyunsaturated_fat_g_100g: 0.12
 cholesterol_mg_100g: 0
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
 epa_g_100g: 0
 dha_g_100g: 0
@@ -58,9 +58,9 @@ vitamin_b6_mg_100g: 0.263
 vitamin_b6_mg_serving: 0.14465
 folate_dfe_ug_100g: 194
 vitamin_b12_ug_100g: 0
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 190
 iron_mg_100g: 1.1
@@ -72,9 +72,9 @@ zinc_mg_100g: 0.19
 copper_mg_100g: 0.35
 manganese_mg_100g: 0.466
 selenium_ug_100g: 1.2
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 89.7
 water_g_serving: 49.335
@@ -84,6 +84,8 @@ aip_reviewed_on: 2026-12-07
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_modified_status: allowed
+aip_food_groups:
+  - Vegetables
 ---
 
 The edible leaves are separate from [[health/nutrition/ingredients/vegetables/turnips|turnip roots]].

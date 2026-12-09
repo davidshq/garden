@@ -2,6 +2,8 @@
 title: "White button mushrooms"
 type: ingredient
 category: mushroom
+aip_food_groups:
+  - Vegetables
 smoothie_status: unconfirmed
 nutrient_status: complete
 nutrition_basis_g: 100

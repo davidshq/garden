@@ -42,9 +42,9 @@ aliases:
 carbohydrate_g_100g: 5.84
 carbohydrate_g_100g_source: USDA 168566
 sugars_g_100g: 2.87
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 0.139
 saturated_fat_g_100g_source: USDA 168566
@@ -55,9 +55,9 @@ polyunsaturated_fat_g_serving: 0.3544
 polyunsaturated_fat_g_100g_source: USDA 168566
 cholesterol_mg_100g: 0
 cholesterol_mg_100g_source: USDA 168566
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
 epa_g_100g: 0
 epa_g_100g_source: USDA 168566
@@ -102,9 +102,9 @@ copper_mg_100g: 0.052
 manganese_mg_100g: 0.12
 selenium_ug_100g: 0.5
 selenium_ug_100g_source: USDA 168566
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 92.6
 folate_total_ug_100g: 16.4
@@ -132,6 +132,7 @@ choline_mg_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrien
 selenium_ug_100g_source_url: https://fdc.nal.usda.gov/food-details/168566/nutrients
 nutrition_table_basis: Per 100 g
 nutrition_serving_description: Per USDA reference amount (85 g), calculated
+smoothie_status: deferred
 ---
 
 ## Nutrients

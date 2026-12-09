@@ -10,6 +10,14 @@ tags:
 Food sections with ingredient notes use filtered Base tables. Food lists without
 ingredient notes remain below.
 
+`aip_food_groups` uses published AIP food-list categories, with related sections
+combined for the existing views (for example, nuts and seeds). Products can belong
+to multiple groups, such as Non-Dairy and the nut, seed or legume they derive from.
+Original source placements remain recorded in the ingredient notes. Current
+source matches and product-form limits are documented in the research ledger.
+Group membership does not determine Core or Modified AIP status; the separate
+status fields describe the named food or formulation.
+
 The AIP views use `aip_core_status` and `aip_modified_status`, with any recorded
 reintroduction stage included in the status value. Existing reviewed
 assessments take precedence. Earlier classifications carried into these fields
@@ -22,7 +30,7 @@ separate and are not inferred from Core classifications.
 Existing ingredient caveats still apply, including preparation and processing.
 A `reintroduction` value without a stage number means none was recorded.
 
-- `allowed`: listed under Allowed Foods; included in the elimination view.
+- `allowed`: allowed during elimination; included in the elimination view.
 - `reintroduction - 1` through `reintroduction - 4`: excluded during elimination,
   with the recorded stage included in the value. Lower stages come earlier in
   the recorded reintroduction order. `reintroduction` alone leaves the stage unspecified.
@@ -63,7 +71,11 @@ Approved corrections are reflected above. Source details are recorded in each in
 
 ![[health/nutrition/ingredients/Ingredients.base#Modified Reintroductions Reviewed]]
 
-# Allowed Foods
+# Food groups
+
+These tables include allowed, reintroduction, excluded and unknown ingredients.
+Use the Core and Modified AIP columns to check each ingredient's status.
+
 ## Protein
 - needs to be minimally processed.
 - Beef
@@ -110,36 +122,52 @@ Approved corrections are reflected above. Source details are recorded in each in
 ## Vinegars
 ![[health/nutrition/ingredients/Ingredients.base#Vinegars]]
 
-# Forbidden
-One initially avoids eating any forbidden foods. After a period of time on the strict elimination AIP one can begin to introduce foods one by one. There are four stages that one is meant to introduce - starting with Stage 1 and moving on up through Stage 4. The idea being that the items in Stage 1 are less likely to be the cause of issues than those in higher stages.
 ## Nightshade Vegetables
 ![[health/nutrition/ingredients/Ingredients.base#Nightshade Vegetables]]
+
 ## Grains and Pseudo-Grains
 ![[health/nutrition/ingredients/Ingredients.base#Grains and Pseudo-Grains]]
+
 ## Legumes
 ![[health/nutrition/ingredients/Ingredients.base#Legumes]]
+
 ## Dairy
 ![[health/nutrition/ingredients/Ingredients.base#Dairy]]
+
 ## Eggs
 ![[health/nutrition/ingredients/Ingredients.base#Eggs]]
+
 ## Processed Foods
+
 ## Refined Vegetable Oils
+![[health/nutrition/ingredients/Ingredients.base#Refined Vegetable Oils]]
+
 ## Nuts and Seeds
 - Due to lectins and phytic acid
 
 ![[health/nutrition/ingredients/Ingredients.base#Nuts and Seeds]]
+
 ## Spices
 ![[health/nutrition/ingredients/Ingredients.base#Spices]]
+
 ## Food Additives
 - Trans Fats
 - Food Coloring
 - Emulsifiers
 - Thickeners
+
+## Algae
+![[health/nutrition/ingredients/Ingredients.base#Algae]]
+
 ## Artificial Sweeteners
 ![[health/nutrition/ingredients/Ingredients.base#Artificial Sweeteners]]
+
 ## Beverages
 - Alcohol
 - Caffeine
+
+# Forbidden
+One initially avoids eating any forbidden foods. After a period of time on the strict elimination AIP one can begin to introduce foods one by one. There are four stages that one is meant to introduce - starting with Stage 1 and moving on up through Stage 4. The idea being that the items in Stage 1 are less likely to be the cause of issues than those in higher stages.
 
 # Bibliography
 - Khuram Shahzad. [AIP Food List (2025): Eat This, Not That. Autoimmune Medics.](https://autoimmunemedics.com/aip-food-list/) 7/10/25.

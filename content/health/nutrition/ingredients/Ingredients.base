@@ -2325,6 +2325,32 @@ views:
       - property: file.name
         direction: ASC
   - type: table
+    name: Algae
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Algae")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Refined Vegetable Oils
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Refined Vegetable Oils")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
     name: Food Groups
     filters:
       and:

@@ -1,5 +1,5 @@
 ---
-title: Mint
+title: Spearmint
 type: ingredient
 category: herb
 tags:
@@ -31,6 +31,7 @@ aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
+  - health/nutrition/ingredients/herbs/mint
   - health/nutrition/ingredients/mint
 smoothie_status: candidate
 carbohydrate_g_100g: 8.41

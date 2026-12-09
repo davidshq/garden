@@ -1,7 +1,7 @@
 ---
 title: Summer Squash — Fuhrman NIQ
 type: fuhrman-entry
-ingredient: "[[health/nutrition/ingredients/vegetables/summer-squash|Summer Squash]]"
+ingredient: "[[health/nutrition/ingredients/vegetables/yellow-summer-squash|Yellow Summer Squash]]"
 food: Yellow squash
 serving: 1 cup
 niq: 60

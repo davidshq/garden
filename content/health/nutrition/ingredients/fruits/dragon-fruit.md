@@ -2,6 +2,8 @@
 title: Dragon Fruit
 type: ingredient
 category: fruit
+aip_food_groups:
+  - Fruits
 smoothie_status: good
 tags:
   - nutrition

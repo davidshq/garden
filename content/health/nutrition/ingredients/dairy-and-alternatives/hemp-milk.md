@@ -1,85 +1,88 @@
 ---
-title: "Hemp Milk"
-type: "ingredient"
-category: "non-dairy"
+title: Hemp Milk
+type: ingredient
+category: non-dairy
+aip_food_groups:
+  - Non-Dairy
+  - Nuts and Seeds
 aip_review_status: reviewed
-nutrient_status: "partial"
-nutrition_comparison_status: "single-source"
-nutrition_form: "Pacific Foods Unsweetened Original Hemp Milk"
-nutrition_provider: "Pacific Foods"
-nutrition_dataset: "Manufacturer nutrition label; publication date not stated"
-nutrition_source: "https://www.pacificfoods.com/products/pacific-foods/hemp-unsweetened-original-beverage/"
-nutrition_checked_on: "2026-12-06"
-nutrition_energy_method: "Rounded manufacturer label"
+nutrient_status: partial
+nutrition_comparison_status: single-source
+nutrition_form: Pacific Foods Unsweetened Original Hemp Milk
+nutrition_provider: Pacific Foods
+nutrition_dataset: Manufacturer nutrition label; publication date not stated
+nutrition_source: https://www.pacificfoods.com/products/pacific-foods/hemp-unsweetened-original-beverage/
+nutrition_checked_on: 2026-12-06
+nutrition_energy_method: Rounded manufacturer label
 nutrition_serving_ml: 240
 tags:
   - nutrition
 aliases:
-  - "health/nutrition/ingredients/hemp-milk"
+  - health/nutrition/ingredients/hemp-milk
 aip_core_status: excluded
 energy_kcal_serving: 60
 protein_g_serving: 3
 carbohydrate_label_g_serving: 1
 fiber_g_serving: 0
-sugars_g_serving: null
+sugars_g_serving:
 sugars_g_serving_qualifier: <1
 added_sugars_g_serving: 0
 fat_g_serving: 5
 saturated_fat_g_serving: 0.5
-monounsaturated_fat_g_serving: null
+monounsaturated_fat_g_serving:
 monounsaturated_fat_g_serving_qualifier: Not reported
-polyunsaturated_fat_g_serving: null
+polyunsaturated_fat_g_serving:
 polyunsaturated_fat_g_serving_qualifier: Not reported
 cholesterol_mg_serving: 0
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
-epa_g_serving: null
+epa_g_serving:
 epa_g_serving_qualifier: Not reported
-dha_g_serving: null
+dha_g_serving:
 dha_g_serving_qualifier: Not reported
-vitamin_a_rae_ug_serving: null
+vitamin_a_rae_ug_serving:
 vitamin_a_rae_ug_serving_qualifier: Not reported
-vitamin_c_mg_serving: null
+vitamin_c_mg_serving:
 vitamin_c_mg_serving_qualifier: Not reported
 vitamin_d_d2_d3_ug_serving: 2
-vitamin_e_alpha_tocopherol_mg_serving: null
+vitamin_e_alpha_tocopherol_mg_serving:
 vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
-thiamin_b1_mg_serving: null
+thiamin_b1_mg_serving:
 thiamin_b1_mg_serving_qualifier: Not reported
-riboflavin_b2_mg_serving: null
+riboflavin_b2_mg_serving:
 riboflavin_b2_mg_serving_qualifier: Not reported
-niacin_b3_mg_serving: null
+niacin_b3_mg_serving:
 niacin_b3_mg_serving_qualifier: Not reported
-pantothenic_acid_b5_mg_serving: null
+pantothenic_acid_b5_mg_serving:
 pantothenic_acid_b5_mg_serving_qualifier: Not reported
-vitamin_b6_mg_serving: null
+vitamin_b6_mg_serving:
 vitamin_b6_mg_serving_qualifier: Not reported
-folate_dfe_ug_serving: null
+folate_dfe_ug_serving:
 folate_dfe_ug_serving_qualifier: Not reported
-vitamin_b12_ug_serving: null
+vitamin_b12_ug_serving:
 vitamin_b12_ug_serving_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_serving: 290
 iron_mg_serving: 1.4
 magnesium_mg_serving: 50
-phosphorus_mg_serving: null
+phosphorus_mg_serving:
 phosphorus_mg_serving_qualifier: Not reported
 potassium_mg_serving: 90
 sodium_mg_serving: 120
-zinc_mg_serving: null
+zinc_mg_serving:
 zinc_mg_serving_qualifier: Not reported
-copper_mg_serving: null
+copper_mg_serving:
 copper_mg_serving_qualifier: Not reported
-manganese_mg_serving: null
+manganese_mg_serving:
 manganese_mg_serving_qualifier: Not reported
-selenium_ug_serving: null
+selenium_ug_serving:
 selenium_ug_serving_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
-water_g_serving: null
+water_g_serving:
 water_g_serving_qualifier: Not reported
 carbohydrate_label_g_label: Total carbohydrate (g), label
 nutrition_table_basis: Per 1 cup (240 mL), label
@@ -87,9 +90,14 @@ aip_reviewed_on: 2026-12-07
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_modified_status: excluded
+smoothie_status: deferred
 ---
 
 Unsweetened beverage reference; separate from [[health/nutrition/ingredients/seeds/hemp|hemp seeds]].
+
+## AIP source groups
+
+The [published AIP food list](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) includes hemp and seed products in its seed group. Hemp milk also retains its Non-Dairy navigation group.
 
 ## Nutrients
 

@@ -2,6 +2,8 @@
 title: Alfalfa
 type: ingredient
 category: legume
+aip_food_groups:
+  - Legumes
 smoothie_status: deferred
 tags:
   - nutrition

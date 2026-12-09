@@ -1,24 +1,24 @@
 ---
-title: "Kumquats"
-type: "ingredient"
-category: "fruit"
+title: Kumquats
+type: ingredient
+category: fruit
 aip_review_status: reviewed
-nutrient_status: "partial"
-nutrition_comparison_status: "pending"
+nutrient_status: partial
+nutrition_comparison_status: pending
 nutrition_basis_g: 100
-nutrition_form: "Kumquats, raw"
-nutrition_provider: "USDA"
+nutrition_form: Kumquats, raw
+nutrition_provider: USDA
 nutrition_record_id: "168154"
 nutrition_fdc_id: 168154
-nutrition_dataset: "SR Legacy; April 2018"
-nutrition_publication_date: "4/1/2019"
-nutrition_source: "https://fdc.nal.usda.gov/food-details/168154/nutrients"
-nutrition_checked_on: "2026-12-06"
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_dataset: SR Legacy; April 2018
+nutrition_publication_date: 4/1/2019
+nutrition_source: https://fdc.nal.usda.gov/food-details/168154/nutrients
+nutrition_checked_on: 2026-12-06
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_serving_g: 19
 nutrition_serving_override_g: 19
 nutrition_calculate_servings: true
-energy_kcal_100g: 71.0
+energy_kcal_100g: 71
 protein_g_100g: 1.88
 fiber_g_100g: 6.5
 fat_g_100g: 0.86
@@ -29,17 +29,17 @@ smoothie_status: candidate
 carbohydrate_g_100g: 15.9
 sugars_g_100g: 9.36
 sugars_g_serving: 1.7784
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 saturated_fat_g_100g: 0.103
 monounsaturated_fat_g_100g: 0.154
 polyunsaturated_fat_g_100g: 0.171
 cholesterol_mg_100g: 0
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
 epa_g_100g: 0
 dha_g_100g: 0
@@ -66,9 +66,9 @@ zinc_mg_100g: 0.17
 copper_mg_100g: 0.095
 manganese_mg_100g: 0.135
 selenium_ug_100g: 0
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 80.8
 water_g_serving: 15.352
@@ -78,6 +78,8 @@ aip_reviewed_on: 2026-12-07
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_modified_status: allowed
+aip_food_groups:
+  - Fruits
 ---
 
 Raw edible fruit; USDA’s serving excludes refuse.

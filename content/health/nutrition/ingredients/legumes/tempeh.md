@@ -1,20 +1,20 @@
 ---
-title: "Tempeh"
-type: "ingredient"
-category: "legume"
+title: Tempeh
+type: ingredient
+category: legume
 aip_review_status: reviewed
-nutrient_status: "partial"
-nutrition_comparison_status: "pending"
+nutrient_status: partial
+nutrition_comparison_status: pending
 nutrition_basis_g: 100
-nutrition_form: "Tempeh"
-nutrition_provider: "USDA"
+nutrition_form: Tempeh
+nutrition_provider: USDA
 nutrition_record_id: "174272"
 nutrition_fdc_id: 174272
-nutrition_dataset: "SR Legacy; April 2018"
-nutrition_publication_date: "4/1/2019"
-nutrition_source: "https://fdc.nal.usda.gov/food-details/174272/nutrients"
-nutrition_checked_on: "2026-12-06"
-nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
+nutrition_dataset: SR Legacy; April 2018
+nutrition_publication_date: 4/1/2019
+nutrition_source: https://fdc.nal.usda.gov/food-details/174272/nutrients
+nutrition_checked_on: 2026-12-06
+nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_serving_g: 166
 nutrition_serving_override_g: 166
 nutrition_calculate_servings: true
@@ -28,17 +28,17 @@ energy_kcal_serving: 318.72
 protein_g_serving: 33.698
 carbohydrate_g_100g: 7.64
 carbohydrate_g_serving: 12.682
-fiber_g_100g: null
+fiber_g_100g:
 fiber_g_100g_qualifier: Not reported
-fiber_g_serving: null
+fiber_g_serving:
 fiber_g_serving_qualifier: Not reported
-sugars_g_100g: null
+sugars_g_100g:
 sugars_g_100g_qualifier: Not reported
-sugars_g_serving: null
+sugars_g_serving:
 sugars_g_serving_qualifier: Not reported
-added_sugars_g_100g: null
+added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving: null
+added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
 fat_g_serving: 17.928
 saturated_fat_g_100g: 2.54
@@ -46,28 +46,28 @@ saturated_fat_g_serving: 4.2164
 monounsaturated_fat_g_100g: 3.2
 polyunsaturated_fat_g_100g: 4.3
 cholesterol_mg_100g: 0
-ala_g_100g: null
+ala_g_100g:
 ala_g_100g_qualifier: Not reported
-ala_g_serving: null
+ala_g_serving:
 ala_g_serving_qualifier: Not reported
-epa_g_100g: null
+epa_g_100g:
 epa_g_100g_qualifier: Not reported
-epa_g_serving: null
+epa_g_serving:
 epa_g_serving_qualifier: Not reported
-dha_g_100g: null
+dha_g_100g:
 dha_g_100g_qualifier: Not reported
-dha_g_serving: null
+dha_g_serving:
 dha_g_serving_qualifier: Not reported
 vitamin_a_rae_ug_100g: 0
 vitamin_c_mg_100g: 0
 vitamin_d_d2_d3_ug_100g: 0
-vitamin_e_alpha_tocopherol_mg_100g: null
+vitamin_e_alpha_tocopherol_mg_100g:
 vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_serving: null
+vitamin_e_alpha_tocopherol_mg_serving:
 vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
-vitamin_k_phylloquinone_ug_100g: null
+vitamin_k_phylloquinone_ug_100g:
 vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving: null
+vitamin_k_phylloquinone_ug_serving:
 vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
 thiamin_b1_mg_100g: 0.078
 thiamin_b1_mg_serving: 0.12948
@@ -80,9 +80,9 @@ pantothenic_acid_b5_mg_serving: 0.46148
 vitamin_b6_mg_100g: 0.215
 folate_dfe_ug_100g: 24
 vitamin_b12_ug_100g: 0.08
-choline_mg_100g: null
+choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
-choline_mg_serving: null
+choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
 calcium_mg_100g: 111
 calcium_mg_serving: 184.26
@@ -99,9 +99,9 @@ zinc_mg_serving: 1.8924
 copper_mg_100g: 0.56
 manganese_mg_100g: 1.3
 selenium_ug_100g: 0
-iodine_ug_100g: null
+iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving: null
+iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 59.6
 water_g_serving: 98.936
@@ -111,6 +111,9 @@ aip_reviewed_on: 2026-12-07
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_modified_status: excluded
+smoothie_status: deferred
+aip_food_groups:
+  - Legumes
 ---
 
 Generic tempeh reference; USDA does not specify a cooking state in this record. The separate “Tempeh, cooked” record is not mixed into this table. Product ingredients and preparation may differ.

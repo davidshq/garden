@@ -13,6 +13,7 @@ nutrient_status: needs-review
 aip_review_status: reviewed
 aip_food_groups:
   - Nuts and Seeds
+  - Grains and Pseudo-Grains
 nutrition_basis_g: 100
 nutrition_form: Chia seeds, dry, raw
 nutrition_provider: USDA
@@ -159,6 +160,10 @@ are weight unless marked fl oz; blank values were not recorded.
 
 - Mayorga Organics Chia Seeds, 3 lbs.
   - I usually get from Costco. It's organic and "small former direct" which at least sounds nice.
+
+## AIP source groups
+
+The [published AIP food list](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) lists chia under both grains/pseudograins and seeds. Both source groups are recorded.
 
 ## Nutrients
 

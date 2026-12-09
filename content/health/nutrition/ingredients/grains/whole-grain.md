@@ -1,10 +1,12 @@
 ---
-title: "100% Whole Grain"
-type: "ingredient"
-category: "grain"
+title: 100% Whole Grain
+type: ingredient
+category: grain
+aip_food_groups:
+  - Grains and Pseudo-Grains
 aip_review_status: reviewed
-nutrient_status: "pending"
-nutrition_comparison_status: "pending"
+nutrient_status: pending
+nutrition_comparison_status: pending
 tags:
   - nutrition
 aip_core_status: excluded
@@ -12,6 +14,7 @@ aip_reviewed_on: 2026-12-07
 aip_reference: https://theautoimmuneprotocol.com/aip-elimination-phase-guide/
 aip_reintroduction_reference: https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/
 aip_modified_status: unknown
+smoothie_status: deferred
 ---
 
 Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **100% whole grain**.

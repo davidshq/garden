@@ -1,5 +1,5 @@
 ---
-title: Summer Squash
+title: Yellow Summer Squash
 type: ingredient
 category: vegetable
 tags:
@@ -34,6 +34,7 @@ aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
+  - health/nutrition/ingredients/vegetables/summer-squash
   - health/nutrition/ingredients/summer-squash
 smoothie_status: candidate
 protein_g_serving: 0.7573

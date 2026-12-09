@@ -2,6 +2,8 @@
 title: "Oyster mushrooms"
 type: ingredient
 category: mushroom
+aip_food_groups:
+  - Vegetables
 smoothie_status: unconfirmed
 nutrient_status: needs-research
 tags:

@@ -1,7 +1,7 @@
 ---
 title: Melon — Fuhrman NIQ
 type: fuhrman-entry
-ingredient: "[[health/nutrition/ingredients/fruits/melon|Melon]]"
+ingredient: "[[health/nutrition/ingredients/fruits/honeydew-melon|Honeydew Melon]]"
 food: Melons (watermelon, honeydew, cantaloupe)
 serving: 1 cup
 niq: 19

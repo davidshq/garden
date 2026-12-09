@@ -2,6 +2,8 @@
 title: Spirulina
 type: ingredient
 category: algae
+aip_food_groups:
+  - Algae
 smoothie_status: candidate
 tags:
   - nutrition
@@ -272,7 +274,7 @@ No screened difference is treated as proof of independent agreement. Missing nut
 | Core | excluded | Not assigned |
 | Modified | unknown | Not assigned |
 
-[Sarah Ballantyne’s Core AIP food list](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=16) explicitly excludes this algae supplement. The current Modified guides give no specific ruling or reintroduction stage for it.
+[Sarah Ballantyne’s Core AIP food list](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=16) groups spirulina and chlorella under **Algae** and excludes them during elimination. The current Modified guides give no specific ruling or reintroduction stage for it.
 
 ## AFCD follow-up — December 5, 2026
 
