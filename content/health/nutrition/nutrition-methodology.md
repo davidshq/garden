@@ -107,7 +107,7 @@ Manufacturer labels are rounded evidence, not independent full laboratory profil
 Screened differences do not prove independent agreement; missing nutrients and
 unmatched food forms remain evidence limits, not measured zeros.
 
-The Nutrition Evidence Review view shows the reference food, comparison status
+The Nutrient Coverage view shows the reference food, research and comparison status
 and source. Shared evidence rules live here;
 ingredient-specific findings remain in each ingredient note.
 

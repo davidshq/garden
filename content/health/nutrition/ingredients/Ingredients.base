@@ -707,9 +707,6 @@ views:
       - file.tags
       - aip_review_status
       - aip_reviewed_on
-      - energy_kcal_100g_source
-      - fat_g_100g_source
-      - fiber_g_100g_source
       - nutrition_basis_g
       - nutrition_checked_on
       - nutrition_comparison_status
@@ -717,27 +714,326 @@ views:
       - nutrition_energy_method
       - nutrition_form
       - nutrition_provider
-      - nutrition_record_id
-      - title
       - type
       - tags
-      - nutrition_serving_ml
       - nutrition_serving_g
       - nutrition_source
-      - protein_g_100g_source
     sort:
-      - property: protein_g_100g_source
-        direction: ASC
       - property: nutrition_energy_method
         direction: DESC
-      - property: energy_kcal_100g_source
-        direction: ASC
       - property: aip_modified_status
         direction: ASC
       - property: aip_core_status
         direction: ASC
       - property: smoothie_status
         direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: All Fields
+    order:
+      - formula.ingredient
+      - title
+      - type
+      - aip_food_groups
+      - aip_review_status
+      - tags
+      - aip_core_status
+      - smoothie_status
+      - aip_reviewed_on
+      - aip_modified_status
+      - nutrient_status
+      - nutrition_basis_g
+      - nutrition_form
+      - nutrition_provider
+      - nutrition_record_id
+      - nutrition_dataset
+      - nutrition_source
+      - nutrition_checked_on
+      - nutrition_serving_g
+      - nutrition_calculate_servings
+      - nutrition_comparison_status
+      - nutrition_energy_method
+      - aliases
+      - nutrition_serving_ml
+      - nutrition_serving_override_g
+      - energy_kcal_100g
+      - energy_kcal_100g_qualifier
+      - energy_kcal_100g_source
+      - formula.energy_kcal_serving
+      - energy_kcal_serving
+      - protein_g_100g
+      - protein_g_100g_qualifier
+      - protein_g_100g_source
+      - formula.protein_g_serving
+      - protein_g_serving
+      - protein_g_serving_qualifier
+      - carbohydrate_g_100g
+      - carbohydrate_g_100g_qualifier
+      - carbohydrate_g_100g_source
+      - formula.carbohydrate_g_serving
+      - carbohydrate_g_serving
+      - carbohydrate_g_serving_qualifier
+      - fiber_g_100g
+      - fiber_g_100g_qualifier
+      - fiber_g_100g_source
+      - formula.fiber_g_serving
+      - fiber_g_serving
+      - fiber_g_serving_qualifier
+      - sugars_g_100g
+      - sugars_g_100g_qualifier
+      - sugars_g_100g_source
+      - formula.sugars_g_serving
+      - sugars_g_serving
+      - sugars_g_serving_qualifier
+      - added_sugars_g_100g
+      - added_sugars_g_100g_qualifier
+      - added_sugars_g_100g_source
+      - formula.added_sugars_g_serving
+      - added_sugars_g_serving
+      - added_sugars_g_serving_qualifier
+      - fat_g_100g
+      - fat_g_100g_qualifier
+      - fat_g_100g_source
+      - formula.fat_g_serving
+      - fat_g_serving
+      - fat_g_serving_qualifier
+      - saturated_fat_g_100g
+      - saturated_fat_g_100g_qualifier
+      - saturated_fat_g_100g_source
+      - formula.saturated_fat_g_serving
+      - saturated_fat_g_serving
+      - saturated_fat_g_serving_qualifier
+      - monounsaturated_fat_g_100g
+      - monounsaturated_fat_g_100g_qualifier
+      - monounsaturated_fat_g_100g_source
+      - formula.monounsaturated_fat_g_serving
+      - monounsaturated_fat_g_serving
+      - monounsaturated_fat_g_serving_qualifier
+      - polyunsaturated_fat_g_100g
+      - polyunsaturated_fat_g_100g_qualifier
+      - polyunsaturated_fat_g_100g_source
+      - formula.polyunsaturated_fat_g_serving
+      - polyunsaturated_fat_g_serving
+      - polyunsaturated_fat_g_serving_qualifier
+      - cholesterol_mg_100g
+      - cholesterol_mg_100g_qualifier
+      - cholesterol_mg_100g_source
+      - formula.cholesterol_mg_serving
+      - cholesterol_mg_serving
+      - cholesterol_mg_serving_qualifier
+      - ala_g_100g
+      - ala_g_100g_qualifier
+      - ala_g_100g_source
+      - formula.ala_g_serving
+      - ala_g_serving
+      - ala_g_serving_qualifier
+      - epa_g_100g
+      - epa_g_100g_qualifier
+      - epa_g_100g_source
+      - formula.epa_g_serving
+      - epa_g_serving
+      - epa_g_serving_qualifier
+      - dha_g_100g
+      - dha_g_100g_qualifier
+      - dha_g_100g_source
+      - formula.dha_g_serving
+      - dha_g_serving
+      - dha_g_serving_qualifier
+      - vitamin_a_rae_ug_100g
+      - vitamin_a_rae_ug_100g_qualifier
+      - vitamin_a_rae_ug_100g_source
+      - formula.vitamin_a_rae_ug_serving
+      - vitamin_a_rae_ug_serving
+      - vitamin_a_rae_ug_serving_qualifier
+      - vitamin_c_mg_100g
+      - vitamin_c_mg_100g_qualifier
+      - vitamin_c_mg_100g_source
+      - formula.vitamin_c_mg_serving
+      - vitamin_c_mg_serving
+      - vitamin_c_mg_serving_qualifier
+      - vitamin_d_d2_d3_ug_100g
+      - vitamin_d_d2_d3_ug_100g_qualifier
+      - vitamin_d_d2_d3_ug_100g_source
+      - formula.vitamin_d_d2_d3_ug_serving
+      - vitamin_d_d2_d3_ug_serving
+      - vitamin_d_d2_d3_ug_serving_qualifier
+      - vitamin_e_alpha_tocopherol_mg_100g
+      - vitamin_e_alpha_tocopherol_mg_100g_qualifier
+      - vitamin_e_alpha_tocopherol_mg_100g_source
+      - formula.vitamin_e_alpha_tocopherol_mg_serving
+      - vitamin_e_alpha_tocopherol_mg_serving
+      - vitamin_e_alpha_tocopherol_mg_serving_qualifier
+      - vitamin_k_phylloquinone_ug_100g
+      - vitamin_k_phylloquinone_ug_100g_qualifier
+      - vitamin_k_phylloquinone_ug_100g_source
+      - formula.vitamin_k_phylloquinone_ug_serving
+      - vitamin_k_phylloquinone_ug_serving
+      - vitamin_k_phylloquinone_ug_serving_qualifier
+      - thiamin_b1_mg_100g
+      - thiamin_b1_mg_100g_qualifier
+      - thiamin_b1_mg_100g_source
+      - formula.thiamin_b1_mg_serving
+      - thiamin_b1_mg_serving
+      - thiamin_b1_mg_serving_qualifier
+      - riboflavin_b2_mg_100g
+      - riboflavin_b2_mg_100g_qualifier
+      - riboflavin_b2_mg_100g_source
+      - formula.riboflavin_b2_mg_serving
+      - riboflavin_b2_mg_serving
+      - riboflavin_b2_mg_serving_qualifier
+      - niacin_b3_mg_100g
+      - niacin_b3_mg_100g_qualifier
+      - niacin_b3_mg_100g_source
+      - formula.niacin_b3_mg_serving
+      - niacin_b3_mg_serving
+      - niacin_b3_mg_serving_qualifier
+      - pantothenic_acid_b5_mg_100g
+      - pantothenic_acid_b5_mg_100g_qualifier
+      - pantothenic_acid_b5_mg_100g_source
+      - formula.pantothenic_acid_b5_mg_serving
+      - pantothenic_acid_b5_mg_serving
+      - pantothenic_acid_b5_mg_serving_qualifier
+      - vitamin_b6_mg_100g
+      - vitamin_b6_mg_100g_qualifier
+      - vitamin_b6_mg_100g_source
+      - formula.vitamin_b6_mg_serving
+      - vitamin_b6_mg_serving
+      - vitamin_b6_mg_serving_qualifier
+      - folate_dfe_ug_100g
+      - folate_dfe_ug_100g_qualifier
+      - folate_dfe_ug_100g_source
+      - formula.folate_dfe_ug_serving
+      - folate_dfe_ug_serving
+      - folate_dfe_ug_serving_qualifier
+      - vitamin_b12_ug_100g
+      - vitamin_b12_ug_100g_qualifier
+      - vitamin_b12_ug_100g_source
+      - formula.vitamin_b12_ug_serving
+      - vitamin_b12_ug_serving
+      - vitamin_b12_ug_serving_qualifier
+      - choline_mg_100g
+      - choline_mg_100g_qualifier
+      - choline_mg_100g_source
+      - formula.choline_mg_serving
+      - choline_mg_serving
+      - choline_mg_serving_qualifier
+      - calcium_mg_100g
+      - calcium_mg_100g_qualifier
+      - calcium_mg_100g_source
+      - formula.calcium_mg_serving
+      - calcium_mg_serving
+      - calcium_mg_serving_qualifier
+      - iron_mg_100g
+      - iron_mg_100g_qualifier
+      - iron_mg_100g_source
+      - formula.iron_mg_serving
+      - iron_mg_serving
+      - iron_mg_serving_qualifier
+      - magnesium_mg_100g
+      - magnesium_mg_100g_qualifier
+      - magnesium_mg_100g_source
+      - formula.magnesium_mg_serving
+      - magnesium_mg_serving
+      - magnesium_mg_serving_qualifier
+      - phosphorus_mg_100g
+      - phosphorus_mg_100g_qualifier
+      - phosphorus_mg_100g_source
+      - formula.phosphorus_mg_serving
+      - phosphorus_mg_serving
+      - phosphorus_mg_serving_qualifier
+      - potassium_mg_100g
+      - potassium_mg_100g_qualifier
+      - potassium_mg_100g_source
+      - formula.potassium_mg_serving
+      - potassium_mg_serving
+      - potassium_mg_serving_qualifier
+      - sodium_mg_100g
+      - sodium_mg_100g_qualifier
+      - sodium_mg_100g_source
+      - formula.sodium_mg_serving
+      - sodium_mg_serving
+      - sodium_mg_serving_qualifier
+      - zinc_mg_100g
+      - zinc_mg_100g_qualifier
+      - zinc_mg_100g_source
+      - formula.zinc_mg_serving
+      - zinc_mg_serving
+      - zinc_mg_serving_qualifier
+      - copper_mg_100g
+      - copper_mg_100g_qualifier
+      - copper_mg_100g_source
+      - formula.copper_mg_serving
+      - copper_mg_serving
+      - copper_mg_serving_qualifier
+      - manganese_mg_100g
+      - manganese_mg_100g_qualifier
+      - manganese_mg_100g_source
+      - formula.manganese_mg_serving
+      - manganese_mg_serving
+      - manganese_mg_serving_qualifier
+      - selenium_ug_100g
+      - selenium_ug_100g_qualifier
+      - selenium_ug_100g_source
+      - formula.selenium_ug_serving
+      - selenium_ug_serving
+      - selenium_ug_serving_qualifier
+      - iodine_ug_100g
+      - iodine_ug_100g_qualifier
+      - iodine_ug_100g_source
+      - formula.iodine_ug_serving
+      - iodine_ug_serving
+      - iodine_ug_serving_qualifier
+      - water_g_100g
+      - water_g_100g_qualifier
+      - water_g_100g_source
+      - formula.water_g_serving
+      - water_g_serving
+      - water_g_serving_qualifier
+      - carbohydrate_label_g_100g
+      - carbohydrate_label_g_100g_qualifier
+      - formula.carbohydrate_label_g_serving
+      - carbohydrate_label_g_serving
+      - carbohydrate_label_g_serving_qualifier
+      - carbohydrate_label_g_label
+      - carbohydrate_unspecified_g_100g
+      - carbohydrate_unspecified_g_100g_qualifier
+      - formula.carbohydrate_unspecified_g_serving
+      - carbohydrate_unspecified_g_serving
+      - carbohydrate_unspecified_g_serving_qualifier
+      - folate_total_ug_100g
+      - formula.folate_total_ug_serving
+      - folate_total_ug_serving
+      - carbohydrate_cofid_g_100g
+      - carbohydrate_cofid_g_100g_qualifier
+      - formula.carbohydrate_cofid_g_serving
+      - carbohydrate_cofid_g_serving
+      - carbohydrate_cofid_g_serving_qualifier
+      - vitamin_a_re_ug_100g
+      - formula.vitamin_a_re_ug_serving
+      - vitamin_d_cofid_ug_100g
+      - formula.vitamin_d_cofid_ug_serving
+      - vitamin_e_equivalents_mg_100g
+      - vitamin_e_equivalents_mg_100g_qualifier
+      - formula.vitamin_e_equivalents_mg_serving
+      - vitamin_e_equivalents_mg_serving
+      - vitamin_e_equivalents_mg_serving_qualifier
+      - mannitol_g_100g
+      - formula.mannitol_g_serving
+      - mannitol_g_serving
+      - xylitol_g_100g
+      - formula.xylitol_g_serving
+      - xylitol_g_serving
+      - pantothenate_calcium_mg_100g
+      - formula.pantothenate_calcium_mg_serving
+      - formula.carbohydrate_uk_label_g_serving
+      - formula.salt_label_g_serving
+      - file.name
+      - file.folder
+      - file.ctime
+      - file.mtime
+      - file.tags
+    sort:
       - property: file.name
         direction: ASC
   - type: table
@@ -757,18 +1053,6 @@ views:
     filters:
       and:
         - note.smoothie_status == "good"
-    order:
-      - file.name
-      - aip_food_groups
-      - smoothie_status
-    sort:
-      - property: file.name
-        direction: ASC
-  - type: table
-    name: Tried
-    filters:
-      and:
-        - note.smoothie_status == "tried"
     order:
       - file.name
       - aip_food_groups
@@ -805,6 +1089,18 @@ views:
     filters:
       and:
         - note.smoothie_status == "unconfirmed"
+    order:
+      - file.name
+      - aip_food_groups
+      - smoothie_status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Rejected
+    filters:
+      and:
+        - note.smoothie_status == "rejected"
     order:
       - file.name
       - aip_food_groups
@@ -869,6 +1165,7 @@ views:
       - nutrient_status
       - nutrition_form
       - nutrition_comparison_status
+      - nutrition_source
       - nutrition_checked_on
     sort:
       - property: file.name
@@ -882,113 +1179,6 @@ views:
       - file.name
       - nutrient_status
       - nutrition_comparison_status
-    sort:
-      - property: file.name
-        direction: ASC
-  - type: table
-    name: Nutrient Comparison
-    filters:
-      and:
-        - note.nutrition_basis_g == 100
-    order:
-      - file.name
-      - nutrition_form
-      - nutrient_status
-      - energy_kcal_100g
-      - nutrition_energy_method
-      - protein_g_100g
-      - fiber_g_100g
-      - fat_g_100g
-      - energy_kcal_100g_qualifier
-      - protein_g_100g_qualifier
-      - carbohydrate_g_100g
-      - carbohydrate_g_100g_qualifier
-      - fiber_g_100g_qualifier
-      - sugars_g_100g
-      - sugars_g_100g_qualifier
-      - added_sugars_g_100g
-      - added_sugars_g_100g_qualifier
-      - fat_g_100g_qualifier
-      - saturated_fat_g_100g
-      - saturated_fat_g_100g_qualifier
-      - monounsaturated_fat_g_100g
-      - monounsaturated_fat_g_100g_qualifier
-      - polyunsaturated_fat_g_100g
-      - polyunsaturated_fat_g_100g_qualifier
-      - cholesterol_mg_100g
-      - cholesterol_mg_100g_qualifier
-      - ala_g_100g
-      - ala_g_100g_qualifier
-      - epa_g_100g
-      - epa_g_100g_qualifier
-      - dha_g_100g
-      - dha_g_100g_qualifier
-      - vitamin_a_rae_ug_100g
-      - vitamin_a_rae_ug_100g_qualifier
-      - vitamin_c_mg_100g
-      - vitamin_c_mg_100g_qualifier
-      - vitamin_d_d2_d3_ug_100g
-      - vitamin_d_d2_d3_ug_100g_qualifier
-      - vitamin_e_alpha_tocopherol_mg_100g
-      - vitamin_e_alpha_tocopherol_mg_100g_qualifier
-      - vitamin_k_phylloquinone_ug_100g
-      - vitamin_k_phylloquinone_ug_100g_qualifier
-      - thiamin_b1_mg_100g
-      - thiamin_b1_mg_100g_qualifier
-      - riboflavin_b2_mg_100g
-      - riboflavin_b2_mg_100g_qualifier
-      - niacin_b3_mg_100g
-      - niacin_b3_mg_100g_qualifier
-      - pantothenic_acid_b5_mg_100g
-      - pantothenic_acid_b5_mg_100g_qualifier
-      - vitamin_b6_mg_100g
-      - vitamin_b6_mg_100g_qualifier
-      - folate_dfe_ug_100g
-      - folate_dfe_ug_100g_qualifier
-      - vitamin_b12_ug_100g
-      - vitamin_b12_ug_100g_qualifier
-      - choline_mg_100g
-      - choline_mg_100g_qualifier
-      - calcium_mg_100g
-      - calcium_mg_100g_qualifier
-      - iron_mg_100g
-      - iron_mg_100g_qualifier
-      - magnesium_mg_100g
-      - magnesium_mg_100g_qualifier
-      - phosphorus_mg_100g
-      - phosphorus_mg_100g_qualifier
-      - potassium_mg_100g
-      - potassium_mg_100g_qualifier
-      - sodium_mg_100g
-      - sodium_mg_100g_qualifier
-      - zinc_mg_100g
-      - zinc_mg_100g_qualifier
-      - copper_mg_100g
-      - copper_mg_100g_qualifier
-      - manganese_mg_100g
-      - manganese_mg_100g_qualifier
-      - selenium_ug_100g
-      - selenium_ug_100g_qualifier
-      - iodine_ug_100g
-      - iodine_ug_100g_qualifier
-      - water_g_100g
-      - water_g_100g_qualifier
-      - folate_total_ug_100g
-      - carbohydrate_label_g_100g
-      - carbohydrate_label_g_100g_qualifier
-      - carbohydrate_unspecified_g_100g
-      - carbohydrate_unspecified_g_100g_qualifier
-      - carbohydrate_uk_label_g_100g
-      - salt_label_g_100g
-      - xylitol_g_100g
-      - mannitol_g_100g
-      - carbohydrate_cofid_g_100g
-      - carbohydrate_cofid_g_100g_qualifier
-      - vitamin_a_re_ug_100g
-      - vitamin_d_cofid_ug_100g
-      - vitamin_e_equivalents_mg_100g
-      - vitamin_e_equivalents_mg_100g_qualifier
-      - pantothenate_calcium_mg_100g
     sort:
       - property: file.name
         direction: ASC
@@ -1156,18 +1346,6 @@ views:
       - aip_food_groups
       - aip_core_status
       - aip_modified_status
-    sort:
-      - property: file.name
-        direction: ASC
-  - type: table
-    name: Food Groups
-    filters:
-      and:
-        - "!list(note.aip_food_groups).isEmpty()"
-    order:
-      - file.name
-      - aip_food_groups
-      - aip_core_status
     sort:
       - property: file.name
         direction: ASC
@@ -1476,16 +1654,6 @@ views:
       - aip_modified_status
       - aip_review_status
       - aip_reviewed_on
-    sort:
-      - property: file.name
-        direction: ASC
-  - type: table
-    name: Nutrition Evidence Review
-    order:
-      - file.name
-      - nutrition_form
-      - nutrition_comparison_status
-      - nutrition_source
     sort:
       - property: file.name
         direction: ASC
