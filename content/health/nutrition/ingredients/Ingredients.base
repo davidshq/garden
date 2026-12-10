@@ -1462,6 +1462,38 @@ views:
       - property: file.name
         direction: ASC
   - type: table
+    name: Flours
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Flours")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - nutrient_status
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Probiotic Foods
+    filters:
+      and:
+        - list(note.aip_food_groups).contains("Probiotic Foods")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - nutrient_status
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
     name: Vinegars
     filters:
       and:

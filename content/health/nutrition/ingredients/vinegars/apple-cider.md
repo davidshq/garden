@@ -5,6 +5,7 @@ tags:
   - nutrition
 aip_food_groups:
   - Vinegars
+  - Probiotic Foods
 nutrient_status: partial
 aip_review_status: reviewed
 nutrition_basis_g: 100
@@ -76,7 +77,7 @@ water_g_100g: 93.8
 
 ## Nutrients
 
-Reference profile: **Vinegar, cider**. Cider vinegar reference, not apple cider beverage. Acidity and brand formulation remain unspecified.
+Reference profile: **Vinegar, cider**. Cider vinegar reference, not apple cider beverage. Acidity and brand formulation remain unspecified. Only raw, unfiltered vinegar with the mother carries live cultures; filtered or pasteurized vinegar does not, and the nutrient profile does not distinguish them.
 
 Source: [USDA 173469](https://fdc.nal.usda.gov/food-details/173469/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
 
@@ -87,3 +88,5 @@ Serving: 1 tsp, **5 g**.
 ## Recorded AIP assessment
 
 Source placements: Apple Cider in Vinegars. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+
+[Sarah Ballantyne's printables, p. 21](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=21) list apple cider vinegar among raw fermented foods.

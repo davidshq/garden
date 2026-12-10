@@ -59,21 +59,13 @@ Use the Core and Modified AIP columns to check each ingredient's status.
 ## Herbs & Spices
 ![[health/nutrition/ingredients/Ingredients.base#Herbs & Spices]]
 ## Flours
-- Cassava
-- Tigernut
-- Coconut
-- Arrowroot Starch
-- Plantain
+![[health/nutrition/ingredients/Ingredients.base#Flours]]
 ## Non-Dairy
 ![[health/nutrition/ingredients/Ingredients.base#Non-Dairy]]
 ## Sweeteners
 ![[health/nutrition/ingredients/Ingredients.base#Sweeteners]]
 ## Fermented / Pro-biotic Rich
-- Kombucha
-- Sauerkraut
-- Pickles
-- Coconut Kefir
-- Probiotic Supplements
+![[health/nutrition/ingredients/Ingredients.base#Probiotic Foods]]
 ## Vinegars
 ![[health/nutrition/ingredients/Ingredients.base#Vinegars]]
 

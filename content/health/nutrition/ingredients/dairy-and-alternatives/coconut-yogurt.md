@@ -3,42 +3,42 @@ title: Coconut Yogurt
 type: ingredient
 aip_food_groups:
   - Non-Dairy
+  - Probiotic Foods
 tags:
   - nutrition
-nutrient_status: needs-review
 aip_review_status: reviewed
-nutrition_basis_g: 100
-nutrition_form: So Delicious unsweetened plain coconutmilk yogurt alternative
-nutrition_provider: So Delicious
-nutrition_record_id: manufacturer US unsweetened plain; 170-g serving
-nutrition_dataset: Named product label; checked December 2026
-nutrition_source: https://www.sodeliciousdairyfree.com/dairy-free-foods/dairy-free-yogurt-alternatives/coconutmilk-yogurt/unsweetened-plain/
-nutrition_checked_on: 2026-12-09
-nutrition_serving_g: 170
-nutrition_energy_method: Rounded manufacturer label
-nutrition_comparison_status: single-source
-energy_kcal_100g: 52.94117647058823
-fiber_g_100g: 1.1764705882352942
-fat_g_100g: 3.5294117647058822
-aip_reviewed_on: 2026-12-07
-aip_core_status: excluded
-aip_modified_status: excluded
+aip_reviewed_on: 2026-12-10
+aip_core_status: allowed
+aip_modified_status: allowed
+smoothie_status: candidate
+nutrient_status: partial
 aliases:
   - health/nutrition/ingredients/coconut-yogurt
+nutrition_basis_g: 100
+nutrition_form: GT's Cocoyo Pure Living Coconut Yogurt
+nutrition_provider: USDA / GT's label
+nutrition_record_id: USDA branded 2664679; UPC 855097002082
+nutrition_dataset: USDA Branded Foods; December 2025
+nutrition_source: https://fdc.nal.usda.gov/food-details/2664679/nutrients
+nutrition_checked_on: 2026-12-10
+nutrition_serving_g: 113
+nutrition_comparison_status: single-source
+nutrition_energy_method: Rounded manufacturer label
+energy_kcal_100g: 80
 energy_kcal_serving: 90
-protein_g_100g:
-protein_g_100g_qualifier: <0.5882
-protein_g_serving:
-protein_g_serving_qualifier: <1
-carbohydrate_label_g_100g: 5.294
-carbohydrate_label_g_serving: 9
-fiber_g_serving: 2
-sugars_g_100g: 0.5882
-sugars_g_serving: 1
+protein_g_100g: 2.65
+protein_g_serving: 3
+carbohydrate_label_g_100g: 7.08
+carbohydrate_label_g_serving: 8
+fiber_g_100g: 3.5
+fiber_g_serving: 4
+sugars_g_100g: 1.77
+sugars_g_serving: 2
 added_sugars_g_100g: 0
 added_sugars_g_serving: 0
+fat_g_100g: 5.31
 fat_g_serving: 6
-saturated_fat_g_100g: 2.941
+saturated_fat_g_100g: 4.42
 saturated_fat_g_serving: 5
 monounsaturated_fat_g_100g:
 monounsaturated_fat_g_100g_qualifier: Not reported
@@ -70,8 +70,8 @@ vitamin_c_mg_100g:
 vitamin_c_mg_100g_qualifier: Not reported
 vitamin_c_mg_serving:
 vitamin_c_mg_serving_qualifier: Not reported
-vitamin_d_d2_d3_ug_100g: 1.706
-vitamin_d_d2_d3_ug_serving: 2.9
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_serving: 0
 vitamin_e_alpha_tocopherol_mg_100g:
 vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
 vitamin_e_alpha_tocopherol_mg_serving:
@@ -104,16 +104,18 @@ folate_dfe_ug_100g:
 folate_dfe_ug_100g_qualifier: Not reported
 folate_dfe_ug_serving:
 folate_dfe_ug_serving_qualifier: Not reported
-vitamin_b12_ug_100g: 1.176
-vitamin_b12_ug_serving: 2
+vitamin_b12_ug_100g:
+vitamin_b12_ug_100g_qualifier: Not reported
+vitamin_b12_ug_serving:
+vitamin_b12_ug_serving_qualifier: Not reported
 choline_mg_100g:
 choline_mg_100g_qualifier: Not reported
 choline_mg_serving:
 choline_mg_serving_qualifier: Not reported
-calcium_mg_100g: 247.1
-calcium_mg_serving: 420
-iron_mg_100g: 0.1765
-iron_mg_serving: 0.3
+calcium_mg_100g: 17
+calcium_mg_serving: 19.2
+iron_mg_100g: 0.88
+iron_mg_serving: 1
 magnesium_mg_100g:
 magnesium_mg_100g_qualifier: Not reported
 magnesium_mg_serving:
@@ -122,10 +124,10 @@ phosphorus_mg_100g:
 phosphorus_mg_100g_qualifier: Not reported
 phosphorus_mg_serving:
 phosphorus_mg_serving_qualifier: Not reported
-potassium_mg_100g: 0
-potassium_mg_serving: 0
-sodium_mg_100g: 20.59
-sodium_mg_serving: 35
+potassium_mg_100g: 177
+potassium_mg_serving: 200
+sodium_mg_100g: 22
+sodium_mg_serving: 24.9
 zinc_mg_100g:
 zinc_mg_100g_qualifier: Not reported
 zinc_mg_serving:
@@ -150,21 +152,20 @@ water_g_100g:
 water_g_100g_qualifier: Not reported
 water_g_serving:
 water_g_serving_qualifier: Not reported
-smoothie_status: candidate
 ---
+
+Cultured coconut; see [[health/nutrition/ingredients/dairy-and-alternatives/coconut-milk|coconut milk]] and [[health/nutrition/ingredients/fermented/coconut-kefir|coconut kefir]].
 
 ## Nutrients
 
-Reference product: **So Delicious unsweetened plain coconutmilk yogurt alternative**. Named US fortified reference product, not every coconut yogurt. The page headline says <1 g sugar while its detailed panel says 1 g; the table preserves the detailed panel and records this unresolved internal discrepancy. Ingredients include rice starch, pectin and locust bean gum; the broad allowed source-list entry does not certify this formulation for either protocol. Label revision and underlying assay dates are unknown.
+Reference product: **GT's Cocoyo Pure Living Coconut Yogurt**. Ingredients: raw young coconut, raw young coconut water, probiotic cultures. Unfortified, so it is not a calcium or vitamin D source; the earlier So Delicious reference was fortified but contained rice starch and locust bean gum.
 
-Source: [So Delicious](https://www.sodeliciousdairyfree.com/dairy-free-foods/dairy-free-yogurt-alternatives/coconutmilk-yogurt/unsweetened-plain/), manufacturer US unsweetened plain; 170-g serving; checked December 5, 2026.
+Source: [USDA FoodData Central 2664679](https://fdc.nal.usda.gov/food-details/2664679/nutrients), USDA Branded Foods (December 2025 release); UPC 855097002082; label modified March 9, 2023, published November 16, 2023; checked December 10, 2026.
 
-Serving mass: **170 g**, as declared in this reference. Label zeros and qualifiers are retained. Per-100-g values are calculated from rounded label amounts and are not an analytical assay; `Not reported` is not zero. Carbohydrate is shown as declared on the label without assuming a by-difference definition. The reference serving is not a recommendation to consume it.
+Serving: 1/2 cup, **113 g**, as declared on the label. Per-100-g values are USDA's conversion of rounded label amounts; serving values are recalculated from them. `Not reported` is not zero.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-## Recorded AIP assessment
+## AIP assessment
 
-The recorded source-list assessment is preserved separately from the protocol review below. Brand ingredients and preparation can change its applicability.
-
-The [So Delicious ingredient panel](https://www.sodeliciousdairyfree.com/dairy-free-foods/dairy-free-yogurt-alternatives/coconutmilk-yogurt/unsweetened-plain/) lists rice starch and locust bean gum. The Core grain rule covers rice starch. Both guides exclude processed additives such as emulsifying gums. [Autoimmune Wellness specifically addresses the gum in this yogurt](https://autoimmunewellness.com/whats-in-whats-out-on-aip-answers-to-tricky-foods/).
+[Sarah Ballantyne's printables, p. 13](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=13) list coconut milk yogurt under Fermented Foods. The [official elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) does not name coconut yogurt; its Probiotic Foods list in both Core and Modified names non-dairy kefir and lacto-fermented foods, and it includes coconut milk. This reference product has no gums, starches or sweeteners. Many coconut yogurts add starches or gums such as rice starch, tapioca, pectin, guar or locust bean gum; [Autoimmune Wellness addresses the gum question](https://autoimmunewellness.com/whats-in-whats-out-on-aip-answers-to-tricky-foods/).
