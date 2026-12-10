@@ -3,7 +3,7 @@ title: Guava
 type: ingredient
 tags:
   - nutrition
-nutrient_status: needs-review
+nutrient_status: partial
 aip_review_status: reviewed
 aip_food_groups:
   - Fruits
@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "173044"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/173044/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 55
 nutrition_serving_override_g: 55
 nutrition_calculate_servings: true

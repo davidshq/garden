@@ -5,7 +5,7 @@ smoothie_status: good
 tags:
   - nutrition
   - smoothies
-nutrient_status: needs-review
+nutrient_status: partial
 aip_review_status: reviewed
 aip_food_groups:
   - Fruits
@@ -15,7 +15,7 @@ nutrition_provider: USDA
 nutrition_record_id: "2710833"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2710833/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
@@ -35,80 +35,46 @@ added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
 added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
-saturated_fat_g_100g:
-saturated_fat_g_100g_qualifier: Not reported
-saturated_fat_g_serving:
-saturated_fat_g_serving_qualifier: Not reported
-monounsaturated_fat_g_100g:
-monounsaturated_fat_g_100g_qualifier: Not reported
-monounsaturated_fat_g_serving:
-monounsaturated_fat_g_serving_qualifier: Not reported
-polyunsaturated_fat_g_100g:
-polyunsaturated_fat_g_100g_qualifier: Not reported
-polyunsaturated_fat_g_serving:
-polyunsaturated_fat_g_serving_qualifier: Not reported
-cholesterol_mg_100g:
-cholesterol_mg_100g_qualifier: Not reported
-cholesterol_mg_serving:
-cholesterol_mg_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.092
+saturated_fat_g_100g_source: USDA 169910
+monounsaturated_fat_g_100g: 0.14
+monounsaturated_fat_g_100g_source: USDA 169910
+polyunsaturated_fat_g_100g: 0.071
+polyunsaturated_fat_g_100g_source: USDA 169910
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 169910
 ala_g_100g:
 ala_g_100g_qualifier: Not reported
 ala_g_serving:
 ala_g_serving_qualifier: Not reported
-epa_g_100g:
-epa_g_100g_qualifier: Not reported
-epa_g_serving:
-epa_g_serving_qualifier: Not reported
-dha_g_100g:
-dha_g_100g_qualifier: Not reported
-dha_g_serving:
-dha_g_serving_qualifier: Not reported
-vitamin_a_rae_ug_100g:
-vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving:
-vitamin_a_rae_ug_serving_qualifier: Not reported
+epa_g_100g: 0
+epa_g_100g_source: USDA 169910
+dha_g_100g: 0
+dha_g_100g_source: USDA 169910
+vitamin_a_rae_ug_100g: 54
+vitamin_a_rae_ug_100g_source: USDA 169910
 vitamin_c_mg_100g: 25.5
-vitamin_d_d2_d3_ug_100g:
-vitamin_d_d2_d3_ug_100g_qualifier: Not reported
-vitamin_d_d2_d3_ug_serving:
-vitamin_d_d2_d3_ug_serving_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_100g:
-vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_serving:
-vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
-vitamin_k_phylloquinone_ug_100g:
-vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving:
-vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
-thiamin_b1_mg_100g:
-thiamin_b1_mg_100g_qualifier: Not reported
-thiamin_b1_mg_serving:
-thiamin_b1_mg_serving_qualifier: Not reported
-riboflavin_b2_mg_100g:
-riboflavin_b2_mg_100g_qualifier: Not reported
-riboflavin_b2_mg_serving:
-riboflavin_b2_mg_serving_qualifier: Not reported
-niacin_b3_mg_100g:
-niacin_b3_mg_100g_qualifier: Not reported
-niacin_b3_mg_serving:
-niacin_b3_mg_serving_qualifier: Not reported
-pantothenic_acid_b5_mg_100g:
-pantothenic_acid_b5_mg_100g_qualifier: Not reported
-pantothenic_acid_b5_mg_serving:
-pantothenic_acid_b5_mg_serving_qualifier: Not reported
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 169910
+vitamin_e_alpha_tocopherol_mg_100g: 0.9
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 169910
+vitamin_k_phylloquinone_ug_100g: 4.2
+vitamin_k_phylloquinone_ug_100g_source: USDA 169910
+thiamin_b1_mg_100g: 0.028
+thiamin_b1_mg_100g_source: USDA 169910
+riboflavin_b2_mg_100g: 0.038
+riboflavin_b2_mg_100g_source: USDA 169910
+niacin_b3_mg_100g: 0.669
+niacin_b3_mg_100g_source: USDA 169910
+pantothenic_acid_b5_mg_100g: 0.197
+pantothenic_acid_b5_mg_100g_source: USDA 169910
 vitamin_b6_mg_100g: 0.071
-folate_dfe_ug_100g:
-folate_dfe_ug_100g_qualifier: Not reported
-folate_dfe_ug_serving:
-folate_dfe_ug_serving_qualifier: Not reported
-vitamin_b12_ug_100g:
-vitamin_b12_ug_100g_qualifier: Not reported
-vitamin_b12_ug_serving:
-vitamin_b12_ug_serving_qualifier: Not reported
-choline_mg_100g:
-choline_mg_100g_qualifier: Not reported
-choline_mg_serving:
-choline_mg_serving_qualifier: Not reported
+folate_dfe_ug_100g: 43
+folate_dfe_ug_100g_source: USDA 169910
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 169910
+choline_mg_100g: 7.6
+choline_mg_100g_source: USDA 169910
 calcium_mg_100g: 12.4
 iron_mg_100g: 0
 magnesium_mg_100g: 10.3
@@ -118,10 +84,8 @@ sodium_mg_100g: 0
 zinc_mg_100g: 0.066
 copper_mg_100g: 0.091
 manganese_mg_100g: 0.106
-selenium_ug_100g:
-selenium_ug_100g_qualifier: Not reported
-selenium_ug_serving:
-selenium_ug_serving_qualifier: Not reported
+selenium_ug_100g: 0.6
+selenium_ug_100g_source: USDA 169910
 iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
@@ -138,6 +102,10 @@ Source: [USDA FoodData Central 2710833](https://fdc.nal.usda.gov/food-details/27
 Serving: USDA reference amount (USDA record), **140 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-169910].
+
+[^nutrient-gap-usda-169910]: [USDA 169910](https://fdc.nal.usda.gov/food-details/169910/nutrients), Mangos, raw.
 
 ## Source comparisons
 

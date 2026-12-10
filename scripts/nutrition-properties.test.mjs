@@ -49,11 +49,9 @@ test("serving-label values cannot be stored as per-100-g measurements", () => {
 })
 
 test("all embedded value columns round long decimals while retaining zeros and qualifiers", () => {
-  for (const [formula, prefix, basis] of [
-    ["per_100g", "", "_100g"],
-    ["per_serving", "", "_serving"],
-    ["cocoa_100g", "profile_70_cocoa_", "_100g"],
-    ["cocoa_serving", "profile_70_cocoa_", "_serving"],
+  for (const [formula, basis] of [
+    ["per_100g", "_100g"],
+    ["per_serving", "_serving"],
   ]) {
     for (const [value, qualifier, expected] of [
       [66.66666666666667, undefined, 66.67],
@@ -67,7 +65,7 @@ test("all embedded value columns round long decimals while retaining zeros and q
       [null, "Trace (CoFID)", "Trace (CoFID)"],
       [null, "Not reported", "Not reported"],
     ]) {
-      const key = `${prefix}protein_g${basis}`
+      const key = `protein_g${basis}`
       const properties = { [key]: value }
       if (qualifier !== undefined) properties[key + "_qualifier"] = qualifier
       const context = {

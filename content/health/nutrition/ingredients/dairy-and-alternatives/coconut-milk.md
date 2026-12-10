@@ -3,7 +3,7 @@ title: Coconut Milk
 type: ingredient
 tags:
   - nutrition
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
   - Non-Dairy
@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "170173"
 nutrition_dataset: SR Legacy; downloaded 2026-12-05
 nutrition_source: https://fdc.nal.usda.gov/food-details/170173/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 15
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
@@ -24,14 +24,14 @@ nutrition_energy_method: USDA reported; method unspecified
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
-fiber_g_100g: 0.4
-fiber_g_100g_source: COFID 14-889
+fiber_g_100g: 2.2
+fiber_g_100g_source: USDA 170172
 aliases:
   - health/nutrition/ingredients/coconut-milk
 smoothie_status: candidate
 carbohydrate_g_100g: 2.81
-sugars_g_100g: 2
-sugars_g_100g_source: COFID 14-889
+sugars_g_100g: 3.34
+sugars_g_100g_source: USDA 170172
 added_sugars_g_100g: 0
 added_sugars_g_100g_source: AFCD F002991
 saturated_fat_g_100g: 18.9
@@ -41,18 +41,16 @@ cholesterol_mg_100g: 0
 ala_g_100g: 0
 ala_g_100g_source: AFCD F002991
 epa_g_100g: 0
-epa_g_100g_source: AFCD F002991
+epa_g_100g_source: USDA 170172
 dha_g_100g: 0
-dha_g_100g_source: AFCD F002991
+dha_g_100g_source: USDA 170172
 vitamin_a_rae_ug_100g: 0
 vitamin_c_mg_100g: 1
 vitamin_d_d2_d3_ug_100g: 0
-vitamin_e_alpha_tocopherol_mg_100g: 0.2
-vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F002991
-vitamin_k_phylloquinone_ug_100g:
-vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving:
-vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_100g: 0.15
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 170172
+vitamin_k_phylloquinone_ug_100g: 0.1
+vitamin_k_phylloquinone_ug_100g_source: USDA 170172
 thiamin_b1_mg_100g: 0.022
 riboflavin_b2_mg_100g: 0
 niacin_b3_mg_100g: 0.637
@@ -70,8 +68,8 @@ sodium_mg_100g: 13
 zinc_mg_100g: 0.56
 copper_mg_100g: 0.223
 manganese_mg_100g: 0.768
-selenium_ug_100g: 0
-selenium_ug_100g_source: AFCD F002991
+selenium_ug_100g: 6.2
+selenium_ug_100g_source: USDA 170172
 iodine_ug_100g: 2
 iodine_ug_100g_source: AFCD F002991
 water_g_100g: 72.9
@@ -85,10 +83,10 @@ Source: [USDA FoodData Central 170173](https://fdc.nal.usda.gov/food-details/170
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-14-889], [^nutrient-gap-afcd-F002991].
+Supplementary sources: [^nutrient-gap-afcd-F002991], [^nutrient-gap-usda-170172].
 
-[^nutrient-gap-cofid-14-889]: [COFID 14-889](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Coconut milk, retail; CoFID 2021.
 [^nutrient-gap-afcd-F002991]: [AFCD F002991](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Coconut, milk, canned, regular fat; AFCD Release 3.
+[^nutrient-gap-usda-170172]: [USDA 170172](https://fdc.nal.usda.gov/food-details/170172/nutrients), Nuts, coconut milk, raw (liquid expressed from grated meat and water).
 
 ## Source comparisons
 

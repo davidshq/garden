@@ -5,7 +5,7 @@ tags:
   - nutrition
 aip_food_groups:
   - Nightshades
-nutrient_status: needs-review
+nutrient_status: partial
 aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: Potatoes, russet, without skin, raw
@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "2346401"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2346401/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 110
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
@@ -34,59 +34,43 @@ added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
 added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
-saturated_fat_g_100g: 0.03
-saturated_fat_g_100g_source: COFID 13-489
-monounsaturated_fat_g_100g: 0.01
-monounsaturated_fat_g_100g_source: COFID 13-489
-polyunsaturated_fat_g_100g: 0.01
-polyunsaturated_fat_g_100g_source: COFID 13-489
+saturated_fat_g_100g: 0.026
+saturated_fat_g_100g_source: USDA 170027
+monounsaturated_fat_g_100g: 0.002
+monounsaturated_fat_g_100g_source: USDA 170027
+polyunsaturated_fat_g_100g: 0.043
+polyunsaturated_fat_g_100g_source: USDA 170027
 cholesterol_mg_100g: 0
-cholesterol_mg_100g_source: COFID 13-489
+cholesterol_mg_100g_source: USDA 170027
 ala_g_100g:
 ala_g_100g_qualifier: Not reported
 ala_g_serving:
 ala_g_serving_qualifier: Not reported
-epa_g_100g:
-epa_g_100g_qualifier: Not reported
-epa_g_serving:
-epa_g_serving_qualifier: Not reported
-dha_g_100g:
-dha_g_100g_qualifier: Not reported
-dha_g_serving:
-dha_g_serving_qualifier: Not reported
-vitamin_a_rae_ug_100g:
-vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving:
-vitamin_a_rae_ug_serving_qualifier: Not reported
+epa_g_100g: 0
+epa_g_100g_source: USDA 170027
+dha_g_100g: 0
+dha_g_100g_source: USDA 170027
+vitamin_a_rae_ug_100g: 0
+vitamin_a_rae_ug_100g_source: USDA 170027
 vitamin_c_mg_100g: 10.9
-vitamin_d_d2_d3_ug_100g:
-vitamin_d_d2_d3_ug_100g_qualifier: Not reported
-vitamin_d_d2_d3_ug_serving:
-vitamin_d_d2_d3_ug_serving_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_100g:
-vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_serving:
-vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 170027
+vitamin_e_alpha_tocopherol_mg_100g: 0.01
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 170027
 vitamin_k_phylloquinone_ug_100g: 1.5
 thiamin_b1_mg_100g: 0.074
-riboflavin_b2_mg_100g: 0.01
-riboflavin_b2_mg_100g_source: COFID 13-489
+riboflavin_b2_mg_100g: 0.033
+riboflavin_b2_mg_100g_source: USDA 170027
 niacin_b3_mg_100g: 1.5
-pantothenic_acid_b5_mg_100g:
-pantothenic_acid_b5_mg_100g_qualifier: Not reported
-pantothenic_acid_b5_mg_serving:
-pantothenic_acid_b5_mg_serving_qualifier: Not reported
+pantothenic_acid_b5_mg_100g: 0.301
+pantothenic_acid_b5_mg_100g_source: USDA 170027
 vitamin_b6_mg_100g: 0.157
-folate_dfe_ug_100g:
-folate_dfe_ug_100g_qualifier: Not reported
-folate_dfe_ug_serving:
-folate_dfe_ug_serving_qualifier: Not reported
+folate_dfe_ug_100g: 14
+folate_dfe_ug_100g_source: USDA 170027
 vitamin_b12_ug_100g: 0
-vitamin_b12_ug_100g_source: COFID 13-489
-choline_mg_100g:
-choline_mg_100g_qualifier: Not reported
-choline_mg_serving:
-choline_mg_serving_qualifier: Not reported
+vitamin_b12_ug_100g_source: USDA 170027
+choline_mg_100g: 12.6
+choline_mg_100g_source: USDA 170027
 calcium_mg_100g: 7.8
 iron_mg_100g: 0.384
 magnesium_mg_100g: 25.6
@@ -113,9 +97,10 @@ Serving: USDA reference amount, **110 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-13-489].
+Supplementary sources: [^nutrient-gap-cofid-13-489], [^nutrient-gap-usda-170027].
 
 [^nutrient-gap-cofid-13-489]: [COFID 13-489](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Potatoes, old, raw, flesh only; CoFID 2021.
+[^nutrient-gap-usda-170027]: [USDA 170027](https://fdc.nal.usda.gov/food-details/170027/nutrients), Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program).
 
 ## Source comparisons
 

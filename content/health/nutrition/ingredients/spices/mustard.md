@@ -5,7 +5,7 @@ tags:
   - nutrition
 aip_food_groups:
   - Spices
-nutrient_status: needs-review
+nutrient_status: partial
 aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: Spices, mustard seed, ground
@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "170929"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170929/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 6.3
 nutrition_serving_override_g: 6.3
 nutrition_calculate_servings: true

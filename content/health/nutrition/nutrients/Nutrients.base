@@ -34,35 +34,7 @@ formulas:
     if(formula.source_label.lower().startsWith("cofid"),
     "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
     this.nutrition_source)))
-  cocoa_nutrient: if(this["profile_70_cocoa_" + note.nutrient_property + "_label"],
-    this["profile_70_cocoa_" + note.nutrient_property + "_label"], note.title)
-  cocoa_100g: if(this["profile_70_cocoa_" + note.nutrient_property + "_100g_qualifier"],
-    this["profile_70_cocoa_" + note.nutrient_property + "_100g_qualifier"],
-    if(formula.cocoa_100g_raw >= 1000, formula.cocoa_100g_raw.round(0), if(formula.cocoa_100g_raw >=
-    100, formula.cocoa_100g_raw.round(1), if(formula.cocoa_100g_raw >= 10,
-    formula.cocoa_100g_raw.round(2), if(formula.cocoa_100g_raw >= 1,
-    formula.cocoa_100g_raw.round(3), if(formula.cocoa_100g_raw >= 0.1,
-    formula.cocoa_100g_raw.round(4), if(formula.cocoa_100g_raw >= 0.01,
-    formula.cocoa_100g_raw.round(5), if(formula.cocoa_100g_raw >= 0.001,
-    formula.cocoa_100g_raw.round(6), if(formula.cocoa_100g_raw >= 0.0001,
-    formula.cocoa_100g_raw.round(7), if(formula.cocoa_100g_raw >= 0.00001,
-    formula.cocoa_100g_raw.round(8), if(formula.cocoa_100g_raw >= 0.000001,
-    formula.cocoa_100g_raw.round(9), formula.cocoa_100g_raw)))))))))))
-  cocoa_serving: if(this["profile_70_cocoa_" + note.nutrient_property + "_serving_qualifier"],
-    this["profile_70_cocoa_" + note.nutrient_property + "_serving_qualifier"],
-    if(formula.cocoa_serving_raw >= 1000, formula.cocoa_serving_raw.round(0),
-    if(formula.cocoa_serving_raw >= 100, formula.cocoa_serving_raw.round(1),
-    if(formula.cocoa_serving_raw >= 10, formula.cocoa_serving_raw.round(2),
-    if(formula.cocoa_serving_raw >= 1, formula.cocoa_serving_raw.round(3),
-    if(formula.cocoa_serving_raw >= 0.1, formula.cocoa_serving_raw.round(4),
-    if(formula.cocoa_serving_raw >= 0.01, formula.cocoa_serving_raw.round(5),
-    if(formula.cocoa_serving_raw >= 0.001, formula.cocoa_serving_raw.round(6),
-    if(formula.cocoa_serving_raw >= 0.0001, formula.cocoa_serving_raw.round(7),
-    if(formula.cocoa_serving_raw >= 0.00001, formula.cocoa_serving_raw.round(8),
-    if(formula.cocoa_serving_raw >= 0.000001, formula.cocoa_serving_raw.round(9),
-    formula.cocoa_serving_raw)))))))))))
   serving_source: if(formula.source_label, link(formula.source_url, formula.source_label), link(this.nutrition_source, "Main source"))
-  cocoa_source: link(this.profile_70_cocoa_source, "70% cocoa label")
   per_100g_raw: this[note.nutrient_property + "_100g"]
   per_serving_explicit: this[note.nutrient_property + "_serving"]
   serving_override_stale: >-
@@ -75,8 +47,6 @@ formulas:
     formula.per_100g_raw != null && this[note.nutrient_property + "_100g_qualifier"] == null &&
     this[note.nutrient_property + "_serving_qualifier"] == null,
     formula.per_100g_raw * this.nutrition_serving_g / 100, null))
-  cocoa_100g_raw: this["profile_70_cocoa_" + note.nutrient_property + "_100g"]
-  cocoa_serving_raw: this["profile_70_cocoa_" + note.nutrient_property + "_serving"]
 properties:
   note.title:
     displayName: Nutrient
@@ -89,14 +59,6 @@ properties:
   formula.serving_source:
     displayName: Source
   formula.source:
-    displayName: Source
-  formula.cocoa_nutrient:
-    displayName: Nutrient
-  formula.cocoa_100g:
-    displayName: Per 100 g
-  formula.cocoa_serving:
-    displayName: Per reference serving
-  formula.cocoa_source:
     displayName: Source
 views:
   - type: table
@@ -128,19 +90,6 @@ views:
       - formula.nutrient
       - formula.per_100g
       - formula.source
-    sort:
-      - property: nutrient_order
-        direction: ASC
-  - type: table
-    name: 70% Cocoa
-    filters:
-      and:
-        - this.file.hasProperty("profile_70_cocoa_" + note.nutrient_property + "_100g")
-    order:
-      - formula.cocoa_nutrient
-      - formula.cocoa_100g
-      - formula.cocoa_serving
-      - formula.cocoa_source
     sort:
       - property: nutrient_order
         direction: ASC

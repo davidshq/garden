@@ -195,8 +195,6 @@ properties: carbohydrate by difference, label carbohydrate, UK-label carbohydrat
 and CoFID carbohydrate; folate DFE and total folate; vitamin A RAE and RE;
 vitamin E alpha-tocopherol and equivalents; and pantothenic acid and calcium
 D-pantothenate.
-The separate 70% cocoa chocolate formulation uses `profile_70_cocoa_` properties
-with its own source; the main Base values remain the named 85% formulation.
 
 The existing four numeric properties retain their original precision. Newly
 structured values use the precision recorded in the original tables; additional

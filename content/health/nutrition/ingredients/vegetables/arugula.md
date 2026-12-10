@@ -3,7 +3,7 @@ title: Arugula
 type: ingredient
 tags:
   - nutrition
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
   - Vegetables
@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "2710822"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2710822/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
@@ -31,62 +31,50 @@ aliases:
 smoothie_status: candidate
 carbohydrate_g_100g: 5.37
 carbohydrate_g_serving: 4.564
-sugars_g_100g:
-sugars_g_100g_qualifier: Trace (CoFID)
-sugars_g_serving:
-sugars_g_serving_qualifier: Trace (CoFID)
-sugars_g_100g_source: COFID 13-522
+sugars_g_100g: 2.05
+sugars_g_100g_source: USDA 169387
 added_sugars_g_100g: 0
 added_sugars_g_100g_source: AFCD F007712
 fat_g_serving: 0.2762
-saturated_fat_g_100g: 0.07
-saturated_fat_g_100g_source: COFID 13-522
-monounsaturated_fat_g_100g:
-monounsaturated_fat_g_100g_qualifier: Trace (CoFID)
-monounsaturated_fat_g_serving:
-monounsaturated_fat_g_serving_qualifier: Trace (CoFID)
-monounsaturated_fat_g_100g_source: COFID 13-522
-polyunsaturated_fat_g_100g: 0.21
-polyunsaturated_fat_g_100g_source: COFID 13-522
+saturated_fat_g_100g: 0.086
+saturated_fat_g_100g_source: USDA 169387
+monounsaturated_fat_g_100g: 0.049
+monounsaturated_fat_g_100g_source: USDA 169387
+polyunsaturated_fat_g_100g: 0.319
+polyunsaturated_fat_g_100g_source: USDA 169387
 cholesterol_mg_100g: 0
-cholesterol_mg_100g_source: COFID 13-522
+cholesterol_mg_100g_source: USDA 169387
 ala_g_100g: 0
 ala_g_100g_source: AFCD F007712
 epa_g_100g: 0
-epa_g_100g_source: AFCD F007712
+epa_g_100g_source: USDA 169387
 dha_g_100g: 0
-dha_g_100g_source: AFCD F007712
-vitamin_a_rae_ug_100g:
-vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving:
-vitamin_a_rae_ug_serving_qualifier: Not reported
+dha_g_100g_source: USDA 169387
+vitamin_a_rae_ug_100g: 119
+vitamin_a_rae_ug_100g_source: USDA 169387
 vitamin_c_mg_100g: 101
 vitamin_d_d2_d3_ug_100g: 0
-vitamin_d_d2_d3_ug_100g_source: AFCD F007712
-vitamin_e_alpha_tocopherol_mg_100g: 1.3
-vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F007712
-vitamin_k_phylloquinone_ug_100g:
-vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving:
-vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
-thiamin_b1_mg_100g: 0.19
-thiamin_b1_mg_100g_source: COFID 13-522
-riboflavin_b2_mg_100g: 0.18
-riboflavin_b2_mg_100g_source: COFID 13-522
-niacin_b3_mg_100g: 0.7
-niacin_b3_mg_100g_source: COFID 13-522
-pantothenic_acid_b5_mg_100g: 0.27
-pantothenic_acid_b5_mg_100g_source: AFCD F007712
-vitamin_b6_mg_100g: 0.08
-vitamin_b6_mg_100g_source: COFID 13-522
-folate_dfe_ug_100g: 164
-folate_dfe_ug_100g_source: AFCD F007712
+vitamin_d_d2_d3_ug_100g_source: USDA 169387
+vitamin_e_alpha_tocopherol_mg_100g: 0.43
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 169387
+vitamin_k_phylloquinone_ug_100g: 109
+vitamin_k_phylloquinone_ug_100g_source: USDA 169387
+thiamin_b1_mg_100g: 0.044
+thiamin_b1_mg_100g_source: USDA 169387
+riboflavin_b2_mg_100g: 0.086
+riboflavin_b2_mg_100g_source: USDA 169387
+niacin_b3_mg_100g: 0.305
+niacin_b3_mg_100g_source: USDA 169387
+pantothenic_acid_b5_mg_100g: 0.437
+pantothenic_acid_b5_mg_100g_source: USDA 169387
+vitamin_b6_mg_100g: 0.073
+vitamin_b6_mg_100g_source: USDA 169387
+folate_dfe_ug_100g: 97
+folate_dfe_ug_100g_source: USDA 169387
 vitamin_b12_ug_100g: 0
-vitamin_b12_ug_100g_source: COFID 13-522
-choline_mg_100g:
-choline_mg_100g_qualifier: Not reported
-choline_mg_serving:
-choline_mg_serving_qualifier: Not reported
+vitamin_b12_ug_100g_source: USDA 169387
+choline_mg_100g: 15.3
+choline_mg_100g_source: USDA 169387
 calcium_mg_100g: 204
 iron_mg_100g: 1.39
 iron_mg_serving: 1.181
@@ -98,8 +86,8 @@ sodium_mg_100g: 86.9
 zinc_mg_100g: 0.348
 copper_mg_100g: 0.083
 manganese_mg_100g: 0.514
-selenium_ug_100g: 2
-selenium_ug_100g_source: COFID 13-522
+selenium_ug_100g: 0.3
+selenium_ug_100g_source: USDA 169387
 iodine_ug_100g: 5
 iodine_ug_100g_source: COFID 13-522
 water_g_100g: 90.9
@@ -116,10 +104,11 @@ Serving: USDA reference amount (USDA record), **85 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-13-522], [^nutrient-gap-afcd-F007712].
+Supplementary sources: [^nutrient-gap-cofid-13-522], [^nutrient-gap-afcd-F007712], [^nutrient-gap-usda-169387].
 
 [^nutrient-gap-cofid-13-522]: [COFID 13-522](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Rocket, raw; CoFID 2021.
 [^nutrient-gap-afcd-F007712]: [AFCD F007712](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Rocket, fresh, raw; AFCD Release 3.
+[^nutrient-gap-usda-169387]: [USDA 169387](https://fdc.nal.usda.gov/food-details/169387/nutrients), Arugula, raw.
 
 ## Source comparisons
 

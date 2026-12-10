@@ -15,7 +15,7 @@ nutrition_provider: USDA
 nutrition_record_id: "1750341"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/1750341/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
@@ -33,26 +33,26 @@ carbohydrate_g_100g: 14.8
 sugars_g_100g: 11.8
 added_sugars_g_100g: 0
 added_sugars_g_100g_source: AFCD F000111
-saturated_fat_g_100g: 0
-saturated_fat_g_100g_source: AFCD F000111
-monounsaturated_fat_g_100g: 0
-monounsaturated_fat_g_100g_source: AFCD F000111
-polyunsaturated_fat_g_100g: 0
-polyunsaturated_fat_g_100g_source: AFCD F000111
+saturated_fat_g_100g: 0.028
+saturated_fat_g_100g_source: USDA 171688
+monounsaturated_fat_g_100g: 0.007
+monounsaturated_fat_g_100g_source: USDA 171688
+polyunsaturated_fat_g_100g: 0.051
+polyunsaturated_fat_g_100g_source: USDA 171688
 cholesterol_mg_100g: 0
-cholesterol_mg_100g_source: AFCD F000111
+cholesterol_mg_100g_source: USDA 171688
 ala_g_100g: 0
 ala_g_100g_source: AFCD F000111
 epa_g_100g: 0
-epa_g_100g_source: AFCD F000111
+epa_g_100g_source: USDA 171688
 dha_g_100g: 0
-dha_g_100g_source: AFCD F000111
+dha_g_100g_source: USDA 171688
 vitamin_a_rae_ug_100g: 1
 vitamin_a_rae_ug_100g_source: USDA 168204
-vitamin_c_mg_100g: 2
-vitamin_c_mg_100g_source: AFCD F000111
+vitamin_c_mg_100g: 4.6
+vitamin_c_mg_100g_source: USDA 171688
 vitamin_d_d2_d3_ug_100g: 0
-vitamin_d_d2_d3_ug_100g_source: AFCD F000111
+vitamin_d_d2_d3_ug_100g_source: USDA 171688
 vitamin_e_alpha_tocopherol_mg_100g: 0.18
 vitamin_e_alpha_tocopherol_mg_100g_source: USDA 168204
 vitamin_k_phylloquinone_ug_100g: 1.3
@@ -63,10 +63,10 @@ niacin_b3_mg_100g: 0.089
 pantothenic_acid_b5_mg_100g: 0.055
 pantothenic_acid_b5_mg_100g_source: USDA 168204
 vitamin_b6_mg_100g: 0.032
-folate_dfe_ug_100g: 59
-folate_dfe_ug_100g_source: AFCD F000111
+folate_dfe_ug_100g: 3
+folate_dfe_ug_100g_source: USDA 171688
 vitamin_b12_ug_100g: 0
-vitamin_b12_ug_100g_source: AFCD F000111
+vitamin_b12_ug_100g_source: USDA 171688
 choline_mg_100g: 3.4
 choline_mg_100g_source: USDA 168204
 calcium_mg_100g: 6.64
@@ -100,10 +100,11 @@ Serving: USDA reference amount (USDA record), **140 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F000111], [^nutrient-gap-usda-168204].
+Supplementary sources: [^nutrient-gap-afcd-F000111], [^nutrient-gap-usda-168204], [^nutrient-gap-usda-171688].
 
 [^nutrient-gap-afcd-F000111]: [AFCD F000111](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Apple, royal gala, unpeeled, raw; AFCD Release 3.
 [^nutrient-gap-usda-168204]: [USDA 168204](https://fdc.nal.usda.gov/food-details/168204/nutrients), Apples, raw, gala, with skin (Includes foods for USDA's Food Distribution Program).
+[^nutrient-gap-usda-171688]: [USDA 171688](https://fdc.nal.usda.gov/food-details/171688/nutrients), Apples, raw, with skin (Includes foods for USDA's Food Distribution Program).
 
 ## Source comparisons
 

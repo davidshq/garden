@@ -15,7 +15,7 @@ nutrition_provider: USDA
 nutrition_record_id: "746773"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/746773/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
@@ -33,24 +33,24 @@ carbohydrate_g_100g: 15.1
 sugars_g_100g: 9.69
 added_sugars_g_100g: 0
 added_sugars_g_100g_source: AFCD F006612
-saturated_fat_g_100g: 0
-saturated_fat_g_100g_source: AFCD F006612
-monounsaturated_fat_g_100g: 0
-monounsaturated_fat_g_100g_source: AFCD F006612
-polyunsaturated_fat_g_100g: 0
-polyunsaturated_fat_g_100g_source: AFCD F006612
+saturated_fat_g_100g: 0.022
+saturated_fat_g_100g_source: USDA 169118
+monounsaturated_fat_g_100g: 0.084
+monounsaturated_fat_g_100g_source: USDA 169118
+polyunsaturated_fat_g_100g: 0.094
+polyunsaturated_fat_g_100g_source: USDA 169118
 cholesterol_mg_100g: 0
-cholesterol_mg_100g_source: AFCD F006612
+cholesterol_mg_100g_source: USDA 169118
 ala_g_100g: 0
 ala_g_100g_source: AFCD F006612
 epa_g_100g: 0
-epa_g_100g_source: AFCD F006612
+epa_g_100g_source: USDA 169118
 dha_g_100g: 0
-dha_g_100g_source: AFCD F006612
+dha_g_100g_source: USDA 169118
 vitamin_a_rae_ug_100g: 1
 vitamin_c_mg_100g: 4.4
 vitamin_d_d2_d3_ug_100g: 0
-vitamin_d_d2_d3_ug_100g_source: AFCD F006612
+vitamin_d_d2_d3_ug_100g_source: USDA 169118
 vitamin_e_alpha_tocopherol_mg_100g: 0.12
 vitamin_e_alpha_tocopherol_mg_100g_source: USDA 167776
 vitamin_k_phylloquinone_ug_100g: 3.8
@@ -59,10 +59,10 @@ riboflavin_b2_mg_100g: 0.026
 niacin_b3_mg_100g: 0.164
 pantothenic_acid_b5_mg_100g: 0.042
 vitamin_b6_mg_100g: 0.026
-folate_dfe_ug_100g: 44
-folate_dfe_ug_100g_source: AFCD F006612
+folate_dfe_ug_100g: 7
+folate_dfe_ug_100g_source: USDA 169118
 vitamin_b12_ug_100g: 0
-vitamin_b12_ug_100g_source: AFCD F006612
+vitamin_b12_ug_100g_source: USDA 169118
 choline_mg_100g: 5.1
 choline_mg_100g_source: USDA 167776
 calcium_mg_100g: 8
@@ -91,10 +91,11 @@ Serving: USDA reference amount (USDA record), **140 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F006612], [^nutrient-gap-usda-167776].
+Supplementary sources: [^nutrient-gap-afcd-F006612], [^nutrient-gap-usda-167776], [^nutrient-gap-usda-169118].
 
 [^nutrient-gap-afcd-F006612]: [AFCD F006612](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Pear, William Bartlett, unpeeled, raw; AFCD Release 3.
 [^nutrient-gap-usda-167776]: [USDA 167776](https://fdc.nal.usda.gov/food-details/167776/nutrients), Pears, raw, bartlett (Includes foods for USDA's Food Distribution Program).
+[^nutrient-gap-usda-169118]: [USDA 169118](https://fdc.nal.usda.gov/food-details/169118/nutrients), Pears, raw.
 
 ## Source comparisons
 

@@ -15,7 +15,7 @@ nutrition_provider: "Pitaya Foods"
 nutrition_record_id: "manufacturer Acai Guarana label, 100 g packet"
 nutrition_dataset: "Named product label; checked December 2026"
 nutrition_source: https://www.pitayafoods.com/pages/acai-energy-smoothie-packs
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 100
 nutrition_energy_method: "Rounded manufacturer label"
 nutrition_comparison_status: single-source

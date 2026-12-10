@@ -5,7 +5,7 @@ smoothie_status: excellent
 tags:
   - nutrition
   - smoothies
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
   - Vegetables
@@ -15,7 +15,7 @@ nutrition_provider: USDA
 nutrition_record_id: "1999632"
 nutrition_dataset: Foundation; downloaded 2026-12-05
 nutrition_source: https://fdc.nal.usda.gov/food-details/1999632/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
@@ -33,53 +33,46 @@ aliases:
 energy_kcal_serving: 17.59
 protein_g_serving: 2.422
 carbohydrate_g_100g: 2.41
-sugars_g_100g:
-sugars_g_100g_qualifier: Trace (CoFID)
-sugars_g_serving:
-sugars_g_serving_qualifier: Trace (CoFID)
-sugars_g_100g_source: COFID 13-521
+sugars_g_100g: 0.42
+sugars_g_100g_source: USDA 168462
 added_sugars_g_100g: 0
 added_sugars_g_100g_source: AFCD F008749
-saturated_fat_g_100g: 0.08
-saturated_fat_g_100g_source: COFID 13-521
-monounsaturated_fat_g_100g: 0.08
-monounsaturated_fat_g_100g_source: COFID 13-521
-polyunsaturated_fat_g_100g: 0.38
-polyunsaturated_fat_g_100g_source: COFID 13-521
+saturated_fat_g_100g: 0.063
+saturated_fat_g_100g_source: USDA 168462
+monounsaturated_fat_g_100g: 0.01
+monounsaturated_fat_g_100g_source: USDA 168462
+polyunsaturated_fat_g_100g: 0.165
+polyunsaturated_fat_g_100g_source: USDA 168462
 cholesterol_mg_100g: 0
-cholesterol_mg_100g_source: COFID 13-521
+cholesterol_mg_100g_source: USDA 168462
 ala_g_100g: 0
 ala_g_100g_source: AFCD F008749
 epa_g_100g: 0
-epa_g_100g_source: AFCD F008749
+epa_g_100g_source: USDA 168462
 dha_g_100g: 0
-dha_g_100g_source: AFCD F008749
+dha_g_100g_source: USDA 168462
 vitamin_a_rae_ug_100g: 283
 vitamin_c_mg_100g: 26.5
 vitamin_c_mg_serving: 22.52
 vitamin_d_d2_d3_ug_100g: 0
-vitamin_d_d2_d3_ug_100g_source: AFCD F008749
-vitamin_e_alpha_tocopherol_mg_100g: 1.9
-vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F008749
-vitamin_k_phylloquinone_ug_100g:
-vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving:
-vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+vitamin_d_d2_d3_ug_100g_source: USDA 168462
+vitamin_e_alpha_tocopherol_mg_100g: 2.03
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 168462
+vitamin_k_phylloquinone_ug_100g: 483
+vitamin_k_phylloquinone_ug_100g_source: USDA 168462
 thiamin_b1_mg_100g: 0.077
 riboflavin_b2_mg_100g: 0.194
 niacin_b3_mg_100g: 0.551
 niacin_b3_mg_serving: 0.4683
-pantothenic_acid_b5_mg_100g: 0.1
-pantothenic_acid_b5_mg_100g_source: AFCD F008749
+pantothenic_acid_b5_mg_100g: 0.065
+pantothenic_acid_b5_mg_100g_source: USDA 168462
 vitamin_b6_mg_100g: 0.195
-folate_dfe_ug_100g: 158
-folate_dfe_ug_100g_source: AFCD F008749
+folate_dfe_ug_100g: 194
+folate_dfe_ug_100g_source: USDA 168462
 vitamin_b12_ug_100g: 0
-vitamin_b12_ug_100g_source: COFID 13-521
-choline_mg_100g:
-choline_mg_100g_qualifier: Not reported
-choline_mg_serving:
-choline_mg_serving_qualifier: Not reported
+vitamin_b12_ug_100g_source: USDA 168462
+choline_mg_100g: 19.3
+choline_mg_100g_source: USDA 168462
 calcium_mg_100g: 68.4
 iron_mg_100g: 1.26
 magnesium_mg_100g: 92.9
@@ -146,10 +139,10 @@ Source: [USDA FoodData Central 1999632](https://fdc.nal.usda.gov/food-details/19
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-13-521], [^nutrient-gap-afcd-F008749].
+Supplementary sources: [^nutrient-gap-afcd-F008749], [^nutrient-gap-usda-168462].
 
-[^nutrient-gap-cofid-13-521]: [COFID 13-521](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Spinach, baby, raw; CoFID 2021.
 [^nutrient-gap-afcd-F008749]: [AFCD F008749](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Spinach, baby, fresh, raw; AFCD Release 3.
+[^nutrient-gap-usda-168462]: [USDA 168462](https://fdc.nal.usda.gov/food-details/168462/nutrients), Spinach, raw.
 
 ## Source comparisons
 

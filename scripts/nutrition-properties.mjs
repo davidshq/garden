@@ -120,6 +120,7 @@ export const retiredProperties = [
   /^(?:profile_.+_)?nutrition_(table_basis|serving_description)$/,
   /^energy_kcal_label$/,
   /^energy_atwater_general_kcal/,
+  /^profile_70_cocoa_/,
 ]
 export const retiredSections =
   /^## (Nutrition evidence review|Current protocol review|AFCD follow-up|Source comparisons and disagreements)\b/m
@@ -238,7 +239,6 @@ export function check() {
     for (const [, viewName] of embeds) {
       const view = base.views.find((view) => view.name === viewName)
       assert(view, `${file}: unknown embedded view ${viewName}`)
-      const prefix = viewName === "70% Cocoa" ? "profile_70_cocoa_" : ""
       const servingOnly = viewName === "Serving Only"
       const rowBasis = servingOnly ? "_serving" : "_100g"
       if (servingOnly) {
@@ -249,7 +249,7 @@ export function check() {
       }
       let tableRows = 0
       for (const definition of definitions) {
-        const id = prefix + definition.nutrient_property
+        const id = definition.nutrient_property
         const context = {
           note: definition,
           file: {
@@ -269,8 +269,6 @@ export function check() {
           "per_serving_explicit",
           "serving_override_stale",
           "per_serving_raw",
-          "cocoa_100g_raw",
-          "cocoa_serving_raw",
         ]) {
           context.formula[name] = evaluate(base.formulas[name], context)
         }
@@ -287,7 +285,6 @@ export function check() {
           knownKeys.add(key)
           const derived =
             !Object.hasOwn(actual, key) &&
-            !prefix &&
             !servingOnly &&
             basis === "_serving" &&
             actual.nutrition_calculate_servings === true &&
@@ -315,13 +312,7 @@ export function check() {
             )
             assert.equal(qualifier, undefined, `${file}: stale qualifier ${key}`)
           }
-          const formula = prefix
-            ? basis === "_100g"
-              ? "cocoa_100g"
-              : "cocoa_serving"
-            : basis === "_100g"
-              ? "per_100g"
-              : "per_serving"
+          const formula = basis === "_100g" ? "per_100g" : "per_serving"
           assert.deepEqual(
             evaluate(base.formulas[formula], context),
             qualifier ?? displayValue(value),
@@ -329,24 +320,19 @@ export function check() {
           )
           cells++
         }
-        const label = evaluate(base.formulas[prefix ? "cocoa_nutrient" : "nutrient"], context)
+        const label = evaluate(base.formulas.nutrient, context)
         assert.equal(label, actual[id + "_label"] ?? definition.title)
         const sourceKey = id + rowBasis + "_source"
-        let expectedUrl = actual[prefix ? prefix + "source" : "nutrition_source"]
+        let expectedUrl = actual.nutrition_source
         if (Object.hasOwn(actual, sourceKey)) {
           const label = actual[sourceKey]
           assert(label, `${file}: blank supplementary source`)
           expectedUrl = supplementarySourceUrl(label)
           assert(expectedUrl, `${file}: unrecognized supplementary source ${label}`)
         }
-        if (!prefix) {
-          context.formula.source_label = evaluate(base.formulas.source_label, context)
-          context.formula.source_url = evaluate(base.formulas.source_url, context)
-        }
-        const source = evaluate(
-          base.formulas[prefix ? "cocoa_source" : servingOnly ? "serving_source" : "source"],
-          context,
-        )
+        context.formula.source_label = evaluate(base.formulas.source_label, context)
+        context.formula.source_url = evaluate(base.formulas.source_url, context)
+        const source = evaluate(base.formulas[servingOnly ? "serving_source" : "source"], context)
         assert(!isErrorValue(source), `${file}: source formula error`)
         assert.equal(source.url, expectedUrl, `${file}: source link ${sourceKey}`)
       }

@@ -15,7 +15,7 @@ nutrition_provider: USDA
 nutrition_record_id: "2258587"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2258587/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
@@ -46,17 +46,17 @@ cholesterol_mg_100g_source: USDA 168568
 ala_g_100g: 0
 ala_g_100g_source: AFCD F002266
 epa_g_100g: 0
-epa_g_100g_source: AFCD F002266
+epa_g_100g_source: USDA 170393
 dha_g_100g: 0
-dha_g_100g_source: AFCD F002266
+dha_g_100g_source: USDA 170393
 vitamin_a_rae_ug_100g: 690
 vitamin_a_rae_ug_100g_source: USDA 168568
 vitamin_c_mg_100g: 2.6
 vitamin_c_mg_100g_source: USDA 168568
 vitamin_d_d2_d3_ug_100g: 0
 vitamin_d_d2_d3_ug_100g_source: USDA 168568
-vitamin_e_alpha_tocopherol_mg_100g: 0
-vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F002266
+vitamin_e_alpha_tocopherol_mg_100g: 0.66
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 170393
 vitamin_k_phylloquinone_ug_100g: 9.4
 vitamin_k_phylloquinone_ug_100g_source: USDA 168568
 thiamin_b1_mg_100g: 0.044
@@ -111,10 +111,11 @@ Serving: USDA reference amount (USDA record), **85 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-168568], [^nutrient-gap-afcd-F002266].
+Supplementary sources: [^nutrient-gap-usda-168568], [^nutrient-gap-afcd-F002266], [^nutrient-gap-usda-170393].
 
 [^nutrient-gap-usda-168568]: [USDA 168568](https://fdc.nal.usda.gov/food-details/168568/nutrients), Carrots, baby, raw.
 [^nutrient-gap-afcd-F002266]: [AFCD F002266](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Carrot, baby, peeled, fresh, raw; AFCD Release 3.
+[^nutrient-gap-usda-170393]: [USDA 170393](https://fdc.nal.usda.gov/food-details/170393/nutrients), Carrots, raw.
 
 ## Source comparisons
 

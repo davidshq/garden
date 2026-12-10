@@ -10,7 +10,7 @@ nutrition_provider: USDA
 nutrition_record_id: "172475"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/172475/nutrients
-nutrition_checked_on: 2026-12-06
+nutrition_checked_on: 2026-12-09
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_serving_g: 126
 nutrition_serving_override_g: 126
@@ -26,10 +26,8 @@ energy_kcal_serving: 181.44
 protein_g_serving: 21.798
 carbohydrate_g_100g: 2.78
 carbohydrate_g_serving: 3.5028
-sugars_g_100g:
-sugars_g_100g_qualifier: Not reported
-sugars_g_serving:
-sugars_g_serving_qualifier: Not reported
+sugars_g_100g: 0.62
+sugars_g_100g_source: USDA 172476
 added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
 added_sugars_g_serving:
@@ -46,28 +44,20 @@ ala_g_100g:
 ala_g_100g_qualifier: Not reported
 ala_g_serving:
 ala_g_serving_qualifier: Not reported
-epa_g_100g:
-epa_g_100g_qualifier: Not reported
-epa_g_serving:
-epa_g_serving_qualifier: Not reported
-dha_g_100g:
-dha_g_100g_qualifier: Not reported
-dha_g_serving:
-dha_g_serving_qualifier: Not reported
+epa_g_100g: 0
+epa_g_100g_source: USDA 172476
+dha_g_100g: 0
+dha_g_100g_source: USDA 172476
 vitamin_a_rae_ug_100g:
 vitamin_a_rae_ug_100g_qualifier: Not reported
 vitamin_a_rae_ug_serving:
 vitamin_a_rae_ug_serving_qualifier: Not reported
 vitamin_c_mg_100g: 0.2
 vitamin_d_d2_d3_ug_100g: 0
-vitamin_e_alpha_tocopherol_mg_100g:
-vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_serving:
-vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
-vitamin_k_phylloquinone_ug_100g:
-vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving:
-vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_100g: 0.01
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 172476
+vitamin_k_phylloquinone_ug_100g: 2.4
+vitamin_k_phylloquinone_ug_100g_source: USDA 172476
 thiamin_b1_mg_100g: 0.158
 thiamin_b1_mg_serving: 0.19908
 riboflavin_b2_mg_100g: 0.102
@@ -80,10 +70,8 @@ vitamin_b6_mg_100g: 0.092
 vitamin_b6_mg_serving: 0.11592
 folate_dfe_ug_100g: 29
 vitamin_b12_ug_100g: 0
-choline_mg_100g:
-choline_mg_100g_qualifier: Not reported
-choline_mg_serving:
-choline_mg_serving_qualifier: Not reported
+choline_mg_100g: 28.8
+choline_mg_100g_source: USDA 172476
 calcium_mg_100g: 683
 calcium_mg_serving: 860.58
 iron_mg_100g: 2.66
@@ -121,6 +109,10 @@ Firm tofu prepared with calcium sulfate. Calcium content depends on coagulant an
 [USDA FoodData Central 172475](https://fdc.nal.usda.gov/food-details/172475/nutrients), **Tofu, raw, firm, prepared with calcium sulfate**, SR Legacy; April 2018; record published 4/1/2019. Downloaded database checked December 6, 2026.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-172476].
+
+[^nutrient-gap-usda-172476]: [USDA 172476](https://fdc.nal.usda.gov/food-details/172476/nutrients), Tofu, raw, regular, prepared with calcium sulfate.
 
 ## Recorded AIP assessment
 

@@ -5,7 +5,7 @@ tags:
   - nutrition
 aip_food_groups:
   - Seeds
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: Beverages, coffee, brewed, prepared with tap water
@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "171890"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/171890/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 237
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
@@ -27,10 +27,8 @@ aip_core_status: reintroduction - 2
 aip_modified_status: allowed
 carbohydrate_g_100g: 0
 sugars_g_100g: 0
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F003065
 saturated_fat_g_100g: 0.002
 monounsaturated_fat_g_100g: 0.015
 polyunsaturated_fat_g_100g: 0.001
@@ -80,9 +78,10 @@ Serving: 1 cup (8 fl oz), **237 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-17-833].
+Supplementary sources: [^nutrient-gap-cofid-17-833], [^nutrient-gap-afcd-F003065].
 
 [^nutrient-gap-cofid-17-833]: [COFID 17-833](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Coffee, infusion, average; CoFID 2021.
+[^nutrient-gap-afcd-F003065]: [AFCD F003065](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Coffee, long black, from ground coffee beans; AFCD Release 3.
 
 ## Source comparisons
 

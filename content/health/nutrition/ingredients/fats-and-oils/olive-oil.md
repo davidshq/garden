@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "171413"
 nutrition_dataset: SR Legacy; downloaded 2026-12-05
 nutrition_source: https://fdc.nal.usda.gov/food-details/171413/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 13.5
 nutrition_serving_override_g: 13.5
 nutrition_calculate_servings: true
@@ -38,8 +38,8 @@ monounsaturated_fat_g_100g: 73
 polyunsaturated_fat_g_100g: 10.5
 polyunsaturated_fat_g_serving: 1.417
 cholesterol_mg_100g: 0
-ala_g_100g: 0.53
-ala_g_100g_source: AFCD F006177
+ala_g_100g: 0.651
+ala_g_100g_source: USDA 748608
 epa_g_100g: 0
 dha_g_100g: 0
 vitamin_a_rae_ug_100g: 0
@@ -81,10 +81,11 @@ Source: [USDA FoodData Central 171413](https://fdc.nal.usda.gov/food-details/171
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F006177], [^nutrient-gap-cofid-17-038].
+Supplementary sources: [^nutrient-gap-afcd-F006177], [^nutrient-gap-cofid-17-038], [^nutrient-gap-usda-748608].
 
 [^nutrient-gap-afcd-F006177]: [AFCD F006177](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Oil, olive; AFCD Release 3.
 [^nutrient-gap-cofid-17-038]: [COFID 17-038](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Oil, olive; CoFID 2021.
+[^nutrient-gap-usda-748608]: [USDA 748608](https://fdc.nal.usda.gov/food-details/748608/nutrients), Oil, olive, extra virgin.
 
 ## Source comparisons
 

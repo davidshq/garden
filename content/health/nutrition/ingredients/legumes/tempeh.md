@@ -10,7 +10,7 @@ nutrition_provider: USDA
 nutrition_record_id: "174272"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/174272/nutrients
-nutrition_checked_on: 2026-12-06
+nutrition_checked_on: 2026-12-09
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_serving_g: 166
 nutrition_serving_override_g: 166

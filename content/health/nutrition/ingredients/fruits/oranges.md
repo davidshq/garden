@@ -15,7 +15,7 @@ nutrition_provider: USDA
 nutrition_record_id: "746771"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/746771/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
@@ -45,9 +45,9 @@ cholesterol_mg_100g_source: USDA 169917
 ala_g_100g: 0
 ala_g_100g_source: AFCD F006276
 epa_g_100g: 0
-epa_g_100g_source: AFCD F006276
+epa_g_100g_source: USDA 169918
 dha_g_100g: 0
-dha_g_100g_source: AFCD F006276
+dha_g_100g_source: USDA 169918
 vitamin_a_rae_ug_100g: 12
 vitamin_a_rae_ug_100g_source: USDA 169917
 vitamin_c_mg_100g: 59.1
@@ -93,11 +93,12 @@ Serving: USDA reference amount (USDA record), **140 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F006276], [^nutrient-gap-usda-169917], [^nutrient-gap-cofid-14-327].
+Supplementary sources: [^nutrient-gap-afcd-F006276], [^nutrient-gap-usda-169917], [^nutrient-gap-cofid-14-327], [^nutrient-gap-usda-169918].
 
 [^nutrient-gap-afcd-F006276]: [AFCD F006276](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Orange, navel, peeled, raw; AFCD Release 3.
 [^nutrient-gap-usda-169917]: [USDA 169917](https://fdc.nal.usda.gov/food-details/169917/nutrients), Oranges, raw, navels (Includes foods for USDA's Food Distribution Program).
 [^nutrient-gap-cofid-14-327]: [COFID 14-327](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Oranges, flesh only; CoFID 2021.
+[^nutrient-gap-usda-169918]: [USDA 169918](https://fdc.nal.usda.gov/food-details/169918/nutrients), Oranges, raw, Florida.
 
 ## Source comparisons
 

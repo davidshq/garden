@@ -13,7 +13,7 @@ nutrition_provider: Vital Proteins
 nutrition_record_id: NIH DSLD 309503 label reference
 nutrition_dataset: Manufacturer label; label date unverified
 nutrition_source: https://dsld.od.nih.gov/label/309503
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 20
 nutrition_comparison_status: single-source
 energy_kcal_100g: 350

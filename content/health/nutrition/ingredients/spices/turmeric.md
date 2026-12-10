@@ -5,7 +5,7 @@ smoothie_status: excellent
 tags:
   - nutrition
   - smoothies
-nutrient_status: needs-review
+nutrient_status: partial
 aip_review_status: reviewed
 aip_food_groups:
   - Herbs & Spices
@@ -15,7 +15,7 @@ nutrition_provider: USDA
 nutrition_record_id: "172231"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/172231/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 3
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved

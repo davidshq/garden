@@ -2,7 +2,7 @@
 title: Escarole
 type: ingredient
 aip_review_status: reviewed
-nutrient_status: needs-review
+nutrient_status: partial
 nutrition_comparison_status: pending
 nutrition_basis_g: 100
 nutrition_form: Endive, raw
@@ -10,7 +10,7 @@ nutrition_provider: USDA
 nutrition_record_id: "168412"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/168412/nutrients
-nutrition_checked_on: 2026-12-06
+nutrition_checked_on: 2026-12-09
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_serving_g: 50
 nutrition_calculate_servings: true

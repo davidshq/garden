@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "169414"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/169414/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 2.5
 nutrition_serving_override_g: 2.5
 nutrition_calculate_servings: true

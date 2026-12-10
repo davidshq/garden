@@ -15,7 +15,7 @@ nutrition_provider: "Pitaya Foods"
 nutrition_record_id: "UPC 853687004201; REF 200-062822-00"
 nutrition_dataset: "Named product label; checked December 2026"
 nutrition_source: https://www.pitayafoods.com/products/organic-dragon-fruit-snack-sized-pieces
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 140
 nutrition_energy_method: "Rounded manufacturer label"
 nutrition_comparison_status: single-source
@@ -42,114 +42,95 @@ added_sugars_g_serving_qualifier: Not reported
 fat_g_serving: 0.5
 saturated_fat_g_100g: 0
 saturated_fat_g_serving: 0
-monounsaturated_fat_g_100g:
-monounsaturated_fat_g_100g_qualifier: Not reported
-monounsaturated_fat_g_serving:
-monounsaturated_fat_g_serving_qualifier: Not reported
-polyunsaturated_fat_g_100g:
-polyunsaturated_fat_g_100g_qualifier: Not reported
-polyunsaturated_fat_g_serving:
-polyunsaturated_fat_g_serving_qualifier: Not reported
+monounsaturated_fat_g_100g: 0.02
+monounsaturated_fat_g_100g_source: USDA 2709234
+monounsaturated_fat_g_serving: 0.028
+polyunsaturated_fat_g_100g: 0.053
+polyunsaturated_fat_g_100g_source: USDA 2709234
+polyunsaturated_fat_g_serving: 0.0742
 cholesterol_mg_100g: 0
 cholesterol_mg_serving: 0
 ala_g_100g:
 ala_g_100g_qualifier: Not reported
 ala_g_serving:
 ala_g_serving_qualifier: Not reported
-epa_g_100g:
-epa_g_100g_qualifier: Not reported
-epa_g_serving:
-epa_g_serving_qualifier: Not reported
-dha_g_100g:
-dha_g_100g_qualifier: Not reported
-dha_g_serving:
-dha_g_serving_qualifier: Not reported
-vitamin_a_rae_ug_100g:
-vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving:
-vitamin_a_rae_ug_serving_qualifier: Not reported
+epa_g_100g: 0
+epa_g_100g_source: USDA 2709234
+epa_g_serving: 0
+dha_g_100g: 0
+dha_g_100g_source: USDA 2709234
+dha_g_serving: 0
+vitamin_a_rae_ug_100g: 5
+vitamin_a_rae_ug_100g_source: USDA 2709234
+vitamin_a_rae_ug_serving: 7
 vitamin_c_mg_100g: 6.429
 vitamin_c_mg_serving: 9
 vitamin_d_d2_d3_ug_100g: 0
 vitamin_d_d2_d3_ug_serving: 0
-vitamin_e_alpha_tocopherol_mg_100g:
-vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_serving:
-vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
-vitamin_k_phylloquinone_ug_100g:
-vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving:
-vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
-thiamin_b1_mg_100g:
-thiamin_b1_mg_100g_qualifier: Not reported
-thiamin_b1_mg_serving:
-thiamin_b1_mg_serving_qualifier: Not reported
-riboflavin_b2_mg_100g:
-riboflavin_b2_mg_100g_qualifier: Not reported
-riboflavin_b2_mg_serving:
-riboflavin_b2_mg_serving_qualifier: Not reported
-niacin_b3_mg_100g:
-niacin_b3_mg_100g_qualifier: Not reported
-niacin_b3_mg_serving:
-niacin_b3_mg_serving_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_100g: 0.18
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 2709234
+vitamin_e_alpha_tocopherol_mg_serving: 0.252
+vitamin_k_phylloquinone_ug_100g: 3.8
+vitamin_k_phylloquinone_ug_100g_source: USDA 2709234
+vitamin_k_phylloquinone_ug_serving: 5.32
+thiamin_b1_mg_100g: 0.05
+thiamin_b1_mg_100g_source: USDA 2709234
+thiamin_b1_mg_serving: 0.07
+riboflavin_b2_mg_100g: 0.026
+riboflavin_b2_mg_100g_source: USDA 2709234
+riboflavin_b2_mg_serving: 0.0364
+niacin_b3_mg_100g: 0.356
+niacin_b3_mg_100g_source: USDA 2709234
+niacin_b3_mg_serving: 0.4984
 pantothenic_acid_b5_mg_100g:
 pantothenic_acid_b5_mg_100g_qualifier: Not reported
 pantothenic_acid_b5_mg_serving:
 pantothenic_acid_b5_mg_serving_qualifier: Not reported
-vitamin_b6_mg_100g:
-vitamin_b6_mg_100g_qualifier: Not reported
-vitamin_b6_mg_serving:
-vitamin_b6_mg_serving_qualifier: Not reported
-folate_dfe_ug_100g:
-folate_dfe_ug_100g_qualifier: Not reported
-folate_dfe_ug_serving:
-folate_dfe_ug_serving_qualifier: Not reported
-vitamin_b12_ug_100g:
-vitamin_b12_ug_100g_qualifier: Not reported
-vitamin_b12_ug_serving:
-vitamin_b12_ug_serving_qualifier: Not reported
-choline_mg_100g:
-choline_mg_100g_qualifier: Not reported
-choline_mg_serving:
-choline_mg_serving_qualifier: Not reported
+vitamin_b6_mg_100g: 0.101
+vitamin_b6_mg_100g_source: USDA 2709234
+vitamin_b6_mg_serving: 0.1414
+folate_dfe_ug_100g: 11
+folate_dfe_ug_100g_source: USDA 2709234
+folate_dfe_ug_serving: 15.4
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 2709234
+vitamin_b12_ug_serving: 0
+choline_mg_100g: 6.8
+choline_mg_100g_source: USDA 2709234
+choline_mg_serving: 9.52
 calcium_mg_100g: 2.143
 calcium_mg_serving: 3
 iron_mg_100g: 0.7143
 iron_mg_serving: 1
 magnesium_mg_100g: 21.43
 magnesium_mg_serving: 30
-phosphorus_mg_100g:
-phosphorus_mg_100g_qualifier: Not reported
-phosphorus_mg_serving:
-phosphorus_mg_serving_qualifier: Not reported
+phosphorus_mg_100g: 18
+phosphorus_mg_100g_source: USDA 2709234
+phosphorus_mg_serving: 25.2
 potassium_mg_100g: 185.7
 potassium_mg_serving: 260
 sodium_mg_100g: 0.7143
 sodium_mg_serving: 1
-zinc_mg_100g:
-zinc_mg_100g_qualifier: Not reported
-zinc_mg_serving:
-zinc_mg_serving_qualifier: Not reported
-copper_mg_100g:
-copper_mg_100g_qualifier: Not reported
-copper_mg_serving:
-copper_mg_serving_qualifier: Not reported
+zinc_mg_100g: 0.09
+zinc_mg_100g_source: USDA 2709234
+zinc_mg_serving: 0.126
+copper_mg_100g: 0.061
+copper_mg_100g_source: USDA 2709234
+copper_mg_serving: 0.0854
 manganese_mg_100g:
 manganese_mg_100g_qualifier: Not reported
 manganese_mg_serving:
 manganese_mg_serving_qualifier: Not reported
-selenium_ug_100g:
-selenium_ug_100g_qualifier: Not reported
-selenium_ug_serving:
-selenium_ug_serving_qualifier: Not reported
+selenium_ug_100g: 0.2
+selenium_ug_100g_source: USDA 2709234
+selenium_ug_serving: 0.28
 iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
-water_g_100g:
-water_g_100g_qualifier: Not reported
-water_g_serving:
-water_g_serving_qualifier: Not reported
+water_g_100g: 82.4
+water_g_100g_source: USDA 2709234
+water_g_serving: 115.4
 ---
 
 ## Product prices
@@ -169,3 +150,7 @@ Source: [Pitaya Foods](https://www.pitayafoods.com/products/organic-dragon-fruit
 Serving mass: **140 g**, as declared in this reference. Label zeros and qualifiers are retained. Per-100-g values are calculated from rounded label amounts and are not an analytical assay; `Not reported` is not zero. Carbohydrate is shown as declared on the label without assuming a by-difference definition. The reference serving is not a recommendation to consume it.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-2709234].
+
+[^nutrient-gap-usda-2709234]: [USDA 2709234](https://fdc.nal.usda.gov/food-details/2709234/nutrients), Dragon fruit.

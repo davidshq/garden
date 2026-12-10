@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "168191"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/168191/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 24
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
@@ -34,41 +34,27 @@ added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
 added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
-saturated_fat_g_100g:
-saturated_fat_g_100g_qualifier: Not reported
-saturated_fat_g_serving:
-saturated_fat_g_serving_qualifier: Not reported
-monounsaturated_fat_g_100g:
-monounsaturated_fat_g_100g_qualifier: Not reported
-monounsaturated_fat_g_serving:
-monounsaturated_fat_g_serving_qualifier: Not reported
-polyunsaturated_fat_g_100g:
-polyunsaturated_fat_g_100g_qualifier: Not reported
-polyunsaturated_fat_g_serving:
-polyunsaturated_fat_g_serving_qualifier: Not reported
-cholesterol_mg_100g:
-cholesterol_mg_100g_qualifier: Not reported
-cholesterol_mg_serving:
-cholesterol_mg_serving_qualifier: Not reported
+saturated_fat_g_100g: 0.032
+saturated_fat_g_100g_source: USDA 171726
+monounsaturated_fat_g_100g: 0.036
+monounsaturated_fat_g_100g_source: USDA 171726
+polyunsaturated_fat_g_100g: 0.019
+polyunsaturated_fat_g_100g_source: USDA 171726
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 171726
 ala_g_100g:
 ala_g_100g_qualifier: Not reported
 ala_g_serving:
 ala_g_serving_qualifier: Not reported
-epa_g_100g:
-epa_g_100g_qualifier: Not reported
-epa_g_serving:
-epa_g_serving_qualifier: Not reported
-dha_g_100g:
-dha_g_100g_qualifier: Not reported
-dha_g_serving:
-dha_g_serving_qualifier: Not reported
+epa_g_100g: 0
+epa_g_100g_source: USDA 171726
+dha_g_100g: 0
+dha_g_100g_source: USDA 171726
 vitamin_a_rae_ug_100g: 7
 vitamin_c_mg_100g: 0
 vitamin_d_d2_d3_ug_100g: 0
-vitamin_e_alpha_tocopherol_mg_100g:
-vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_serving:
-vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
+vitamin_e_alpha_tocopherol_mg_100g: 0.05
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 171726
 vitamin_k_phylloquinone_ug_100g: 2.7
 thiamin_b1_mg_100g: 0.05
 riboflavin_b2_mg_100g: 0.06
@@ -76,10 +62,8 @@ niacin_b3_mg_100g: 1.61
 pantothenic_acid_b5_mg_100g: 0.805
 vitamin_b6_mg_100g: 0.249
 folate_dfe_ug_100g: 15
-vitamin_b12_ug_100g:
-vitamin_b12_ug_100g_qualifier: Not reported
-vitamin_b12_ug_serving:
-vitamin_b12_ug_serving_qualifier: Not reported
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 171726
 choline_mg_100g: 9.9
 calcium_mg_100g: 64
 iron_mg_100g: 0.9
@@ -90,10 +74,8 @@ sodium_mg_100g: 1
 zinc_mg_100g: 0.44
 copper_mg_100g: 0.362
 manganese_mg_100g: 0.296
-selenium_ug_100g:
-selenium_ug_100g_qualifier: Not reported
-selenium_ug_serving:
-selenium_ug_serving_qualifier: Not reported
+selenium_ug_100g: 3
+selenium_ug_100g_source: USDA 171726
 iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
@@ -110,6 +92,10 @@ Source: [USDA 168191](https://fdc.nal.usda.gov/food-details/168191/nutrients), S
 Serving: 1 date, pitted, **24 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-171726].
+
+[^nutrient-gap-usda-171726]: [USDA 171726](https://fdc.nal.usda.gov/food-details/171726/nutrients), Dates, deglet noor.
 
 ## Source comparisons
 

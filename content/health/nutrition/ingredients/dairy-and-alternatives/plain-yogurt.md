@@ -4,8 +4,6 @@ type: ingredient
 aip_food_groups:
   - Dairy
 aip_review_status: reviewed
-nutrient_status: pending
-nutrition_comparison_status: pending
 tags:
   - nutrition
 aliases:
@@ -15,13 +13,100 @@ aip_core_status: reintroduction - 3
 aip_reviewed_on: 2026-12-07
 aip_modified_status: reintroduction - 1
 smoothie_status: deferred
+nutrient_status: partial
+nutrition_basis_g: 100
+nutrition_form: Yogurt, plain, nonfat
+nutrition_provider: USDA
+nutrition_record_id: "2647437"
+nutrition_dataset: Foundation; October 2026
+nutrition_source: https://fdc.nal.usda.gov/food-details/2647437/nutrients
+nutrition_checked_on: 2026-12-09
+nutrition_serving_g: 170
+nutrition_calculate_servings: true
+nutrition_comparison_status: single-source
+nutrition_energy_method: Atwater specific factors
+energy_kcal_100g: 50.1
+protein_g_100g: 4.23
+carbohydrate_g_100g: 8.08
+fiber_g_100g: 0
+fiber_g_100g_source: USDA 170887
+sugars_g_100g: 7.68
+sugars_g_100g_source: USDA 170887
+added_sugars_g_100g:
+added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_serving:
+added_sugars_g_serving_qualifier: Not reported
+fat_g_100g: 0.087
+saturated_fat_g_100g: 0.116
+saturated_fat_g_100g_source: USDA 170887
+monounsaturated_fat_g_100g: 0.049
+monounsaturated_fat_g_100g_source: USDA 170887
+polyunsaturated_fat_g_100g: 0.005
+polyunsaturated_fat_g_100g_source: USDA 170887
+cholesterol_mg_100g: 3.38
+ala_g_100g:
+ala_g_100g_qualifier: Not reported
+ala_g_serving:
+ala_g_serving_qualifier: Not reported
+epa_g_100g: 0
+epa_g_100g_source: USDA 170887
+dha_g_100g: 0
+dha_g_100g_source: USDA 170887
+vitamin_a_rae_ug_100g: 2
+vitamin_a_rae_ug_100g_source: USDA 170887
+vitamin_c_mg_100g: 0.9
+vitamin_c_mg_100g_source: USDA 170887
+vitamin_d_d2_d3_ug_100g: 0.217
+vitamin_e_alpha_tocopherol_mg_100g: 0
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 170887
+vitamin_k_phylloquinone_ug_100g: 0.2
+vitamin_k_phylloquinone_ug_100g_source: USDA 170887
+thiamin_b1_mg_100g: 0.048
+thiamin_b1_mg_100g_source: USDA 170887
+riboflavin_b2_mg_100g: 0.234
+riboflavin_b2_mg_100g_source: USDA 170887
+niacin_b3_mg_100g: 0.124
+niacin_b3_mg_100g_source: USDA 170887
+pantothenic_acid_b5_mg_100g: 0.641
+pantothenic_acid_b5_mg_100g_source: USDA 170887
+vitamin_b6_mg_100g: 0.053
+vitamin_b6_mg_100g_source: USDA 170887
+folate_dfe_ug_100g: 12
+folate_dfe_ug_100g_source: USDA 170887
+vitamin_b12_ug_100g: 0.61
+vitamin_b12_ug_100g_source: USDA 170887
+choline_mg_100g: 15.2
+choline_mg_100g_source: USDA 170887
+calcium_mg_100g: 167
+iron_mg_100g: 0
+magnesium_mg_100g: 15.2
+phosphorus_mg_100g: 127
+potassium_mg_100g: 210
+sodium_mg_100g: 51.5
+zinc_mg_100g: 0.599
+copper_mg_100g: 0
+manganese_mg_100g: 0
+selenium_ug_100g: 3.6
+selenium_ug_100g_source: USDA 170887
+iodine_ug_100g: 58.7
+water_g_100g: 86.6
 ---
 
 Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Plain yogurt (fat-free or low-fat, no added sugar)**.
 
 ## Nutrients
 
-An exact food/form and sourced nutrient profile have not yet been selected.
+Reference profile: **Yogurt, plain, nonfat**. Plain nonfat yogurt with no added sugar, matching the Fuhrman entry for fat-free or low-fat plain yogurt. Greek and whole-milk yogurts are separate profiles.
+
+Source: [USDA FoodData Central 2647437](https://fdc.nal.usda.gov/food-details/2647437/nutrients), Foundation; October 2026; record published 10/26/2023; checked December 9, 2026.
+
+Serving: USDA reference amount (RACC, USDA record), **170 g**.
+
+![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-170887].
+
+[^nutrient-gap-usda-170887]: [USDA 170887](https://fdc.nal.usda.gov/food-details/170887/nutrients), Yogurt, plain, skim milk.
 
 ## Recorded AIP assessment
 

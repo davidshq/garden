@@ -3,7 +3,7 @@ title: Watermelon
 type: ingredient
 tags:
   - nutrition
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
   - Fruits
@@ -13,74 +13,68 @@ nutrition_provider: USDA
 nutrition_record_id: "2747675"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2747675/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 100
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 protein_g_100g: 0.871
-nutrition_energy_method: Supplementary COFID 14-296; CoFID calculation
+nutrition_energy_method: Supplementary USDA 167765; USDA reported energy; calculation method not specified
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
-energy_kcal_100g: 31
-energy_kcal_100g_source: COFID 14-296
+energy_kcal_100g: 30
+energy_kcal_100g_source: USDA 167765
 fiber_g_100g: 0.4
-fiber_g_100g_source: AFCD F005520
-fat_g_100g: 0.3
-fat_g_100g_source: COFID 14-296
+fiber_g_100g_source: USDA 167765
+fat_g_100g: 0.15
+fat_g_100g_source: USDA 167765
 aliases:
   - health/nutrition/ingredients/watermelon
 smoothie_status: candidate
-carbohydrate_g_100g:
-carbohydrate_g_100g_qualifier: Not reported
-carbohydrate_g_serving:
-carbohydrate_g_serving_qualifier: Not reported
+carbohydrate_g_100g: 7.55
+carbohydrate_g_100g_source: USDA 167765
 sugars_g_100g: 7.2
 added_sugars_g_100g: 0
 added_sugars_g_100g_source: AFCD F005520
-saturated_fat_g_100g: 0.1
-saturated_fat_g_100g_source: COFID 14-296
-monounsaturated_fat_g_100g: 0.1
-monounsaturated_fat_g_100g_source: COFID 14-296
-polyunsaturated_fat_g_100g: 0.1
-polyunsaturated_fat_g_100g_source: COFID 14-296
+saturated_fat_g_100g: 0.016
+saturated_fat_g_100g_source: USDA 167765
+monounsaturated_fat_g_100g: 0.037
+monounsaturated_fat_g_100g_source: USDA 167765
+polyunsaturated_fat_g_100g: 0.05
+polyunsaturated_fat_g_100g_source: USDA 167765
 cholesterol_mg_100g: 0
-cholesterol_mg_100g_source: COFID 14-296
+cholesterol_mg_100g_source: USDA 167765
 ala_g_100g: 0
 ala_g_100g_source: AFCD F005520
 epa_g_100g: 0
-epa_g_100g_source: AFCD F005520
+epa_g_100g_source: USDA 167765
 dha_g_100g: 0
-dha_g_100g_source: AFCD F005520
-vitamin_a_rae_ug_100g:
-vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving:
-vitamin_a_rae_ug_serving_qualifier: Not reported
+dha_g_100g_source: USDA 167765
+vitamin_a_rae_ug_100g: 28
+vitamin_a_rae_ug_100g_source: USDA 167765
 vitamin_c_mg_100g: 6.46
 vitamin_d_d2_d3_ug_100g: 0
-vitamin_d_d2_d3_ug_100g_source: AFCD F005520
-vitamin_e_alpha_tocopherol_mg_100g: 0
-vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F005520
-vitamin_k_phylloquinone_ug_100g: 0.3
-vitamin_k_phylloquinone_ug_100g_source: COFID 14-296
-thiamin_b1_mg_100g: 0.05
-thiamin_b1_mg_100g_source: COFID 14-296
-riboflavin_b2_mg_100g: 0.01
-riboflavin_b2_mg_100g_source: COFID 14-296
-niacin_b3_mg_100g: 0.1
-niacin_b3_mg_100g_source: COFID 14-296
-pantothenic_acid_b5_mg_100g: 0.09
-pantothenic_acid_b5_mg_100g_source: AFCD F005520
-vitamin_b6_mg_100g: 0.14
-vitamin_b6_mg_100g_source: COFID 14-296
-folate_dfe_ug_100g: 0
-folate_dfe_ug_100g_source: AFCD F005520
+vitamin_d_d2_d3_ug_100g_source: USDA 167765
+vitamin_e_alpha_tocopherol_mg_100g: 0.05
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 167765
+vitamin_k_phylloquinone_ug_100g: 0.1
+vitamin_k_phylloquinone_ug_100g_source: USDA 167765
+thiamin_b1_mg_100g: 0.033
+thiamin_b1_mg_100g_source: USDA 167765
+riboflavin_b2_mg_100g: 0.021
+riboflavin_b2_mg_100g_source: USDA 167765
+niacin_b3_mg_100g: 0.178
+niacin_b3_mg_100g_source: USDA 167765
+pantothenic_acid_b5_mg_100g: 0.221
+pantothenic_acid_b5_mg_100g_source: USDA 167765
+vitamin_b6_mg_100g: 0.045
+vitamin_b6_mg_100g_source: USDA 167765
+folate_dfe_ug_100g: 3
+folate_dfe_ug_100g_source: USDA 167765
 vitamin_b12_ug_100g: 0
-vitamin_b12_ug_100g_source: COFID 14-296
-choline_mg_100g:
-choline_mg_100g_qualifier: Not reported
-choline_mg_serving:
-choline_mg_serving_qualifier: Not reported
+vitamin_b12_ug_100g_source: USDA 167765
+choline_mg_100g: 4.1
+choline_mg_100g_source: USDA 167765
 calcium_mg_100g: 7.86
 iron_mg_100g: 0.021
 magnesium_mg_100g: 11.4
@@ -90,11 +84,8 @@ sodium_mg_100g: 0
 zinc_mg_100g: 0.102
 copper_mg_100g: 0.046
 manganese_mg_100g: 0.068
-selenium_ug_100g:
-selenium_ug_100g_qualifier: Trace (CoFID)
-selenium_ug_serving:
-selenium_ug_serving_qualifier: Trace (CoFID)
-selenium_ug_100g_source: COFID 14-296
+selenium_ug_100g: 0.4
+selenium_ug_100g_source: USDA 167765
 iodine_ug_100g:
 iodine_ug_100g_qualifier: Trace (CoFID)
 iodine_ug_serving:
@@ -114,10 +105,11 @@ Serving: weighed reference portion (chosen for comparison) (USDA record or expli
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-14-296], [^nutrient-gap-afcd-F005520].
+Supplementary sources: [^nutrient-gap-cofid-14-296], [^nutrient-gap-afcd-F005520], [^nutrient-gap-usda-167765].
 
 [^nutrient-gap-cofid-14-296]: [COFID 14-296](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Melon, watermelon, flesh only; CoFID 2021.
 [^nutrient-gap-afcd-F005520]: [AFCD F005520](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Melon, watermelon, peeled, raw; AFCD Release 3.
+[^nutrient-gap-usda-167765]: [USDA 167765](https://fdc.nal.usda.gov/food-details/167765/nutrients), Watermelon, raw.
 
 ## Source comparisons
 

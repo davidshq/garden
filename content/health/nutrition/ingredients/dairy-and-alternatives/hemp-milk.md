@@ -11,7 +11,7 @@ nutrition_form: Pacific Foods Unsweetened Original Hemp Milk
 nutrition_provider: Pacific Foods
 nutrition_dataset: Manufacturer nutrition label; publication date not stated
 nutrition_source: https://www.pacificfoods.com/products/pacific-foods/hemp-unsweetened-original-beverage/
-nutrition_checked_on: 2026-12-06
+nutrition_checked_on: 2026-12-09
 nutrition_energy_method: Rounded manufacturer label
 nutrition_serving_ml: 240
 tags:

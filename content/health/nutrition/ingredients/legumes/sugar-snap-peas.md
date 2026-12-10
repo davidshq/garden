@@ -13,7 +13,7 @@ nutrition_provider: CoFID
 nutrition_record_id: 13-143
 nutrition_dataset: CoFID 2021
 nutrition_source: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 100
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source

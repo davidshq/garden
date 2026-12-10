@@ -13,7 +13,7 @@ nutrition_provider: So Delicious
 nutrition_record_id: manufacturer US unsweetened plain; 170-g serving
 nutrition_dataset: Named product label; checked December 2026
 nutrition_source: https://www.sodeliciousdairyfree.com/dairy-free-foods/dairy-free-yogurt-alternatives/coconutmilk-yogurt/unsweetened-plain/
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 170
 nutrition_energy_method: Rounded manufacturer label
 nutrition_comparison_status: single-source

@@ -5,7 +5,7 @@ smoothie_status: excellent
 tags:
   - nutrition
   - smoothies
-nutrient_status: needs-review
+nutrient_status: partial
 aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: Apple juice, canned or bottled, unsweetened, without added ascorbic acid
@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "173933"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/173933/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 248
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
@@ -29,10 +29,8 @@ aip_food_groups:
   - Fruits
 carbohydrate_g_100g: 11.3
 sugars_g_100g: 9.62
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: AFCD F004663
 saturated_fat_g_100g: 0.022
 monounsaturated_fat_g_100g: 0.006
 polyunsaturated_fat_g_100g: 0.039
@@ -92,9 +90,10 @@ Serving: 1  cup (USDA record), **248 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-14-331].
+Supplementary sources: [^nutrient-gap-cofid-14-331], [^nutrient-gap-afcd-F004663].
 
 [^nutrient-gap-cofid-14-331]: [COFID 14-331](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Apple juice, clear, ambient and chilled; CoFID 2021.
+[^nutrient-gap-afcd-F004663]: [AFCD F004663](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Juice, apple, commercial, added vitamin C; AFCD Release 3.
 
 ## Source comparisons
 

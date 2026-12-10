@@ -3,7 +3,7 @@ title: Grapefruit
 type: ingredient
 tags:
   - nutrition
-nutrient_status: needs-review
+nutrient_status: partial
 aip_review_status: reviewed
 aip_food_groups:
   - Fruits
@@ -13,86 +13,68 @@ nutrition_provider: USDA
 nutrition_record_id: "2758977"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2758977/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 100
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
 fiber_g_100g: 0.652
-nutrition_energy_method: Supplementary COFID 14-384; CoFID calculation
+nutrition_energy_method: Supplementary USDA 173033; USDA reported energy; calculation method not specified
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
-energy_kcal_100g: 34.077
-energy_kcal_100g_source: COFID 14-384
-protein_g_100g: 0.888
-protein_g_100g_source: COFID 14-384
-fat_g_100g: 0.5
-fat_g_100g_source: COFID 14-384
+energy_kcal_100g: 32
+energy_kcal_100g_source: USDA 173033
+protein_g_100g: 0.63
+protein_g_100g_source: USDA 173033
+fat_g_100g: 0.1
+fat_g_100g_source: USDA 173033
 aliases:
   - health/nutrition/ingredients/grapefruit
 smoothie_status: candidate
-carbohydrate_g_100g:
-carbohydrate_g_100g_qualifier: Not reported
-carbohydrate_g_serving:
-carbohydrate_g_serving_qualifier: Not reported
+carbohydrate_g_100g: 8.08
+carbohydrate_g_100g_source: USDA 173033
 sugars_g_100g: 7.98
 added_sugars_g_100g:
 added_sugars_g_100g_qualifier: Not reported
 added_sugars_g_serving:
 added_sugars_g_serving_qualifier: Not reported
-saturated_fat_g_100g: 0.07
-saturated_fat_g_100g_source: COFID 14-384
-monounsaturated_fat_g_100g: 0.07
-monounsaturated_fat_g_100g_source: COFID 14-384
-polyunsaturated_fat_g_100g: 0.12
-polyunsaturated_fat_g_100g_source: COFID 14-384
+saturated_fat_g_100g: 0.014
+saturated_fat_g_100g_source: USDA 173033
+monounsaturated_fat_g_100g: 0.013
+monounsaturated_fat_g_100g_source: USDA 173033
+polyunsaturated_fat_g_100g: 0.024
+polyunsaturated_fat_g_100g_source: USDA 173033
 cholesterol_mg_100g: 0
-cholesterol_mg_100g_source: COFID 14-384
+cholesterol_mg_100g_source: USDA 173033
 ala_g_100g:
 ala_g_100g_qualifier: Not reported
 ala_g_serving:
 ala_g_serving_qualifier: Not reported
-epa_g_100g:
-epa_g_100g_qualifier: Not reported
-epa_g_serving:
-epa_g_serving_qualifier: Not reported
-dha_g_100g:
-dha_g_100g_qualifier: Not reported
-dha_g_serving:
-dha_g_serving_qualifier: Not reported
-vitamin_a_rae_ug_100g:
-vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving:
-vitamin_a_rae_ug_serving_qualifier: Not reported
+epa_g_100g: 0
+epa_g_100g_source: USDA 173033
+dha_g_100g: 0
+dha_g_100g_source: USDA 173033
+vitamin_a_rae_ug_100g: 46
+vitamin_a_rae_ug_100g_source: USDA 173033
 vitamin_c_mg_100g: 38
-vitamin_d_d2_d3_ug_100g:
-vitamin_d_d2_d3_ug_100g_qualifier: Not reported
-vitamin_d_d2_d3_ug_serving:
-vitamin_d_d2_d3_ug_serving_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_100g:
-vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_serving:
-vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
-vitamin_k_phylloquinone_ug_100g: 0.01
-vitamin_k_phylloquinone_ug_100g_source: COFID 14-384
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 173033
+vitamin_e_alpha_tocopherol_mg_100g: 0.13
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 173033
+vitamin_k_phylloquinone_ug_100g: 0
+vitamin_k_phylloquinone_ug_100g_source: USDA 173033
 thiamin_b1_mg_100g: 0.062
 riboflavin_b2_mg_100g: 0.1
 niacin_b3_mg_100g: 0.257
-pantothenic_acid_b5_mg_100g:
-pantothenic_acid_b5_mg_100g_qualifier: Not reported
-pantothenic_acid_b5_mg_serving:
-pantothenic_acid_b5_mg_serving_qualifier: Not reported
+pantothenic_acid_b5_mg_100g: 0.283
+pantothenic_acid_b5_mg_100g_source: USDA 173033
 vitamin_b6_mg_100g: 0.06
-folate_dfe_ug_100g:
-folate_dfe_ug_100g_qualifier: Not reported
-folate_dfe_ug_serving:
-folate_dfe_ug_serving_qualifier: Not reported
+folate_dfe_ug_100g: 10
+folate_dfe_ug_100g_source: USDA 173033
 vitamin_b12_ug_100g: 0
-vitamin_b12_ug_100g_source: COFID 14-384
-choline_mg_100g:
-choline_mg_100g_qualifier: Not reported
-choline_mg_serving:
-choline_mg_serving_qualifier: Not reported
+vitamin_b12_ug_100g_source: USDA 173033
+choline_mg_100g: 7.7
+choline_mg_100g_source: USDA 173033
 calcium_mg_100g: 21.4
 iron_mg_100g: 0
 magnesium_mg_100g: 9.58
@@ -102,11 +84,8 @@ sodium_mg_100g: 0
 zinc_mg_100g: 0.029
 copper_mg_100g: 0.026
 manganese_mg_100g: 0.016
-selenium_ug_100g:
-selenium_ug_100g_qualifier: Trace (CoFID)
-selenium_ug_serving:
-selenium_ug_serving_qualifier: Trace (CoFID)
-selenium_ug_100g_source: COFID 14-384
+selenium_ug_100g: 0.3
+selenium_ug_100g_source: USDA 173033
 iodine_ug_100g:
 iodine_ug_100g_qualifier: Trace (CoFID)
 iodine_ug_serving:
@@ -126,9 +105,10 @@ Serving: weighed reference portion (chosen for comparison) (USDA record or expli
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-14-384].
+Supplementary sources: [^nutrient-gap-cofid-14-384], [^nutrient-gap-usda-173033].
 
 [^nutrient-gap-cofid-14-384]: [COFID 14-384](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Grapefruit, flesh only, raw; CoFID 2021.
+[^nutrient-gap-usda-173033]: [USDA 173033](https://fdc.nal.usda.gov/food-details/173033/nutrients), Grapefruit, raw, pink and red and white, all areas.
 
 ## Source comparisons
 

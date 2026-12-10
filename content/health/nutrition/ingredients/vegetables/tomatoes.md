@@ -5,7 +5,7 @@ tags:
   - nutrition
 aip_food_groups:
   - Nightshades
-nutrient_status: needs-review
+nutrient_status: partial
 aip_review_status: reviewed
 nutrition_basis_g: 100
 nutrition_form: Tomatoes, grape, raw
@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "321360"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/321360/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true

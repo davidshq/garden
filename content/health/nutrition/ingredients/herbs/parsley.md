@@ -5,7 +5,7 @@ smoothie_status: candidate
 tags:
   - nutrition
   - smoothies
-nutrient_status: needs-review
+nutrient_status: partial
 aip_review_status: reviewed
 aip_food_groups:
   - Vegetables
@@ -16,7 +16,7 @@ nutrition_provider: USDA
 nutrition_record_id: "170416"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170416/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 60
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved

@@ -5,7 +5,7 @@ smoothie_status: excellent
 tags:
   - nutrition
   - smoothies
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
   - Fruits
@@ -15,7 +15,7 @@ nutrition_provider: USDA
 nutrition_record_id: "2710824"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2710824/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
@@ -26,57 +26,51 @@ nutrition_energy_method: Atwater specific factors
 aip_reviewed_on: 2026-12-05
 aip_core_status: allowed
 aip_modified_status: allowed
-fiber_g_100g: 3.1
-fiber_g_100g_source: COFID 14-386
+fiber_g_100g: 6.8
+fiber_g_100g_source: USDA 171706
 aliases:
   - health/nutrition/ingredients/avocado
 
 carbohydrate_g_100g: 8.32
-sugars_g_100g: 0.4
-sugars_g_100g_source: COFID 14-386
+sugars_g_100g: 0.3
+sugars_g_100g_source: USDA 171706
 added_sugars_g_100g: 0
 added_sugars_g_100g_source: AFCD F000162
 saturated_fat_g_100g: 4.15
 monounsaturated_fat_g_100g: 14.7
 polyunsaturated_fat_g_100g: 2.8
 cholesterol_mg_100g: 0
-cholesterol_mg_100g_source: COFID 14-386
-ala_g_100g: 0.08
-ala_g_100g_source: AFCD F000162
+cholesterol_mg_100g_source: USDA 171706
+ala_g_100g: 0.111
+ala_g_100g_source: USDA 171706
 epa_g_100g: 0
-epa_g_100g_source: AFCD F000162
+epa_g_100g_source: USDA 171706
 dha_g_100g: 0
-dha_g_100g_source: AFCD F000162
-vitamin_a_rae_ug_100g:
-vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving:
-vitamin_a_rae_ug_serving_qualifier: Not reported
+dha_g_100g_source: USDA 171706
+vitamin_a_rae_ug_100g: 7
+vitamin_a_rae_ug_100g_source: USDA 171706
 vitamin_c_mg_100g: 0
 vitamin_d_d2_d3_ug_100g: 0
-vitamin_d_d2_d3_ug_100g_source: AFCD F000162
-vitamin_e_alpha_tocopherol_mg_100g: 1.8
-vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F000162
-vitamin_k_phylloquinone_ug_100g:
-vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving:
-vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
-thiamin_b1_mg_100g: 0.09
-thiamin_b1_mg_100g_source: COFID 14-386
-riboflavin_b2_mg_100g: 0.09
-riboflavin_b2_mg_100g_source: COFID 14-386
-niacin_b3_mg_100g: 2.1
-niacin_b3_mg_100g_source: COFID 14-386
-pantothenic_acid_b5_mg_100g: 0.93
-pantothenic_acid_b5_mg_100g_source: AFCD F000162
+vitamin_d_d2_d3_ug_100g_source: USDA 171706
+vitamin_e_alpha_tocopherol_mg_100g: 1.97
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 171706
+vitamin_k_phylloquinone_ug_100g: 21
+vitamin_k_phylloquinone_ug_100g_source: USDA 171706
+thiamin_b1_mg_100g: 0.075
+thiamin_b1_mg_100g_source: USDA 171706
+riboflavin_b2_mg_100g: 0.143
+riboflavin_b2_mg_100g_source: USDA 171706
+niacin_b3_mg_100g: 1.91
+niacin_b3_mg_100g_source: USDA 171706
+pantothenic_acid_b5_mg_100g: 1.46
+pantothenic_acid_b5_mg_100g_source: USDA 171706
 vitamin_b6_mg_100g: 0.167
-folate_dfe_ug_100g: 120
-folate_dfe_ug_100g_source: AFCD F000162
+folate_dfe_ug_100g: 89
+folate_dfe_ug_100g_source: USDA 171706
 vitamin_b12_ug_100g: 0
-vitamin_b12_ug_100g_source: COFID 14-386
-choline_mg_100g:
-choline_mg_100g_qualifier: Not reported
-choline_mg_serving:
-choline_mg_serving_qualifier: Not reported
+vitamin_b12_ug_100g_source: USDA 171706
+choline_mg_100g: 14.2
+choline_mg_100g_source: USDA 171706
 calcium_mg_100g: 14.5
 iron_mg_100g: 0.613
 magnesium_mg_100g: 32.8
@@ -86,11 +80,8 @@ sodium_mg_100g: 0
 zinc_mg_100g: 0.46
 copper_mg_100g: 0.285
 manganese_mg_100g: 0.197
-selenium_ug_100g:
-selenium_ug_100g_qualifier: Trace (CoFID)
-selenium_ug_serving:
-selenium_ug_serving_qualifier: Trace (CoFID)
-selenium_ug_100g_source: COFID 14-386
+selenium_ug_100g: 0.4
+selenium_ug_100g_source: USDA 171706
 iodine_ug_100g: 1
 iodine_ug_100g_source: COFID 14-386
 water_g_100g: 67
@@ -130,10 +121,11 @@ Serving: USDA reference amount (USDA record), **140 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-14-386], [^nutrient-gap-afcd-F000162].
+Supplementary sources: [^nutrient-gap-cofid-14-386], [^nutrient-gap-afcd-F000162], [^nutrient-gap-usda-171706].
 
 [^nutrient-gap-cofid-14-386]: [COFID 14-386](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Avocado, Hass, flesh only; CoFID 2021.
 [^nutrient-gap-afcd-F000162]: [AFCD F000162](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Avocado, hass, raw; AFCD Release 3.
+[^nutrient-gap-usda-171706]: [USDA 171706](https://fdc.nal.usda.gov/food-details/171706/nutrients), Avocados, raw, California.
 
 ## Source comparisons
 

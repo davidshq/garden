@@ -1,7 +1,6 @@
 ---
 title: 100% Whole Grain — Fuhrman NIQ
 type: fuhrman-entry
-ingredient: "[[health/nutrition/ingredients/grains/whole-grain|100% Whole Grain]]"
 food: 100% whole grain
 serving: 1 item
 niq: 7

@@ -5,7 +5,7 @@ smoothie_status: unconfirmed
 tags:
   - nutrition
   - smoothies
-nutrient_status: needs-review
+nutrient_status: complete
 aip_review_status: reviewed
 aip_food_groups:
   - Grains and Pseudo-Grains
@@ -15,7 +15,7 @@ nutrition_provider: USDA
 nutrition_record_id: "2710826"
 nutrition_dataset: Foundation; downloaded 2026-12-05
 nutrition_source: https://fdc.nal.usda.gov/food-details/2710826/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
@@ -35,48 +35,42 @@ carbohydrate_g_serving: 12.49
 sugars_g_100g: 7.37
 added_sugars_g_100g: 0
 added_sugars_g_100g_source: AFCD F003209
-saturated_fat_g_100g: 0.2
-saturated_fat_g_100g_source: COFID 13-622
-monounsaturated_fat_g_100g: 0.5
-monounsaturated_fat_g_100g_source: COFID 13-622
-polyunsaturated_fat_g_100g: 0.7
-polyunsaturated_fat_g_100g_source: COFID 13-622
+saturated_fat_g_100g: 0.182
+saturated_fat_g_100g_source: USDA 168538
+monounsaturated_fat_g_100g: 0.347
+monounsaturated_fat_g_100g_source: USDA 168538
+polyunsaturated_fat_g_100g: 0.559
+polyunsaturated_fat_g_100g_source: USDA 168538
 cholesterol_mg_100g: 0
-cholesterol_mg_100g_source: COFID 13-622
-ala_g_100g: 0.02
-ala_g_100g_source: AFCD F003209
+cholesterol_mg_100g_source: USDA 168538
+ala_g_100g: 0.014
+ala_g_100g_source: USDA 169998
 epa_g_100g: 0
-epa_g_100g_source: AFCD F003209
+epa_g_100g_source: USDA 169998
 dha_g_100g: 0
-dha_g_100g_source: AFCD F003209
-vitamin_a_rae_ug_100g:
-vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving:
-vitamin_a_rae_ug_serving_qualifier: Not reported
-vitamin_c_mg_100g: 8
-vitamin_c_mg_100g_source: COFID 13-622
+dha_g_100g_source: USDA 169998
+vitamin_a_rae_ug_100g: 0
+vitamin_a_rae_ug_100g_source: USDA 168538
+vitamin_c_mg_100g: 6.8
+vitamin_c_mg_100g_source: USDA 168538
 vitamin_d_d2_d3_ug_100g: 0
-vitamin_d_d2_d3_ug_100g_source: AFCD F003209
-vitamin_e_alpha_tocopherol_mg_100g: 0
-vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F003209
-vitamin_k_phylloquinone_ug_100g:
-vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving:
-vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+vitamin_d_d2_d3_ug_100g_source: USDA 168538
+vitamin_e_alpha_tocopherol_mg_100g: 0.07
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 168538
+vitamin_k_phylloquinone_ug_100g: 0.3
+vitamin_k_phylloquinone_ug_100g_source: USDA 168538
 thiamin_b1_mg_100g: 0.079
 riboflavin_b2_mg_100g: 0.138
 niacin_b3_mg_100g: 1.59
-pantothenic_acid_b5_mg_100g: 0.18
-pantothenic_acid_b5_mg_100g_source: AFCD F003209
+pantothenic_acid_b5_mg_100g: 0.76
+pantothenic_acid_b5_mg_100g_source: USDA 168538
 vitamin_b6_mg_100g: 0.15
-folate_dfe_ug_100g: 16
-folate_dfe_ug_100g_source: AFCD F003209
+folate_dfe_ug_100g: 46
+folate_dfe_ug_100g_source: USDA 168538
 vitamin_b12_ug_100g: 0
-vitamin_b12_ug_100g_source: COFID 13-622
-choline_mg_100g:
-choline_mg_100g_qualifier: Not reported
-choline_mg_serving:
-choline_mg_serving_qualifier: Not reported
+vitamin_b12_ug_100g_source: USDA 168538
+choline_mg_100g: 23
+choline_mg_100g_source: USDA 169998
 calcium_mg_100g: 0.656
 iron_mg_100g: 0.388
 magnesium_mg_100g: 25.8
@@ -88,11 +82,8 @@ sodium_mg_100g: 0
 zinc_mg_100g: 0.556
 copper_mg_100g: 0.056
 manganese_mg_100g: 0.19
-selenium_ug_100g:
-selenium_ug_100g_qualifier: Trace (CoFID)
-selenium_ug_serving:
-selenium_ug_serving_qualifier: Trace (CoFID)
-selenium_ug_100g_source: COFID 13-622
+selenium_ug_100g: 0.6
+selenium_ug_100g_source: USDA 168538
 iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F003209
 water_g_100g: 80.2
@@ -112,10 +103,11 @@ Source: [USDA FoodData Central 2710826](https://fdc.nal.usda.gov/food-details/27
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F003209], [^nutrient-gap-cofid-13-622].
+Supplementary sources: [^nutrient-gap-afcd-F003209], [^nutrient-gap-usda-168538], [^nutrient-gap-usda-169998].
 
 [^nutrient-gap-afcd-F003209]: [AFCD F003209](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Corn, fresh on cob, raw; AFCD Release 3.
-[^nutrient-gap-cofid-13-622]: [COFID 13-622](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Sweetcorn, kernels, raw; CoFID 2021.
+[^nutrient-gap-usda-168538]: [USDA 168538](https://fdc.nal.usda.gov/food-details/168538/nutrients), Corn, sweet, white, raw.
+[^nutrient-gap-usda-169998]: [USDA 169998](https://fdc.nal.usda.gov/food-details/169998/nutrients), Corn, sweet, yellow, raw.
 
 ## Source comparisons
 

@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "2747655"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2747655/nutrients
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 100
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
