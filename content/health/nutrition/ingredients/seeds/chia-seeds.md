@@ -159,10 +159,6 @@ Supplementary sources: [^nutrient-gap-usda-170554], [^nutrient-gap-afcd-F008209]
 | Manganese (mg) | 7.56 | 4.3 | -3.26 | -43.12% | -1.467 |
 | Water (g) | 7.45 | 5.6 | -1.85 | -24.83% | -0.8325 |
 
-## Substitutions
-
-[[health/nutrition/substitutions/Substitutions.base|Chia, flax and hemp smoothie substitutions]]
-
 ## Fuhrman NIQ
 
 ![[health/nutrition/fuhrman-entries/Fuhrman.base#For Ingredient]]

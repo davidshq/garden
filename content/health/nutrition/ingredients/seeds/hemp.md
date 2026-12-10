@@ -114,10 +114,6 @@ Supplementary sources: [^nutrient-gap-afcd-F009977].
 
 Source placements: Hemp (S2) in Nuts and Seeds. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
 
-## Substitutions
-
-[[health/nutrition/substitutions/Substitutions.base|Chia, flax and hemp smoothie substitutions]]
-
 ## Fuhrman NIQ
 
 ![[health/nutrition/fuhrman-entries/Fuhrman.base#For Ingredient]]
