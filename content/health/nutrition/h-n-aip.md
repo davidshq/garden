@@ -20,10 +20,7 @@ Group membership does not determine Core or Modified AIP status; the separate
 status fields describe the named food or formulation.
 
 The AIP views use `aip_core_status` and `aip_modified_status`, with any recorded
-reintroduction stage included in the status value. Existing reviewed
-assessments take precedence. Earlier classifications carried into these fields
-remain marked `aip_review_status: pending` until reviewed against Core guidance;
-they are not included in the reviewed-only views. Modified assessments remain
+reintroduction stage included in the status value. Modified assessments remain
 separate and are not inferred from Core classifications.
 
 The shared elimination and reintroduction references are recorded in
@@ -31,7 +28,7 @@ The shared elimination and reintroduction references are recorded in
 Existing ingredient caveats still apply, including preparation and processing.
 A `reintroduction` value without a stage number means none was recorded.
 
-- `allowed`: allowed during elimination; included in the elimination view.
+- `allowed`: allowed during elimination.
 - `reintroduction - 1` through `reintroduction - 4`: excluded during elimination,
   with the recorded stage included in the value. Lower stages come earlier in
   the recorded reintroduction order. `reintroduction` alone leaves the stage unspecified.
@@ -39,38 +36,8 @@ A `reintroduction` value without a stage number means none was recorded.
 - `unknown`: no recorded classification, or an explicitly uncertain assessment.
   Absence from the food list does not establish that an ingredient is allowed.
 
-## Elimination phase
-
-![[health/nutrition/ingredients/Ingredients.base#AIP Elimination]]
-
-## Reintroductions
-
-![[health/nutrition/ingredients/Ingredients.base#AIP Reintroductions]]
-
-## Excluded without a recorded stage
-
-![[health/nutrition/ingredients/Ingredients.base#AIP Excluded]]
-
-## Unknown or uncertain
-
-![[health/nutrition/ingredients/Ingredients.base#AIP Unknown]]
-
-
-## Reviewed Core and Modified assessments
-
-The reviewed fields describe the named reference food or product. `unknown` is
-not an allowance, and a reintroduction stage is not evidence of personal tolerance.
-Approved corrections are reflected above. Source details are recorded in each ingredient note and the research ledger.
-
-![[health/nutrition/ingredients/Ingredients.base#Current Protocol Review]]
-
-![[health/nutrition/ingredients/Ingredients.base#Core Elimination Reviewed]]
-
-![[health/nutrition/ingredients/Ingredients.base#Modified Elimination Reviewed]]
-
-![[health/nutrition/ingredients/Ingredients.base#Core Reintroductions Reviewed]]
-
-![[health/nutrition/ingredients/Ingredients.base#Modified Reintroductions Reviewed]]
+A reintroduction stage is not evidence of personal tolerance. Source details are
+recorded in each ingredient note and the research ledger.
 
 # Food groups
 
@@ -79,21 +46,6 @@ Use the Core and Modified AIP columns to check each ingredient's status.
 
 ## Protein
 - needs to be minimally processed.
-- Beef
-- Bison
-- Bone Broth
-- Gelatin Powder
-	- Note: this is not a complete protein.
-- Poultry
-	- Chicken
-	- Duck
-	- Turkey
-- Fish
-- Lamb
-- Pork
-- Shellfish
-	- Shrimp
-- Venison
 
 ![[health/nutrition/ingredients/Ingredients.base#Protein]]
 ## Vegetables
