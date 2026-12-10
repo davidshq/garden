@@ -107,7 +107,11 @@ formulas:
   selenium_ug_serving: if(formula.serving_override_stale && note.selenium_ug_serving != null, "Check serving weight", if(file.hasProperty("selenium_ug_serving"), note.selenium_ug_serving, if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 && note.selenium_ug_100g != null && note.selenium_ug_100g_qualifier == null && note.selenium_ug_serving_qualifier == null, if(formula.selenium_ug_serving_calculated >= 1000, formula.selenium_ug_serving_calculated.round(0), if(formula.selenium_ug_serving_calculated >= 100, formula.selenium_ug_serving_calculated.round(1), if(formula.selenium_ug_serving_calculated >= 10, formula.selenium_ug_serving_calculated.round(2), if(formula.selenium_ug_serving_calculated >= 1, formula.selenium_ug_serving_calculated.round(3), if(formula.selenium_ug_serving_calculated >= 0.1, formula.selenium_ug_serving_calculated.round(4), if(formula.selenium_ug_serving_calculated >= 0.01, formula.selenium_ug_serving_calculated.round(5), if(formula.selenium_ug_serving_calculated >= 0.001, formula.selenium_ug_serving_calculated.round(6), if(formula.selenium_ug_serving_calculated >= 0.0001, formula.selenium_ug_serving_calculated.round(7), if(formula.selenium_ug_serving_calculated >= 0.00001, formula.selenium_ug_serving_calculated.round(8), if(formula.selenium_ug_serving_calculated >= 0.000001, formula.selenium_ug_serving_calculated.round(9), formula.selenium_ug_serving_calculated)))))))))), null)))
   iodine_ug_serving_calculated: note.iodine_ug_100g * note.nutrition_serving_g / 100
   iodine_ug_serving: if(formula.serving_override_stale && note.iodine_ug_serving != null, "Check serving weight", if(file.hasProperty("iodine_ug_serving"), note.iodine_ug_serving, if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 && note.iodine_ug_100g != null && note.iodine_ug_100g_qualifier == null && note.iodine_ug_serving_qualifier == null, if(formula.iodine_ug_serving_calculated >= 1000, formula.iodine_ug_serving_calculated.round(0), if(formula.iodine_ug_serving_calculated >= 100, formula.iodine_ug_serving_calculated.round(1), if(formula.iodine_ug_serving_calculated >= 10, formula.iodine_ug_serving_calculated.round(2), if(formula.iodine_ug_serving_calculated >= 1, formula.iodine_ug_serving_calculated.round(3), if(formula.iodine_ug_serving_calculated >= 0.1, formula.iodine_ug_serving_calculated.round(4), if(formula.iodine_ug_serving_calculated >= 0.01, formula.iodine_ug_serving_calculated.round(5), if(formula.iodine_ug_serving_calculated >= 0.001, formula.iodine_ug_serving_calculated.round(6), if(formula.iodine_ug_serving_calculated >= 0.0001, formula.iodine_ug_serving_calculated.round(7), if(formula.iodine_ug_serving_calculated >= 0.00001, formula.iodine_ug_serving_calculated.round(8), if(formula.iodine_ug_serving_calculated >= 0.000001, formula.iodine_ug_serving_calculated.round(9), formula.iodine_ug_serving_calculated)))))))))), null)))
+  fuhrman_entries: file.backlinks.filter(value.asFile().properties.type == "fuhrman-entry")
+  fuhrman_niq: formula.fuhrman_entries.map(link(value.asFile().path, value.asFile().properties.niq.toString() + if(value.asFile().properties.form, " (" + value.asFile().properties.form + ")", if(formula.fuhrman_entries.length > 1, " (" + value.asFile().properties.food + ")", ""))))
 properties:
+  formula.fuhrman_niq:
+    displayName: Fuhrman NIQ
   note.aip_review_status:
     displayName: AIP review
   formula.ingredient:
@@ -702,6 +706,7 @@ views:
       - protein_g_100g
       - fiber_g_100g
       - fat_g_100g
+      - formula.fuhrman_niq
       - file.ctime
       - file.mtime
       - file.tags
