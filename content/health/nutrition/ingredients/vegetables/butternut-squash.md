@@ -95,6 +95,11 @@ iodine_ug_100g_source: AFCD F007535
 water_g_100g: 87.3
 water_g_serving: 74.2
 folate_total_ug_100g: 55
+usual_form: fresh
+powder_availability: niche
+powder_form: "Air- or drum-dried powder, mostly wholesale"
+powder_retention: moderate
+raw_price_per_100g_usd: 0.392
 ---
 
 ## Nutrients

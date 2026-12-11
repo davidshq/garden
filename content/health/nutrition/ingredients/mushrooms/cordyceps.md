@@ -11,6 +11,10 @@ aip_core_status: unknown
 aip_review_status: reviewed
 aip_reviewed_on: 2026-12-07
 aip_modified_status: unknown
+usual_form: dry
+powder_form: "Dried mushroom powder"
+powder_price_per_100g_usd: 12.79
+powder_price_source: https://www.nutricost.com/products/nutricost-organic-cordyceps-powder
 ---
 
 Listed in the [[health/nutrition/h-n-mushrooms#Ingredients|MUD/WTR ingredient notes]].

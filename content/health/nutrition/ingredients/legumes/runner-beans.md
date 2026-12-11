@@ -116,6 +116,8 @@ vitamin_d_cofid_ug_100g: 0
 vitamin_e_equivalents_mg_100g: 0.23
 folate_total_ug_100g: 42
 smoothie_status: candidate
+usual_form: fresh
+powder_availability: none
 ---
 
 ## Nutrients

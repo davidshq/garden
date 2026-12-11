@@ -80,6 +80,8 @@ iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F006111
 water_g_100g: 2.62
 smoothie_status: candidate
+usual_form: dry
+powder_form: "Sold as nut meal or flour; too oily to freeze-dry"
 ---
 
 ## Nutrients

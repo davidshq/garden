@@ -70,6 +70,8 @@ folate_total_ug_100g: 0
 aip_reviewed_on: 2026-12-07
 aip_modified_status: reintroduction - 1
 smoothie_status: deferred
+usual_form: prepared
+powder_availability: none
 ---
 
 Unsweetened, plain, shelf-stable beverage reference. This is separate from [[health/nutrition/ingredients/nuts/almonds|almonds]]. Brand, fortification and refrigeration can change the profile.

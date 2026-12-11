@@ -75,6 +75,8 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 6.04
 smoothie_status: unconfirmed
+usual_form: dry
+powder_form: "Sold dried and ground"
 ---
 
 ## Nutrients

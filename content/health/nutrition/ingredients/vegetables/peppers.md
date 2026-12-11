@@ -88,6 +88,11 @@ water_g_100g: 91.9
 folate_total_ug_100g: 47.3
 folate_total_ug_serving: 40.2
 smoothie_status: deferred
+usual_form: fresh
+powder_availability: niche
+powder_form: "Red bell pepper powder, wholesale; paprika is the ground dried spice form"
+powder_retention: moderate
+raw_price_per_100g_usd: 0.458
 ---
 
 ## Nutrients

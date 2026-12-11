@@ -73,6 +73,8 @@ aip_reviewed_on: 2026-12-07
 aip_modified_status: allowed
 aip_food_groups:
   - Fruits
+usual_form: fresh
+powder_availability: none
 ---
 
 Raw edible fruit; USDA’s serving excludes refuse.

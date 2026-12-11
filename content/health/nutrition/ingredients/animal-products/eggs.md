@@ -68,6 +68,12 @@ selenium_ug_100g: 30.8
 iodine_ug_100g: 49.1
 iodine_ug_100g_source: USDA 748967
 water_g_100g: 74.6
+usual_form: fresh
+powder_availability: common
+powder_form: "Spray-dried whole egg powder"
+powder_retention: high
+powder_price_per_100g_usd: 7.63
+powder_price_source: https://www.judeesfromscratch.com/products/dried-whole-egg-powder
 ---
 
 Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Eggs**.

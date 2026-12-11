@@ -74,6 +74,8 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 13.3
 smoothie_status: candidate
+usual_form: dry
+powder_form: "Sold as whole-grain flour"
 ---
 
 ## Nutrients

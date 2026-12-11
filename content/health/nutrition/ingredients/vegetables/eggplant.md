@@ -89,6 +89,8 @@ iodine_ug_100g_source: COFID 13-161
 water_g_100g: 93.1
 folate_total_ug_100g: 20
 smoothie_status: deferred
+usual_form: fresh
+powder_availability: none
 ---
 
 ## Nutrients

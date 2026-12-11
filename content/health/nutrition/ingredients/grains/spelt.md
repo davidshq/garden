@@ -71,6 +71,8 @@ iodine_ug_100g: 1.3
 iodine_ug_100g_source: AFCD F008745
 water_g_100g: 11
 smoothie_status: deferred
+usual_form: dry
+powder_form: "Sold as whole-grain flour"
 ---
 
 ## Nutrients

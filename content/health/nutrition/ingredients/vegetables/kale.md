@@ -84,6 +84,13 @@ iodine_ug_100g: 6.7
 iodine_ug_100g_source: AFCD F004781
 water_g_100g: 89.6
 folate_total_ug_100g: 62
+usual_form: fresh
+powder_availability: common
+powder_form: "Freeze-dried leaf powder"
+powder_retention: high
+powder_price_per_100g_usd: 3.3
+powder_price_source: https://www.microingredients.com/products/organic-kale-powder
+raw_price_per_100g_usd: 0.787
 ---
 
 ## Product prices
@@ -104,6 +111,10 @@ Package ounces are weight unless marked fl oz.
 These observations include added water. They are not universal conversions for
 raw or frozen ingredients. Confirm whether the ounce measurements mean weight
 or fluid volume before converting quantities.
+
+## Powder form
+
+Carotenoid content in spinach and kale leaves fell by more than 70% as drying temperature rose from −25 °C to 75 °C ([HortScience 2008](https://journals.ashs.org/view/journals/hortsci/43/6/article-p1731.xml)). Freeze-dried kale stored cold kept the most B vitamins and tocopherols over 12 months ([Korus 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8758846/)). See [[health/nutrition/whole-food-powders|Whole-food powders]].
 
 ## Nutrients
 

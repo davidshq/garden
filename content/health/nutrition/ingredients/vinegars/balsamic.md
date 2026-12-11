@@ -90,6 +90,9 @@ selenium_ug_100g_source: AFCD F009499
 iodine_ug_100g: 0.2
 iodine_ug_100g_source: AFCD F009499
 water_g_100g: 76.4
+usual_form: prepared
+powder_availability: processed-only
+powder_form: "Vinegar powder on maltodextrin"
 ---
 
 ## Nutrients

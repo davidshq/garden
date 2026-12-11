@@ -69,6 +69,10 @@ iodine_ug_100g: 2
 iodine_ug_100g_source: COFID 13-438
 water_g_100g: 78.9
 smoothie_status: candidate
+usual_form: fresh
+powder_availability: common
+powder_form: "Freeze-dried peas or pea flour; pea protein isolate is not whole"
+powder_retention: high
 ---
 
 ## Nutrients

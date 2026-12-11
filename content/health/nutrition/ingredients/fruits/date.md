@@ -81,6 +81,10 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 21.3
+usual_form: fresh
+powder_availability: common
+powder_form: "Date sugar or date powder (whole dried dates, ground)"
+powder_retention: high
 ---
 
 ## Nutrients

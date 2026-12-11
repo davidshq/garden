@@ -89,6 +89,8 @@ iodine_ug_100g_source: AFCD F006143
 water_g_100g: 10.2
 folate_total_ug_100g: 32
 smoothie_status: deferred
+usual_form: dry
+powder_form: "Sold as whole-grain flour"
 ---
 
 ## Nutrients

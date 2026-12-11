@@ -66,6 +66,8 @@ selenium_ug_100g: 3.1
 iodine_ug_100g: 0.1
 iodine_ug_100g_source: AFCD F002963
 water_g_100g: 10.6
+usual_form: dry
+powder_form: "Sold dried and ground"
 ---
 
 ## Product prices

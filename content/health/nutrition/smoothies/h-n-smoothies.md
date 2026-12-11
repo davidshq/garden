@@ -42,7 +42,7 @@ The [[health/nutrition/smoothies/h-n-ingredients|ingredient guide]] lists tried 
 Use the smoothie recipe template in `templates/smoothie-recipe.md` to create a
 version under `smoothies/versions/`. Give it a descriptive or dated name and select
 `current`, `experimental`, or `historical`. Maintain quantities in the recipe's
-ingredient table; keep shared product facts and measured conversions in ingredient
+ingredient table and list each linked ingredient note in the `ingredients` property; keep shared product facts and measured conversions in ingredient
 notes. Preserve aliases when renaming notes. Select a new current recipe explicitly
 and mark the previous one historical when it is replaced.
 

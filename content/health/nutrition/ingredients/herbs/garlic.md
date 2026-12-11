@@ -101,12 +101,20 @@ iodine_ug_100g: 3
 iodine_ug_100g_source: COFID 13-244
 water_g_100g: 63.1
 water_g_serving: 53.63
+usual_form: fresh
+powder_availability: common
+powder_form: "Garlic powder or granules"
+powder_retention: high
 ---
 
 ## Consideration notes
 
 Deferred; no reason was recorded. No source, serving size, nutrition values,
 or AIP assessment were recorded.
+
+## Powder form
+
+Allicin forms from alliin only when the enzyme alliinase is active. Allicin potential falls as drying temperature rises; freeze-dried garlic keeps the most, and hot-air drying at 40–50 °C keeps more than at 60 °C ([Ratti 2007](https://informahealthcare.com/doi/abs/10.1080/07373930601120100)). See [[health/nutrition/whole-food-powders|Whole-food powders]].
 
 ## Nutrients
 

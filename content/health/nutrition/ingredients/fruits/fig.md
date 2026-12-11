@@ -72,6 +72,12 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 79.1
+usual_form: fresh
+powder_availability: niche
+powder_form: "Fig powder with 2% calcium stearate flow agent"
+powder_retention: high
+powder_price_per_100g_usd: 9.99
+powder_price_source: https://www.judeesfromscratch.com/products/judees-fig-powder
 ---
 
 ## Nutrients

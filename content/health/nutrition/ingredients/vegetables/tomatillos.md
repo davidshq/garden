@@ -100,6 +100,8 @@ iodine_ug_serving_qualifier: Not reported
 water_g_100g: 92.6
 folate_total_ug_100g: 16.4
 smoothie_status: deferred
+usual_form: fresh
+powder_availability: none
 ---
 
 ## Nutrients

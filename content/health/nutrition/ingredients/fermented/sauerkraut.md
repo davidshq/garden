@@ -70,6 +70,8 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 92.52
+usual_form: prepared
+powder_availability: none
 ---
 
 Fermented [[health/nutrition/ingredients/vegetables/cabbage|cabbage]].

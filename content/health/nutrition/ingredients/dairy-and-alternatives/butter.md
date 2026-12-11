@@ -74,6 +74,9 @@ manganese_mg_100g: 0.005
 selenium_ug_100g: 0
 iodine_ug_100g: 0
 water_g_100g: 15.8
+usual_form: prepared
+powder_availability: processed-only
+powder_form: "Butter powder with milk solids"
 ---
 
 ## Nutrients

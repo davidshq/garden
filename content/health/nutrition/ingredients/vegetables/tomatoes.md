@@ -116,6 +116,13 @@ water_g_100g: 92.5
 water_g_serving: 78.62
 folate_total_ug_100g: 10
 smoothie_status: deferred
+usual_form: fresh
+powder_availability: common
+powder_form: "Dried tomato powder; some brands add silicon dioxide"
+powder_retention: moderate
+powder_price_per_100g_usd: 3.52
+powder_price_source: https://www.microingredients.com/products/micro-ingredients-organic-tomato-powder-2lbs
+raw_price_per_100g_usd: 0.519
 ---
 
 ## Nutrients

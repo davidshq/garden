@@ -88,6 +88,8 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 95.5
+usual_form: fresh
+powder_availability: none
 ---
 
 ## Notes

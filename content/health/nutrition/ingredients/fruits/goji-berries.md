@@ -95,6 +95,10 @@ iodine_ug_100g: 2.6
 iodine_ug_100g_source: AFCD F004244
 water_g_100g: 7.5
 smoothie_status: deferred
+usual_form: dry
+powder_form: "Freeze-dried or milled dried-berry powder"
+powder_price_per_100g_usd: 6.16
+powder_price_source: https://www.microingredients.com/products/organic-goji-berry-powder
 ---
 
 ## Nutrients

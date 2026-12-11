@@ -91,6 +91,8 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 92.8
 folate_total_ug_100g: 117
+usual_form: fresh
+powder_availability: none
 ---
 
 ## Nutrients

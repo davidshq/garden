@@ -4,6 +4,23 @@ type: recipe
 recipe_group: smoothie
 status: experimental
 date:
+ingredients:
+  - "[[health/nutrition/ingredients/apple-juice|Apple Juice]]"
+  - "[[health/nutrition/ingredients/sweeteners/stevia|Stevia]]"
+  - "[[health/nutrition/ingredients/spices/turmeric|Turmeric]]"
+  - "[[health/nutrition/ingredients/spices/cinnamon|Cinnamon]]"
+  - "[[health/nutrition/ingredients/collagen-peptides|Collagen Peptides]]"
+  - "[[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]"
+  - "[[health/nutrition/ingredients/vegetables/spinach|Spinach]]"
+  - "[[health/nutrition/ingredients/mushrooms/mushrooms|Mushrooms]]"
+  - "[[health/nutrition/ingredients/fruits/blueberries|Blueberries]]"
+  - "[[health/nutrition/ingredients/fruits/blackberries|Blackberries]]"
+  - "[[health/nutrition/ingredients/fruits/strawberries|Strawberries]]"
+  - "[[health/nutrition/ingredients/fruits/red-raspberries|Red Raspberries]]"
+  - "[[health/nutrition/ingredients/fruits/bananas|Bananas]]"
+  - "[[health/nutrition/ingredients/fruits/avocado|Avocado]]"
+  - "[[health/nutrition/ingredients/fruits/lemons|Lemons]]"
+  - "[[health/nutrition/ingredients/sweeteners/honey|Honey]]"
 aliases:
   - "/health/nutrition/smoothies/versions/smoothie-experiment-spinach-mushroom-boost"
   - "/health/nutrition/smoothies/smoothie-experiment-spinach-mushroom-boost"
@@ -23,7 +40,7 @@ Based on [[health/nutrition/smoothies/h-n-smoothie-recipe|the stable recipe]].
 | Ingredient                                                             | Quantity | Preparation state / measurement notes          |
 | ---------------------------------------------------------------------- | -------- | ---------------------------------------------- |
 | [Apple Juice](../ingredients/apple-juice.md)             | 1 cup    |                                                |
-| Stevia                                                                 | 2 grams[^4]  | Thrive Market Organic Stevia with Inulin blend |
+| [Stevia](../ingredients/sweeteners/stevia.md)                          | 2 grams[^4]  | Thrive Market Organic Stevia with Inulin blend |
 | [Turmeric](../ingredients/spices/turmeric.md)                   | 1 tsp    |                                                |
 | [Cinnamon](../ingredients/spices/cinnamon.md)                   | 2 tsp    |                                                |
 | [Collagen Peptides](../ingredients/collagen-peptides.md) | 20 grams | Weight                                         |
@@ -39,6 +56,10 @@ Based on [[health/nutrition/smoothies/h-n-smoothie-recipe|the stable recipe]].
 | [Lemon](../ingredients/fruits/lemons.md)                        | .5 cup   | Pre-blended                                    |
 | [Honey](../ingredients/sweeteners/honey.md)                         | 1 tbsp   |                                                |
 | MUD/WTR Mushroom Boost                                                 | 1 tsp    | Powder                                         |
+
+## Ingredient status
+
+![[health/nutrition/ingredients/Ingredients.base#Recipe Ingredients]]
 
 ## Footnotes
 

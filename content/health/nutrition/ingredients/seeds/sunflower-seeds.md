@@ -86,6 +86,8 @@ iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F008215
 water_g_100g: 4.87
 smoothie_status: candidate
+usual_form: dry
+powder_form: "Sold ground as seed meal"
 ---
 
 ## Nutrients

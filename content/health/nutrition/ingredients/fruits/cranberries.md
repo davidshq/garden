@@ -66,6 +66,12 @@ selenium_ug_100g: 0.1
 iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F003249
 water_g_100g: 87.3
+usual_form: fresh
+powder_availability: common
+powder_form: "Whole-fruit powder; juice powders also sold"
+powder_retention: high
+powder_price_per_100g_usd: 8.81
+powder_price_source: https://www.nutricost.com/products/organic-cranberry
 ---
 
 ## Nutrients

@@ -117,6 +117,12 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 88.6
+usual_form: fresh
+powder_availability: common
+powder_form: "Dried mushroom powder; check fruiting body vs mycelium on grain"
+powder_retention: high
+powder_price_per_100g_usd: 8.59
+powder_price_source: https://www.microingredients.com/products/organic-lions-mane-mushroom-powder
 ---
 
 Listed in the [[health/nutrition/h-n-mushrooms#Ingredients|MUD/WTR ingredient notes]].

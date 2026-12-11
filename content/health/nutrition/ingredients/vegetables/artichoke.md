@@ -66,6 +66,9 @@ selenium_ug_100g: 0.2
 iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F000144
 water_g_100g: 84.9
+usual_form: fresh
+powder_availability: processed-only
+powder_form: "Leaf extract only"
 ---
 
 ## Nutrients

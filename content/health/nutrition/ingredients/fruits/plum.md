@@ -69,6 +69,13 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 14-372
 water_g_100g: 87.2
+usual_form: fresh
+powder_availability: niche
+powder_form: "Plum powder, bulk packs"
+powder_retention: high
+powder_price_per_100g_usd: 5.29
+powder_price_source: https://www.webstaurantstore.com/64729/fruit-powders.html
+raw_price_per_100g_usd: 0.623
 ---
 
 ## Nutrients

@@ -4,6 +4,19 @@ type: recipe
 recipe_group: smoothie
 status: historical
 date: 2025-05-01
+ingredients:
+  - "[[health/nutrition/ingredients/apple-juice|Apple Juice]]"
+  - "[[health/nutrition/ingredients/fruits/blueberries|Blueberries]]"
+  - "[[health/nutrition/ingredients/fruits/pineapple|Pineapple]]"
+  - "[[health/nutrition/ingredients/fruits/blackberries|Blackberries]]"
+  - "[[health/nutrition/ingredients/fruits/strawberries|Strawberries]]"
+  - "[[health/nutrition/ingredients/fruits/bananas|Bananas]]"
+  - "[[health/nutrition/ingredients/fruits/avocado|Avocado]]"
+  - "[[health/nutrition/ingredients/vegetables/kale|Kale]]"
+  - "[[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]"
+  - "[[health/nutrition/ingredients/sweeteners/honey|Honey]]"
+  - "[[health/nutrition/ingredients/spices/cinnamon|Cinnamon]]"
+  - "[[health/nutrition/ingredients/fruits/apples|Apples]]"
 tags:
   - nutrition
   - smoothies
@@ -26,6 +39,10 @@ states and additional water are unspecified unless explicitly recorded.
 - [[health/nutrition/ingredients/sweeteners/honey|Honey]]: 2 tablespoons
 - [[health/nutrition/ingredients/spices/cinnamon|Cinnamon]]: 3 teaspoons
 - [[health/nutrition/ingredients/fruits/apples|Apple]]: 1
+
+## Ingredient status
+
+![[health/nutrition/ingredients/Ingredients.base#Recipe Ingredients]]
 
 Based on [[health/nutrition/smoothies/versions/smoothie-2025-05-01-mix-2|Mix 2]]. Original recorded change:
 

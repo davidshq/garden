@@ -77,6 +77,8 @@ selenium_ug_100g_source: COFID 13-893
 iodine_ug_100g: 15.3
 iodine_ug_100g_source: AFCD F010466
 water_g_100g: 65.1
+usual_form: dry
+powder_form: "Sold dried; ground or flaked"
 ---
 
 ## Nutrients

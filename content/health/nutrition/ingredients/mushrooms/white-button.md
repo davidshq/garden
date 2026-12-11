@@ -85,6 +85,13 @@ water_g_100g: 91.8
 folate_total_ug_100g: 34.8
 aip_reviewed_on: 2026-12-07
 aip_modified_status: allowed
+usual_form: fresh
+powder_availability: niche
+powder_form: "Dried powder, small spice-jar packs"
+powder_retention: high
+powder_price_per_100g_usd: 39.15
+powder_price_source: https://spicesinc.com/product/15931
+raw_price_per_100g_usd: 0.944
 ---
 
 White button mushrooms are one of the products recorded in the [[health/nutrition/h-n-mushrooms#Options|mushroom options]]. The existing nutrient reference is specifically white button.

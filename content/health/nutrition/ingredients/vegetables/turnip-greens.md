@@ -79,6 +79,8 @@ aip_reviewed_on: 2026-12-07
 aip_modified_status: allowed
 aip_food_groups:
   - Vegetables
+usual_form: fresh
+powder_availability: none
 ---
 
 The edible leaves are separate from [[health/nutrition/ingredients/vegetables/turnips|turnip roots]].

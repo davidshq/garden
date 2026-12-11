@@ -101,6 +101,8 @@ selenium_ug_100g_source: USDA 170554
 iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F008209
 water_g_100g: 7.45
+usual_form: dry
+powder_form: "Sold ground as seed meal"
 ---
 
 ## Nutrition sources

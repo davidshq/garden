@@ -162,6 +162,10 @@ water_g_100g:
 water_g_100g_qualifier: Not reported
 water_g_serving:
 water_g_serving_qualifier: Not reported
+usual_form: dry
+powder_form: "Sold only as dried whole-algae powder or tablets"
+powder_price_per_100g_usd: 4.84
+powder_price_source: https://www.microingredients.com/products/organic-spirulina-powder
 ---
 
 ## Recorded nutrition

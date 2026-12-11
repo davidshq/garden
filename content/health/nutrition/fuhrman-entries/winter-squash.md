@@ -2,7 +2,7 @@
 title: Winter Squash — Fuhrman NIQ
 type: fuhrman-entry
 ingredient: "[[health/nutrition/ingredients/vegetables/winter-squash|Winter Squash]]"
-food: Winter squash (butternet, acorn, spaghetti)
+food: Winter squash (butternut, acorn, spaghetti)
 serving: 1 cup
 niq: 45
 original_section: Largely Autoimmune Protocol (AIP) Compliant

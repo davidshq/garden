@@ -4,6 +4,20 @@ type: recipe
 recipe_group: smoothie
 status: historical
 date: 2025-05-01
+ingredients:
+  - "[[health/nutrition/ingredients/apple-juice|Apple Juice]]"
+  - "[[health/nutrition/ingredients/fruits/blueberries|Blueberries]]"
+  - "[[health/nutrition/ingredients/fruits/pineapple|Pineapple]]"
+  - "[[health/nutrition/ingredients/fruits/blackberries|Blackberries]]"
+  - "[[health/nutrition/ingredients/fruits/strawberries|Strawberries]]"
+  - "[[health/nutrition/ingredients/fruits/bananas|Bananas]]"
+  - "[[health/nutrition/ingredients/fruits/avocado|Avocado]]"
+  - "[[health/nutrition/ingredients/vegetables/kale|Kale]]"
+  - "[[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]"
+  - "[[health/nutrition/ingredients/sweeteners/honey|Honey]]"
+  - "[[health/nutrition/ingredients/spices/cinnamon|Cinnamon]]"
+  - "[[health/nutrition/ingredients/fruits/lemons|Lemons]]"
+  - "[[health/nutrition/ingredients/fruits/pears|Pears]]"
 tags:
   - nutrition
   - smoothies
@@ -28,7 +42,11 @@ This mix was quite good, probably one of my favorites thus far
 - [[health/nutrition/ingredients/sweeteners/honey|Honey]]: 2 tablespoons
 - [[health/nutrition/ingredients/spices/cinnamon|Cinnamon]]: 3 teaspoons
 - [[health/nutrition/ingredients/fruits/lemons|Lemon]]: 1/3rd
-- Pear: 1
+- [[health/nutrition/ingredients/fruits/pears|Pear]]: 1
+
+## Ingredient status
+
+![[health/nutrition/ingredients/Ingredients.base#Recipe Ingredients]]
 
 ##### Nutritional List:
 

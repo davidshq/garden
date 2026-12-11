@@ -70,6 +70,9 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 17-050
 water_g_100g: 17.1
+usual_form: prepared
+powder_availability: processed-only
+powder_form: "Honey powder on a sugar or starch carrier"
 ---
 
 ## Product prices

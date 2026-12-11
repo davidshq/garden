@@ -66,6 +66,8 @@ iodine_ug_100g: 4
 iodine_ug_100g_source: AFCD F002980
 water_g_100g: 3
 smoothie_status: candidate
+usual_form: dry
+powder_form: "Cocoa powder (partly defatted)"
 ---
 
 ## Nutrients

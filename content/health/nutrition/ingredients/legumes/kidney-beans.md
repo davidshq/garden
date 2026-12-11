@@ -66,6 +66,8 @@ iodine_ug_100g: 5
 iodine_ug_100g_source: COFID 13-659
 water_g_100g: 66.9
 smoothie_status: deferred
+usual_form: dry
+powder_form: "Sold as bean flour"
 ---
 
 ## Nutrients

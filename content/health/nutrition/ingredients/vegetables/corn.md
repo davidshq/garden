@@ -87,6 +87,13 @@ selenium_ug_100g_source: USDA 168538
 iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F003209
 water_g_100g: 80.2
+usual_form: fresh
+powder_availability: common
+powder_form: "Freeze-dried sweet corn; corn flour is the dry-grain form"
+powder_retention: high
+powder_price_per_100g_usd: 9.68
+powder_price_source: https://www.harmonyhousefoods.com/products/freeze-dried-super-sweet-corn
+raw_price_per_100g_usd: 0.858
 ---
 
 ## Notes

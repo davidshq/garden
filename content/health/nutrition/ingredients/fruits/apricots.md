@@ -85,6 +85,11 @@ selenium_ug_100g_source: USDA 171697
 iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F000134
 water_g_100g: 87.9
+usual_form: fresh
+powder_availability: niche
+powder_form: "Freeze-dried powder, UK/EU import only"
+powder_retention: moderate
+raw_price_per_100g_usd: 0.902
 ---
 
 ## Nutrients

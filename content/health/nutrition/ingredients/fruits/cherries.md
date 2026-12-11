@@ -89,6 +89,13 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 14-382
 water_g_100g: 82.2
+usual_form: fresh
+powder_availability: common
+powder_form: "Tart cherry whole-fruit powder"
+powder_retention: high
+powder_price_per_100g_usd: 26.41
+powder_price_source: https://www.microingredients.com/products/organic-tart-cherry-powder
+raw_price_per_100g_usd: 0.877
 ---
 
 ## Product prices

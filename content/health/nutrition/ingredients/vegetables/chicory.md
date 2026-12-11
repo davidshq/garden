@@ -90,6 +90,9 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 94.5
 water_g_serving: 42.52
+usual_form: fresh
+powder_availability: processed-only
+powder_form: "Root products only (inulin, roasted root); no leaf powder"
 ---
 
 ## Nutrients

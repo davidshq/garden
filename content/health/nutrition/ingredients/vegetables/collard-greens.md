@@ -98,6 +98,11 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 87.5
 folate_total_ug_100g: 168
+usual_form: fresh
+powder_availability: niche
+powder_form: "Freeze-dried whole-leaf powder, one US brand"
+powder_retention: high
+raw_price_per_100g_usd: 0.547
 ---
 
 ## Nutrients

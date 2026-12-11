@@ -76,6 +76,10 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 92.2
+usual_form: prepared
+powder_availability: common
+powder_form: "Dehydrated bone broth powder"
+powder_retention: high
 ---
 
 ## Nutrients

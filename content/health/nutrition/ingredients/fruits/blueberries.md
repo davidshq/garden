@@ -88,6 +88,13 @@ selenium_ug_100g_source: USDA 171711
 iodine_ug_100g: 2
 iodine_ug_100g_source: COFID 14-325
 water_g_100g: 84.2
+usual_form: fresh
+powder_availability: common
+powder_form: "Freeze-dried whole-fruit powder"
+powder_retention: high
+powder_price_per_100g_usd: 9.11
+powder_price_source: https://www.anthonysgoods.com/products/organic-blueberry-powder
+raw_price_per_100g_usd: 1.191
 ---
 
 ## Nutrition sources
@@ -109,6 +116,10 @@ are weight unless marked fl oz; blank values were not recorded.
 | Product                          | Size  | Cost  | Pr Oz | Updated |
 | -------------------------------- | ----- | ----- | ----- | ------- |
 | Great Value Blueberries (Frozen) | 48 oz | $7.82 | $0.16 | 12/4/25 |
+
+## Powder form
+
+In a 12-week trial in adults aged 65–80, 26 g a day of freeze-dried wild blueberry powder (equal to 178 g fresh) lowered systolic blood pressure by 3.6 mmHg against placebo and improved memory and attention; the Wild Blueberry Association funded it ([Wood 2023](https://pubmed.ncbi.nlm.nih.gov/36972800/)). Freeze-dried wild blueberry powder kept its anthocyanins for 130 days at 25 °C ([Fracassetti 2013](https://air.unimi.it/retrieve/handle/2434/224588/1032025/Fracassetti%20et%20al.,%20post-print%20JAFC.pdf)). See [[health/nutrition/whole-food-powders|Whole-food powders]].
 
 ## Nutrients
 

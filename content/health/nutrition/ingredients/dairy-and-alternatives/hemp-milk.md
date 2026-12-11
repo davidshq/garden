@@ -87,6 +87,8 @@ carbohydrate_label_g_label: Total carbohydrate (g), label
 aip_reviewed_on: 2026-12-07
 aip_modified_status: excluded
 smoothie_status: deferred
+usual_form: prepared
+powder_availability: none
 ---
 
 Unsweetened beverage reference; separate from [[health/nutrition/ingredients/seeds/hemp|hemp seeds]].

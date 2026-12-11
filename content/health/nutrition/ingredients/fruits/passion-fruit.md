@@ -78,6 +78,10 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 72.9
+usual_form: fresh
+powder_availability: niche
+powder_form: "Freeze-dried pulp powder (UK/NZ brands); US products are juice on maltodextrin"
+powder_retention: moderate
 ---
 
 ## Nutrients

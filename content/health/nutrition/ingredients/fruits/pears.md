@@ -79,6 +79,11 @@ iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F006612
 water_g_100g: 84.1
 folate_total_ug_100g: 6
+usual_form: fresh
+powder_availability: niche
+powder_form: "Freeze-dried powder, UK import only"
+powder_retention: high
+raw_price_per_100g_usd: 0.47
 ---
 
 ## Nutrients

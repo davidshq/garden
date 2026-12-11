@@ -79,6 +79,8 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 1.37
+usual_form: prepared
+powder_availability: none
 ---
 
 The USDA reference covers dark chocolate with 70–85% cacao solids. It overlaps both Fuhrman ranges (85–100% and 65–80%) without matching either exactly, and it is not a named brand. It is separate from [[health/nutrition/ingredients/seeds/cocoa|unsweetened cocoa powder]].

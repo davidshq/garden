@@ -135,6 +135,12 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 85.4
 smoothie_status: deferred
+usual_form: fresh
+powder_availability: niche
+powder_form: "Dried goldenberry powder"
+powder_retention: moderate
+powder_price_per_100g_usd: 13.22
+powder_price_source: https://nwwildfoods.com/products/organic-goldenberry-powder
 ---
 
 ## Nutrients

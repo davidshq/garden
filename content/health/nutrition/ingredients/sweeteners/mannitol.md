@@ -179,6 +179,8 @@ water_g_serving_qualifier: Not reported
 mannitol_g_100g: 100
 mannitol_g_serving: 3
 smoothie_status: deferred
+usual_form: dry
+powder_form: "Sold as powder"
 ---
 
 ## Nutrients

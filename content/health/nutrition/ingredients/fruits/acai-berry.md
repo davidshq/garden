@@ -154,6 +154,12 @@ water_g_100g:
 water_g_100g_qualifier: Not reported
 water_g_serving:
 water_g_serving_qualifier: Not reported
+usual_form: prepared
+powder_availability: common
+powder_form: "Freeze-dried pulp powder"
+powder_retention: high
+powder_price_per_100g_usd: 11.9
+powder_price_source: https://terrasoul.com/products/acai-freeze-dried-powder
 ---
 
 ## Product prices

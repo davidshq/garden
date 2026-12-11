@@ -86,6 +86,13 @@ iodine_ug_100g: 1
 iodine_ug_100g_source: COFID 14-386
 water_g_100g: 67
 folate_total_ug_100g: 129
+usual_form: fresh
+powder_availability: niche
+powder_form: "Freeze-dried powder, mostly wholesale packs"
+powder_retention: moderate
+powder_price_per_100g_usd: 6.91
+powder_price_source: https://shop.woodlandfoods.com/products/avocado-powder/c-23/p-19787
+raw_price_per_100g_usd: 0.673
 ---
 
 ## Product prices

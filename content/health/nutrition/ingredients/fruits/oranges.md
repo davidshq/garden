@@ -81,6 +81,13 @@ iodine_ug_100g: 1
 iodine_ug_100g_source: COFID 14-327
 water_g_100g: 86.7
 folate_total_ug_100g: 25
+usual_form: fresh
+powder_availability: niche
+powder_form: "Freeze-dried orange powder, with or without peel"
+powder_retention: moderate
+powder_price_per_100g_usd: 17.34
+powder_price_source: https://www.koyah.com/products/organic-orange-powder
+raw_price_per_100g_usd: 0.467
 ---
 
 ## Nutrients

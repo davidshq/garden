@@ -72,6 +72,12 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 51.9
+usual_form: fresh
+powder_availability: common
+powder_form: "Spray-dried egg yolk powder"
+powder_retention: high
+powder_price_per_100g_usd: 8.17
+powder_price_source: https://www.judeesfromscratch.com/products/dried-egg-yolk-powder
 ---
 
 ## Nutrients

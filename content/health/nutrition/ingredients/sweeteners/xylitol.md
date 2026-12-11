@@ -167,6 +167,8 @@ water_g_serving_qualifier: Not reported
 xylitol_g_100g: 100
 xylitol_g_serving: 8
 smoothie_status: candidate
+usual_form: dry
+powder_form: "Sold as granules"
 ---
 
 ## Nutrients

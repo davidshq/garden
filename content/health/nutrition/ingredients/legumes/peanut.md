@@ -86,6 +86,8 @@ iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F006107
 water_g_100g: 4.82
 smoothie_status: deferred
+usual_form: dry
+powder_form: "Peanut flour (often defatted)"
 ---
 
 ## Nutrients

@@ -66,6 +66,13 @@ selenium_ug_100g: 0.5
 iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F006842
 water_g_100g: 77.9
+usual_form: fresh
+powder_availability: niche
+powder_form: "Freeze-dried aril powder; most products are juice powder"
+powder_retention: moderate
+powder_price_per_100g_usd: 13.88
+powder_price_source: https://www.nutricost.com/products/nutricost-organic-pomegrante-powder-1lb
+raw_price_per_100g_usd: 0.975
 ---
 
 ## Nutrients

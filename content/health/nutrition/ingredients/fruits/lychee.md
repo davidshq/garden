@@ -77,6 +77,12 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 81.8
+usual_form: fresh
+powder_availability: niche
+powder_form: "Freeze-dried whole-fruit powder"
+powder_retention: moderate
+powder_price_per_100g_usd: 14.99
+powder_price_source: https://www.walmart.com/ip/15600903888
 ---
 
 ## Nutrients

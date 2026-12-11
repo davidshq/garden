@@ -70,6 +70,8 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 94.34
+usual_form: prepared
+powder_availability: none
 ---
 
 Cucumber pickles; see [[health/nutrition/ingredients/vegetables/cucumber|cucumber]].

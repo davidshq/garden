@@ -84,6 +84,8 @@ iodine_ug_100g: 0.4
 iodine_ug_100g_source: AFCD F009340
 water_g_100g: 91
 folate_total_ug_100g: 60.2
+usual_form: fresh
+powder_availability: none
 ---
 
 ## Nutrients

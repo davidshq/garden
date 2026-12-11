@@ -4,6 +4,20 @@ type: recipe
 recipe_group: smoothie
 status: historical
 date: 2025-12-01
+ingredients:
+  - "[[health/nutrition/ingredients/apple-juice|Apple Juice]]"
+  - "[[health/nutrition/ingredients/sweeteners/stevia|Stevia]]"
+  - "[[health/nutrition/ingredients/spices/turmeric|Turmeric]]"
+  - "[[health/nutrition/ingredients/spices/cinnamon|Cinnamon]]"
+  - "[[health/nutrition/ingredients/collagen-peptides|Collagen Peptides]]"
+  - "[[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]"
+  - "[[health/nutrition/ingredients/vegetables/spinach|Spinach]]"
+  - "[[health/nutrition/ingredients/mushrooms/mushrooms|Mushrooms]]"
+  - "[[health/nutrition/ingredients/fruits/blackberries|Blackberries]]"
+  - "[[health/nutrition/ingredients/fruits/strawberries|Strawberries]]"
+  - "[[health/nutrition/ingredients/fruits/bananas|Bananas]]"
+  - "[[health/nutrition/ingredients/fruits/lemons|Lemons]]"
+  - "[[health/nutrition/ingredients/sweeteners/honey|Honey]]"
 tags:
   - nutrition
   - smoothies
@@ -30,7 +44,7 @@ I initially attempted to include the same amount of blended ingredients as raw i
 Here is what ended up being in that mix:
 
 - [[health/nutrition/ingredients/apple-juice|Apple Juice]] - 2 cups
-- (Thrive diluted) Stevia - 2 grams
+- (Thrive diluted) [[health/nutrition/ingredients/sweeteners/stevia|Stevia]] - 2 grams
 - [[health/nutrition/ingredients/spices/turmeric|Turmeric]] - 1 tsp
 - [[health/nutrition/ingredients/spices/cinnamon|Cinnamon]] - 2 tsp
 - [[health/nutrition/ingredients/collagen-peptides|Collagen Peptides]] - 20 grams
@@ -46,3 +60,7 @@ Here is what ended up being in that mix:
 As one can see I didn't have any room for blueberries, raspberries, or avocado.
 
 This mix tasted okay but a bit heavy on the tang (lemons) and also a bit earthy (mushrooms).
+
+## Ingredient status
+
+![[health/nutrition/ingredients/Ingredients.base#Recipe Ingredients]]

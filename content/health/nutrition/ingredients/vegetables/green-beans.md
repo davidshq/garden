@@ -89,6 +89,8 @@ selenium_ug_100g_source: USDA 169961
 iodine_ug_100g: 2
 iodine_ug_100g_source: COFID 13-514
 water_g_100g: 89.7
+usual_form: fresh
+powder_availability: none
 ---
 
 ## Notes

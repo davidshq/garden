@@ -91,6 +91,13 @@ selenium_ug_100g_source: USDA 169975
 iodine_ug_100g: 1
 iodine_ug_100g_source: COFID 13-510
 water_g_100g: 91.9
+usual_form: fresh
+powder_availability: common
+powder_form: "Dried cabbage powder"
+powder_retention: moderate
+powder_price_per_100g_usd: 3.75
+powder_price_source: https://www.judeesfromscratch.com/products/judees-cabbage-powder
+raw_price_per_100g_usd: 0.234
 ---
 
 ## Nutrients

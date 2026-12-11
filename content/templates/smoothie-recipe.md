@@ -4,6 +4,8 @@ type: recipe
 recipe_group: smoothie
 status: experimental
 date:
+ingredients:
+  - "[[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]"
 tags:
   - nutrition
   - smoothies
@@ -23,6 +25,14 @@ Use a descriptive or dated filename. Keep historical versions as snapshots.
 
 Record weights in g or oz by weight; record fluid volume in mL, cups, or fl oz.
 Do not convert between them without a measured ingredient-specific conversion.
+
+List every linked ingredient note in the `ingredients` property, in table order.
+Quantities stay in the table. The property alone drives the status table below and
+the Recipes column on ingredient notes; body links do not.
+
+## Ingredient status
+
+![[health/nutrition/ingredients/Ingredients.base#Recipe Ingredients]]
 
 ## Instructions
 

@@ -103,6 +103,13 @@ iodine_ug_100g: 2
 iodine_ug_100g_source: COFID 14-371
 water_g_100g: 83.8
 folate_total_ug_100g: 32.8
+usual_form: fresh
+powder_availability: niche
+powder_form: "Freeze-dried whole-fruit powder"
+powder_retention: moderate
+powder_price_per_100g_usd: 17.63
+powder_price_source: https://vegan-america.com/products/freeze-dried-green-kiwi-powder
+raw_price_per_100g_usd: 0.822
 ---
 
 ## Nutrients

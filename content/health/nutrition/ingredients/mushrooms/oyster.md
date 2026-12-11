@@ -85,6 +85,8 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 89.2
+usual_form: fresh
+powder_availability: none
 ---
 
 A culinary mushroom with a delicate, fan-shaped cap. [[health/nutrition/ingredients/mushrooms/king-oyster|King oyster]] has a separate ingredient page.

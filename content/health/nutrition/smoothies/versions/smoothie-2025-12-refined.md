@@ -4,6 +4,22 @@ type: recipe
 recipe_group: smoothie
 status: historical
 date: 2025-12-01
+ingredients:
+  - "[[health/nutrition/ingredients/apple-juice|Apple Juice]]"
+  - "[[health/nutrition/ingredients/sweeteners/stevia|Stevia]]"
+  - "[[health/nutrition/ingredients/spices/turmeric|Turmeric]]"
+  - "[[health/nutrition/ingredients/spices/cinnamon|Cinnamon]]"
+  - "[[health/nutrition/ingredients/collagen-peptides|Collagen Peptides]]"
+  - "[[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]"
+  - "[[health/nutrition/ingredients/vegetables/spinach|Spinach]]"
+  - "[[health/nutrition/ingredients/mushrooms/mushrooms|Mushrooms]]"
+  - "[[health/nutrition/ingredients/fruits/blueberries|Blueberries]]"
+  - "[[health/nutrition/ingredients/fruits/strawberries|Strawberries]]"
+  - "[[health/nutrition/ingredients/fruits/red-raspberries|Red Raspberries]]"
+  - "[[health/nutrition/ingredients/fruits/bananas|Bananas]]"
+  - "[[health/nutrition/ingredients/fruits/avocado|Avocado]]"
+  - "[[health/nutrition/ingredients/fruits/lemons|Lemons]]"
+  - "[[health/nutrition/ingredients/sweeteners/honey|Honey]]"
 tags:
   - nutrition
   - smoothies
@@ -34,7 +50,7 @@ do not interpret them as equivalent amounts of raw produce.
 Second time around I reduced the values of some rather haphazardly in an attempt to fit everything:
 
 - [[health/nutrition/ingredients/apple-juice|Apple Juice]] - 1 cup
-- (Thrive diluted) Stevia - 2 grams
+- (Thrive diluted) [[health/nutrition/ingredients/sweeteners/stevia|Stevia]] - 2 grams
 - [[health/nutrition/ingredients/spices/turmeric|Turmeric]] - 1 tsp
 - [[health/nutrition/ingredients/spices/cinnamon|Cinnamon]] - 2 tsp
 - [[health/nutrition/ingredients/collagen-peptides|Collagen Peptides]] - 20 grams
@@ -48,5 +64,9 @@ Second time around I reduced the values of some rather haphazardly in an attempt
 - [[health/nutrition/ingredients/fruits/avocado|Avocado]] - .5 cups
 - [[health/nutrition/ingredients/fruits/lemons|Lemon]] - .5 cups
 - [[health/nutrition/ingredients/sweeteners/honey|Honey]] - 1 tbsp
+
+## Ingredient status
+
+![[health/nutrition/ingredients/Ingredients.base#Recipe Ingredients]]
 
 I left out Blackberries. This tasted fine but surprisingly was a little watery.

@@ -80,6 +80,11 @@ iodine_ug_100g: 3
 iodine_ug_100g_source: COFID 14-299
 water_g_100g: 88.3
 folate_total_ug_100g: 6
+usual_form: fresh
+powder_availability: niche
+powder_form: "Freeze-dried dices or powder"
+powder_retention: moderate
+raw_price_per_100g_usd: 0.564
 ---
 
 ## Product prices

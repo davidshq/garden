@@ -163,6 +163,8 @@ water_g_100g:
 water_g_100g_qualifier: Not reported
 water_g_serving:
 water_g_serving_qualifier: Not reported
+usual_form: prepared
+powder_availability: none
 ---
 
 Salt-brine fermented beet drink; see [[health/nutrition/ingredients/vegetables/beets|beets]].

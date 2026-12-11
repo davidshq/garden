@@ -74,6 +74,9 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 87.7
+usual_form: fresh
+powder_availability: common
+powder_form: "Sold dried; ground or flaked"
 ---
 
 ## Recorded nutrition

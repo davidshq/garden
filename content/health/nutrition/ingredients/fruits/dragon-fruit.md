@@ -131,6 +131,12 @@ iodine_ug_serving_qualifier: Not reported
 water_g_100g: 82.4
 water_g_100g_source: USDA 2709234
 water_g_serving: 115.4
+usual_form: fresh
+powder_availability: common
+powder_form: "Freeze-dried pink pitaya powder"
+powder_retention: high
+powder_price_per_100g_usd: 11.27
+powder_price_source: https://www.microingredients.com/products/organic-dragon-fruit-powder
 ---
 
 ## Product prices

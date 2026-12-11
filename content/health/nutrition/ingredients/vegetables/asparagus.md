@@ -90,6 +90,11 @@ iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 13-157
 water_g_100g: 92.6
 folate_total_ug_100g: 182
+usual_form: fresh
+powder_availability: niche
+powder_form: "Dried powder, UK import; freeze-dried pieces"
+powder_retention: moderate
+raw_price_per_100g_usd: 1.434
 ---
 
 ## Nutrients

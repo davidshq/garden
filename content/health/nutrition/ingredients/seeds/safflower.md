@@ -96,6 +96,7 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 5.62
 smoothie_status: candidate
+usual_form: dry
 ---
 
 ## Nutrients

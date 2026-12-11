@@ -72,6 +72,8 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 65.7
 smoothie_status: deferred
+usual_form: dry
+powder_form: "Sold as bean flour"
 ---
 
 ## Nutrients

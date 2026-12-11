@@ -71,6 +71,8 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 17-038
 water_g_100g: 0
+usual_form: prepared
+powder_availability: none
 ---
 
 ## Nutrients

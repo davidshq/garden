@@ -66,6 +66,8 @@ iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F006544
 water_g_100g: 69.5
 smoothie_status: deferred
+usual_form: dry
+powder_form: "Sold as bean flour"
 ---
 
 ## Nutrients

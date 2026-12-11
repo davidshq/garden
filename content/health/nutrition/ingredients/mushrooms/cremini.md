@@ -88,6 +88,11 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 91.8
+usual_form: fresh
+powder_availability: niche
+powder_form: "Same species as white button; sold as generic mushroom powder"
+powder_retention: high
+raw_price_per_100g_usd: 0.944
 ---
 
 Baby bella and cremini refer to the same mushroom variety, the young form of [[health/nutrition/ingredients/mushrooms/portobello|portobello]].

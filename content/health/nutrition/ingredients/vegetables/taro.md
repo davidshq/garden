@@ -66,6 +66,10 @@ selenium_ug_100g: 0.7
 iodine_ug_100g: 0.7
 iodine_ug_100g_source: AFCD F009094
 water_g_100g: 70.6
+usual_form: fresh
+powder_availability: niche
+powder_form: "Pure taro root powder; most \"taro powder\" is a sweetened drink mix"
+powder_retention: high
 ---
 
 ## Nutrients

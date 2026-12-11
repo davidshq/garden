@@ -68,6 +68,8 @@ iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F006159
 water_g_100g: 0
 smoothie_status: candidate
+usual_form: prepared
+powder_availability: none
 ---
 
 ## AIP source groups

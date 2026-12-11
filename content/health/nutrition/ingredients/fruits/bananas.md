@@ -79,6 +79,13 @@ selenium_ug_100g: 0
 iodine_ug_100g: 0
 water_g_100g: 75.3
 folate_total_ug_100g: 14
+usual_form: fresh
+powder_availability: common
+powder_form: "Freeze-dried pieces or powder; green banana flour is a different, starchier product"
+powder_retention: high
+powder_price_per_100g_usd: 13.5
+powder_price_source: https://www.harmonyhousefoods.com/products/freeze-dried-bananas-bundle
+raw_price_per_100g_usd: 0.21
 ---
 
 ## Product prices

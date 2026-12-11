@@ -4,6 +4,23 @@ type: recipe
 recipe_group: smoothie
 status: experimental
 date:
+ingredients:
+  - "[[health/nutrition/ingredients/apple-juice|Apple Juice]]"
+  - "[[health/nutrition/ingredients/fruits/blueberries|Blueberries]]"
+  - "[[health/nutrition/ingredients/fruits/strawberries|Strawberries]]"
+  - "[[health/nutrition/ingredients/fruits/bananas|Bananas]]"
+  - "[[health/nutrition/ingredients/fruits/blackberries|Blackberries]]"
+  - "[[health/nutrition/ingredients/fruits/red-raspberries|Red Raspberries]]"
+  - "[[health/nutrition/ingredients/mushrooms/mushrooms|Mushrooms]]"
+  - "[[health/nutrition/ingredients/fruits/lemons|Lemons]]"
+  - "[[health/nutrition/ingredients/vegetables/kale|Kale]]"
+  - "[[health/nutrition/ingredients/fruits/avocado|Avocado]]"
+  - "[[health/nutrition/ingredients/sweeteners/honey|Honey]]"
+  - "[[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]"
+  - "[[health/nutrition/ingredients/collagen-peptides|Collagen Peptides]]"
+  - "[[health/nutrition/ingredients/spices/turmeric|Turmeric]]"
+  - "[[health/nutrition/ingredients/spices/cinnamon|Cinnamon]]"
+  - "[[health/nutrition/ingredients/sweeteners/stevia|Stevia]]"
 aliases:
   - "/health/nutrition/smoothies/smoothie-experiment-water-40g-collagen"
   - "h-n-next-next-smoothie-recipe-table"
@@ -39,9 +56,13 @@ weight from fluid volume. Do not use it to convert quantities or size a batch.
 | 17  | [Collagen Peptides](../../ingredients/collagen-peptides.md)| 40 grams          | NA                         | 0       | Y         | Y     |
 | 14  | [Tumeric](../../ingredients/spices/turmeric.md)| 1 tsp             | NA                         | 10      | Y         | Y     |
 | 12  | [Cinnamon](../../ingredients/spices/cinnamon.md)| 2 tsp             | NA                         | 20      | Y         | Y     |
-| 16  | Stevia                                                     | 2 grams[^stevia]  | NA                         | 0       | Y         | Y     |
+| 16  | [Stevia](../../ingredients/sweeteners/stevia.md)           | 2 grams[^stevia]  | NA                         | 0       | Y         | Y     |
 |     | Total                                                      | 11 cups +         | 64 oz                      | 774.5   |           |       |
 |     |                                                            |                   |                            |         |           |       |
+
+## Ingredient status
+
+![[health/nutrition/ingredients/Ingredients.base#Recipe Ingredients]]
 
 ## Original working data and uncertainties
 

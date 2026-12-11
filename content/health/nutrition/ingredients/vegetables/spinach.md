@@ -87,6 +87,13 @@ iodine_ug_100g: 0
 water_g_100g: 92.5
 water_g_serving: 78.62
 folate_total_ug_100g: 116
+usual_form: fresh
+powder_availability: common
+powder_form: "Dried leaf powder; freeze-dried costs more"
+powder_retention: high
+powder_price_per_100g_usd: 4.84
+powder_price_source: https://www.nutricost.com/products/nutricost-spinach-powder-1-lb
+raw_price_per_100g_usd: 0.992
 ---
 
 ## Nutrition sources and open questions
@@ -130,6 +137,10 @@ are weight unless marked fl oz; blank values were not recorded.
 | Marketside Fresh Baby Spinach                | 11 oz | $3.64 | $0.33 | 12/4/25 |
 | Great Value Chopped Spinach (Frozen)         | 12 oz | $1.26 | $0.11 | 12/4/25 |
 | Great Value Organic Chopped Spinach (Frozen) | 10 oz | $2.24 | $0.22 | 12/4/25 |
+
+## Powder form
+
+Carotenoid content in spinach and kale leaves fell by more than 70% as drying temperature rose from −25 °C to 75 °C ([HortScience 2008](https://journals.ashs.org/view/journals/hortsci/43/6/article-p1731.xml)), so freeze-dried powder keeps far more lutein and β-carotene than the cheaper air-dried powder. See [[health/nutrition/whole-food-powders|Whole-food powders]].
 
 ## Nutrients
 

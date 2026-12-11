@@ -12,6 +12,8 @@ aip_core_status: allowed
 aip_modified_status: allowed
 smoothie_status: candidate
 nutrient_status: needs-research
+usual_form: prepared
+powder_availability: none
 ---
 
 Non-dairy kefir cultured from coconut milk or coconut water; distinct from dairy [[health/nutrition/ingredients/dairy-and-alternatives/kefir|kefir]] and from [[health/nutrition/ingredients/dairy-and-alternatives/coconut-yogurt|coconut yogurt]].

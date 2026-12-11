@@ -4,6 +4,23 @@ type: recipe
 recipe_group: smoothie
 status: experimental
 date:
+ingredients:
+  - "[[health/nutrition/ingredients/apple-juice|Apple Juice]]"
+  - "[[health/nutrition/ingredients/sweeteners/stevia|Stevia]]"
+  - "[[health/nutrition/ingredients/spices/turmeric|Turmeric]]"
+  - "[[health/nutrition/ingredients/spices/cinnamon|Cinnamon]]"
+  - "[[health/nutrition/ingredients/collagen-peptides|Collagen Peptides]]"
+  - "[[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]"
+  - "[[health/nutrition/ingredients/vegetables/kale|Kale]]"
+  - "[[health/nutrition/ingredients/mushrooms/mushrooms|Mushrooms]]"
+  - "[[health/nutrition/ingredients/fruits/blueberries|Blueberries]]"
+  - "[[health/nutrition/ingredients/fruits/blackberries|Blackberries]]"
+  - "[[health/nutrition/ingredients/fruits/strawberries|Strawberries]]"
+  - "[[health/nutrition/ingredients/fruits/red-raspberries|Red Raspberries]]"
+  - "[[health/nutrition/ingredients/fruits/bananas|Bananas]]"
+  - "[[health/nutrition/ingredients/fruits/avocado|Avocado]]"
+  - "[[health/nutrition/ingredients/fruits/lemons|Lemons]]"
+  - "[[health/nutrition/ingredients/sweeteners/honey|Honey]]"
 aliases:
   - "/health/nutrition/smoothies/smoothie-experiment-kale-20g-collagen"
   - "h-n-next-smoothie-recipe-table"
@@ -24,7 +41,7 @@ weight from fluid volume. Do not use it to convert quantities or size a batch.
 |     | Ingredient                                                 | Quantity         | Legacy ounces (unverified) | IQScore | Inventory | Ready |
 | --- | ---------------------------------------------------------- | ---------------- | -------------------------- | ------- | --------- | ----- |
 | 1   | [Apple Juice](../../ingredients/apple-juice.md)| 1 cup            | 8 oz                       | 0       | 1         | Y     |
-| 16  | Stevia                                                     | 2 grams[^stevia] | NA                         | 0       | Y         | Y     |
+| 16  | [Stevia](../../ingredients/sweeteners/stevia.md)           | 2 grams[^stevia] | NA                         | 0       | Y         | Y     |
 | 14  | [Tumeric](../../ingredients/spices/turmeric.md)| 1 tsp            | NA                         | 10      | Y         | Y     |
 | 12  | [Cinnamon](../../ingredients/spices/cinnamon.md)| 2 tsp            | NA                         | 20      | Y         | Y     |
 | 17  | [Collagen Peptides](../../ingredients/collagen-peptides.md)| 20 grams         | NA                         | 0       | Y         | Y     |
@@ -41,6 +58,10 @@ weight from fluid volume. Do not use it to convert quantities or size a batch.
 | 11  | [Honey](../../ingredients/sweeteners/honey.md)| 2 tbsp           | -                          | 0       | Y         | Y     |
 |     | Total                                                      |                  | 60 oz                      | 774.5   |           |       |
 |     |                                                            |                  |                            |         |           |       |
+
+## Ingredient status
+
+![[health/nutrition/ingredients/Ingredients.base#Recipe Ingredients]]
 
 ## Original working data and uncertainties
 

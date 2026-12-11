@@ -34,6 +34,9 @@ for ingredients being considered or deferred.
 For considerations on fresh vs frozen, raw vs cooked vegetables see Dr. Fuhrman's
 [Five things you need to know about cooked vs raw vegetables](https://www.drfuhrman.com/blog/240/five-things-you-need-to-know-about-cooked-vs-raw-vegetables-plus-recipes) (2022).
 
+For using dried powders in place of fresh ingredients, including what survives drying
+and how prices compare, see [[health/nutrition/whole-food-powders|Whole-food powders]].
+
 ## About the notes
 
 These notes cover topics of personal interest and are not comprehensive. Effects

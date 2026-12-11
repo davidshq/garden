@@ -93,6 +93,13 @@ iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F002378
 water_g_100g: 92.7
 folate_total_ug_100g: 97
+usual_form: fresh
+powder_availability: common
+powder_form: "Cauliflower flour (dried, milled)"
+powder_retention: moderate
+powder_price_per_100g_usd: 4.31
+powder_price_source: https://www.judeesfromscratch.com/products/cauliflower-flour
+raw_price_per_100g_usd: 0.525
 ---
 
 ## Notes

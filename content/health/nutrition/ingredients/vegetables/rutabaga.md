@@ -94,6 +94,8 @@ selenium_ug_100g_source: USDA 168454
 iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F009021
 water_g_100g: 88.6
+usual_form: fresh
+powder_availability: none
 ---
 
 ## Nutrients

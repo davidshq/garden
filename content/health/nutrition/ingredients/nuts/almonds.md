@@ -80,6 +80,8 @@ iodine_ug_100g: 2
 iodine_ug_100g_source: COFID 14-896
 water_g_100g: 4.26
 smoothie_status: deferred
+usual_form: dry
+powder_form: "Sold as nut meal or flour; too oily to freeze-dry"
 ---
 
 ## Nutrients

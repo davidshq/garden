@@ -66,6 +66,10 @@ selenium_ug_100g: 0.6
 iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F009052
 water_g_100g: 32.4
+usual_form: prepared
+powder_availability: common
+powder_form: "Maple sugar (dehydrated syrup, no carrier)"
+powder_retention: high
 ---
 
 ## Nutrients

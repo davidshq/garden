@@ -90,6 +90,11 @@ selenium_ug_100g_source: USDA 173946
 iodine_ug_100g: 1
 iodine_ug_100g_source: COFID 14-388
 water_g_100g: 86.4
+usual_form: fresh
+powder_availability: niche
+powder_form: "Freeze-dried whole-fruit powder"
+powder_retention: high
+raw_price_per_100g_usd: 1.57
 ---
 
 ## Product prices

@@ -66,6 +66,8 @@ selenium_ug_100g: 0.7
 iodine_ug_100g: 1
 iodine_ug_100g_source: COFID 13-261
 water_g_100g: 91
+usual_form: fresh
+powder_availability: none
 ---
 
 ## Nutrients

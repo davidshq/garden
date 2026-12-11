@@ -70,6 +70,9 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 14-331
 water_g_100g: 88.2
+usual_form: prepared
+powder_availability: processed-only
+powder_form: "Juice powder; whole-apple powder is the whole-food equivalent"
 ---
 
 ## Product prices

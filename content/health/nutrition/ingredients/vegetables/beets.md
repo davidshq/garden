@@ -96,7 +96,17 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 88.2
 folate_total_ug_100g: 103
+usual_form: fresh
+powder_availability: common
+powder_form: "Dried whole-root powder; juice powders also sold"
+powder_retention: moderate
+powder_price_per_100g_usd: 3.75
+powder_price_source: https://www.microingredients.com/products/micro-ingredients-organic-beet-root-powder-1lb
 ---
+
+## Powder form
+
+Nitrate survives drying but varies widely between products: beet juice products marketed to athletes differed about 50-fold in nitrate content ([Gallardo 2019](https://pubmed.ncbi.nlm.nih.gov/30299195/)). A powder's nitrate content cannot be assumed from the fresh-beet value. See [[health/nutrition/whole-food-powders|Whole-food powders]].
 
 ## Nutrients
 

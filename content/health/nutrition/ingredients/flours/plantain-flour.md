@@ -11,6 +11,8 @@ aip_core_status: allowed
 aip_modified_status: allowed
 smoothie_status: rejected
 nutrient_status: needs-research
+usual_form: dry
+powder_form: "Already a flour"
 ---
 
 Dried green plantain, ground; see [[health/nutrition/ingredients/fruits/plantains|plantains]].

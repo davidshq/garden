@@ -93,6 +93,9 @@ iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 14-296
 water_g_100g: 90.9
 folate_total_ug_100g: 11.9
+usual_form: fresh
+powder_availability: processed-only
+powder_form: "Juice powder only"
 ---
 
 ## Nutrients

@@ -3,7 +3,14 @@ filters:
     - file.inFolder("health/nutrition/smoothies")
     - note.type == "recipe"
     - note.recipe_group == "smoothie"
+formulas:
+  ingredient_count: note.ingredients.length
+  not_core_aip: note.ingredients.filter(value.asFile().properties.aip_core_status != "allowed").map(link(value.asFile().path, if(value.asFile().properties.title, value.asFile().properties.title, value.asFile().name) + " (" + if(value.asFile().properties.aip_core_status, value.asFile().properties.aip_core_status, "unreviewed") + ")"))
 properties:
+  formula.ingredient_count:
+    displayName: Ingredients
+  formula.not_core_aip:
+    displayName: Not Core AIP
   file.name:
     displayName: Recipe
   note.status:
@@ -20,6 +27,8 @@ views:
       - file.name
       - status
       - date
+      - formula.ingredient_count
+      - formula.not_core_aip
     sort:
       - property: date
         direction: DESC
@@ -34,6 +43,8 @@ views:
       - file.name
       - status
       - date
+      - formula.ingredient_count
+      - formula.not_core_aip
     sort:
       - property: date
         direction: DESC
@@ -48,6 +59,8 @@ views:
       - file.name
       - status
       - date
+      - formula.ingredient_count
+      - formula.not_core_aip
     sort:
       - property: date
         direction: DESC

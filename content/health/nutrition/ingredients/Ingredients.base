@@ -1,7 +1,7 @@
 filters:
   and:
     - file.inFolder("health/nutrition/ingredients")
-    - note.type == "ingredient"
+    - note.type == "ingredient" || (note.type == "ingredient-group" && this.ingredients.contains(file.asLink()))
 formulas:
   serving_override_stale: (note.nutrition_calculate_servings == true || note.nutrition_serving_override_g != null) && (note.nutrition_serving_override_g == null || note.nutrition_serving_override_g != note.nutrition_serving_g)
   ingredient: link(file.path, if(note.title, note.title, file.name))
@@ -109,9 +109,32 @@ formulas:
   iodine_ug_serving: if(formula.serving_override_stale && note.iodine_ug_serving != null, "Check serving weight", if(file.hasProperty("iodine_ug_serving"), note.iodine_ug_serving, if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 && note.iodine_ug_100g != null && note.iodine_ug_100g_qualifier == null && note.iodine_ug_serving_qualifier == null, if(formula.iodine_ug_serving_calculated >= 1000, formula.iodine_ug_serving_calculated.round(0), if(formula.iodine_ug_serving_calculated >= 100, formula.iodine_ug_serving_calculated.round(1), if(formula.iodine_ug_serving_calculated >= 10, formula.iodine_ug_serving_calculated.round(2), if(formula.iodine_ug_serving_calculated >= 1, formula.iodine_ug_serving_calculated.round(3), if(formula.iodine_ug_serving_calculated >= 0.1, formula.iodine_ug_serving_calculated.round(4), if(formula.iodine_ug_serving_calculated >= 0.01, formula.iodine_ug_serving_calculated.round(5), if(formula.iodine_ug_serving_calculated >= 0.001, formula.iodine_ug_serving_calculated.round(6), if(formula.iodine_ug_serving_calculated >= 0.0001, formula.iodine_ug_serving_calculated.round(7), if(formula.iodine_ug_serving_calculated >= 0.00001, formula.iodine_ug_serving_calculated.round(8), if(formula.iodine_ug_serving_calculated >= 0.000001, formula.iodine_ug_serving_calculated.round(9), formula.iodine_ug_serving_calculated)))))))))), null)))
   fuhrman_entries: file.backlinks.filter(value.asFile().properties.type == "fuhrman-entry")
   fuhrman_niq: formula.fuhrman_entries.map(link(value.asFile().path, value.asFile().properties.niq.toString() + if(value.asFile().properties.form, " (" + value.asFile().properties.form + ")", if(formula.fuhrman_entries.length > 1, " (" + value.asFile().properties.food + ")", ""))))
+  recipes: file.backlinks.filter(value.asFile().inFolder("health/nutrition/smoothies") && value.asFile().properties.type == "recipe" && value.asFile().properties.ingredients.contains(file.asLink())).map(link(value.asFile().path, value.asFile().properties.title))
+  powder_fresh_equiv_per_100g_usd: if(note.powder_price_per_100g_usd != null && note.water_g_100g != null, (note.powder_price_per_100g_usd * (100 - note.water_g_100g) / 95).round(2), null)
+  powder_price_ratio: if(note.powder_price_per_100g_usd != null && note.water_g_100g != null && note.raw_price_per_100g_usd > 0, (note.powder_price_per_100g_usd * (100 - note.water_g_100g) / 95 / note.raw_price_per_100g_usd).round(1), null)
 properties:
+  note.usual_form:
+    displayName: Usual form
+  note.powder_availability:
+    displayName: Powder availability
+  note.powder_form:
+    displayName: Powder form
+  note.powder_retention:
+    displayName: Powder retention
+  note.powder_price_per_100g_usd:
+    displayName: Powder $/100 g
+  note.powder_price_source:
+    displayName: Powder price source
+  note.raw_price_per_100g_usd:
+    displayName: Raw $/100 g edible
+  formula.powder_fresh_equiv_per_100g_usd:
+    displayName: Powder $/100 g fresh-equivalent
+  formula.powder_price_ratio:
+    displayName: Powder ÷ raw price
   formula.fuhrman_niq:
     displayName: Fuhrman NIQ
+  formula.recipes:
+    displayName: Recipes
   note.aip_review_status:
     displayName: AIP review
   formula.ingredient:
@@ -707,6 +730,7 @@ views:
       - fiber_g_100g
       - fat_g_100g
       - formula.fuhrman_niq
+      - formula.recipes
       - file.ctime
       - file.mtime
       - file.tags
@@ -732,6 +756,24 @@ views:
         direction: ASC
       - property: smoothie_status
         direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Recipe Ingredients
+    filters:
+      and:
+        - this.ingredients.contains(file.asLink())
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - smoothie_status
+      - aip_core_status
+      - aip_modified_status
+      - formula.fuhrman_niq
+      - nutrient_status
+    sort:
+      - property: aip_core_status
+        direction: DESC
       - property: file.name
         direction: ASC
   - type: table
@@ -1050,6 +1092,9 @@ views:
       - file.name
       - aip_food_groups
       - smoothie_status
+      - aip_core_status
+      - formula.fuhrman_niq
+      - formula.recipes
     sort:
       - property: file.name
         direction: ASC
@@ -1062,6 +1107,9 @@ views:
       - file.name
       - aip_food_groups
       - smoothie_status
+      - aip_core_status
+      - formula.fuhrman_niq
+      - formula.recipes
     sort:
       - property: file.name
         direction: ASC
@@ -1111,6 +1159,28 @@ views:
       - aip_food_groups
       - smoothie_status
     sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Powders
+    filters:
+      and:
+        - note.powder_availability == "common" || note.powder_availability == "niche"
+    order:
+      - formula.ingredient
+      - usual_form
+      - powder_availability
+      - powder_form
+      - powder_retention
+      - powder_price_per_100g_usd
+      - formula.powder_fresh_equiv_per_100g_usd
+      - raw_price_per_100g_usd
+      - formula.powder_price_ratio
+      - smoothie_status
+      - powder_price_source
+    sort:
+      - property: powder_availability
+        direction: ASC
       - property: file.name
         direction: ASC
   - type: table

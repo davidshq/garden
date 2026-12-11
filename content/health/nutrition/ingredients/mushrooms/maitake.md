@@ -85,6 +85,12 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 90.4
+usual_form: fresh
+powder_availability: niche
+powder_form: "Dried fruiting-body powder"
+powder_retention: high
+powder_price_per_100g_usd: 6.96
+powder_price_source: https://www.herbco.com/p-1463-mushroom-maitake-powder.aspx
 ---
 
 A culinary mushroom with clustered growth resembling flowering leaves.

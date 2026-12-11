@@ -92,6 +92,10 @@ iodine_ug_100g: 5
 iodine_ug_100g_source: COFID 13-522
 water_g_100g: 90.9
 folate_total_ug_100g: 149
+usual_form: fresh
+powder_availability: niche
+powder_form: "Dried leaf powder, import listing only"
+powder_retention: moderate
 ---
 
 ## Nutrients

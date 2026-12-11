@@ -93,6 +93,13 @@ selenium_ug_100g: 0
 iodine_ug_100g: 2
 iodine_ug_100g_source: COFID 13-463
 water_g_100g: 79.5
+usual_form: fresh
+powder_availability: common
+powder_form: "Dried whole-root powder"
+powder_retention: high
+powder_price_per_100g_usd: 4.55
+powder_price_source: https://www.nutricost.com/products/nutricost-pantry-sweet-potato-powder
+raw_price_per_100g_usd: 0.291
 ---
 
 ## Nutrients

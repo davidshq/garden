@@ -66,6 +66,12 @@ selenium_ug_100g: 0.4
 iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F005199
 water_g_100g: 88.3
+usual_form: fresh
+powder_availability: niche
+powder_form: "Freeze-dried lime powder; most products are juice powder on a carrier"
+powder_retention: moderate
+powder_price_per_100g_usd: 4.55
+powder_price_source: https://www.microingredients.com/products/organic-freeze-dried-lime-powder-1-5lbs
 ---
 
 ## Nutrients

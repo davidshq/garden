@@ -89,6 +89,10 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 91.5
+usual_form: fresh
+powder_availability: niche
+powder_form: "Same species as white button; sold as generic mushroom powder"
+powder_retention: high
 ---
 
 Portobello mushrooms have large brown caps. [[health/nutrition/ingredients/mushrooms/cremini|Cremini / baby bella]] are their younger form.

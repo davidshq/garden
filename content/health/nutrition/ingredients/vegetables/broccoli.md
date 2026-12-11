@@ -79,6 +79,13 @@ iodine_ug_100g: 2
 iodine_ug_100g_source: COFID 13-502
 water_g_100g: 90
 folate_total_ug_100g: 65
+usual_form: fresh
+powder_availability: common
+powder_form: "Freeze-dried floret-and-stem powder; sprout powder sold separately"
+powder_retention: moderate
+powder_price_per_100g_usd: 6.16
+powder_price_source: https://www.microingredients.com/products/organic-broccoli-powder
+raw_price_per_100g_usd: 0.855
 ---
 
 ## Product prices
@@ -93,6 +100,10 @@ Package ounces are weight unless marked fl oz.
 ## Notes
 
 Broccoli florets: Marketside, ready to eat.
+
+## Powder form
+
+Sulforaphane forms only if the enzyme myrosinase is still active. Blanching at 86 °C or above inactivates it; at 76 °C only 18% of sulforaphane formation is lost ([Dosz 2013](https://pubmed.ncbi.nlm.nih.gov/23915112/)). In a feeding trial, urinary sulforaphane recovery was 74% of the dose from fresh sprouts and 19% from a broccoli powder lacking myrosinase ([Cramer 2011](https://pubmed.ncbi.nlm.nih.gov/21240766/)). Adding a myrosinase source such as mustard seed raises conversion ([Fahey 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4629881)). See [[health/nutrition/whole-food-powders|Whole-food powders]].
 
 ## Nutrients
 

@@ -88,6 +88,13 @@ selenium_ug_100g_source: USDA 167762
 iodine_ug_100g: 1
 iodine_ug_100g_source: COFID 14-324
 water_g_100g: 90.8
+usual_form: fresh
+powder_availability: common
+powder_form: "Freeze-dried whole-fruit powder"
+powder_retention: high
+powder_price_per_100g_usd: 6.6
+powder_price_source: https://www.microingredients.com/products/organic-strawberry-powder
+raw_price_per_100g_usd: 0.722
 ---
 
 ## Product prices

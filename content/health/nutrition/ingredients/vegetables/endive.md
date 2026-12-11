@@ -70,6 +70,8 @@ aip_reviewed_on: 2026-12-07
 aip_modified_status: allowed
 aip_food_groups:
   - Vegetables
+usual_form: fresh
+powder_availability: none
 ---
 
 Raw endive reference. USDA lists ½ cup chopped as 25 g; the 1-cup column doubles that weight. This is separate from [[health/nutrition/ingredients/vegetables/chicory|chicory]].

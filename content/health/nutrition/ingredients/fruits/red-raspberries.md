@@ -88,6 +88,13 @@ selenium_ug_100g_source: USDA 167755
 iodine_ug_100g: 4
 iodine_ug_100g_source: COFID 14-375
 water_g_100g: 85.6
+usual_form: fresh
+powder_availability: common
+powder_form: "Freeze-dried whole berries or powder; many \"raspberry powders\" are juice powders"
+powder_retention: high
+powder_price_per_100g_usd: 35.3
+powder_price_source: https://www.harmonyhousefoods.com/products/freeze-dried-raspberries-bundle
+raw_price_per_100g_usd: 1.83
 ---
 
 ## Product prices
@@ -108,6 +115,10 @@ Package ounces are weight unless marked fl oz.
 These observations include added water. They are not universal conversions for
 raw or frozen ingredients. Confirm whether the ounce measurements mean weight
 or fluid volume before converting quantities.
+
+## Powder form
+
+Freeze-dried raspberries stored a year at 23 °C lost 27–32% of anthocyanins when kept very dry and 78–89% once they had taken up some moisture ([Syamaladevi 2012](https://pubmed.ncbi.nlm.nih.gov/22417493/)). Most products labelled raspberry powder are juice powder on maltodextrin. See [[health/nutrition/whole-food-powders|Whole-food powders]].
 
 ## Nutrients
 

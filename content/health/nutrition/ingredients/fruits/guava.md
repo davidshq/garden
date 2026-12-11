@@ -76,6 +76,10 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 80.8
+usual_form: fresh
+powder_availability: niche
+powder_form: "Freeze-dried powder, one US retail brand plus wholesale"
+powder_retention: moderate
 ---
 
 ## Nutrients

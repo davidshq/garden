@@ -86,6 +86,10 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_serving:
 water_g_serving_qualifier: Not reported
+usual_form: prepared
+powder_availability: niche
+powder_form: "Freeze-dried starter grains only, not the finished drink"
+powder_retention: low
 ---
 
 Sugar water fermented with water kefir grains; distinct from dairy [[health/nutrition/ingredients/dairy-and-alternatives/kefir|kefir]] and [[health/nutrition/ingredients/fermented/coconut-kefir|coconut kefir]].

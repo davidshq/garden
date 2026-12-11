@@ -4,6 +4,23 @@ type: recipe
 recipe_group: smoothie
 status: historical
 date: 2025-08-01
+ingredients:
+  - "[[health/nutrition/ingredients/apple-juice|Apple Juice]]"
+  - "[[health/nutrition/ingredients/sweeteners/stevia|Stevia]]"
+  - "[[health/nutrition/ingredients/spices/turmeric|Turmeric]]"
+  - "[[health/nutrition/ingredients/spices/cinnamon|Cinnamon]]"
+  - "[[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]]"
+  - "[[health/nutrition/ingredients/vegetables/kale|Kale]]"
+  - "[[health/nutrition/ingredients/mushrooms/mushrooms|Mushrooms]]"
+  - "[[health/nutrition/ingredients/fruits/blueberries|Blueberries]]"
+  - "[[health/nutrition/ingredients/fruits/pineapple|Pineapple]]"
+  - "[[health/nutrition/ingredients/fruits/blackberries|Blackberries]]"
+  - "[[health/nutrition/ingredients/fruits/strawberries|Strawberries]]"
+  - "[[health/nutrition/ingredients/fruits/red-raspberries|Red Raspberries]]"
+  - "[[health/nutrition/ingredients/fruits/bananas|Bananas]]"
+  - "[[health/nutrition/ingredients/fruits/avocado|Avocado]]"
+  - "[[health/nutrition/ingredients/fruits/lemons|Lemons]]"
+  - "[[health/nutrition/ingredients/sweeteners/honey|Honey]]"
 tags:
   - nutrition
   - smoothies
@@ -18,7 +35,7 @@ I found this one to have a funny taste. Not sure if it might have been the stevi
 
 1. [[health/nutrition/ingredients/apple-juice|Apple Juice]] - 1 cup
 2. Water - 2 cups
-3. Stevia - 2 grams
+3. [[health/nutrition/ingredients/sweeteners/stevia|Stevia]] - 2 grams
 4. [[health/nutrition/ingredients/spices/turmeric|Turmeric]] - 1 tsp
 5. [[health/nutrition/ingredients/spices/cinnamon|Cinnamon]] - 2 tsp
 6. [[health/nutrition/ingredients/seeds/chia-seeds|Chia Seeds]] - 5 tbsp
@@ -33,6 +50,10 @@ I found this one to have a funny taste. Not sure if it might have been the stevi
 15. [[health/nutrition/ingredients/fruits/avocado|Avocado]] - 1
 16. [[health/nutrition/ingredients/fruits/lemons|Lemon]] - 1
 17. [[health/nutrition/ingredients/sweeteners/honey|Honey]] - 1 tbsp
+
+## Ingredient status
+
+![[health/nutrition/ingredients/Ingredients.base#Recipe Ingredients]]
 
 (1) Or 1 cup spinach. ChatGPT: 1 cup ~= 1.5 oz.
 (2) ChatGPT: 2 oz ~= .5 cup.

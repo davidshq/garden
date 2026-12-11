@@ -68,6 +68,8 @@ iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F008373
 water_g_100g: 88.9
 smoothie_status: candidate
+usual_form: fresh
+powder_availability: none
 ---
 
 ## Nutrients

@@ -91,6 +91,13 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 83.2
+usual_form: fresh
+powder_availability: common
+powder_form: "Freeze-dried pieces or powder"
+powder_retention: moderate
+powder_price_per_100g_usd: 23.85
+powder_price_source: https://www.harmonyhousefoods.com/products/freeze-dried-mangoes
+raw_price_per_100g_usd: 0.453
 ---
 
 ## Nutrients

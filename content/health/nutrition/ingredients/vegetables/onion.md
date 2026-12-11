@@ -95,6 +95,13 @@ manganese_mg_100g: 0.144
 selenium_ug_100g: 0
 iodine_ug_100g: 0
 water_g_100g: 90.1
+usual_form: fresh
+powder_availability: common
+powder_form: "Onion powder (dried, milled)"
+powder_retention: moderate
+powder_price_per_100g_usd: 4.41
+powder_price_source: https://wildlyorganic.com/products/onion-powdered-certified-organic
+raw_price_per_100g_usd: 0.26
 ---
 
 ## Nutrients

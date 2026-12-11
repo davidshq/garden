@@ -175,6 +175,8 @@ water_g_100g_qualifier: Not reported
 water_g_serving:
 water_g_serving_qualifier: Not reported
 smoothie_status: deferred
+usual_form: dry
+powder_form: "Root powder; extracts sold separately"
 ---
 
 ## Nutrients

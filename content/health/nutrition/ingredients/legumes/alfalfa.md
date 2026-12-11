@@ -72,6 +72,12 @@ selenium_ug_100g: 0.6
 iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F008803
 water_g_100g: 92.8
+usual_form: fresh
+powder_availability: common
+powder_form: "Dried leaf powder"
+powder_retention: high
+powder_price_per_100g_usd: 5.5
+powder_price_source: https://www.nutricost.com/products/nutricost-100-organic-alfalfa-powder-1lb
 ---
 
 ## Reason for deferring

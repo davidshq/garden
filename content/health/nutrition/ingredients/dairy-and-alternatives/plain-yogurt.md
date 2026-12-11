@@ -90,6 +90,12 @@ selenium_ug_100g: 3.6
 selenium_ug_100g_source: USDA 170887
 iodine_ug_100g: 58.7
 water_g_100g: 86.6
+usual_form: prepared
+powder_availability: common
+powder_form: "Yogurt powder; cultures are not live"
+powder_retention: low
+powder_price_per_100g_usd: 3.3
+powder_price_source: https://www.hoosierhillfarm.com/products/yogurt-powder-25lb
 ---
 
 Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Plain yogurt (fat-free or low-fat, no added sugar)**.

@@ -68,6 +68,10 @@ selenium_ug_100g: 0.4
 iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F005174
 water_g_100g: 89
+usual_form: fresh
+powder_availability: niche
+powder_form: "Whole-lemon powder exists; most products are juice powder on a carrier"
+powder_retention: moderate
 ---
 
 ## Product prices

@@ -92,6 +92,13 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 78.2
+usual_form: fresh
+powder_availability: niche
+powder_form: "Freeze-dried grape halves; whole-grape powder is supplied for research only"
+powder_retention: high
+powder_price_per_100g_usd: 13.05
+powder_price_source: https://www.harmonyhousefoods.com/products/freeze-dried-grape-halves-9-45-oz-bundle
+raw_price_per_100g_usd: 0.516
 ---
 
 ## Nutrients

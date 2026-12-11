@@ -67,6 +67,10 @@ selenium_ug_100g: 10.1
 iodine_ug_100g: 1
 iodine_ug_100g_source: COFID 14-816
 water_g_100g: 47
+usual_form: fresh
+powder_availability: common
+powder_form: "Desiccated coconut is the whole dried flesh; coconut milk powder usually has a carrier"
+powder_retention: high
 ---
 
 ## Nutrients

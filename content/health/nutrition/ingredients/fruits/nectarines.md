@@ -76,6 +76,8 @@ iodine_ug_100g: 3
 iodine_ug_100g_source: COFID 14-380
 water_g_100g: 89
 folate_total_ug_100g: 6
+usual_form: fresh
+powder_availability: none
 ---
 
 ## Nutrients

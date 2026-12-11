@@ -125,6 +125,8 @@ vitamin_e_equivalents_mg_serving:
 vitamin_e_equivalents_mg_serving_qualifier: Not reported
 folate_total_ug_100g: 7
 smoothie_status: candidate
+usual_form: fresh
+powder_availability: none
 ---
 
 ## Nutrients

@@ -67,6 +67,10 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 89.7
+usual_form: prepared
+powder_availability: niche
+powder_form: "Freeze-dried starter cultures only, not the finished food"
+powder_retention: low
 ---
 
 ## Nutrients

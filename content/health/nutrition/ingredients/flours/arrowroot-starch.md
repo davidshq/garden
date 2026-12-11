@@ -91,6 +91,8 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 11.37
+usual_form: dry
+powder_form: "Already a flour"
 ---
 
 Sold as arrowroot starch, flour or powder; the names describe the same extracted starch.

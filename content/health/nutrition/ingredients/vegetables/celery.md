@@ -89,6 +89,13 @@ selenium_ug_100g: 0
 iodine_ug_100g: 1
 iodine_ug_100g_source: COFID 13-636
 water_g_100g: 95.2
+usual_form: fresh
+powder_availability: common
+powder_form: "Dried whole-stalk powder; juice powders also sold"
+powder_retention: moderate
+powder_price_per_100g_usd: 5.36
+powder_price_source: https://www.anthonysgoods.com/products/organic-celery-powder
+raw_price_per_100g_usd: 0.401
 ---
 
 ## Nutrients

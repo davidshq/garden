@@ -100,6 +100,8 @@ aip_modified_status: excluded
 smoothie_status: deferred
 aip_food_groups:
   - Legumes
+usual_form: prepared
+powder_availability: none
 ---
 
 Firm tofu prepared with calcium sulfate. Calcium content depends on coagulant and product; this profile does not describe all tofu. USDA lists ½ cup as 126 g, so the Fuhrman table’s 1-cup serving would be 252 g for this reference.

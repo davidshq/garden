@@ -67,6 +67,9 @@ selenium_ug_100g: 0.7
 iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F004213
 water_g_100g: 78.9
+usual_form: fresh
+powder_availability: common
+powder_form: "Sold dried and ground"
 ---
 
 ## Recorded nutrition

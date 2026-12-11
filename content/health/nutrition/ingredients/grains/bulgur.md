@@ -91,6 +91,8 @@ iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 11-904
 water_g_100g: 8.48
 smoothie_status: deferred
+usual_form: dry
+powder_form: "Sold as whole-grain flour"
 ---
 
 ## Nutrients

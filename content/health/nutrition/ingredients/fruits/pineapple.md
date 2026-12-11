@@ -87,6 +87,13 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 14-376
 water_g_100g: 85
+usual_form: fresh
+powder_availability: common
+powder_form: "Freeze-dried whole-fruit powder"
+powder_retention: moderate
+powder_price_per_100g_usd: 13.21
+powder_price_source: https://www.microingredients.com/products/organic-pineapple-powder
+raw_price_per_100g_usd: 0.289
 ---
 
 ## Product prices

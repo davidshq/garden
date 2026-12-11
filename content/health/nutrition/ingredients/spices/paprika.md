@@ -65,6 +65,8 @@ iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F006316
 water_g_100g: 11.2
 smoothie_status: deferred
+usual_form: dry
+powder_form: "Sold dried and ground"
 ---
 
 ## Nutrients

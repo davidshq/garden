@@ -13,6 +13,11 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/mushrooms
+usual_form: fresh
+powder_availability: niche
+powder_form: "Culinary (Agaricus) powder is small-pack only; shiitake and lion's mane are common"
+powder_retention: high
+raw_price_per_100g_usd: 0.944
 ---
 
 ## Varieties
@@ -52,6 +57,10 @@ or fluid volume before converting quantities.
 ## Weight estimate
 
 One cup of white button mushrooms is roughly 70 grams. Source and measurement conditions were not recorded.
+
+## Powder form
+
+Check the label for fruiting body; many mushroom powders are mycelium grown on grain. Ergothioneine is heat-sensitive in wet processing: canning button mushrooms lost 33% in blanching and 59% in pasteurisation ([J Food Compos Anal 2024](https://www.aminer.org/pub/657c14b3939a5f40829cffe4/effect-of-hot-air-drying-and-pasteurization-on-ergothioneine-content-in-edible)). No study was found comparing freeze-dried and air-dried button mushroom powder. See [[health/nutrition/whole-food-powders|Whole-food powders]].
 
 ## Nutrients
 

@@ -72,6 +72,10 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 69.6
+usual_form: fresh
+powder_availability: niche
+powder_form: "Ube (purple yam) powder; check for added sugar"
+powder_retention: high
 ---
 
 ## Nutrients

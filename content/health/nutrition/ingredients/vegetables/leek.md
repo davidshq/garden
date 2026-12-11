@@ -95,6 +95,10 @@ selenium_ug_100g_source: USDA 169246
 iodine_ug_100g: 2
 iodine_ug_100g_source: COFID 13-624
 water_g_100g: 87.4
+usual_form: fresh
+powder_availability: niche
+powder_form: "Dried leek powder"
+powder_retention: moderate
 ---
 
 ## Nutrients

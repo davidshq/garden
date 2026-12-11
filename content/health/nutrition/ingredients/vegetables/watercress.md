@@ -86,6 +86,12 @@ vitamin_d_cofid_ug_100g: 0
 vitamin_e_equivalents_mg_100g: 1.46
 folate_total_ug_100g: 43
 pantothenate_calcium_mg_100g: 0.1
+usual_form: fresh
+powder_availability: niche
+powder_form: "Dried herb powder"
+powder_retention: moderate
+powder_price_per_100g_usd: 5.03
+powder_price_source: https://www.herbco.com/p-1341-watercress-herb-powder.aspx
 ---
 
 ## Nutrients

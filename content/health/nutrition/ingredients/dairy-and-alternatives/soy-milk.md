@@ -70,6 +70,10 @@ folate_total_ug_100g: 19.7
 aip_reviewed_on: 2026-12-07
 aip_modified_status: excluded
 smoothie_status: deferred
+usual_form: prepared
+powder_availability: common
+powder_form: "Soy milk powder"
+powder_retention: high
 ---
 
 Unsweetened, plain, shelf-stable beverage reference. This is separate from [[health/nutrition/ingredients/legumes/soy-beans|soy beans]]. Brand, fortification and refrigeration can change the profile.

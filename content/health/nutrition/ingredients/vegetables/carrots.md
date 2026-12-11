@@ -87,6 +87,11 @@ iodine_ug_100g: 0
 iodine_ug_100g_source: AFCD F002266
 water_g_100g: 89.3
 folate_total_ug_100g: 43.6
+usual_form: fresh
+powder_availability: common
+powder_form: "Dried carrot powder"
+powder_retention: moderate
+raw_price_per_100g_usd: 0.249
 ---
 
 ## Product prices

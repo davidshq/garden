@@ -107,6 +107,8 @@ aip_modified_status: excluded
 smoothie_status: deferred
 aip_food_groups:
   - Legumes
+usual_form: prepared
+powder_availability: none
 ---
 
 Generic tempeh reference; USDA does not specify a cooking state in this record. The separate “Tempeh, cooked” record is not mixed into this table. Product ingredients and preparation may differ.

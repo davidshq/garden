@@ -66,6 +66,8 @@ selenium_ug_100g: 0.9
 iodine_ug_100g: 3.6
 iodine_ug_100g_source: AFCD F008267
 water_g_100g: 92.7
+usual_form: fresh
+powder_availability: none
 ---
 
 ## Nutrients

@@ -70,6 +70,10 @@ manganese_mg_100g: 0
 selenium_ug_100g: 2.1
 iodine_ug_100g: 36.2
 water_g_100g: 89.7
+usual_form: prepared
+powder_availability: common
+powder_form: "Dry whole or nonfat milk"
+powder_retention: high
 ---
 
 Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Milk, skim or 1%**.

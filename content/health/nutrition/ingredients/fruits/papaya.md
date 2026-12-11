@@ -73,6 +73,13 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 14-390
 water_g_100g: 88.1
+usual_form: fresh
+powder_availability: common
+powder_form: "Whole-fruit powder"
+powder_retention: moderate
+powder_price_per_100g_usd: 14.97
+powder_price_source: https://www.microingredients.com/products/organic-papaya-powder
+raw_price_per_100g_usd: 0.464
 ---
 
 ## Nutrients

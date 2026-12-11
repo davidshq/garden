@@ -87,6 +87,12 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 63.6
+usual_form: fresh
+powder_availability: common
+powder_form: "Green plantain flour (whole dried fruit, milled)"
+powder_retention: high
+powder_price_per_100g_usd: 1.87
+powder_price_source: https://www.walmart.com/ip/JEB-FOODS-Plantain-flour-2-LB-100-Pure-Africa-Green-Plantain-Flour-Fufu-Flour-Fufu-Powder-for-Fufu-Paleo-Diet-Gluten-Free-Baking/316376740
 ---
 
 ## Nutrients

@@ -130,6 +130,10 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 90.6
 folate_total_ug_100g: 31
+usual_form: fresh
+powder_availability: common
+powder_form: "Dried pumpkin powder"
+powder_retention: moderate
 ---
 
 ## Nutrients

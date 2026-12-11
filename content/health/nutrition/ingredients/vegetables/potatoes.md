@@ -85,6 +85,11 @@ iodine_ug_100g: 1
 iodine_ug_100g_source: COFID 13-489
 water_g_100g: 78.6
 smoothie_status: deferred
+usual_form: fresh
+powder_availability: common
+powder_form: "Potato flour or flakes (whole dried potato); not potato starch"
+powder_retention: high
+raw_price_per_100g_usd: 0.25
 ---
 
 ## Nutrients

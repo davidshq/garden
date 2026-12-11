@@ -149,6 +149,8 @@ water_g_100g:
 water_g_100g_qualifier: Not reported
 water_g_serving:
 water_g_serving_qualifier: Not reported
+usual_form: dry
+powder_form: "Already a flour"
 ---
 
 Tigernut is a tuber (_Cyperus esculentus_), not a tree nut.

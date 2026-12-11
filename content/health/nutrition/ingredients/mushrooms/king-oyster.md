@@ -115,6 +115,10 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 88.1
+usual_form: fresh
+powder_availability: niche
+powder_form: "Dried king trumpet powder, small shaker packs"
+powder_retention: high
 ---
 
 A separate ingredient entry from [[health/nutrition/ingredients/mushrooms/oyster|oyster mushrooms]]. Species identification and a matching food-composition reference remain to be researched.
