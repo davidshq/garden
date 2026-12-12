@@ -10,7 +10,7 @@ tags:
 
 There are a number of systems for evaluating the nutritional quality of foods and diets. Some are designed to ensure adequate nutrient intake, some encourage particular dietary patterns, and others attempt to identify foods that cause symptoms. These are related but distinctly different objectives.
 
-This is a working comparison of these systems, with a particular interest in nutrient density, scientific credibility, and practical applications such as [smoothie formulation](smoothies/h-n-smoothies.md). It is not a systematic review or a prescription for treating disease.
+This is a working comparison of these systems, with a particular interest in nutrient density, scientific credibility, and practical applications such as [smoothie formulation](smoothies/h-n-smoothies.md).
 
 # Types of Systems
 
@@ -20,19 +20,13 @@ This is a working comparison of these systems, with a particular interest in nut
 - **Therapeutic protocols:** Target a particular medical condition or investigate food tolerances (e.g. AIP).
 - **Personalized nutrition:** Uses individual intake, preferences, or physiological measurements to tailor dietary choices (e.g. ZOE, Nutrient Optimiser).
 
-Some systems fall into more than one category. A high score for an individual food does not necessarily mean that consuming more of it improves a person's overall diet.
-
 # Nutrient Density and Food Scoring
 
 ## Nutrivore
 
-Sarah Ballantyne, PhD, developed [Nutrivore](https://nutrivore.com/) as a flexible approach to obtaining adequate nutrition without categorical food restrictions. Ballantyne has a doctorate in medical biophysics and postdoctoral biomedical research experience, as described in her [biography](https://nutrivore.com/about/the-team/). This is relevant scientific training, but distinct from clinical dietetics or conducting dietary intervention trials.
+Sarah Ballantyne, PhD, developed [Nutrivore](https://nutrivore.com/) as a flexible approach to obtaining adequate nutrition without categorical food restrictions. Ballantyne has a doctorate in medical biophysics and postdoctoral biomedical research experience, as described in her [biography](https://nutrivore.com/about/the-team/).
 
 The [Nutrivore Score methodology](https://nutrivore.com/start-here/nutrivore-score/how-the-nutrivore-score-is-calculated/) aggregates the relative contributions of 33 nutrients and normalizes the result by energy content.
-
-- Strengths: relatively transparent scoring approach, broad nutrient coverage, emphasis on adequacy and variety, and flexibility concerning food choices.
-- Limitations: a per-calorie denominator can favor very low-calorie foods; missing composition data, bioavailability, and the weighting of different nutrients complicate interpretation. A food score cannot guarantee a nutritionally adequate diet.
-- Evidence: many principles are consistent with established nutrition science. Direct, independent outcome validation of the specific Nutrivore algorithm was not established by the sources reviewed here.
 
 ## Nutritarian, ANDI, and Nutrient IQ
 
@@ -44,10 +38,6 @@ There are two related but different scoring systems:
 - **Nutrient IQ:** a serving-based system in which points accumulate over a day and are adjusted according to the quantity consumed.
 
 See Fuhrman's [Nutrient IQ explanation](https://www.drfuhrman.com/what-is-nutrient-iq) and the existing [Nutrient IQ food tables](h-n-fuhrman.md).
-
-The distinction matters for recipe development. ANDI and Nutrient IQ should not be treated as interchangeable units. No reliable general conversion between them has been established here. Nutrient IQ points should be scaled using the actual reference serving; for instance, a food worth 90 points per cup contributes 45 points per half cup.
-
-The emphasis on vegetables, legumes, fruit, and minimally processed foods is a useful feature. However, evidence supporting those foods or other plant-rich dietary patterns does not establish the validity of Fuhrman's particular point assignments or daily targets. Independent outcome validation of the exact scores and superiority of the full branded dietary pattern remain open questions. His medical degree is relevant clinical training, not by itself validation of the scoring system.
 
 ## Comparison of Food Profiling Systems
 
@@ -64,9 +54,9 @@ The emphasis on vegetables, legumes, fruit, and minimally processed foods is a u
 | Nutrient Profiling Scoring Criterion (NPSC) | Food composition scoring for eligibility for health claims | Food Standards Australia New Zealand | Intermediate criterion validation; regulatory rather than individualized purpose |
 | UK Food Standards Agency nutrient profiling model | Nutrients and food components to encourage or limit | Public-health and regulatory researchers | Intermediate criterion validation; designed for policy applications |
 
-A [systematic review and meta-analysis of nutrient profiling systems](https://pubmed.ncbi.nlm.nih.gov/37863430/) (2023) found stronger criterion-validation evidence for Nutri-Score than for the other systems included in its analysis. Several systems, including Food Compass, NRF and ONQI, had intermediate evidence. This is a comparison of validation research available through November 2022, not a ranking of every system ever created. The absence of a system from that review does not prove that it is invalid.
+A [systematic review and meta-analysis of nutrient profiling systems](https://pubmed.ncbi.nlm.nih.gov/37863430/) (2023) found stronger criterion-validation evidence for Nutri-Score than for the other systems included in its analysis. Several systems, including Food Compass, NRF and ONQI, had intermediate evidence.
 
-Food Compass is particularly interesting because its original algorithm considers food characteristics beyond conventional vitamin and mineral content. See the [2021 development paper](https://pubmed.ncbi.nlm.nih.gov/37117986/) and [2022 validation study](https://www.nature.com/articles/s41467-022-34195-8). The latter found associations between diet-level Food Compass scores and health outcomes in a large US observational dataset. Such associations do not establish that changing a food's score causes a corresponding change in health.
+Food Compass is particularly interesting because its original algorithm considers food characteristics beyond conventional vitamin and mineral content. See the [2021 development paper](https://pubmed.ncbi.nlm.nih.gov/37117986/) and [2022 validation study](https://www.nature.com/articles/s41467-022-34195-8). The latter found associations between diet-level Food Compass scores and health outcomes in a large US observational dataset.
 
 # Dietary Patterns and Diet Quality
 
@@ -111,17 +101,13 @@ The Autoimmune Protocol is a staged elimination and reintroduction approach inte
 | Eggs | Excluded | Excluded | No categorical exclusion |
 | Nightshades | Excluded | Excluded | No categorical exclusion |
 
-These are broad elimination-phase classifications, not exhaustive food lists. Check the [current protocol guide](https://autoimmunewellness.com/aip-elimination-phase-core-modified/) for details.
+Check the [current protocol guide](https://autoimmunewellness.com/aip-elimination-phase-core-modified/) for details.
 
 Core AIP is the original elimination approach. Modified AIP reduces its burden by retaining several food groups. Nutrivore differs fundamentally: it aims at nutritional adequacy rather than systematically excluding potential triggers. It does not imply that individuals should ignore allergies, celiac disease, or other medically necessary restrictions.
 
 ### Evidence
 
 A [2025 review of AIP clinical research](https://pubmed.ncbi.nlm.nih.gov/39850611/) highlights preliminary studies and the need for more robust evidence. One small uncontrolled inflammatory bowel disease study reported clinical remission in 73% of 15 participants; objective inflammatory markers did not clearly improve. The small sample, concurrent care and lack of a control group prevent attributing remission to particular exclusions.
-
-Evidence supporting Core AIP cannot simply be transferred to Modified AIP; neither does early improvement during a staged elimination establish which foods were responsible. Direct head-to-head controlled trials and assessment of nutritional adequacy would be valuable.
-
-AIP is not established as a cure for autoimmune disease. Restrictive elimination diets can carry nutritional and practical costs and are best undertaken with appropriate clinical and dietetic guidance.
 
 ## Wahls Protocol
 
@@ -134,7 +120,7 @@ Terry Wahls, MD, developed a modified Paleolithic dietary approach studied prima
 | Nutrient Optimiser | Uses food composition and intake data to identify nutrient gaps and suggest foods | Useful quantitative approach; independent clinical validation of specific optimization targets not established here |
 | ZOE | Personalized dietary recommendations using individual responses and food characteristics | Published randomized intervention evidence; commercial involvement and unequal intervention intensity complicate interpretation |
 
-[Nutrient Optimiser](https://nutrientoptimiser.com/about/) was founded by Marty Kendall, an engineer rather than a nutrition clinician or nutritional epidemiologist. Its use of USDA data is useful, but reliable input data do not by themselves establish the validity of an optimization algorithm.
+[Nutrient Optimiser](https://nutrientoptimiser.com/about/) was founded by Marty Kendall, an engineer rather than a nutrition clinician or nutritional epidemiologist.
 
 ZOE involves researchers including Sarah Berry (nutritional sciences) and Tim Spector (epidemiology). Its [2024 METHOD randomized trial](https://www.nature.com/articles/s41591-024-02951-6) compared a personalized program against general dietary advice. The program combined multiple interventions, and the study was funded by ZOE. It cannot isolate the independent effect of the personalized scores from coaching, education, and other components.
 
@@ -145,8 +131,6 @@ There are at least two distinct questions:
 1. Are the underlying nutritional principles supported by scientific research?
 2. Has this specific system, scoring algorithm, or intervention been validated for its intended purpose?
 
-The first is not a substitute for the second.
-
 ## Evidence Priorities
 
 - Prefer independent replication, systematic reviews, controlled trials, and relevant prospective studies over testimonials.
@@ -154,16 +138,6 @@ The first is not a substitute for the second.
 - For therapeutic protocols, look for disease-specific outcomes, appropriate control groups, safety data, nutritional adequacy, and long-term follow-up.
 - Consider conflicts of interest, commercial incentives, and whether the authors were involved in developing the system.
 - Distinguish clinical outcomes from surrogate markers, and both from theoretical nutritional calculations.
-
-## Qualifications
-
-Relevant expertise includes human nutrition, dietetics, nutritional epidemiology, metabolism, biochemistry, and clinical research in the condition under study. An MD or PhD does not necessarily establish specialized nutrition expertise; conversely, a person without such credentials may develop a useful tool. The evidence for the tool matters more than titles.
-
-Among the systems reviewed here, Nutrient Optimiser has a founder whose primary professional training is outside health science. Fuhrman's ANDI and Nutrient IQ and Ballantyne's Nutrivore have plausible educational applications, but less demonstrated outcome validation for their precise scoring formulas than the best-studied academic food indices. Modified AIP likewise has a plausible practical rationale without equivalent direct clinical validation.
-
-Mat Lalonde's nutrient-density rankings are another candidate for future review; their original methodology, qualifications, and validation need to be documented before ranking them confidently.
-
-For broad long-term dietary quality, Mediterranean and DASH have stronger intervention evidence than many branded frameworks. For food profiling specifically, Nutri-Score has a comparatively substantial validation literature. These are different judgments about different kinds of systems, not a universal league table.
 
 # Practical Applications
 
