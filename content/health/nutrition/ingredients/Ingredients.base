@@ -25,12 +25,8 @@ formulas:
   carbohydrate_label_g_serving: if(formula.serving_override_stale && note.carbohydrate_label_g_serving != null, "Check serving weight", if(file.hasProperty("carbohydrate_label_g_serving"), note.carbohydrate_label_g_serving, if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 && note.carbohydrate_label_g_100g != null && note.carbohydrate_label_g_100g_qualifier == null && note.carbohydrate_label_g_serving_qualifier == null, if(formula.carbohydrate_label_g_serving_calculated >= 1000, formula.carbohydrate_label_g_serving_calculated.round(0), if(formula.carbohydrate_label_g_serving_calculated >= 100, formula.carbohydrate_label_g_serving_calculated.round(1), if(formula.carbohydrate_label_g_serving_calculated >= 10, formula.carbohydrate_label_g_serving_calculated.round(2), if(formula.carbohydrate_label_g_serving_calculated >= 1, formula.carbohydrate_label_g_serving_calculated.round(3), if(formula.carbohydrate_label_g_serving_calculated >= 0.1, formula.carbohydrate_label_g_serving_calculated.round(4), if(formula.carbohydrate_label_g_serving_calculated >= 0.01, formula.carbohydrate_label_g_serving_calculated.round(5), if(formula.carbohydrate_label_g_serving_calculated >= 0.001, formula.carbohydrate_label_g_serving_calculated.round(6), if(formula.carbohydrate_label_g_serving_calculated >= 0.0001, formula.carbohydrate_label_g_serving_calculated.round(7), if(formula.carbohydrate_label_g_serving_calculated >= 0.00001, formula.carbohydrate_label_g_serving_calculated.round(8), if(formula.carbohydrate_label_g_serving_calculated >= 0.000001, formula.carbohydrate_label_g_serving_calculated.round(9), formula.carbohydrate_label_g_serving_calculated)))))))))), null)))
   carbohydrate_unspecified_g_serving_calculated: note.carbohydrate_unspecified_g_100g * note.nutrition_serving_g / 100
   carbohydrate_unspecified_g_serving: if(formula.serving_override_stale && note.carbohydrate_unspecified_g_serving != null, "Check serving weight", if(file.hasProperty("carbohydrate_unspecified_g_serving"), note.carbohydrate_unspecified_g_serving, if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 && note.carbohydrate_unspecified_g_100g != null && note.carbohydrate_unspecified_g_100g_qualifier == null && note.carbohydrate_unspecified_g_serving_qualifier == null, if(formula.carbohydrate_unspecified_g_serving_calculated >= 1000, formula.carbohydrate_unspecified_g_serving_calculated.round(0), if(formula.carbohydrate_unspecified_g_serving_calculated >= 100, formula.carbohydrate_unspecified_g_serving_calculated.round(1), if(formula.carbohydrate_unspecified_g_serving_calculated >= 10, formula.carbohydrate_unspecified_g_serving_calculated.round(2), if(formula.carbohydrate_unspecified_g_serving_calculated >= 1, formula.carbohydrate_unspecified_g_serving_calculated.round(3), if(formula.carbohydrate_unspecified_g_serving_calculated >= 0.1, formula.carbohydrate_unspecified_g_serving_calculated.round(4), if(formula.carbohydrate_unspecified_g_serving_calculated >= 0.01, formula.carbohydrate_unspecified_g_serving_calculated.round(5), if(formula.carbohydrate_unspecified_g_serving_calculated >= 0.001, formula.carbohydrate_unspecified_g_serving_calculated.round(6), if(formula.carbohydrate_unspecified_g_serving_calculated >= 0.0001, formula.carbohydrate_unspecified_g_serving_calculated.round(7), if(formula.carbohydrate_unspecified_g_serving_calculated >= 0.00001, formula.carbohydrate_unspecified_g_serving_calculated.round(8), if(formula.carbohydrate_unspecified_g_serving_calculated >= 0.000001, formula.carbohydrate_unspecified_g_serving_calculated.round(9), formula.carbohydrate_unspecified_g_serving_calculated)))))))))), null)))
-  carbohydrate_uk_label_g_serving_calculated: note.carbohydrate_uk_label_g_100g * note.nutrition_serving_g / 100
-  carbohydrate_uk_label_g_serving: if(formula.serving_override_stale && note.carbohydrate_uk_label_g_serving != null, "Check serving weight", if(file.hasProperty("carbohydrate_uk_label_g_serving"), note.carbohydrate_uk_label_g_serving, if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 && note.carbohydrate_uk_label_g_100g != null && note.carbohydrate_uk_label_g_100g_qualifier == null && note.carbohydrate_uk_label_g_serving_qualifier == null, if(formula.carbohydrate_uk_label_g_serving_calculated >= 1000, formula.carbohydrate_uk_label_g_serving_calculated.round(0), if(formula.carbohydrate_uk_label_g_serving_calculated >= 100, formula.carbohydrate_uk_label_g_serving_calculated.round(1), if(formula.carbohydrate_uk_label_g_serving_calculated >= 10, formula.carbohydrate_uk_label_g_serving_calculated.round(2), if(formula.carbohydrate_uk_label_g_serving_calculated >= 1, formula.carbohydrate_uk_label_g_serving_calculated.round(3), if(formula.carbohydrate_uk_label_g_serving_calculated >= 0.1, formula.carbohydrate_uk_label_g_serving_calculated.round(4), if(formula.carbohydrate_uk_label_g_serving_calculated >= 0.01, formula.carbohydrate_uk_label_g_serving_calculated.round(5), if(formula.carbohydrate_uk_label_g_serving_calculated >= 0.001, formula.carbohydrate_uk_label_g_serving_calculated.round(6), if(formula.carbohydrate_uk_label_g_serving_calculated >= 0.0001, formula.carbohydrate_uk_label_g_serving_calculated.round(7), if(formula.carbohydrate_uk_label_g_serving_calculated >= 0.00001, formula.carbohydrate_uk_label_g_serving_calculated.round(8), if(formula.carbohydrate_uk_label_g_serving_calculated >= 0.000001, formula.carbohydrate_uk_label_g_serving_calculated.round(9), formula.carbohydrate_uk_label_g_serving_calculated)))))))))), null)))
   carbohydrate_cofid_g_serving_calculated: note.carbohydrate_cofid_g_100g * note.nutrition_serving_g / 100
   carbohydrate_cofid_g_serving: if(formula.serving_override_stale && note.carbohydrate_cofid_g_serving != null, "Check serving weight", if(file.hasProperty("carbohydrate_cofid_g_serving"), note.carbohydrate_cofid_g_serving, if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 && note.carbohydrate_cofid_g_100g != null && note.carbohydrate_cofid_g_100g_qualifier == null && note.carbohydrate_cofid_g_serving_qualifier == null, if(formula.carbohydrate_cofid_g_serving_calculated >= 1000, formula.carbohydrate_cofid_g_serving_calculated.round(0), if(formula.carbohydrate_cofid_g_serving_calculated >= 100, formula.carbohydrate_cofid_g_serving_calculated.round(1), if(formula.carbohydrate_cofid_g_serving_calculated >= 10, formula.carbohydrate_cofid_g_serving_calculated.round(2), if(formula.carbohydrate_cofid_g_serving_calculated >= 1, formula.carbohydrate_cofid_g_serving_calculated.round(3), if(formula.carbohydrate_cofid_g_serving_calculated >= 0.1, formula.carbohydrate_cofid_g_serving_calculated.round(4), if(formula.carbohydrate_cofid_g_serving_calculated >= 0.01, formula.carbohydrate_cofid_g_serving_calculated.round(5), if(formula.carbohydrate_cofid_g_serving_calculated >= 0.001, formula.carbohydrate_cofid_g_serving_calculated.round(6), if(formula.carbohydrate_cofid_g_serving_calculated >= 0.0001, formula.carbohydrate_cofid_g_serving_calculated.round(7), if(formula.carbohydrate_cofid_g_serving_calculated >= 0.00001, formula.carbohydrate_cofid_g_serving_calculated.round(8), if(formula.carbohydrate_cofid_g_serving_calculated >= 0.000001, formula.carbohydrate_cofid_g_serving_calculated.round(9), formula.carbohydrate_cofid_g_serving_calculated)))))))))), null)))
-  salt_label_g_serving_calculated: note.salt_label_g_100g * note.nutrition_serving_g / 100
-  salt_label_g_serving: if(formula.serving_override_stale && note.salt_label_g_serving != null, "Check serving weight", if(file.hasProperty("salt_label_g_serving"), note.salt_label_g_serving, if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 && note.salt_label_g_100g != null && note.salt_label_g_100g_qualifier == null && note.salt_label_g_serving_qualifier == null, if(formula.salt_label_g_serving_calculated >= 1000, formula.salt_label_g_serving_calculated.round(0), if(formula.salt_label_g_serving_calculated >= 100, formula.salt_label_g_serving_calculated.round(1), if(formula.salt_label_g_serving_calculated >= 10, formula.salt_label_g_serving_calculated.round(2), if(formula.salt_label_g_serving_calculated >= 1, formula.salt_label_g_serving_calculated.round(3), if(formula.salt_label_g_serving_calculated >= 0.1, formula.salt_label_g_serving_calculated.round(4), if(formula.salt_label_g_serving_calculated >= 0.01, formula.salt_label_g_serving_calculated.round(5), if(formula.salt_label_g_serving_calculated >= 0.001, formula.salt_label_g_serving_calculated.round(6), if(formula.salt_label_g_serving_calculated >= 0.0001, formula.salt_label_g_serving_calculated.round(7), if(formula.salt_label_g_serving_calculated >= 0.00001, formula.salt_label_g_serving_calculated.round(8), if(formula.salt_label_g_serving_calculated >= 0.000001, formula.salt_label_g_serving_calculated.round(9), formula.salt_label_g_serving_calculated)))))))))), null)))
   xylitol_g_serving_calculated: note.xylitol_g_100g * note.nutrition_serving_g / 100
   xylitol_g_serving: if(formula.serving_override_stale && note.xylitol_g_serving != null, "Check serving weight", if(file.hasProperty("xylitol_g_serving"), note.xylitol_g_serving, if(note.nutrition_calculate_servings == true && note.nutrition_serving_g > 0 && note.xylitol_g_100g != null && note.xylitol_g_100g_qualifier == null && note.xylitol_g_serving_qualifier == null, if(formula.xylitol_g_serving_calculated >= 1000, formula.xylitol_g_serving_calculated.round(0), if(formula.xylitol_g_serving_calculated >= 100, formula.xylitol_g_serving_calculated.round(1), if(formula.xylitol_g_serving_calculated >= 10, formula.xylitol_g_serving_calculated.round(2), if(formula.xylitol_g_serving_calculated >= 1, formula.xylitol_g_serving_calculated.round(3), if(formula.xylitol_g_serving_calculated >= 0.1, formula.xylitol_g_serving_calculated.round(4), if(formula.xylitol_g_serving_calculated >= 0.01, formula.xylitol_g_serving_calculated.round(5), if(formula.xylitol_g_serving_calculated >= 0.001, formula.xylitol_g_serving_calculated.round(6), if(formula.xylitol_g_serving_calculated >= 0.0001, formula.xylitol_g_serving_calculated.round(7), if(formula.xylitol_g_serving_calculated >= 0.00001, formula.xylitol_g_serving_calculated.round(8), if(formula.xylitol_g_serving_calculated >= 0.000001, formula.xylitol_g_serving_calculated.round(9), formula.xylitol_g_serving_calculated)))))))))), null)))
   mannitol_g_serving_calculated: note.mannitol_g_100g * note.nutrition_serving_g / 100
@@ -565,14 +561,6 @@ properties:
     displayName: Carbohydrate g (unspecified definition) / serving
   note.carbohydrate_unspecified_g_serving_qualifier:
     displayName: Carbohydrate g (unspecified definition) / serving qualifier
-  note.carbohydrate_uk_label_g_100g:
-    displayName: UK label carbohydrate g / 100 g
-  note.carbohydrate_uk_label_g_serving:
-    displayName: UK label carbohydrate g / serving
-  note.salt_label_g_100g:
-    displayName: Label salt g / 100 g
-  note.salt_label_g_serving:
-    displayName: Label salt g / serving
   note.xylitol_g_100g:
     displayName: Declared xylitol g / 100 g
   note.xylitol_g_serving:
@@ -633,12 +621,8 @@ properties:
     displayName: Label carbohydrate g / serving
   formula.carbohydrate_unspecified_g_serving:
     displayName: Carbohydrate g (unspecified definition) / serving
-  formula.carbohydrate_uk_label_g_serving:
-    displayName: UK label carbohydrate g / serving
   formula.carbohydrate_cofid_g_serving:
     displayName: CoFID carbohydrate g / serving
-  formula.salt_label_g_serving:
-    displayName: Label salt g / serving
   formula.xylitol_g_serving:
     displayName: Declared xylitol g / serving
   formula.mannitol_g_serving:
@@ -718,6 +702,9 @@ properties:
 views:
   - type: table
     name: Ingredients
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
     order:
       - formula.ingredient
       - aip_food_groups
@@ -762,6 +749,7 @@ views:
     name: Recipe Ingredients
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - this.ingredients.contains(file.asLink())
     order:
       - formula.ingredient
@@ -778,6 +766,9 @@ views:
         direction: ASC
   - type: table
     name: All Fields
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
     order:
       - formula.ingredient
       - title
@@ -1073,8 +1064,6 @@ views:
       - xylitol_g_serving
       - pantothenate_calcium_mg_100g
       - formula.pantothenate_calcium_mg_serving
-      - formula.carbohydrate_uk_label_g_serving
-      - formula.salt_label_g_serving
       - file.name
       - file.folder
       - file.ctime
@@ -1165,6 +1154,7 @@ views:
     name: Powders
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - note.powder_availability == "common" || note.powder_availability == "niche"
     order:
       - formula.ingredient
@@ -1185,6 +1175,9 @@ views:
         direction: ASC
   - type: table
     name: Nutrient Coverage
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
     order:
       - file.name
       - nutrient_status
@@ -1199,6 +1192,7 @@ views:
     name: Nutrient Research Queue
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - note.nutrient_status != "complete"
     order:
       - file.name
@@ -1209,6 +1203,9 @@ views:
         direction: ASC
   - type: table
     name: Nutrient Sources
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
     order:
       - file.name
       - nutrition_form
@@ -1334,8 +1331,6 @@ views:
       - carbohydrate_label_g_100g_qualifier
       - carbohydrate_unspecified_g_100g
       - carbohydrate_unspecified_g_100g_qualifier
-      - carbohydrate_uk_label_g_100g
-      - salt_label_g_100g
       - xylitol_g_100g
       - mannitol_g_100g
       - carbohydrate_cofid_g_100g
@@ -1352,6 +1347,7 @@ views:
     name: Algae
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Algae")
     order:
       - formula.ingredient
@@ -1365,6 +1361,7 @@ views:
     name: Refined Vegetable Oils
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Refined Vegetable Oils")
     order:
       - formula.ingredient
@@ -1378,6 +1375,7 @@ views:
     name: Spices
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Spices")
     order:
       - formula.ingredient
@@ -1393,6 +1391,7 @@ views:
     name: Nuts
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Nuts")
     order:
       - formula.ingredient
@@ -1408,6 +1407,7 @@ views:
     name: Seeds
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Seeds")
     order:
       - formula.ingredient
@@ -1423,6 +1423,7 @@ views:
     name: Vegetables
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Vegetables")
     order:
       - formula.ingredient
@@ -1439,6 +1440,7 @@ views:
     name: Mushrooms
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Mushrooms")
     order:
       - formula.ingredient
@@ -1455,6 +1457,7 @@ views:
     name: Fruits
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Fruits")
     order:
       - formula.ingredient
@@ -1471,6 +1474,7 @@ views:
     name: Fats
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Fats")
     order:
       - formula.ingredient
@@ -1487,6 +1491,7 @@ views:
     name: Herbs & Spices
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Herbs & Spices")
     order:
       - formula.ingredient
@@ -1503,6 +1508,7 @@ views:
     name: Non-Dairy
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Non-Dairy")
     order:
       - formula.ingredient
@@ -1519,6 +1525,7 @@ views:
     name: Sweeteners
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Sweeteners")
     order:
       - formula.ingredient
@@ -1535,6 +1542,7 @@ views:
     name: Flours
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Flours")
     order:
       - formula.ingredient
@@ -1551,6 +1559,7 @@ views:
     name: Probiotic Foods
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Probiotic Foods")
     order:
       - formula.ingredient
@@ -1567,6 +1576,7 @@ views:
     name: Vinegars
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Vinegars")
     order:
       - formula.ingredient
@@ -1583,6 +1593,7 @@ views:
     name: Nightshades
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Nightshades")
     order:
       - formula.ingredient
@@ -1599,6 +1610,7 @@ views:
     name: Grains and Pseudo-Grains
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Grains and Pseudo-Grains")
     order:
       - formula.ingredient
@@ -1615,6 +1627,7 @@ views:
     name: Legumes
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Legumes")
     order:
       - formula.ingredient
@@ -1631,6 +1644,7 @@ views:
     name: Artificial Sweeteners
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Artificial Sweeteners")
     order:
       - formula.ingredient
@@ -1647,6 +1661,7 @@ views:
     name: Protein
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).containsAny("Meat", "Poultry", "Fish", "Shellfish", "Offal", "Protein")
     order:
       - formula.ingredient
@@ -1662,6 +1677,7 @@ views:
     name: Dairy
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Dairy")
     order:
       - formula.ingredient
@@ -1676,6 +1692,7 @@ views:
     name: Eggs
     filters:
       and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
         - list(note.aip_food_groups).contains("Eggs")
     order:
       - formula.ingredient
@@ -1688,6 +1705,9 @@ views:
         direction: ASC
   - type: table
     name: Macros and Sugars / 100 g
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
     order:
       - formula.ingredient
       - nutrition_form
@@ -1711,10 +1731,8 @@ views:
       - carbohydrate_label_g_100g_qualifier
       - carbohydrate_unspecified_g_100g
       - carbohydrate_unspecified_g_100g_qualifier
-      - carbohydrate_uk_label_g_100g
       - carbohydrate_cofid_g_100g
       - carbohydrate_cofid_g_100g_qualifier
-      - salt_label_g_100g
       - xylitol_g_100g
       - mannitol_g_100g
     sort:
@@ -1722,6 +1740,9 @@ views:
         direction: ASC
   - type: table
     name: Macros and Sugars / Serving
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
     order:
       - formula.ingredient
       - nutrition_form
@@ -1746,10 +1767,8 @@ views:
       - carbohydrate_label_g_serving_qualifier
       - formula.carbohydrate_unspecified_g_serving
       - carbohydrate_unspecified_g_serving_qualifier
-      - formula.carbohydrate_uk_label_g_serving
       - formula.carbohydrate_cofid_g_serving
       - carbohydrate_cofid_g_serving_qualifier
-      - formula.salt_label_g_serving
       - formula.xylitol_g_serving
       - formula.mannitol_g_serving
     sort:
@@ -1757,6 +1776,9 @@ views:
         direction: ASC
   - type: table
     name: Fats / 100 g
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
     order:
       - formula.ingredient
       - nutrition_form
@@ -1781,6 +1803,9 @@ views:
         direction: ASC
   - type: table
     name: Fats / Serving
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
     order:
       - formula.ingredient
       - nutrition_form
@@ -1807,6 +1832,9 @@ views:
         direction: ASC
   - type: table
     name: Vitamins / 100 g
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
     order:
       - formula.ingredient
       - nutrition_form
@@ -1847,6 +1875,9 @@ views:
         direction: ASC
   - type: table
     name: Vitamins / Serving
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
     order:
       - formula.ingredient
       - nutrition_form
@@ -1889,6 +1920,9 @@ views:
         direction: ASC
   - type: table
     name: Minerals / 100 g
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
     order:
       - formula.ingredient
       - nutrition_form
@@ -1919,6 +1953,9 @@ views:
         direction: ASC
   - type: table
     name: Minerals / Serving
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
     order:
       - formula.ingredient
       - nutrition_form

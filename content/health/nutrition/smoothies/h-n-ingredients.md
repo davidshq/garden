@@ -1,6 +1,8 @@
 ---
 title: Smoothie Ingredients
 type: guide
+hidden_smoothie_statuses:
+  - rejected
 aliases:
   - /health/nutrition/smoothies/h-n-potential-ingredients
   - /health/nutrition/smoothies/h-n-ground-up
