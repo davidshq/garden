@@ -97,6 +97,10 @@ powder_retention: moderate
 raw_price_per_100g_usd: 1.434
 ---
 
+## Bioactives and other valuable components
+
+**Inulin-type fructans:** fermentable carbohydrates documented in this food, of interest as substrates for gut microbes. Content depends on plant part and processing. [Inulin fructans: food applications and plant sources, 2022 review](https://academic.oup.com/ijfst/article/57/9/5764/7807227)
+
 ## Nutrients
 
 Reference profile: **Asparagus, green, raw**. Raw green asparagus; do not substitute for cooked spears or other color varieties.

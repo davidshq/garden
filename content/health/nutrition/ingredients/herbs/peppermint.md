@@ -95,6 +95,12 @@ usual_form: dry
 powder_form: "Sold dried; ground or flaked"
 ---
 
+## Bioactives and other valuable components
+
+**Menthol and menthone** are major components of peppermint's essential oil. [Peppermint essential-oil review, 2022](https://pubmed.ncbi.nlm.nih.gov/35994817/)
+
+Some human evidence supports enteric-coated peppermint oil for IBS symptoms, but research on peppermint leaf is very limited; leaves in a smoothie are a different preparation. [NIH NCCIH: Peppermint oil](https://www.nccih.nih.gov/health/peppermint-oil)
+
 ## Nutrients
 
 Reference profile: **Peppermint, fresh**. Fresh peppermint leaves. The CoFID mint entry does not establish peppermint species and is not selected as a direct match; seek a species-matched independent source.

@@ -98,6 +98,10 @@ powder_price_source: https://www.nutricost.com/products/nutricost-pantry-sweet-p
 raw_price_per_100g_usd: 0.291
 ---
 
+## Bioactives and other valuable components
+
+**Beta-carotene:** a vitamin A precursor in orange-fleshed forms; absorption depends on preparation and dietary fat. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids)
+
 ## Nutrients
 
 Reference profile: **Sweet potatoes, orange flesh, without skin, raw**. Raw orange flesh without skin; do not apply these values directly to cooked sweet potatoes or a diluted blend.

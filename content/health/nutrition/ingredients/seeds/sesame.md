@@ -70,6 +70,10 @@ usual_form: dry
 powder_form: "Sold ground as seed meal"
 ---
 
+## Bioactives and other valuable components
+
+**Lignans** add a polyphenol component beyond sesame's fats and minerals. Some plant lignans become enterolignans through gut microbial metabolism; their specific contribution to disease prevention remains uncertain. [Oregon State LPI: Lignans](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/lignans)
+
 ## Nutrients
 
 Reference profile: **Seeds, sesame seeds, whole, dried**. Whole dried sesame seeds with hulls. UK hull status is not established; decorticated kernels and tahini need separate profiles.

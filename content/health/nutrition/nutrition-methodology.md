@@ -71,6 +71,43 @@ the profile partial or in need of review. No profile is marked complete solely b
 a table exists. Base comparison values represent the named primary profile, including
 its energy method; use the note to assess comparability before ranking foods.
 
+## Bioactives and other valuable components
+
+Ingredient notes use this section for useful characteristics beyond the standard
+nutrient totals: named polyphenols, sulfur compounds, carotenoids, specific fiber
+types, and beneficial fermentation cultures. Record the component, why it may
+matter, the evidence supporting that role, and preparation effects that change
+its availability. A missing section means this aspect has not been documented;
+it does not mean the ingredient lacks bioactives.
+
+Prefer government or university evidence summaries, systematic reviews, and
+peer-reviewed food-composition studies. Composition establishes presence;
+laboratory or animal experiments suggest mechanisms; observational studies show
+associations; human trials test effects in a particular population and preparation.
+Keep those distinctions explicit. Evidence from an extract or supplement does not
+establish the same effect from a culinary serving. Record quantities only when
+the source matches the food form, processing, units, and serving basis.
+
+Flavonoid research includes promising human findings for vascular and metabolic
+markers, but effects differ among subclasses and preparations; it does not establish
+a benefit for every flavonoid-containing food. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
+
+Glucosinolate breakdown products are studied for cellular defense pathways;
+evidence that eating cruciferous vegetables prevents cancer remains inconclusive.
+[Oregon State LPI: Cruciferous vegetables](https://lpi.oregonstate.edu/mic/food-beverages/cruciferous-vegetables)
+
+Lutein and zeaxanthin have roles in the eye's macula without vitamin A activity.
+Provitamin A carotenoids overlap the existing vitamin A totals; naming them does
+not add another nutrient contribution. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids)
+
+Specific fibers are part of total dietary fiber, not extra grams to add to it.
+Fermentability, viscosity, and particle size affect their physiological roles;
+one fiber's clinical findings do not apply to every other fiber.
+[Oregon State LPI: Fiber](https://lpi.oregonstate.edu/mic/other-nutrients/fiber)
+
+These features are recorded qualitatively alongside the nutrient profiles. They
+have no assigned Daily Value or added points in the smoothie nutrient-gap ranking.
+
 # Abbreviations
 
 | Substance    | Substance   | Substance      | Substance      | Substance     |

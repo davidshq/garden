@@ -70,6 +70,10 @@ usual_form: dry
 powder_form: "Sold as bean flour"
 ---
 
+## Bioactives and other valuable components
+
+**Isoflavones**, including genistein and daidzein: soybeans supplies these phytoestrogens, studied for menopausal symptoms and vascular function. Effects depend on preparation and metabolism; benefits of whole soy cannot all be attributed to isoflavones. [Oregon State LPI: Soy isoflavones](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/soy-isoflavones)
+
 ## Nutrients
 
 Reference profile: **Soybeans, mature cooked, boiled, without salt**. Mature soybeans, boiled without salt. This named reference does not describe edamame, tofu, tempeh or every soy product.

@@ -142,6 +142,10 @@ are weight unless marked fl oz; blank values were not recorded.
 
 Carotenoid content in spinach and kale leaves fell by more than 70% as drying temperature rose from −25 °C to 75 °C ([HortScience 2008](https://journals.ashs.org/view/journals/hortsci/43/6/article-p1731.xml)), so freeze-dried powder keeps far more lutein and β-carotene than the cheaper air-dried powder. See [[health/nutrition/whole-food-powders|Whole-food powders]].
 
+## Bioactives and other valuable components
+
+**Lutein:** a carotenoid concentrated in the eye's macula. Dietary fat helps absorption. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids)
+
 ## Nutrients
 
 Reference profile: **Spinach, baby**. This is a fresh/raw reference, not a cooked, frozen, or pre-blended recipe profile.

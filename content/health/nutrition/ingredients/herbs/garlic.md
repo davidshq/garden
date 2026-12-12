@@ -116,6 +116,10 @@ or AIP assessment were recorded.
 
 Allicin forms from alliin only when the enzyme alliinase is active. Allicin potential falls as drying temperature rises; freeze-dried garlic keeps the most, and hot-air drying at 40–50 °C keeps more than at 60 °C ([Ratti 2007](https://informahealthcare.com/doi/abs/10.1080/07373930601120100)). See [[health/nutrition/whole-food-powders|Whole-food powders]].
 
+## Bioactives and other valuable components
+
+**Alliin → allicin and other organosulfur compounds.** Crushing raw garlic brings alliin into contact with alliinase, generating unstable allicin and its breakdown products. Heating before crushing suppresses this pathway; aged extracts and garlic oils have different compound profiles. Human cardiovascular findings vary by preparation, so a benefit from one extract cannot be assigned to raw garlic or powder. [Oregon State LPI: Garlic](https://lpi.oregonstate.edu/mic/food-beverages/garlic)
+
 ## Nutrients
 
 Reference profile: **Garlic, raw**. Raw garlic reference; not dried powder or garlic oil. The earlier consideration note is preserved as a historical observation.

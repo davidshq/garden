@@ -119,6 +119,10 @@ or fluid volume before converting quantities.
 
 Freeze-dried raspberries stored a year at 23 °C lost 27–32% of anthocyanins when kept very dry and 78–89% once they had taken up some moisture ([Syamaladevi 2012](https://pubmed.ncbi.nlm.nih.gov/22417493/)). Most products labelled raspberry powder are juice powder on maltodextrin. See [[health/nutrition/whole-food-powders|Whole-food powders]].
 
+## Bioactives and other valuable components
+
+**Anthocyanins**, including cyanidin derivatives: red pigments studied for vascular and metabolic effects. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
+
 ## Nutrients
 
 Reference profile: **Raspberries, raw**. Raw raspberries reference; not sweetened, juiced, or pre-blended berries.

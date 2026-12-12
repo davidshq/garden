@@ -94,6 +94,10 @@ powder_price_per_100g_usd: 5.03
 powder_price_source: https://www.herbco.com/p-1341-watercress-herb-powder.aspx
 ---
 
+## Bioactives and other valuable components
+
+**Gluconasturtiin → phenethyl isothiocyanate (PEITC).** This is a different precursor/product pair from broccoli's glucoraphanin/sulforaphane. PEITC is studied for cellular defense and carcinogen metabolism; human cancer-prevention evidence remains insufficient. Formation depends on preparation and enzyme activity. [Oregon State LPI: Isothiocyanates](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/isothiocyanates)
+
 ## Nutrients
 
 Reference profile: **Watercress, raw**. Raw edible watercress. The primary table uses the UK food record and retains its nutrient definitions.

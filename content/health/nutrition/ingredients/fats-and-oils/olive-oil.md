@@ -75,6 +75,10 @@ usual_form: prepared
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Hydroxytyrosol and related phenolics** contribute a feature beyond olive oil's fatty acids. EFSA found human evidence for protection of blood lipids from oxidative damage at a defined phenolic intake: 5 mg hydroxytyrosol and derivatives per 20 g oil. This note's oil has no measured phenolic content, so that condition is not established. [EFSA, 2011](https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2011.2033)
+
 ## Nutrients
 
 Reference profile: **Oil, olive, salad or cooking**.

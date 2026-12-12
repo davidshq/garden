@@ -71,6 +71,10 @@ powder_availability: processed-only
 powder_form: Instant coffee is a dried extract
 ---
 
+## Bioactives and other valuable components
+
+**Chlorogenic acids** are a major polyphenol family in coffee; laboratory antioxidant activity does not establish how much protection they provide in people. **Caffeine** has direct nervous-system effects through adenosine receptors. Brewing matters: unfiltered coffee also supplies more cafestol/kahweol, which can raise LDL cholesterol. [Oregon State LPI: Coffee](https://lpi.oregonstate.edu/mic/food-beverages/coffee)
+
 ## Nutrients
 
 Reference profile: **Beverages, coffee, brewed, prepared with tap water**. Brewed black coffee prepared with water is the reference. Roast, extraction and concentration differ; not ground beans or instant powder. No volume-to-mass density is inferred.

@@ -116,6 +116,10 @@ or fluid volume before converting quantities.
 
 Carotenoid content in spinach and kale leaves fell by more than 70% as drying temperature rose from −25 °C to 75 °C ([HortScience 2008](https://journals.ashs.org/view/journals/hortsci/43/6/article-p1731.xml)). Freeze-dried kale stored cold kept the most B vitamins and tocopherols over 12 months ([Korus 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8758846/)). See [[health/nutrition/whole-food-powders|Whole-food powders]].
 
+## Bioactives and other valuable components
+
+**Glucosinolates:** precursors of bioactive isothiocyanates and indoles; conversion depends on chopping, cooking, and gut microbes. [Oregon State LPI: Cruciferous vegetables](https://lpi.oregonstate.edu/mic/food-beverages/cruciferous-vegetables)
+
 ## Nutrients
 
 Reference profile: **Kale, raw**. Raw kale reference; UK curly kale may differ by cultivar. Neither is the cooked/frozen or pre-blended recipe profile.

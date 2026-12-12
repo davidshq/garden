@@ -100,6 +100,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Glucosinolates:** precursors of bioactive isothiocyanates and indoles; conversion depends on chopping, cooking, and gut microbes. [Oregon State LPI: Cruciferous vegetables](https://lpi.oregonstate.edu/mic/food-beverages/cruciferous-vegetables)
+
 ## Nutrients
 
 Reference profile: **Brussels sprouts, raw**. Raw sprouts, not cooked/frozen sprouts or their blended volume.

@@ -83,6 +83,10 @@ Package ounces are weight unless marked fl oz.
 
 - I have not used the Great Value Ground Turmeric.
 
+## Bioactives and other valuable components
+
+**Curcuminoids, especially curcumin** are the yellow polyphenolic compounds associated with turmeric's biological activity. Human studies of turmeric/curcumin products suggest possible improvements in knee osteoarthritis pain and stiffness, but the evidence is not conclusive. Most such products differ from an ordinary serving of ground turmeric in concentration and absorption. [NIH NCCIH: Turmeric](https://www.nccih.nih.gov/health/turmeric)
+
 ## Nutrients
 
 Reference profile: **Spices, turmeric, ground**. Ground dried spice reference matches the form in the recorded product list; fresh root is a different food form.

@@ -121,6 +121,10 @@ powder_retention: high
 
 A separate ingredient entry from [[health/nutrition/ingredients/mushrooms/oyster|oyster mushrooms]]. Species identification and a matching food-composition reference remain to be researched.
 
+## Bioactives and other valuable components
+
+**Ergothioneine:** this species is a documented food source of the sulfur-containing antioxidant. Its possible vascular and neuroprotective roles remain under investigation. [Ergothioneine review, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9221166/)
+
 ## Nutrients
 
 Reference profile: **Mushroom, king oyster**. Fresh, uncooked mushroom as sampled for USDA Foundation Foods; UV-treated, dried and cooked forms are separate profiles.

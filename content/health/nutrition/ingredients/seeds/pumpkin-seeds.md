@@ -90,6 +90,10 @@ usual_form: dry
 powder_form: "Sold ground as seed meal"
 ---
 
+## Bioactives and other valuable components
+
+**Plant lignans:** polyphenolic precursors of gut-derived enterolignans. Presence is documented; disease-prevention benefits from these seeds' lignans are unestablished. [Oregon State LPI: Lignans](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/lignans)
+
 ## Nutrients
 
 Reference profile: **Seeds, pumpkin seeds (pepitas), raw**. Raw hulled pumpkin-seed kernels (pepitas), not whole in-shell seeds. UK hull status and preparation need checking.

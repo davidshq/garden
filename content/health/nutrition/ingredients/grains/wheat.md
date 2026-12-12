@@ -74,6 +74,10 @@ usual_form: dry
 powder_form: "Sold as whole-grain flour"
 ---
 
+## Bioactives and other valuable components
+
+**Arabinoxylans and bound ferulic acid:** cereal cell-wall components investigated for microbial fermentation and release of phenolic metabolites. Bran, whole-grain, and refined products differ; much of the mechanistic evidence comes from laboratory and animal studies. [Zhang et al., 2022 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9344318/)
+
 ## Nutrients
 
 Reference profile: **Wheat, hard red winter**. Dry hard red winter wheat grain reference, not flour or every wheat variety.

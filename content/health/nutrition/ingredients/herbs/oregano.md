@@ -69,6 +69,10 @@ usual_form: dry
 powder_form: "Sold dried; ground or flaked"
 ---
 
+## Bioactives and other valuable components
+
+**Rosmarinic acid, carvacrol, and thymol:** compounds investigated for antioxidant and antimicrobial activity, largely in extracts and essential oils. [Grigore-Gurgu et al., 2025 review](https://www.mdpi.com/1420-3049/30/6/1304)
+
 ## Nutrients
 
 Reference profile: **Spices, oregano, dried**. Dried oregano spice reference; not fresh oregano leaves. Species/cultivar is not established by the generic food name.

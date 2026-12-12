@@ -98,6 +98,10 @@ powder_price_source: https://www.hoosierhillfarm.com/products/yogurt-powder-25lb
 
 Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Plain yogurt (fat-free or low-fat, no added sugar)**.
 
+## Bioactives and other valuable components
+
+**Live starter cultures** can improve lactose digestion in people who have difficulty digesting lactose. The European assessment specifies living *Lactobacillus delbrueckii* subsp. *bulgaricus* and *Streptococcus thermophilus*, at least 100 million CFU/g. Whether a particular yogurt meets this depends on its cultures and processing. [European Commission: Dairy products](https://knowledge-for-policy.ec.europa.eu/dairy-products_en)
+
 ## Nutrients
 
 Reference profile: **Yogurt, plain, nonfat**. Plain nonfat yogurt with no added sugar, matching the Fuhrman entry for fat-free or low-fat plain yogurt. Greek and whole-milk yogurts are separate profiles.

@@ -82,6 +82,10 @@ Unsweetened, plain, shelf-stable beverage reference. This is separate from [[hea
 
 The [published AIP food list](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) includes soybeans and other soy products under legumes. Soy milk also retains its Non-Dairy navigation group.
 
+## Bioactives and other valuable components
+
+**Isoflavones**, including genistein and daidzein: soy milk supplies these phytoestrogens, studied for menopausal symptoms and vascular function. Effects depend on preparation and metabolism; benefits of whole soy cannot all be attributed to isoflavones. [Oregon State LPI: Soy isoflavones](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/soy-isoflavones)
+
 ## Nutrients
 
 [USDA FoodData Central 1999630](https://fdc.nal.usda.gov/food-details/1999630/nutrients), **Soy milk, unsweetened, plain, shelf stable**, Foundation; October 2026; record published 10/28/2021. Downloaded database checked December 6, 2026.

@@ -75,6 +75,12 @@ powder_price_source: https://www.nutricost.com/products/nutricost-organic-pomegr
 raw_price_per_100g_usd: 0.975
 ---
 
+## Bioactives and other valuable components
+
+**Ellagitannins and anthocyanins** are relevant polyphenols. Aril-only juice and juices pressed with peel/membrane material have different profiles, so whole-fruit juice measurements cannot be assigned to edible arils. [Balli et al., 2020, analysis of 15 varieties](https://pmc.ncbi.nlm.nih.gov/articles/PMC7139709/)
+
+Gut microbes can turn ellagitannin-derived compounds into urolithins, with large differences between people. This human metabolism study does not establish a clinical benefit from eating pomegranate. [Selma et al., 2018](https://pubmed.ncbi.nlm.nih.gov/28347564/)
+
 ## Nutrients
 
 Reference profile: **Pomegranates, raw**. Raw edible pomegranate arils including seeds; rind excluded. Not juice.

@@ -99,6 +99,10 @@ Portobello mushrooms have large brown caps. [[health/nutrition/ingredients/mushr
 
 Fresh Whole Portabella Mushroom Caps are recorded as an option in [[health/nutrition/h-n-mushrooms#Options|the mushroom overview]].
 
+## Bioactives and other valuable components
+
+**Ergothioneine and glutathione:** sulfur-containing antioxidants measured in *Agaricus bisporus*. Amounts vary with growing conditions and harvest; this food-composition study did not establish clinical benefits from eating them. [Kalaras et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28530594/)
+
 ## Nutrients
 
 Reference profile: **Mushroom, portabella**. Fresh, uncooked mushroom as sampled for USDA Foundation Foods; UV-treated, dried and cooked forms are separate profiles.

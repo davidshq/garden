@@ -93,6 +93,12 @@ usual_form: dry
 powder_form: "Sold as whole-grain flour"
 ---
 
+## Bioactives and other valuable components
+
+**Beta-glucan** is a viscous soluble fiber with human trial evidence for lowering LDL cholesterol. Processing that reduces its molecular weight and viscosity can reduce the effect. [Wolever et al., 2010, randomized trial](https://pubmed.ncbi.nlm.nih.gov/20660224/)
+
+**Avenanthramides** are oat phenolics investigated for antioxidant and inflammatory signaling effects. Human absorption has been demonstrated, but that alone does not establish a clinical benefit from an ordinary oat serving. [Oat-cookie absorption study](https://pubmed.ncbi.nlm.nih.gov/29430278/)
+
 ## Nutrients
 
 Reference profile: **Oats, whole grain, rolled, old fashioned**. Dry old-fashioned rolled oats, not cooked porridge or instant fortified cereal.

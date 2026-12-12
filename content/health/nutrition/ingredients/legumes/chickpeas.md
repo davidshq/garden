@@ -70,6 +70,10 @@ usual_form: dry
 powder_form: "Sold as bean flour"
 ---
 
+## Bioactives and other valuable components
+
+**Resistant starch:** the legume food group supplies starch that escapes small-intestinal digestion and can be fermented by colonic bacteria. Preparation affects the amount. [Oregon State LPI: Fiber](https://lpi.oregonstate.edu/mic/other-nutrients/fiber)
+
 ## Nutrients
 
 Reference profile: **Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt**. Mature whole chickpeas, boiled without salt; not dry, canned or split chickpeas.

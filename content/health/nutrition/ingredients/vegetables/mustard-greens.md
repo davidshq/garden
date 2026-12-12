@@ -77,6 +77,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Glucosinolates:** precursors of bioactive isothiocyanates and indoles; conversion depends on chopping, cooking, and gut microbes. [Oregon State LPI: Cruciferous vegetables](https://lpi.oregonstate.edu/mic/food-beverages/cruciferous-vegetables)
+
 ## Nutrients
 
 Reference profile: **Mustard greens, raw**. Raw mustard leaves; cultivar and maturity may differ across the US and UK records. Mustard seed and prepared mustard are separate foods.

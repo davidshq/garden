@@ -85,6 +85,12 @@ powder_availability: none
 
 The USDA reference covers dark chocolate with 70–85% cacao solids. It overlaps both Fuhrman ranges (85–100% and 65–80%) without matching either exactly, and it is not a named brand. It is separate from [[health/nutrition/ingredients/seeds/cocoa|unsweetened cocoa powder]].
 
+## Bioactives and other valuable components
+
+**Cocoa flavanols** are relevant to blood-vessel function, but the flavanol amount in this chocolate is not established. The evidence assessed by EFSA concerns a defined daily flavanol intake, not a percentage-cacao label. [EFSA, 2012](https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2012.2809)
+
+FDA's qualified cardiovascular-disease claim for high-flavanol cocoa powder explicitly excludes regular cocoa powder and chocolate. [FDA assessment](https://www.fda.gov/food/hfp-constituent-updates/fda-announces-qualified-health-claim-cocoa-flavanols-high-flavanol-cocoa-powder-and-reduced-risk)
+
 ## Nutrients
 
 Reference profile: **Chocolate, dark, 70-85% cacao solids**. Generic US dark chocolate, 70–85% cacao solids; brand formulations and added-sugar content vary.

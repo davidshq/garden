@@ -72,6 +72,10 @@ usual_form: dry
 powder_form: "Sold ground as seed meal"
 ---
 
+## Bioactives and other valuable components
+
+**Lignan precursors** can be converted by gut microbes into enterodiol and enterolactone, which have weak estrogenic activity. Flax is an especially concentrated food source; crushing or milling improves availability. Flax oil generally lacks lignans unless seed material is added. Disease-prevention benefits specifically attributable to lignans remain uncertain. [Oregon State LPI: Lignans](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/lignans)
+
 ## Nutrients
 
 Reference profile: **Seeds, flaxseed**. Whole flaxseed reference, not flax oil or a hydrated preparation. No matched CoFID linseed entry was selected.

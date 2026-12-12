@@ -117,6 +117,10 @@ powder_price_source: https://www.nutricost.com/products/nutricost-organic-shiita
 
 A culinary mushroom with a dark brown cap and a thin cream-colored stem.
 
+## Bioactives and other valuable components
+
+**Ergothioneine:** this species is a documented food source of the sulfur-containing antioxidant. Its possible vascular and neuroprotective roles remain under investigation. [Ergothioneine review, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9221166/)
+
 ## Nutrients
 
 Reference profile: **Mushrooms, shiitake**. Fresh, uncooked mushroom as sampled for USDA Foundation Foods; UV-treated, dried and cooked forms are separate profiles.

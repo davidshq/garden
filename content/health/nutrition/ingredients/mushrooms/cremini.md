@@ -99,6 +99,10 @@ Baby bella and cremini refer to the same mushroom variety, the young form of [[h
 
 Fresh Sliced Baby Bella Mushrooms are recorded in the [[health/nutrition/h-n-mushrooms#Options|mushroom options]]; historical prices remain in the [[health/nutrition/ingredients/mushrooms/mushrooms#Product prices|shared product table]].
 
+## Bioactives and other valuable components
+
+**Ergothioneine and glutathione:** sulfur-containing antioxidants measured in *Agaricus bisporus*. Amounts vary with growing conditions and harvest; this food-composition study did not establish clinical benefits from eating them. [Kalaras et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28530594/)
+
 ## Nutrients
 
 Reference profile: **Mushroom, crimini**. Fresh, uncooked mushroom as sampled for USDA Foundation Foods; UV-treated, dried and cooked forms are separate profiles.

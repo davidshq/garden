@@ -106,6 +106,10 @@ powder_price_source: https://www.microingredients.com/products/micro-ingredients
 
 Nitrate survives drying but varies widely between products: beet juice products marketed to athletes differed about 50-fold in nitrate content ([Gallardo 2019](https://pubmed.ncbi.nlm.nih.gov/30299195/)). A powder's nitrate content cannot be assumed from the fresh-beet value. See [[health/nutrition/whole-food-powders|Whole-food powders]].
 
+## Bioactives and other valuable components
+
+**Dietary nitrate** can be converted to nitric oxide, a signaling molecule relevant to blood-vessel dilation and exercise efficiency. Human trials of beetroot juice/concentrate show some endurance benefits, especially in recreationally active people, but results vary. Nitrate amounts vary substantially among products; a serving of beet powder cannot be assumed to match a studied juice dose. [NIH ODS: Beetroot/beet juice](https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/)
+
 ## Nutrients
 
 Reference profile: **Beets, raw**. Raw beet root; not beet greens or pickled beets.

@@ -105,6 +105,12 @@ Broccoli florets: Marketside, ready to eat.
 
 Sulforaphane forms only if the enzyme myrosinase is still active. Blanching at 86 °C or above inactivates it; at 76 °C only 18% of sulforaphane formation is lost ([Dosz 2013](https://pubmed.ncbi.nlm.nih.gov/23915112/)). In a feeding trial, urinary sulforaphane recovery was 74% of the dose from fresh sprouts and 19% from a broccoli powder lacking myrosinase ([Cramer 2011](https://pubmed.ncbi.nlm.nih.gov/21240766/)). Adding a myrosinase source such as mustard seed raises conversion ([Fahey 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4629881)). See [[health/nutrition/whole-food-powders|Whole-food powders]].
 
+## Bioactives and other valuable components
+
+**Glucoraphanin → sulforaphane.** Myrosinase released when broccoli is cut or chewed converts glucoraphanin into sulforaphane. These compounds are studied for effects on cellular defense enzymes; laboratory findings do not establish cancer prevention in people. Heating can inactivate the plant enzyme, although gut microbes can still convert some glucosinolates. [Oregon State LPI: Isothiocyanates](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/isothiocyanates)
+
+The powder's myrosinase activity matters more than assuming that a gram of powder supplies a fixed amount of sulforaphane; see Powder form below.
+
 ## Nutrients
 
 Reference profile: **Broccoli, raw**. Raw broccoli reference, not a frozen/cooked profile or a brand-specific assay of the florets in the price table.

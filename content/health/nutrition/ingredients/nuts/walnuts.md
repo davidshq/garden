@@ -84,6 +84,10 @@ usual_form: dry
 powder_form: "Sold as nut meal or flour; too oily to freeze-dry"
 ---
 
+## Bioactives and other valuable components
+
+**Ellagitannins:** polyphenolic precursors of gut-derived urolithins. A human metabolism study found substantial differences in urolithin production between people; it did not establish that walnut consumption reproduces benefits proposed for isolated urolithin supplements. [Selma et al., 2018](https://pubmed.ncbi.nlm.nih.gov/28347564/)
+
 ## Nutrients
 
 Reference profile: **Nuts, walnuts, English, halves, raw**. Raw English walnut halves, not black walnuts or roasted/sweetened nuts.

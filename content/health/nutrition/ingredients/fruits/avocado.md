@@ -118,6 +118,10 @@ or fluid volume before converting quantities.
 
 One avocado is roughly 150 grams. Source and measurement conditions were not recorded.
 
+## Bioactives and other valuable components
+
+**Lutein:** a macular pigment; avocado is a relatively bioavailable source despite modest concentrations. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids)
+
 ## Nutrients
 
 Reference profile: **Avocado, Hass, peeled, raw**. Raw peeled Hass flesh, matched to a UK Hass reference. Other cultivars and prepared guacamole are different profiles.

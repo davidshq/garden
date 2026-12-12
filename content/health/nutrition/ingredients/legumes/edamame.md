@@ -88,6 +88,10 @@ powder_availability: none
 
 Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Edamame**.
 
+## Bioactives and other valuable components
+
+**Isoflavones**, including genistein and daidzein: green soybeans supplies these phytoestrogens, studied for menopausal symptoms and vascular function. Effects depend on preparation and metabolism; benefits of whole soy cannot all be attributed to isoflavones. [Oregon State LPI: Soy isoflavones](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/soy-isoflavones)
+
 ## Nutrients
 
 Reference profile: **Edamame, frozen, unprepared**. Raw edamame as sold frozen (green soybeans, shelled or in pods per package), before cooking. Cooked edamame is a separate profile.

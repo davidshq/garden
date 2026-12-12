@@ -98,6 +98,10 @@ powder_price_source: https://www.anthonysgoods.com/products/organic-celery-powde
 raw_price_per_100g_usd: 0.401
 ---
 
+## Bioactives and other valuable components
+
+**Apigenin and luteolin:** flavones documented in celery; human benefits from culinary amounts remain unestablished. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
+
 ## Nutrients
 
 Reference profile: **Celery, raw**. Raw edible celery; not juice or a salted cooked preparation.

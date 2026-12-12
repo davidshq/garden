@@ -121,6 +121,10 @@ are weight unless marked fl oz; blank values were not recorded.
 
 In a 12-week trial in adults aged 65–80, 26 g a day of freeze-dried wild blueberry powder (equal to 178 g fresh) lowered systolic blood pressure by 3.6 mmHg against placebo and improved memory and attention; the Wild Blueberry Association funded it ([Wood 2023](https://pubmed.ncbi.nlm.nih.gov/36972800/)). Freeze-dried wild blueberry powder kept its anthocyanins for 130 days at 25 °C ([Fracassetti 2013](https://air.unimi.it/retrieve/handle/2434/224588/1032025/Fracassetti%20et%20al.,%20post-print%20JAFC.pdf)). See [[health/nutrition/whole-food-powders|Whole-food powders]].
 
+## Bioactives and other valuable components
+
+**Anthocyanins:** blue/purple polyphenol pigments studied for vascular effects. See the food-specific trial under Powder form. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
+
 ## Nutrients
 
 Reference profile: **Blueberries, raw**. Raw fruit reference; not sweetened or diluted blended berries.

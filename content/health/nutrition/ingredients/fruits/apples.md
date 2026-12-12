@@ -97,6 +97,10 @@ raw_price_per_100g_usd: 0.456
 
 Historically I've used apple juice, but I'm trying to move to apples and water.
 
+## Bioactives and other valuable components
+
+**Flavan-3-ols, proanthocyanidins, and flavonols:** polyphenols whose biological effects depend on absorption and metabolism. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
+
 ## Nutrients
 
 Reference profile: **Apples, gala, with skin, raw**. Gala apple with skin is a named reference variety. The UK comparator combines eating apples; this does not identify every apple used in recipes.

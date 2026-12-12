@@ -83,6 +83,10 @@ usual_form: dry
 powder_form: "Sold dried; ground or flaked"
 ---
 
+## Bioactives and other valuable components
+
+**Carnosic acid, carnosol, and rosmarinic acid:** compounds studied for antioxidant activity, especially in extracts and food preservation. [Grigore-Gurgu et al., 2025 review](https://www.mdpi.com/1420-3049/30/6/1304)
+
 ## Nutrients
 
 Reference profile: **Rosemary, fresh**. Fresh rosemary leaves; not dried rosemary or an extract.

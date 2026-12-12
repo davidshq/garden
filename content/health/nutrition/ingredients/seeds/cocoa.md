@@ -70,6 +70,14 @@ usual_form: dry
 powder_form: "Cocoa powder (partly defatted)"
 ---
 
+## Bioactives and other valuable components
+
+**Cocoa flavanols**, including epicatechin, are studied for blood-vessel function. EFSA found evidence for maintaining normal vessel dilation with 200 mg cocoa flavanols daily; this is a studied compound intake, not a measured amount in the cocoa recorded here. [EFSA, 2012](https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2012.2809)
+
+Alkalization (Dutch processing) substantially lowers flavanol content. A commercial-powder analysis supports this processing distinction, although it was conducted by Hershey researchers. [Miller et al., 2008](https://pubmed.ncbi.nlm.nih.gov/18710243/)
+
+Evidence for preventing cardiovascular disease is much weaker: FDA's qualified claim describes very limited evidence and applies specifically to high-flavanol cocoa powder. [FDA assessment](https://www.fda.gov/food/hfp-constituent-updates/fda-announces-qualified-health-claim-cocoa-flavanols-high-flavanol-cocoa-powder-and-reduced-risk)
+
 ## Nutrients
 
 Reference profile: **Cocoa, dry powder, unsweetened**. Unsweetened non-alkalized cocoa powder is the reference. CoFID cocoa processing is not established; chocolate and sweetened cocoa mixes are separate foods.

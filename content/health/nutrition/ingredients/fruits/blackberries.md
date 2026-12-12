@@ -113,6 +113,10 @@ These observations include added water. They are not universal conversions for
 raw or frozen ingredients. Confirm whether the ounce measurements mean weight
 or fluid volume before converting quantities.
 
+## Bioactives and other valuable components
+
+**Anthocyanins**, particularly cyanidin derivatives: berry pigments studied for vascular and metabolic effects. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
+
 ## Nutrients
 
 Reference profile: **Blackberries, raw**. Raw fruit; keep sweetened or processed products separate.

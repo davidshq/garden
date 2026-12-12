@@ -98,6 +98,10 @@ White button mushrooms are one of the products recorded in the [[health/nutritio
 
 Preparation measurements and product prices remain in the [[health/nutrition/ingredients/mushrooms/mushrooms|shared mushroom notes]].
 
+## Bioactives and other valuable components
+
+**Ergothioneine and glutathione:** sulfur-containing antioxidants measured in *Agaricus bisporus*. Amounts vary with growing conditions and harvest; this food-composition study did not establish clinical benefits from eating them. [Kalaras et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28530594/)
+
 ## Nutrients
 
 Reference profile: **Mushrooms, white button**. Raw white-button reference matches one recorded product. Baby bella, other species, cooked mushrooms, and the added-water blend need separate profiles.

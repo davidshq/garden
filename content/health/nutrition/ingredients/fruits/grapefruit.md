@@ -95,6 +95,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Flavanones**, especially naringenin derivatives: citrus polyphenols investigated for vascular effects. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
+
 ## Nutrients
 
 Reference profile: **Grapefruit, raw**. Raw edible grapefruit flesh. UK averaged grapefruit may differ by flesh color and cultivar; not grapefruit juice.

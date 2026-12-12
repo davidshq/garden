@@ -85,6 +85,12 @@ Research notes (unverified):
 
 > May help with upset stomach and nausea, decreasing pain during periods (but potentially increasing miscarriage risk). Helpful with osteoarthritis pain, possibly rheumatoid arthritis, muscle/joint pain, and headaches.
 
+## Bioactives and other valuable components
+
+**Gingerols and shogaols** are pungent bioactives. Fresh ginger is dominated by gingerols; drying and heating can convert them to shogaols, so fresh root and dried powder have different compound profiles. [Sang et al., 2020, *Precision Research on Ginger*](https://pubmed.ncbi.nlm.nih.gov/32663000/)
+
+**Human evidence:** ginger may help pregnancy-related nausea and menstrual cramps, but most trials used supplements rather than food. These findings concern ginger preparations and do not establish that either isolated compound, or this note's 2 g fresh-root serving, produces the same effect. [NIH NCCIH: Ginger](https://www.nccih.nih.gov/health/ginger)
+
 ## Nutrients
 
 Reference profile: **Ginger root, raw**.

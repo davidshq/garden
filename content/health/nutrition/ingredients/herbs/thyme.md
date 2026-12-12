@@ -81,6 +81,10 @@ usual_form: dry
 powder_form: "Sold dried; ground or flaked"
 ---
 
+## Bioactives and other valuable components
+
+**Rosmarinic acid and thymol:** compounds investigated for antioxidant and antimicrobial activity, largely in extracts and essential oils. [Grigore-Gurgu et al., 2025 review](https://www.mdpi.com/1420-3049/30/6/1304)
+
 ## Nutrients
 
 Reference profile: **Thyme, fresh**. Fresh thyme leaves; not dried ground thyme.

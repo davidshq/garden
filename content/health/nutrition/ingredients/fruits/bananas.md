@@ -109,6 +109,10 @@ These observations include added water. They are not universal conversions for
 raw or frozen ingredients. Confirm whether the ounce measurements mean weight
 or fluid volume before converting quantities.
 
+## Bioactives and other valuable components
+
+**Resistant starch:** bananas supply starch available for colonic fermentation rather than small-intestinal digestion. The amount in the particular banana/preparation is not established here. [Oregon State LPI: Fiber](https://lpi.oregonstate.edu/mic/other-nutrients/fiber)
+
 ## Nutrients
 
 Reference profile: **Bananas, ripe and slightly ripe, raw**. Ripe/slightly ripe raw flesh; do not substitute for overripe or cooked banana.

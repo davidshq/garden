@@ -113,6 +113,10 @@ These observations include added water. They are not universal conversions for
 raw or frozen ingredients. Confirm whether the ounce measurements mean weight
 or fluid volume before converting quantities.
 
+## Bioactives and other valuable components
+
+**Anthocyanins**, particularly pelargonidin derivatives: red pigments studied for vascular and metabolic effects. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
+
 ## Nutrients
 
 Reference profile: **Strawberries, raw**. Fresh raw fruit; not sweetened frozen fruit or a measured blended yield.

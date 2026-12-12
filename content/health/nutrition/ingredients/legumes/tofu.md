@@ -104,6 +104,10 @@ powder_availability: none
 
 Firm tofu prepared with calcium sulfate. Calcium content depends on coagulant and product; this profile does not describe all tofu. USDA lists ½ cup as 126 g, so the Fuhrman table’s 1-cup serving would be 252 g for this reference.
 
+## Bioactives and other valuable components
+
+**Isoflavones**, including genistein and daidzein: tofu supplies these phytoestrogens, studied for menopausal symptoms and vascular function. Effects depend on preparation and metabolism; benefits of whole soy cannot all be attributed to isoflavones. [Oregon State LPI: Soy isoflavones](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/soy-isoflavones)
+
 ## Nutrients
 
 [USDA FoodData Central 172475](https://fdc.nal.usda.gov/food-details/172475/nutrients), **Tofu, raw, firm, prepared with calcium sulfate**, SR Legacy; April 2018; record published 4/1/2019. Downloaded database checked December 6, 2026.

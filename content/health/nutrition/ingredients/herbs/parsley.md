@@ -97,6 +97,10 @@ Research notes (unverified):
 
 > 1 tsp provides 70% of Vitamin K. Anti-cancer, bone health, eye health (lutein, zeaxanthin). See also [MedicineNet's article on the nutrition facts of parsley](https://www.medicinenet.com/21_impressive_health_benefits_and_uses_of_parsley/article.htm) for larger servings - e.g. 30 g - where it begins to really pack a punch on the nutritional front.
 
+## Bioactives and other valuable components
+
+**Apigenin:** a flavone documented in parsley; human benefits from culinary amounts remain unestablished. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
+
 ## Nutrients
 
 Reference profile: **Parsley, fresh**. Fresh parsley reference; the original teaspoon observations did not establish fresh versus dried or a gram weight. They remain unverified.

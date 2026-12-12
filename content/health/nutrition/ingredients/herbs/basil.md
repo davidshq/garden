@@ -74,6 +74,10 @@ powder_availability: common
 powder_form: "Sold dried; ground or flaked"
 ---
 
+## Bioactives and other valuable components
+
+**Rosmarinic acid and eugenol:** phenolic and aromatic components investigated for antioxidant and antimicrobial activity, mainly in laboratory preparations. [Grigore-Gurgu et al., 2025 review](https://www.mdpi.com/1420-3049/30/6/1304)
+
 ## Nutrients
 
 Reference profile: **Basil, fresh**. Fresh basil leaves; dried basil has a different water and serving basis.

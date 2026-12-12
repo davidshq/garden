@@ -99,6 +99,10 @@ powder_form: "Dried leek powder"
 powder_retention: moderate
 ---
 
+## Bioactives and other valuable components
+
+**Inulin-type fructans:** fermentable carbohydrates documented in this food, of interest as substrates for gut microbes. Content depends on plant part and processing. [Inulin fructans: food applications and plant sources, 2022 review](https://academic.oup.com/ijfst/article/57/9/5764/7807227)
+
 ## Nutrients
 
 Reference profile: **Leeks, bulb and greens, root removed, raw**. Raw leek bulb and greens with root removed; edible-part differences need checking against the UK entry.

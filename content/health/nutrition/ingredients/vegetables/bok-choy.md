@@ -96,6 +96,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Glucosinolates:** precursors of bioactive isothiocyanates and indoles; conversion depends on chopping, cooking, and gut microbes. [Oregon State LPI: Cruciferous vegetables](https://lpi.oregonstate.edu/mic/food-beverages/cruciferous-vegetables)
+
 ## Nutrients
 
 Reference profile: **Cabbage, bok choy, raw**. Raw bok choy. The available CoFID pak-choi entry is steamed, so it is not used as a raw-food comparator.

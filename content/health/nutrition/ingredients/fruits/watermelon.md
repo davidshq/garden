@@ -98,6 +98,10 @@ powder_availability: processed-only
 powder_form: "Juice powder only"
 ---
 
+## Bioactives and other valuable components
+
+**Lycopene:** the red pigment, with no vitamin A activity. Human evidence does not establish cancer prevention. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids)
+
 ## Nutrients
 
 Reference profile: **Watermelon, seedless, flesh only, raw**. Raw seedless watermelon flesh only; rind excluded. UK seed status and cultivar are not established.

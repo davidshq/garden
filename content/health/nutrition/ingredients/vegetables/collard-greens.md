@@ -103,6 +103,10 @@ powder_retention: high
 raw_price_per_100g_usd: 0.547
 ---
 
+## Bioactives and other valuable components
+
+**Glucosinolates:** precursors of bioactive isothiocyanates and indoles; conversion depends on chopping, cooking, and gut microbes. [Oregon State LPI: Cruciferous vegetables](https://lpi.oregonstate.edu/mic/food-beverages/cruciferous-vegetables)
+
 ## Nutrients
 
 Reference profile: **Collards, raw**. Raw collards. UK spring greens are not assumed to be collards; no suitable CoFID comparator was selected.

@@ -74,6 +74,10 @@ powder_price_per_100g_usd: 8.81
 powder_price_source: https://www.nutricost.com/products/organic-cranberry
 ---
 
+## Bioactives and other valuable components
+
+**Proanthocyanidins (PACs)** may interfere with bacteria attaching to the bladder wall. Human evidence supports possible reduction of recurrent urinary tract infections in some women, with inconsistent findings across products and populations. Cranberry is not a treatment for an existing infection. Processing can lower PAC content. [NIH NCCIH: Cranberry](https://www.nccih.nih.gov/health/cranberry)
+
 ## Nutrients
 
 Reference profile: **Cranberries, raw**. Raw unsweetened cranberries; not dried sweetened berries or cranberry juice drink.

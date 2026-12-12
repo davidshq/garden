@@ -123,6 +123,10 @@ powder_price_source: https://www.microingredients.com/products/micro-ingredients
 raw_price_per_100g_usd: 0.519
 ---
 
+## Bioactives and other valuable components
+
+**Lycopene:** a non-vitamin-A carotenoid. Heating with oil increases availability; evidence for preventing prostate cancer remains inconclusive. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids)
+
 ## Nutrients
 
 Reference profile: **Tomatoes, grape, raw**. Raw grape tomatoes are the selected reference, compared with UK cherry tomatoes. Different small-fruited cultivars limit comparison; not canned tomatoes.

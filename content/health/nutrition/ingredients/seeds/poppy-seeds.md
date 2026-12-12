@@ -70,6 +70,10 @@ usual_form: dry
 powder_form: "Sold ground as seed meal"
 ---
 
+## Bioactives and other valuable components
+
+**Plant lignans:** polyphenolic precursors of gut-derived enterolignans. Presence is documented; disease-prevention benefits from these seeds' lignans are unestablished. [Oregon State LPI: Lignans](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/lignans)
+
 ## Nutrients
 
 Reference profile: **Spices, poppy seed**.

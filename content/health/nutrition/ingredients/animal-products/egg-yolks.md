@@ -76,6 +76,10 @@ powder_price_per_100g_usd: 8.17
 powder_price_source: https://www.judeesfromscratch.com/products/dried-egg-yolk-powder
 ---
 
+## Bioactives and other valuable components
+
+**Lutein and zeaxanthin:** macular pigments. Yolks provide these in a readily absorbed food matrix. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids)
+
 ## Nutrients
 
 Reference profile: **Egg, yolk only, cooked, no added fat**. Cooked chicken egg yolk, no added fat. FNDDS values are largely calculated from other USDA records rather than measured directly.

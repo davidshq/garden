@@ -71,6 +71,10 @@ powder_form: Freeze-dried starter cultures only, not the finished food
 powder_retention: low
 ---
 
+## Bioactives and other valuable components
+
+**Fermentation cultures and lactose digestion:** a small randomized feeding study in 15 adults with lactose maldigestion found better lactose digestion and tolerance with the tested kefir than with milk. This supports a specific digestive effect, rather than a general claim that every kefir improves gut health. [Hertzler and Clancy, 2003](https://pubmed.ncbi.nlm.nih.gov/12728216/)
+
 ## Nutrients
 
 Reference profile: **Kefir, lowfat, plain, LIFEWAY**. Plain low-fat cow's-milk kefir (USDA record based on Lifeway). Water kefir is a different, non-dairy drink.

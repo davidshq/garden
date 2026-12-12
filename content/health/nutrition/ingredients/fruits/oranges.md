@@ -89,6 +89,10 @@ powder_price_source: https://www.koyah.com/products/organic-orange-powder
 raw_price_per_100g_usd: 0.467
 ---
 
+## Bioactives and other valuable components
+
+**Flavanones**, especially hesperetin derivatives: citrus polyphenols investigated for vascular effects. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
+
 ## Nutrients
 
 Reference profile: **Oranges, raw, navels**. Raw navel-orange flesh. UK mixed oranges are a near-match; juice is a different ingredient.

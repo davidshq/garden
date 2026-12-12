@@ -83,6 +83,12 @@ Package ounces are weight unless marked fl oz.
 
 - I have not used either of the Kosher Ground Cinnamons or the Great Value Ground Cinnamon.
 
+## Bioactives and other valuable components
+
+**Phenolic compounds** have been identified analytically in Ceylon cinnamon. This establishes composition, not a benefit at a culinary dose. [Vallverdú-Queralt et al., 2014](https://pubmed.ncbi.nlm.nih.gov/24518346/)
+
+**Human evidence:** studies of cinnamon do not clearly establish benefit for diabetes or weight loss; species and preparations differ. [NIH NCCIH: Cinnamon](https://www.nccih.nih.gov/health/cinnamon)
+
 ## Nutrients
 
 Reference profile: **Spices, cinnamon, ground**. Ground spice reference; species and the exact purchased product are not established. Do not infer cassia-versus-Ceylon composition from this generic record.

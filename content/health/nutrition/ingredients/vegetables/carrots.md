@@ -106,6 +106,10 @@ Package ounces are weight unless marked fl oz.
 
 Baby carrots.
 
+## Bioactives and other valuable components
+
+**Alpha- and beta-carotene:** vitamin A precursors. Chopping, puréeing, and cooking with fat can improve availability. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids)
+
 ## Nutrients
 
 Reference profile: **Carrots, baby, raw**. Raw baby-carrot reference matches the recorded baby-carrot use. UK old/mature carrots are only a near-match, not proof of conflicting measurements of the same carrot type.

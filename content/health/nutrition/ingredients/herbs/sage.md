@@ -77,6 +77,10 @@ usual_form: dry
 powder_form: "Sold dried; ground or flaked"
 ---
 
+## Bioactives and other valuable components
+
+**Rosmarinic acid, carnosic acid, and carnosol:** compounds investigated for antioxidant activity, largely in extracts. [Grigore-Gurgu et al., 2025 review](https://www.mdpi.com/1420-3049/30/6/1304)
+
 ## Nutrients
 
 Reference profile: **Spices, sage, ground**. Dried ground sage; not fresh leaves or an extract.

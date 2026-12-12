@@ -71,6 +71,10 @@ powder_availability: processed-only
 powder_form: "Leaf extract only"
 ---
 
+## Bioactives and other valuable components
+
+**Inulin-type fructans:** fermentable carbohydrates documented in this food, of interest as substrates for gut microbes. Content depends on plant part and processing. [Inulin fructans: food applications and plant sources, 2022 review](https://academic.oup.com/ijfst/article/57/9/5764/7807227)
+
 ## Nutrients
 
 Reference profile: **Artichokes, (globe or french), raw**. Globe/French artichoke edible portion; not Jerusalem artichoke or oil-packed hearts.

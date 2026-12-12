@@ -89,6 +89,10 @@ powder_availability: none
 
 A culinary mushroom with a delicate, fan-shaped cap. [[health/nutrition/ingredients/mushrooms/king-oyster|King oyster]] has a separate ingredient page.
 
+## Bioactives and other valuable components
+
+**Ergothioneine and glutathione:** food-composition data identify oyster mushrooms as sources of these antioxidants. A dietary-intake modeling study is not evidence of clinical benefit. [Agarwal and Fulgoni, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7958531/)
+
 ## Nutrients
 
 Reference profile: **Mushroom, oyster**. Fresh, uncooked mushroom as sampled for USDA Foundation Foods; UV-treated, dried and cooked forms are separate profiles.

@@ -74,6 +74,10 @@ usual_form: dry
 powder_form: "Sold as bean flour"
 ---
 
+## Bioactives and other valuable components
+
+**Resistant starch:** the legume food group supplies starch that escapes small-intestinal digestion and can be fermented by colonic bacteria. Preparation affects the amount. [Oregon State LPI: Fiber](https://lpi.oregonstate.edu/mic/other-nutrients/fiber)
+
 ## Nutrients
 
 Reference profile: **Beans, black, mature seeds, cooked, boiled, without salt**. Mature black beans, boiled without salt; not dry beans or canned beans in brine. CoFID black-eyed beans are a different food and are not used.

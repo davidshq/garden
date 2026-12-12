@@ -93,6 +93,10 @@ powder_availability: processed-only
 powder_form: "Root products only (inulin, roasted root); no leaf powder"
 ---
 
+## Bioactives and other valuable components
+
+**Inulin-type fructans:** chicory root is a commercial source of this fermentable fiber. This note's nutrient profile is witloof chicory, so root/extract concentrations must not be assigned to its leafy edible head. [Inulin fructans: food applications and plant sources, 2022 review](https://academic.oup.com/ijfst/article/57/9/5764/7807227)
+
 ## Nutrients
 
 Reference profile: **Chicory, witloof, raw**. Raw witloof/pale chicory is the selected reference. It does not represent all chicory greens, chicory root or roasted chicory; the broad source name remains unchanged.

@@ -70,6 +70,10 @@ usual_form: dry
 powder_form: "Sold as whole-grain flour"
 ---
 
+## Bioactives and other valuable components
+
+**Beta-glucan** is a soluble fiber with good human evidence for lowering LDL cholesterol. Health Canada's assessment supports a daily intake of 3 g barley beta-glucan; this is the compound amount, not 3 g barley. The beta-glucan content of the barley recorded here has not been measured. [Health Canada assessment](https://www.canada.ca/en/health-canada/services/food-nutrition/food-labelling/health-claims/assessments/assessment-health-claim-about-barley-products-blood-cholesterol-lowering.html)
+
 ## Nutrients
 
 Reference profile: **Barley, pearled, raw**. Dry raw pearled barley reference, not hulled barley or cooked grain.

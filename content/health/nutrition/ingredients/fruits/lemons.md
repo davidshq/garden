@@ -93,6 +93,10 @@ These observations include added water. They are not universal conversions for
 raw or frozen ingredients. Confirm whether the ounce measurements mean weight
 or fluid volume before converting quantities.
 
+## Bioactives and other valuable components
+
+**Flavanones**, including hesperetin and eriodictyol derivatives: citrus polyphenols investigated for biological signaling effects. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
+
 ## Nutrients
 
 Reference profile: **Lemons, raw, without peel**. Raw lemon flesh without peel; not whole lemon, zest, or juice.

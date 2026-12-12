@@ -96,6 +96,10 @@ powder_form: "Dried pumpkin powder"
 powder_retention: moderate
 ---
 
+## Bioactives and other valuable components
+
+**Carotenoids:** alpha-/beta-carotene and lutein/zeaxanthin are documented in pumpkin; published canned/cooked amounts do not establish raw-pumpkin concentrations. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids)
+
 ## Nutrients
 
 Reference profile: **Squash, pie pumpkin, peeled, seeded, raw**. Raw peeled and seeded pie pumpkin reference. UK pumpkin may represent different varieties; not canned puree or pie filling.

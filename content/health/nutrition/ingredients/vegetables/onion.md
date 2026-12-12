@@ -104,6 +104,10 @@ powder_price_source: https://wildlyorganic.com/products/onion-powdered-certified
 raw_price_per_100g_usd: 0.26
 ---
 
+## Bioactives and other valuable components
+
+**Inulin-type fructans:** fermentable carbohydrates documented in this food, of interest as substrates for gut microbes. Content depends on plant part and processing. [Inulin fructans: food applications and plant sources, 2022 review](https://academic.oup.com/ijfst/article/57/9/5764/7807227)
+
 ## Nutrients
 
 Reference profile: **Onions, yellow, raw**. Raw yellow onion is the reference form; UK mixed onions are a near-match, and red/white onions are not interchangeable assays.

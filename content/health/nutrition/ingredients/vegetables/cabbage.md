@@ -100,6 +100,10 @@ powder_price_source: https://www.judeesfromscratch.com/products/judees-cabbage-p
 raw_price_per_100g_usd: 0.234
 ---
 
+## Bioactives and other valuable components
+
+**Glucosinolates:** precursors of bioactive isothiocyanates and indoles; conversion depends on chopping, cooking, and gut microbes. [Oregon State LPI: Cruciferous vegetables](https://lpi.oregonstate.edu/mic/food-beverages/cruciferous-vegetables)
+
 ## Nutrients
 
 Reference profile: **Cabbage, green, raw**. Raw green-cabbage reference; not red cabbage or fermented cabbage.

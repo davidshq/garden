@@ -106,6 +106,10 @@ raw_price_per_100g_usd: 0.525
 
 Cauliflower: Marketside, ready to eat.
 
+## Bioactives and other valuable components
+
+**Glucosinolates:** precursors of bioactive isothiocyanates and indoles; conversion depends on chopping, cooking, and gut microbes. [Oregon State LPI: Cruciferous vegetables](https://lpi.oregonstate.edu/mic/food-beverages/cruciferous-vegetables)
+
 ## Nutrients
 
 Reference profile: **Cauliflower, raw**. Raw cauliflower reference; not a branded ready-to-eat assay or cooked/frozen cauliflower.
