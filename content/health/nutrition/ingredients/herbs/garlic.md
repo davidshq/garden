@@ -1,7 +1,7 @@
 ---
 title: Garlic
 type: ingredient
-smoothie_status: deferred
+smoothie_status: candidate
 tags:
   - nutrition
   - smoothies
@@ -103,7 +103,7 @@ water_g_100g: 63.1
 water_g_serving: 53.63
 usual_form: fresh
 powder_availability: common
-powder_form: "Garlic powder or granules"
+powder_form: Garlic powder or granules
 powder_retention: high
 ---
 

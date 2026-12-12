@@ -146,6 +146,26 @@ regular Ribes gooseberries and Cape gooseberries are distinct ingredient notes.
 
 ## Filling missing nutrient entries
 
+### Added sugars
+
+Plain foods prepared without added sweeteners have `added_sugars_g_100g: 0`,
+including raw, dried, ground, frozen and plainly cooked foods. Plain dairy,
+tofu, tempeh and unsweetened fermented vegetables follow the same rule.
+For named products, use the ingredient list to establish the absence of added
+sweeteners. This is a value established from food identity or formulation;
+a laboratory measurement or an explicit database entry is not required.
+The source label `FDA added sugars: plain food` identifies this basis.
+
+Under the [FDA definition of added sugars](https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label),
+naturally occurring sugars in fruit, vegetables and milk are excluded. Sugar,
+honey and syrups sold as sweeteners count toward added sugars; for these
+single-ingredient sweeteners, use the recorded total sugars, with the source
+label `FDA added sugars: single-ingredient sweetener`. Sugar alcohols and pure
+stevia extract are not added sugars. Sweetened foods and drinks, and products
+with an unspecified formulation, require recipe or label information.
+
+### Other missing measures
+
 Previously blank nutrient rows can use a compatible reference already collected,
 with a source footnote on each filled row. Existing values remain unchanged.
 These tables are explicitly multisource references, not single measured samples.
@@ -180,7 +200,8 @@ serving weight” in place of each affected override. Review the override values
 before recording a new override weight. Manufacturer label amounts are stored
 explicitly.
 
-Numeric properties contain exact reported numbers, including reported zeros.
+Numeric properties contain reported numbers, including reported zeros, or values
+established from food identity under the added-sugars rule above.
 Qualified or unavailable entries have a null numeric property and a companion
 `_qualifier` property retaining the recorded text, such as `Trace (CoFID)`,
 `Not reported`, `<1`, or `Not established from rounded serving`. A less-than

@@ -17,7 +17,7 @@ nutrition_provider: USDA
 nutrition_record_id: "2707174"
 nutrition_dataset: FNDDS; October 2024
 nutrition_source: https://fdc.nal.usda.gov/food-details/2707174/nutrients
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 17
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
@@ -27,10 +27,8 @@ protein_g_100g: 16.2
 carbohydrate_g_100g: 1.02
 fiber_g_100g: 0
 sugars_g_100g: 0.56
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
 fat_g_100g: 28.7
 saturated_fat_g_100g: 9.52
 monounsaturated_fat_g_100g: 11.7
@@ -67,10 +65,8 @@ copper_mg_100g: 0.077
 manganese_mg_100g: 0.055
 manganese_mg_100g_source: USDA 172184
 selenium_ug_100g: 55.6
-iodine_ug_100g:
-iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving:
-iodine_ug_serving_qualifier: Not reported
+iodine_ug_100g: 176.9
+iodine_ug_100g_source: "USDA/FDA/NIH iodine R4, DB 354"
 water_g_100g: 51.9
 usual_form: fresh
 powder_availability: common
@@ -90,9 +86,10 @@ Serving: 1 large yolk (USDA record), **17 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-172184].
+Supplementary sources: [^nutrient-gap-usda-172184], [^iodine-us-r4-354].
 
 [^nutrient-gap-usda-172184]: [USDA 172184](https://fdc.nal.usda.gov/food-details/172184/nutrients), Egg, yolk, raw, fresh.
+[^iodine-us-r4-354]: [USDA, FDA and ODS-NIH iodine database, Release 4 Excel data](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip), DB 354: Egg, yolk, raw, frozen, pasteurized.
 
 ## Recorded AIP assessment
 

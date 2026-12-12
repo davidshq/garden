@@ -3,11 +3,34 @@ import fs from "node:fs"
 import test from "node:test"
 import YAML from "yaml"
 import { evaluate } from "@quartz-community/bases-page/compiler"
-import { checkNoteHygiene, checkNutrientBasis } from "./nutrition-properties.mjs"
+import {
+  checkNoteHygiene,
+  checkNutrientBasis,
+  supplementarySourceUrl,
+} from "./nutrition-properties.mjs"
 
 const base = YAML.parse(
   fs.readFileSync("content/health/nutrition/nutrients/Nutrients.base", "utf8"),
 )
+
+test("iodine database citations link to the specialist dataset rather than a FoodData Central record", () => {
+  for (const label of [
+    "FDA added sugars: plain food",
+    "FDA added sugars: single-ingredient sweetener",
+    "USDA/FDA/NIH iodine R4, DB 71",
+    "USDA 170554",
+    "AFCD F008209",
+    "COFID 14-384",
+  ]) {
+    const context = {
+      note: {},
+      self: { nutrition_source: "https://example.com/primary" },
+      file: {},
+      formula: { source_label: label },
+    }
+    assert.equal(evaluate(base.formulas.source_url, context), supplementarySourceUrl(label))
+  }
+})
 
 test("serving-label values cannot be stored as per-100-g measurements", () => {
   const invalid = {

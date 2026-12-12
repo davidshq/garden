@@ -1,7 +1,7 @@
 ---
 title: Pears
 type: ingredient
-smoothie_status: unconfirmed
+smoothie_status: candidate
 tags:
   - nutrition
   - smoothies
@@ -81,7 +81,7 @@ water_g_100g: 84.1
 folate_total_ug_100g: 6
 usual_form: fresh
 powder_availability: niche
-powder_form: "Freeze-dried powder, UK import only"
+powder_form: Freeze-dried powder, UK import only
 powder_retention: high
 raw_price_per_100g_usd: 0.47
 ---

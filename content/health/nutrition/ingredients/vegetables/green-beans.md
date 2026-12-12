@@ -1,7 +1,7 @@
 ---
 title: Green Beans
 type: ingredient
-smoothie_status: unconfirmed
+smoothie_status: candidate
 tags:
   - nutrition
   - smoothies
@@ -30,7 +30,6 @@ aip_core_status: reintroduction - 1
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/green-beans
-
 carbohydrate_g_100g: 7.41
 fiber_g_serving: 2.558
 sugars_g_100g: 2.33

@@ -9,17 +9,17 @@ aliases:
 aip_food_groups:
   - Dairy
 aip_core_status: reintroduction - 3
-smoothie_status: deferred
+smoothie_status: rejected
 aip_reviewed_on: 2026-12-07
 aip_modified_status: reintroduction - 1
-nutrient_status: partial
+nutrient_status: complete
 nutrition_basis_g: 100
 nutrition_form: Cheese, cheddar
 nutrition_provider: USDA
 nutrition_record_id: "328637"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/328637/nutrients
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 30
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
@@ -30,10 +30,8 @@ carbohydrate_g_100g: 2.44
 fiber_g_100g: 0
 fiber_g_100g_source: USDA 173414
 sugars_g_100g: 0.33
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
 fat_g_100g: 34
 saturated_fat_g_100g: 19.2
 monounsaturated_fat_g_100g: 7.44
@@ -69,14 +67,12 @@ zinc_mg_100g: 3.67
 copper_mg_100g: 0.033
 manganese_mg_100g: 0.026
 selenium_ug_100g: 28.3
-iodine_ug_100g:
-iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving:
-iodine_ug_serving_qualifier: Not reported
+iodine_ug_100g: 45.9
+iodine_ug_100g_source: "USDA/FDA/NIH iodine R4, DB 25"
 water_g_100g: 36.6
 usual_form: prepared
 powder_availability: processed-only
-powder_form: "Cheese powder with whey, salt and emulsifying salts"
+powder_form: Cheese powder with whey, salt and emulsifying salts
 ---
 
 Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Cheese**.
@@ -91,7 +87,9 @@ Serving: USDA reference amount (RACC, USDA record), **30 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-173414].
+Supplementary sources: [^nutrient-gap-usda-173414], [^iodine-us-r4-25].
+
+[^iodine-us-r4-25]: [USDA, FDA and ODS-NIH iodine database, Release 4 Excel data](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip), DB 25: Cheese, cheddar (sharp/mild).
 
 [^nutrient-gap-usda-173414]: [USDA 173414](https://fdc.nal.usda.gov/food-details/173414/nutrients), Cheese, cheddar (Includes foods for USDA's Food Distribution Program).
 

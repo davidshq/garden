@@ -9,7 +9,7 @@ aip_review_status: reviewed
 aip_reviewed_on: 2026-12-10
 aip_core_status: allowed
 aip_modified_status: allowed
-smoothie_status: rejected
+smoothie_status: deferred
 nutrient_status: partial
 nutrition_basis_g: 100
 nutrition_form: Bob's Red Mill Cassava Flour
@@ -150,7 +150,7 @@ water_g_100g_qualifier: Not reported
 water_g_serving:
 water_g_serving_qualifier: Not reported
 usual_form: dry
-powder_form: "Already a flour"
+powder_form: Already a flour
 ---
 
 Whole-root flour; separate from [[health/nutrition/ingredients/vegetables/cassava|raw cassava root]] and from tapioca starch, which is the extracted starch only.

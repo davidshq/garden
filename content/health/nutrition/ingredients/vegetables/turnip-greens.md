@@ -10,7 +10,7 @@ nutrition_provider: USDA
 nutrition_record_id: "170061"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170061/nutrients
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 nutrition_serving_g: 55
 nutrition_serving_override_g: 55
@@ -26,10 +26,8 @@ smoothie_status: candidate
 carbohydrate_g_100g: 7.13
 carbohydrate_g_serving: 3.9215
 sugars_g_100g: 0.81
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
 saturated_fat_g_100g: 0.07
 monounsaturated_fat_g_100g: 0.02
 polyunsaturated_fat_g_100g: 0.12

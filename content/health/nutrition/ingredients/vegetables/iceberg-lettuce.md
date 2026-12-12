@@ -17,7 +17,7 @@ nutrition_provider: USDA
 nutrition_record_id: "2346388"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2346388/nutrients
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
@@ -29,10 +29,8 @@ fiber_g_100g: 1.2
 fiber_g_100g_source: USDA 169248
 sugars_g_100g: 1.97
 sugars_g_100g_source: USDA 169248
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
 fat_g_100g: 0.074
 saturated_fat_g_100g: 0.018
 saturated_fat_g_100g_source: USDA 169248
@@ -83,10 +81,8 @@ copper_mg_100g: 0.033
 manganese_mg_100g: 0.082
 selenium_ug_100g: 0.1
 selenium_ug_100g_source: USDA 169248
-iodine_ug_100g:
-iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving:
-iodine_ug_serving_qualifier: Not reported
+iodine_ug_100g: 0.2
+iodine_ug_100g_source: "USDA/FDA/NIH iodine R4, DB 71"
 water_g_100g: 95.5
 usual_form: fresh
 powder_availability: none
@@ -106,7 +102,9 @@ Serving: USDA reference amount (RACC, USDA record), **85 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-169248].
+Supplementary sources: [^nutrient-gap-usda-169248], [^iodine-us-r4-71].
+
+[^iodine-us-r4-71]: [USDA, FDA and ODS-NIH iodine database, Release 4 Excel data](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip), DB 71: Lettuce, iceberg, raw.
 
 [^nutrient-gap-usda-169248]: [USDA 169248](https://fdc.nal.usda.gov/food-details/169248/nutrients), Lettuce, iceberg (includes crisphead types), raw.
 

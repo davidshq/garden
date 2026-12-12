@@ -15,7 +15,7 @@ nutrition_provider: "NOW Foods"
 nutrition_record_id: "UPC 733739026903"
 nutrition_dataset: "Named product label; checked December 2026"
 nutrition_source: https://www.nowfoods.com/products/supplements/spirulina-organic-powder
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 3.3
 nutrition_energy_method: "Rounded manufacturer label"
 nutrition_comparison_status: single-source
@@ -37,10 +37,9 @@ sugars_g_100g:
 sugars_g_100g_qualifier: Not reported
 sugars_g_serving:
 sugars_g_serving_qualifier: Not reported
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
+added_sugars_g_serving: 0
 fat_g_serving: 0
 saturated_fat_g_100g:
 saturated_fat_g_100g_qualifier: Not reported

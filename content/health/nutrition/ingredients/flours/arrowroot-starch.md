@@ -9,7 +9,7 @@ aip_review_status: reviewed
 aip_reviewed_on: 2026-12-10
 aip_core_status: allowed
 aip_modified_status: allowed
-smoothie_status: rejected
+smoothie_status: candidate
 nutrient_status: partial
 nutrition_basis_g: 100
 nutrition_form: Arrowroot flour
@@ -17,7 +17,7 @@ nutrition_provider: USDA
 nutrition_record_id: "170684"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170684/nutrients
-nutrition_checked_on: 2026-12-10
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 32
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
@@ -30,10 +30,8 @@ sugars_g_100g:
 sugars_g_100g_qualifier: Not reported
 sugars_g_serving:
 sugars_g_serving_qualifier: Not reported
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
 fat_g_100g: 0.1
 saturated_fat_g_100g: 0.019
 monounsaturated_fat_g_100g: 0.002
@@ -92,7 +90,7 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 11.37
 usual_form: dry
-powder_form: "Already a flour"
+powder_form: Already a flour
 ---
 
 Sold as arrowroot starch, flour or powder; the names describe the same extracted starch.

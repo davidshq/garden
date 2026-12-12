@@ -1,18 +1,18 @@
 ---
-title: "White button mushrooms"
+title: White button mushrooms
 type: ingredient
 aip_food_groups:
   - Mushrooms
-smoothie_status: unconfirmed
+smoothie_status: candidate
 nutrient_status: complete
 nutrition_basis_g: 100
-nutrition_form: "Mushrooms, white button"
+nutrition_form: Mushrooms, white button
 nutrition_provider: USDA
 nutrition_record_id: "1999629"
-nutrition_dataset: "Foundation; October 2026"
+nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/1999629/nutrients
 nutrition_checked_on: 2026-12-09
-nutrition_serving_g: 85.0
+nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
@@ -20,11 +20,11 @@ energy_kcal_100g: 24.9
 protein_g_100g: 2.89
 fiber_g_100g: 1.72
 fat_g_100g: 0.371
-nutrition_energy_method: "Atwater specific factors"
+nutrition_energy_method: Atwater specific factors
 tags:
   - nutrition
 aliases:
-  - "Button mushrooms"
+  - Button mushrooms
 aip_core_status: allowed
 aip_review_status: reviewed
 energy_kcal_serving: 21.16
@@ -87,7 +87,7 @@ aip_reviewed_on: 2026-12-07
 aip_modified_status: allowed
 usual_form: fresh
 powder_availability: niche
-powder_form: "Dried powder, small spice-jar packs"
+powder_form: Dried powder, small spice-jar packs
 powder_retention: high
 powder_price_per_100g_usd: 39.15
 powder_price_source: https://spicesinc.com/product/15931

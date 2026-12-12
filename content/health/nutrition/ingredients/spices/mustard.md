@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "170929"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170929/nutrients
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 6.3
 nutrition_serving_override_g: 6.3
 nutrition_calculate_servings: true
@@ -30,10 +30,8 @@ aliases:
   - health/nutrition/ingredients/mustard
 carbohydrate_g_100g: 28.1
 sugars_g_100g: 6.79
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
 saturated_fat_g_100g: 1.99
 monounsaturated_fat_g_100g: 22.5
 monounsaturated_fat_g_serving: 1.417

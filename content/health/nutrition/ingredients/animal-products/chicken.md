@@ -17,7 +17,7 @@ nutrition_provider: USDA
 nutrition_record_id: "171477"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/171477/nutrients
-nutrition_checked_on: 2026-12-10
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
@@ -27,10 +27,8 @@ protein_g_100g: 31
 carbohydrate_g_100g: 0
 fiber_g_100g: 0
 sugars_g_100g: 0
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
 fat_g_100g: 3.57
 saturated_fat_g_100g: 1.01
 monounsaturated_fat_g_100g: 1.24
@@ -65,10 +63,8 @@ zinc_mg_100g: 1
 copper_mg_100g: 0.049
 manganese_mg_100g: 0.017
 selenium_ug_100g: 27.6
-iodine_ug_100g:
-iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving:
-iodine_ug_serving_qualifier: Not reported
+iodine_ug_100g: 1.2
+iodine_ug_100g_source: "USDA/FDA/NIH iodine R4, DB 130"
 water_g_100g: 65.3
 usual_form: fresh
 powder_availability: none
@@ -83,6 +79,10 @@ Source: [USDA FoodData Central 171477](https://fdc.nal.usda.gov/food-details/171
 Serving: 3 oz (USDA record), **85 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Iodine source: [^iodine-us-r4-130].
+
+[^iodine-us-r4-130]: [USDA, FDA and ODS-NIH iodine database, Release 4 Excel data](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip), DB 130: Chicken breast, oven-roasted (skin removed).
 
 ## AIP assessment
 

@@ -46,20 +46,16 @@ epa_g_100g: 0
 epa_g_100g_source: AFCD F006087
 dha_g_100g: 0
 dha_g_100g_source: AFCD F006087
-vitamin_a_rae_ug_100g:
-vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving:
-vitamin_a_rae_ug_serving_qualifier: Not reported
+vitamin_a_rae_ug_100g: 0
+vitamin_a_rae_ug_100g_source: USDA 170569
 vitamin_c_mg_100g: 0
 vitamin_c_mg_100g_source: COFID 14-871
 vitamin_d_d2_d3_ug_100g: 0
 vitamin_d_d2_d3_ug_100g_source: AFCD F006087
 vitamin_e_alpha_tocopherol_mg_100g: 4.6
 vitamin_e_alpha_tocopherol_mg_100g_source: AFCD F006087
-vitamin_k_phylloquinone_ug_100g:
-vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving:
-vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
+vitamin_k_phylloquinone_ug_100g: 0
+vitamin_k_phylloquinone_ug_100g_source: USDA 170569
 thiamin_b1_mg_100g: 0.67
 thiamin_b1_mg_100g_source: COFID 14-871
 riboflavin_b2_mg_100g: 0.03
@@ -74,10 +70,8 @@ folate_dfe_ug_100g: 22
 folate_dfe_ug_100g_source: AFCD F006087
 vitamin_b12_ug_100g: 0
 vitamin_b12_ug_100g_source: COFID 14-871
-choline_mg_100g:
-choline_mg_100g_qualifier: Not reported
-choline_mg_serving:
-choline_mg_serving_qualifier: Not reported
+choline_mg_100g: 28.8
+choline_mg_100g_source: USDA 170569
 calcium_mg_100g: 168
 iron_mg_100g: 2.47
 magnesium_mg_100g: 351
@@ -106,10 +100,11 @@ Serving: USDA reference amount, **30 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-14-871], [^nutrient-gap-afcd-F006087].
+Supplementary sources: [^nutrient-gap-cofid-14-871], [^nutrient-gap-afcd-F006087], [^nutrient-gap-usda-170569].
 
 [^nutrient-gap-cofid-14-871]: [COFID 14-871](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Brazil nuts, kernel only; CoFID 2021.
 [^nutrient-gap-afcd-F006087]: [AFCD F006087](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, brazil, raw or blanched, unsalted; AFCD Release 3.
+[^nutrient-gap-usda-170569]: [USDA 170569](https://fdc.nal.usda.gov/food-details/170569/nutrients), Nuts, brazilnuts, dried, unblanched.
 
 ## Source comparisons
 

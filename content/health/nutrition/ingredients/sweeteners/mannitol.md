@@ -13,7 +13,7 @@ nutrition_provider: NIH DSLD / FDA factor
 nutrition_record_id: NIH DSLD 311031; 3-g declared mannitol serving
 nutrition_dataset: Named product label; checked December 2026
 nutrition_source: https://dsld.od.nih.gov/label/311031
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 3
 nutrition_energy_method: FDA mannitol factor, 1.6 kcal/g; calculated
 nutrition_comparison_status: single-source
@@ -40,10 +40,9 @@ sugars_g_100g:
 sugars_g_100g_qualifier: Not reported
 sugars_g_serving:
 sugars_g_serving_qualifier: Not reported
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
+added_sugars_g_serving: 0
 fat_g_100g:
 fat_g_100g_qualifier: Not reported
 fat_g_serving:

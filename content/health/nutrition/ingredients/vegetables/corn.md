@@ -1,7 +1,7 @@
 ---
 title: Corn
 type: ingredient
-smoothie_status: unconfirmed
+smoothie_status: deferred
 tags:
   - nutrition
   - smoothies
@@ -89,7 +89,7 @@ iodine_ug_100g_source: AFCD F003209
 water_g_100g: 80.2
 usual_form: fresh
 powder_availability: common
-powder_form: "Freeze-dried sweet corn; corn flour is the dry-grain form"
+powder_form: Freeze-dried sweet corn; corn flour is the dry-grain form
 powder_retention: high
 powder_price_per_100g_usd: 9.68
 powder_price_source: https://www.harmonyhousefoods.com/products/freeze-dried-super-sweet-corn

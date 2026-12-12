@@ -52,10 +52,8 @@ epa_g_100g: 0
 epa_g_100g_source: AFCD F009035
 dha_g_100g: 0
 dha_g_100g_source: AFCD F009035
-vitamin_a_rae_ug_100g:
-vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving:
-vitamin_a_rae_ug_serving_qualifier: Not reported
+vitamin_a_rae_ug_100g: 709
+vitamin_a_rae_ug_100g_source: USDA 168482
 vitamin_c_mg_100g: 14.8
 vitamin_d_d2_d3_ug_100g: 0
 vitamin_d_d2_d3_ug_100g_source: AFCD F009035
@@ -76,10 +74,8 @@ folate_dfe_ug_100g: 38
 folate_dfe_ug_100g_source: AFCD F009035
 vitamin_b12_ug_100g: 0
 vitamin_b12_ug_100g_source: COFID 13-463
-choline_mg_100g:
-choline_mg_100g_qualifier: Not reported
-choline_mg_serving:
-choline_mg_serving_qualifier: Not reported
+choline_mg_100g: 12.3
+choline_mg_100g_source: USDA 168482
 calcium_mg_100g: 22.3
 iron_mg_100g: 0.398
 magnesium_mg_100g: 19.1
@@ -112,10 +108,11 @@ Serving: USDA reference amount (USDA record), **110 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F009035], [^nutrient-gap-cofid-13-463].
+Supplementary sources: [^nutrient-gap-afcd-F009035], [^nutrient-gap-cofid-13-463], [^nutrient-gap-usda-168482].
 
 [^nutrient-gap-afcd-F009035]: [AFCD F009035](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Sweet potato, orange flesh, peeled, fresh, raw; AFCD Release 3.
 [^nutrient-gap-cofid-13-463]: [COFID 13-463](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Sweet potato, raw, flesh only; CoFID 2021.
+[^nutrient-gap-usda-168482]: [USDA 168482](https://fdc.nal.usda.gov/food-details/168482/nutrients), Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program).
 
 ## Source comparisons
 

@@ -5,7 +5,7 @@ aip_food_groups:
   - Non-Dairy
   - Legumes
 aip_review_status: reviewed
-nutrient_status: partial
+nutrient_status: complete
 nutrition_comparison_status: pending
 nutrition_basis_g: 100
 nutrition_form: Soy milk, unsweetened, plain, shelf stable
@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "1999630"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/1999630/nutrients
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 38.5
 protein_g_100g: 3.55
@@ -26,8 +26,8 @@ aliases:
 aip_core_status: excluded
 carbohydrate_g_100g: 1.29
 sugars_g_100g: 0.557
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
 saturated_fat_g_100g: 0.314
 monounsaturated_fat_g_100g: 0.416
 polyunsaturated_fat_g_100g: 1.15

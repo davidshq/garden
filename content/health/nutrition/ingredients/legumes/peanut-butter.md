@@ -17,7 +17,7 @@ nutrition_provider: USDA
 nutrition_record_id: "2758989"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2758989/nutrients
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 32
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
@@ -87,10 +87,8 @@ manganese_mg_100g: 1.68
 manganese_mg_100g_source: USDA 2262072
 selenium_ug_100g: 20.2
 selenium_ug_100g_source: USDA 2262072
-iodine_ug_100g:
-iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving:
-iodine_ug_serving_qualifier: Not reported
+iodine_ug_100g: 0.4
+iodine_ug_100g_source: "USDA/FDA/NIH iodine R4, DB 38"
 water_g_100g: 1.04
 usual_form: prepared
 powder_availability: processed-only
@@ -109,7 +107,9 @@ Serving: 2 tablespoons, FDA reference amount, **32 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-174265], [^nutrient-gap-usda-2262072].
+Supplementary sources: [^nutrient-gap-usda-174265], [^nutrient-gap-usda-2262072], [^iodine-us-r4-38].
+
+[^iodine-us-r4-38]: [USDA, FDA and ODS-NIH iodine database, Release 4 Excel data](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip), DB 38: Peanut butter, smooth/creamy.
 
 [^nutrient-gap-usda-174265]: [USDA 174265](https://fdc.nal.usda.gov/food-details/174265/nutrients), Peanut butter, chunk style, with salt.
 

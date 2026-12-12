@@ -1,9 +1,9 @@
 ---
-title: "Enoki mushrooms"
+title: Enoki mushrooms
 type: ingredient
 aip_food_groups:
   - Mushrooms
-smoothie_status: unconfirmed
+smoothie_status: candidate
 tags:
   - nutrition
 aip_core_status: allowed
@@ -17,7 +17,7 @@ nutrition_provider: USDA
 nutrition_record_id: "2003600"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2003600/nutrients
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
@@ -28,10 +28,8 @@ carbohydrate_g_100g: 8.14
 fiber_g_100g: 2.94
 sugars_g_100g: 0.22
 sugars_g_100g_source: USDA 169382
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
 fat_g_100g: 0.245
 saturated_fat_g_100g: 0.027
 saturated_fat_g_100g_source: USDA 169382

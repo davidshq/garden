@@ -17,7 +17,7 @@ nutrition_provider: USDA
 nutrition_record_id: "168558"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/168558/nutrients
-nutrition_checked_on: 2026-12-10
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 35
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
@@ -27,10 +27,8 @@ protein_g_100g: 0.5
 carbohydrate_g_100g: 2.41
 fiber_g_100g: 1
 sugars_g_100g: 1.07
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
 fat_g_100g: 0.3
 saturated_fat_g_100g: 0.079
 monounsaturated_fat_g_100g: 0.005
@@ -65,10 +63,8 @@ zinc_mg_100g: 0.1
 copper_mg_100g: 0.028
 manganese_mg_100g: 0.062
 selenium_ug_100g: 0
-iodine_ug_100g:
-iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving:
-iodine_ug_serving_qualifier: Not reported
+iodine_ug_100g: 0.7
+iodine_ug_100g_source: "USDA/FDA/NIH iodine R4, DB 89"
 water_g_100g: 94.34
 usual_form: prepared
 powder_availability: none
@@ -85,6 +81,10 @@ Source: [USDA FoodData Central 168558](https://fdc.nal.usda.gov/food-details/168
 Serving: 1 small spear (USDA record), **35 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Iodine source: [^iodine-us-r4-89].
+
+[^iodine-us-r4-89]: [USDA, FDA and ODS-NIH iodine database, Release 4 Excel data](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip), DB 89: Pickles, dill, cucumber.
 
 ## AIP assessment
 

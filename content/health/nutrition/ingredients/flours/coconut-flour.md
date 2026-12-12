@@ -9,7 +9,7 @@ aip_review_status: reviewed
 aip_reviewed_on: 2026-12-10
 aip_core_status: allowed
 aip_modified_status: allowed
-smoothie_status: rejected
+smoothie_status: deferred
 nutrient_status: partial
 nutrition_basis_g: 100
 nutrition_form: Pamela's Organic Coconut Flour
@@ -17,7 +17,7 @@ nutrition_provider: USDA / Pamela's label
 nutrition_record_id: USDA branded 2542211; UPC 093709355540
 nutrition_dataset: USDA Branded Foods; December 2025
 nutrition_source: https://fdc.nal.usda.gov/food-details/2542211/nutrients
-nutrition_checked_on: 2026-12-10
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 15
 nutrition_comparison_status: single-source
 nutrition_energy_method: Rounded manufacturer label
@@ -31,10 +31,9 @@ fiber_g_100g: 40
 fiber_g_serving: 6
 sugars_g_100g: 20
 sugars_g_serving: 3
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
+added_sugars_g_serving: 0
 fat_g_100g: 13.33
 fat_g_serving: 2
 saturated_fat_g_100g: 13.33
@@ -154,7 +153,7 @@ water_g_100g_qualifier: Not reported
 water_g_serving:
 water_g_serving_qualifier: Not reported
 usual_form: dry
-powder_form: "Already a flour"
+powder_form: Already a flour
 ---
 
 Dried, defatted coconut meat; see [[health/nutrition/ingredients/fruits/coconut|coconut]].

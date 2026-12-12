@@ -718,30 +718,27 @@ views:
       - fat_g_100g
       - formula.fuhrman_niq
       - formula.recipes
-      - file.ctime
       - file.mtime
-      - file.tags
       - aip_review_status
       - aip_reviewed_on
       - nutrition_basis_g
       - nutrition_checked_on
       - nutrition_comparison_status
       - nutrition_dataset
-      - nutrition_energy_method
       - nutrition_form
-      - nutrition_provider
-      - type
       - tags
       - nutrition_serving_g
       - nutrition_source
     sort:
+      - property: smoothie_status
+        direction: DESC
+      - property: tags
+        direction: ASC
       - property: nutrition_energy_method
         direction: DESC
       - property: aip_modified_status
         direction: ASC
       - property: aip_core_status
-        direction: ASC
-      - property: smoothie_status
         direction: ASC
       - property: file.name
         direction: ASC

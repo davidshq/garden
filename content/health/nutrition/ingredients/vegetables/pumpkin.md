@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "2727578"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2727578/nutrients
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
@@ -30,87 +30,49 @@ aliases:
 smoothie_status: candidate
 carbohydrate_g_100g: 7.39
 sugars_g_100g: 4.14
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
-saturated_fat_g_100g:
-saturated_fat_g_100g_qualifier: Not reported
-saturated_fat_g_serving:
-saturated_fat_g_serving_qualifier: Not reported
-monounsaturated_fat_g_100g:
-monounsaturated_fat_g_100g_qualifier: Not reported
-monounsaturated_fat_g_serving:
-monounsaturated_fat_g_serving_qualifier: Not reported
-polyunsaturated_fat_g_100g:
-polyunsaturated_fat_g_100g_qualifier: Not reported
-polyunsaturated_fat_g_serving:
-polyunsaturated_fat_g_serving_qualifier: Not reported
-cholesterol_mg_100g:
-cholesterol_mg_100g_qualifier: Not reported
-cholesterol_mg_serving:
-cholesterol_mg_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
+saturated_fat_g_100g: 0.052
+saturated_fat_g_100g_source: USDA 168448
+monounsaturated_fat_g_100g: 0.013
+monounsaturated_fat_g_100g_source: USDA 168448
+polyunsaturated_fat_g_100g: 0.005
+polyunsaturated_fat_g_100g_source: USDA 168448
+cholesterol_mg_100g: 0
+cholesterol_mg_100g_source: USDA 168448
 ala_g_100g:
 ala_g_100g_qualifier: Not reported
 ala_g_serving:
 ala_g_serving_qualifier: Not reported
-epa_g_100g:
-epa_g_100g_qualifier: Not reported
-epa_g_serving:
-epa_g_serving_qualifier: Not reported
-dha_g_100g:
-dha_g_100g_qualifier: Not reported
-dha_g_serving:
-dha_g_serving_qualifier: Not reported
-vitamin_a_rae_ug_100g:
-vitamin_a_rae_ug_100g_qualifier: Not reported
-vitamin_a_rae_ug_serving:
-vitamin_a_rae_ug_serving_qualifier: Not reported
+epa_g_100g: 0
+epa_g_100g_source: USDA 168448
+dha_g_100g: 0
+dha_g_100g_source: USDA 168448
+vitamin_a_rae_ug_100g: 426
+vitamin_a_rae_ug_100g_source: USDA 168448
 vitamin_c_mg_100g: 10.1
-vitamin_d_d2_d3_ug_100g:
-vitamin_d_d2_d3_ug_100g_qualifier: Not reported
-vitamin_d_d2_d3_ug_serving:
-vitamin_d_d2_d3_ug_serving_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_100g:
-vitamin_e_alpha_tocopherol_mg_100g_qualifier: Not reported
-vitamin_e_alpha_tocopherol_mg_serving:
-vitamin_e_alpha_tocopherol_mg_serving_qualifier: Not reported
-vitamin_k_phylloquinone_ug_100g:
-vitamin_k_phylloquinone_ug_100g_qualifier: Not reported
-vitamin_k_phylloquinone_ug_serving:
-vitamin_k_phylloquinone_ug_serving_qualifier: Not reported
-thiamin_b1_mg_100g:
-thiamin_b1_mg_100g_qualifier: Not reported
-thiamin_b1_mg_serving:
-thiamin_b1_mg_serving_qualifier: Not reported
-riboflavin_b2_mg_100g:
-riboflavin_b2_mg_100g_qualifier: Not reported
-riboflavin_b2_mg_serving:
-riboflavin_b2_mg_serving_qualifier: Not reported
-niacin_b3_mg_100g:
-niacin_b3_mg_100g_qualifier: Not reported
-niacin_b3_mg_serving:
-niacin_b3_mg_serving_qualifier: Not reported
-pantothenic_acid_b5_mg_100g:
-pantothenic_acid_b5_mg_100g_qualifier: Not reported
-pantothenic_acid_b5_mg_serving:
-pantothenic_acid_b5_mg_serving_qualifier: Not reported
-vitamin_b6_mg_100g:
-vitamin_b6_mg_100g_qualifier: Not reported
-vitamin_b6_mg_serving:
-vitamin_b6_mg_serving_qualifier: Not reported
-folate_dfe_ug_100g:
-folate_dfe_ug_100g_qualifier: Not reported
-folate_dfe_ug_serving:
-folate_dfe_ug_serving_qualifier: Not reported
-vitamin_b12_ug_100g:
-vitamin_b12_ug_100g_qualifier: Not reported
-vitamin_b12_ug_serving:
-vitamin_b12_ug_serving_qualifier: Not reported
-choline_mg_100g:
-choline_mg_100g_qualifier: Not reported
-choline_mg_serving:
-choline_mg_serving_qualifier: Not reported
+vitamin_d_d2_d3_ug_100g: 0
+vitamin_d_d2_d3_ug_100g_source: USDA 168448
+vitamin_e_alpha_tocopherol_mg_100g: 1.06
+vitamin_e_alpha_tocopherol_mg_100g_source: USDA 168448
+vitamin_k_phylloquinone_ug_100g: 1.1
+vitamin_k_phylloquinone_ug_100g_source: USDA 168448
+thiamin_b1_mg_100g: 0.05
+thiamin_b1_mg_100g_source: USDA 168448
+riboflavin_b2_mg_100g: 0.11
+riboflavin_b2_mg_100g_source: USDA 168448
+niacin_b3_mg_100g: 0.6
+niacin_b3_mg_100g_source: USDA 168448
+pantothenic_acid_b5_mg_100g: 0.298
+pantothenic_acid_b5_mg_100g_source: USDA 168448
+vitamin_b6_mg_100g: 0.061
+vitamin_b6_mg_100g_source: USDA 168448
+folate_dfe_ug_100g: 16
+folate_dfe_ug_100g_source: USDA 168448
+vitamin_b12_ug_100g: 0
+vitamin_b12_ug_100g_source: USDA 168448
+choline_mg_100g: 8.2
+choline_mg_100g_source: USDA 168448
 calcium_mg_100g: 16.4
 iron_mg_100g: 0.063
 magnesium_mg_100g: 12.8
@@ -120,10 +82,8 @@ sodium_mg_100g: 0.312
 zinc_mg_100g: 0.139
 copper_mg_100g: 0.062
 manganese_mg_100g: 0.049
-selenium_ug_100g:
-selenium_ug_100g_qualifier: Not reported
-selenium_ug_serving:
-selenium_ug_serving_qualifier: Not reported
+selenium_ug_100g: 0.3
+selenium_ug_100g_source: USDA 168448
 iodine_ug_100g:
 iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
@@ -145,6 +105,10 @@ Source: [USDA FoodData Central 2727578](https://fdc.nal.usda.gov/food-details/27
 Serving: USDA reference amount (USDA record), **85 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Supplementary sources: [^nutrient-gap-usda-168448].
+
+[^nutrient-gap-usda-168448]: [USDA 168448](https://fdc.nal.usda.gov/food-details/168448/nutrients), Pumpkin, raw.
 
 ## Source comparisons
 

@@ -7,7 +7,7 @@ aip_review_status: reviewed
 tags:
   - nutrition
 aip_core_status: reintroduction - 3
-smoothie_status: deferred
+smoothie_status: rejected
 aip_reviewed_on: 2026-12-07
 aip_modified_status: excluded
 nutrient_status: partial
@@ -17,7 +17,7 @@ nutrition_provider: USDA
 nutrition_record_id: "167575"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/167575/nutrients
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 66
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
@@ -65,10 +65,8 @@ zinc_mg_100g: 0.69
 copper_mg_100g: 0.023
 manganese_mg_100g: 0.008
 selenium_ug_100g: 1.8
-iodine_ug_100g:
-iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving:
-iodine_ug_serving_qualifier: Not reported
+iodine_ug_100g: 37.6
+iodine_ug_100g_source: "USDA/FDA/NIH iodine R4, DB 143"
 water_g_100g: 61
 usual_form: prepared
 powder_availability: none
@@ -83,6 +81,10 @@ Source: [USDA FoodData Central 167575](https://fdc.nal.usda.gov/food-details/167
 Serving: 1/2 cup (USDA record), **66 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Iodine source: [^iodine-us-r4-143].
+
+[^iodine-us-r4-143]: [USDA, FDA and ODS-NIH iodine database, Release 4 Excel data](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip), DB 143: Ice cream, regular (not lowfat), vanilla.
 
 ## Recorded AIP assessment
 

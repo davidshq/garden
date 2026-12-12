@@ -1,7 +1,7 @@
 ---
 title: Blackberries
 type: ingredient
-smoothie_status: good
+smoothie_status: excellent
 tags:
   - nutrition
   - smoothies
@@ -31,7 +31,6 @@ fat_g_100g: 0.49
 fat_g_100g_source: USDA 173946
 aliases:
   - health/nutrition/ingredients/blackberries
-
 carbohydrate_g_100g: 9.61
 carbohydrate_g_100g_source: USDA 173946
 sugars_g_100g: 6.52
@@ -92,7 +91,7 @@ iodine_ug_100g_source: COFID 14-388
 water_g_100g: 86.4
 usual_form: fresh
 powder_availability: niche
-powder_form: "Freeze-dried whole-fruit powder"
+powder_form: Freeze-dried whole-fruit powder
 powder_retention: high
 raw_price_per_100g_usd: 1.57
 ---

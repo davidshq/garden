@@ -69,7 +69,7 @@ water_g_100g: 97.4
 folate_total_ug_100g: 0
 aip_reviewed_on: 2026-12-07
 aip_modified_status: reintroduction - 1
-smoothie_status: deferred
+smoothie_status: rejected
 usual_form: prepared
 powder_availability: none
 ---

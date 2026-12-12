@@ -1,5 +1,5 @@
 ---
-title: "Health: Nutrition: Smoothies"
+title: "Smoothies"
 aliases:
   - /health/nutrition/smoothies/h-n-smoothies-recipes
   - /health/nutrition/h-n-smoothies-recipes

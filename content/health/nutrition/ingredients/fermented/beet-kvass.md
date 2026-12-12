@@ -9,7 +9,7 @@ aip_review_status: reviewed
 aip_reviewed_on: 2026-12-10
 aip_core_status: allowed
 aip_modified_status: allowed
-smoothie_status: deferred
+smoothie_status: candidate
 nutrient_status: partial
 nutrition_basis_g: 100
 nutrition_form: Oregon Brineworks Beet Kvass
@@ -17,7 +17,7 @@ nutrition_provider: USDA / Oregon Brineworks label
 nutrition_record_id: USDA branded 2116467; UPC 855453005108
 nutrition_dataset: USDA Branded Foods; December 2025
 nutrition_source: https://fdc.nal.usda.gov/food-details/2116467/nutrients
-nutrition_checked_on: 2026-12-10
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 113
 nutrition_comparison_status: single-source
 nutrition_energy_method: Rounded manufacturer label
@@ -31,10 +31,9 @@ fiber_g_100g: 1.8
 fiber_g_serving: 2
 sugars_g_100g: 3.54
 sugars_g_serving: 4
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
+added_sugars_g_serving: 0
 fat_g_100g: 0
 fat_g_serving: 0
 saturated_fat_g_100g:

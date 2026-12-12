@@ -13,7 +13,7 @@ nutrition_provider: Vital Proteins
 nutrition_record_id: NIH DSLD 309503 label reference
 nutrition_dataset: Manufacturer label; label date unverified
 nutrition_source: https://dsld.od.nih.gov/label/309503
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 20
 nutrition_comparison_status: single-source
 energy_kcal_100g: 350
@@ -39,10 +39,9 @@ sugars_g_100g:
 sugars_g_100g_qualifier: Not reported
 sugars_g_serving:
 sugars_g_serving_qualifier: Not reported
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
+added_sugars_g_serving: 0
 fat_g_100g:
 fat_g_100g_qualifier: Not reported
 fat_g_serving:

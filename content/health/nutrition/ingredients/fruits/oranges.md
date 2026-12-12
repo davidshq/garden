@@ -1,7 +1,7 @@
 ---
 title: Oranges
 type: ingredient
-smoothie_status: unconfirmed
+smoothie_status: candidate
 tags:
   - nutrition
   - smoothies
@@ -29,7 +29,6 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/oranges
-
 carbohydrate_g_100g: 11.8
 sugars_g_100g: 8.57
 added_sugars_g_100g: 0
@@ -83,7 +82,7 @@ water_g_100g: 86.7
 folate_total_ug_100g: 25
 usual_form: fresh
 powder_availability: niche
-powder_form: "Freeze-dried orange powder, with or without peel"
+powder_form: Freeze-dried orange powder, with or without peel
 powder_retention: moderate
 powder_price_per_100g_usd: 17.34
 powder_price_source: https://www.koyah.com/products/organic-orange-powder

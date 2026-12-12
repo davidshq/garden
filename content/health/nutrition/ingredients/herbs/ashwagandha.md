@@ -13,7 +13,7 @@ nutrition_provider: Frontier Co-op / HerbsPro label transcription
 nutrition_record_id: SKU 1329; UPC 089836013293
 nutrition_dataset: Named product label; checked December 2026
 nutrition_source: https://wholesale.frontiercoop.com/products/frontier-co-op-ashwagandha-root-powder-1-lb
-nutrition_checked_on: 2026-12-05
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 2.1
 nutrition_energy_method: Rounded manufacturer label
 nutrition_comparison_status: single-source
@@ -38,10 +38,9 @@ sugars_g_100g:
 sugars_g_100g_qualifier: Not reported
 sugars_g_serving:
 sugars_g_serving_qualifier: Not reported
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
+added_sugars_g_serving: 0
 fat_g_100g:
 fat_g_100g_qualifier: Not reported
 fat_g_serving:

@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "170920"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/170920/nutrients
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 2
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
@@ -29,10 +29,8 @@ aliases:
   - health/nutrition/ingredients/celery-seed
 carbohydrate_g_100g: 41.4
 sugars_g_100g: 0.67
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
 saturated_fat_g_100g: 2.19
 monounsaturated_fat_g_100g: 15.9
 polyunsaturated_fat_g_100g: 3.72
@@ -74,9 +72,9 @@ iodine_ug_100g_qualifier: Not reported
 iodine_ug_serving:
 iodine_ug_serving_qualifier: Not reported
 water_g_100g: 6.04
-smoothie_status: unconfirmed
+smoothie_status: candidate
 usual_form: dry
-powder_form: "Sold dried and ground"
+powder_form: Sold dried and ground
 ---
 
 ## Nutrients

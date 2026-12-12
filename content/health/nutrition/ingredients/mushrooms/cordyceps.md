@@ -1,9 +1,9 @@
 ---
-title: "Cordyceps"
+title: Cordyceps
 type: ingredient
 aip_food_groups:
   - Mushrooms
-smoothie_status: unconfirmed
+smoothie_status: candidate
 nutrient_status: needs-research
 tags:
   - nutrition
@@ -12,7 +12,7 @@ aip_review_status: reviewed
 aip_reviewed_on: 2026-12-07
 aip_modified_status: unknown
 usual_form: dry
-powder_form: "Dried mushroom powder"
+powder_form: Dried mushroom powder
 powder_price_per_100g_usd: 12.79
 powder_price_source: https://www.nutricost.com/products/nutricost-organic-cordyceps-powder
 ---

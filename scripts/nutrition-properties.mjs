@@ -103,6 +103,10 @@ export function displayValue(value) {
 // Supplementary source labels resolve to their database URL; Nutrients.base derives the same link.
 export function supplementarySourceUrl(label) {
   const lower = String(label).toLowerCase()
+  if (lower.startsWith("fda added sugars:"))
+    return "https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label"
+  if (lower.startsWith("usda/fda/nih iodine"))
+    return "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip"
   if (lower.startsWith("afcd"))
     return "https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files"
   const usda = String(label).match(/^USDA (\d+)$/)

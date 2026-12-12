@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "2727579"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2727579/nutrients
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
@@ -35,10 +35,8 @@ carbohydrate_g_100g: 6.91
 carbohydrate_g_serving: 5.873
 carbohydrate_g_100g_source: USDA 169298
 sugars_g_100g: 4.01
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
 saturated_fat_g_100g: 0.117
 saturated_fat_g_100g_source: USDA 169298
 monounsaturated_fat_g_100g: 0.042

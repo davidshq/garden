@@ -1,9 +1,9 @@
 ---
-title: "Chaga"
+title: Chaga
 type: ingredient
 aip_food_groups:
   - Mushrooms
-smoothie_status: unconfirmed
+smoothie_status: candidate
 nutrient_status: needs-research
 tags:
   - nutrition
@@ -12,7 +12,7 @@ aip_review_status: reviewed
 aip_reviewed_on: 2026-12-07
 aip_modified_status: unknown
 usual_form: dry
-powder_form: "Dried powder; woody, usually taken as an extract"
+powder_form: Dried powder; woody, usually taken as an extract
 ---
 
 Listed in the [[health/nutrition/h-n-mushrooms#Ingredients|MUD/WTR ingredient notes]].

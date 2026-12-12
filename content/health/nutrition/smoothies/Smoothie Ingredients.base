@@ -1,0 +1,497 @@
+filters:
+  and:
+    - file.inFolder("health/nutrition/ingredients")
+    - note.type == "ingredient" || (note.type == "ingredient-group" && this.ingredients.contains(file.asLink()))
+formulas:
+  ingredient: link(file.path, if(note.title, note.title, file.name))
+  fuhrman_entries: file.backlinks.filter(value.asFile().properties.type == "fuhrman-entry")
+  fuhrman_niq: formula.fuhrman_entries.map(link(value.asFile().path, value.asFile().properties.niq.toString() + if(value.asFile().properties.form, " (" + value.asFile().properties.form + ")", if(formula.fuhrman_entries.length > 1, " (" + value.asFile().properties.food + ")", ""))))
+  recipes: file.backlinks.filter(value.asFile().inFolder("health/nutrition/smoothies") && value.asFile().properties.type == "recipe" && value.asFile().properties.ingredients.contains(file.asLink())).map(link(value.asFile().path, value.asFile().properties.title))
+  powder_fresh_equiv_per_100g_usd: if(note.powder_price_per_100g_usd != null && note.water_g_100g != null, (note.powder_price_per_100g_usd * (100 - note.water_g_100g) / 95).round(2), null)
+  powder_price_ratio: if(note.powder_price_per_100g_usd != null && note.water_g_100g != null && note.raw_price_per_100g_usd > 0, (note.powder_price_per_100g_usd * (100 - note.water_g_100g) / 95 / note.raw_price_per_100g_usd).round(1), null)
+properties:
+  formula.powder_fresh_equiv_per_100g_usd:
+    displayName: Powder $/100 g fresh-equivalent
+  formula.powder_price_ratio:
+    displayName: Powder ÷ raw price
+  formula.fuhrman_niq:
+    displayName: Fuhrman NIQ
+  formula.recipes:
+    displayName: Recipes
+  formula.ingredient:
+    displayName: Ingredient
+views:
+  - type: table
+    name: Ingredients
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - smoothie_status
+      - aip_core_status
+      - aip_modified_status
+      - nutrient_status
+      - energy_kcal_100g
+      - protein_g_100g
+      - fiber_g_100g
+      - fat_g_100g
+      - formula.fuhrman_niq
+      - formula.recipes
+      - file.mtime
+      - aip_review_status
+      - aip_reviewed_on
+      - nutrition_basis_g
+      - nutrition_checked_on
+      - nutrition_comparison_status
+      - nutrition_dataset
+      - nutrition_form
+      - tags
+      - nutrition_serving_g
+      - nutrition_source
+    sort:
+      - property: tags
+        direction: ASC
+      - property: nutrition_energy_method
+        direction: DESC
+      - property: aip_modified_status
+        direction: ASC
+      - property: aip_core_status
+        direction: ASC
+      - property: smoothie_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Excellent
+    filters:
+      and:
+        - note.smoothie_status == "excellent"
+    order:
+      - file.name
+      - aip_food_groups
+      - smoothie_status
+      - aip_core_status
+      - formula.fuhrman_niq
+      - formula.recipes
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Good
+    filters:
+      and:
+        - note.smoothie_status == "good"
+    order:
+      - file.name
+      - aip_food_groups
+      - smoothie_status
+      - aip_core_status
+      - formula.fuhrman_niq
+      - formula.recipes
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Candidates
+    filters:
+      and:
+        - note.smoothie_status == "candidate"
+    order:
+      - file.name
+      - aip_food_groups
+      - smoothie_status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Deferred
+    filters:
+      and:
+        - note.smoothie_status == "deferred"
+    order:
+      - file.name
+      - aip_food_groups
+      - smoothie_status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Unconfirmed
+    filters:
+      and:
+        - note.smoothie_status == "unconfirmed"
+    order:
+      - file.name
+      - aip_food_groups
+      - smoothie_status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Rejected
+    filters:
+      and:
+        - note.smoothie_status == "rejected"
+    order:
+      - file.name
+      - aip_food_groups
+      - smoothie_status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Powders
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - note.powder_availability == "common" || note.powder_availability == "niche"
+    order:
+      - formula.ingredient
+      - usual_form
+      - powder_availability
+      - powder_form
+      - powder_retention
+      - powder_price_per_100g_usd
+      - formula.powder_fresh_equiv_per_100g_usd
+      - raw_price_per_100g_usd
+      - formula.powder_price_ratio
+      - smoothie_status
+      - powder_price_source
+    sort:
+      - property: powder_availability
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Algae
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Algae")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Spices
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Spices")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Nuts
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Nuts")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Seeds
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Seeds")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Vegetables
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Vegetables")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - nutrient_status
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Mushrooms
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Mushrooms")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - nutrient_status
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Fruits
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Fruits")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - nutrient_status
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Fats
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Fats")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - nutrient_status
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Herbs & Spices
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Herbs & Spices")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - nutrient_status
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Non-Dairy
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Non-Dairy")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - nutrient_status
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Sweeteners
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Sweeteners")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - nutrient_status
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Flours
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Flours")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - nutrient_status
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Probiotic Foods
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Probiotic Foods")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - nutrient_status
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Vinegars
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Vinegars")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - nutrient_status
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Grains and Pseudo-Grains
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Grains and Pseudo-Grains")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - nutrient_status
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Nightshades
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Nightshades")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - nutrient_status
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Legumes
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Legumes")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - nutrient_status
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Artificial Sweeteners
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Artificial Sweeteners")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - nutrient_status
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Protein
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).containsAny("Meat", "Poultry", "Fish", "Shellfish", "Offal", "Protein")
+    order:
+      - formula.ingredient
+      - aip_food_groups
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Dairy
+    filters:
+      and:
+        - '!this.file.hasProperty("hidden_smoothie_statuses") || !this.hidden_smoothie_statuses.contains(note.smoothie_status)'
+        - list(note.aip_food_groups).contains("Dairy")
+    order:
+      - formula.ingredient
+      - aip_core_status
+      - aip_modified_status
+    sort:
+      - property: aip_core_status
+        direction: ASC
+      - property: file.name
+        direction: ASC

@@ -1,7 +1,7 @@
 ---
 title: Red Raspberries
 type: ingredient
-smoothie_status: good
+smoothie_status: excellent
 tags:
   - nutrition
   - smoothies
@@ -30,7 +30,6 @@ fiber_g_100g: 6.5
 fiber_g_100g_source: USDA 167755
 aliases:
   - health/nutrition/ingredients/red-raspberries
-
 carbohydrate_g_100g: 12.9
 sugars_g_100g: 2.68
 added_sugars_g_100g: 0
@@ -90,7 +89,7 @@ iodine_ug_100g_source: COFID 14-375
 water_g_100g: 85.6
 usual_form: fresh
 powder_availability: common
-powder_form: "Freeze-dried whole berries or powder; many \"raspberry powders\" are juice powders"
+powder_form: Freeze-dried whole berries or powder; many "raspberry powders" are juice powders
 powder_retention: high
 powder_price_per_100g_usd: 35.3
 powder_price_source: https://www.harmonyhousefoods.com/products/freeze-dried-raspberries-bundle

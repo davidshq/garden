@@ -1,9 +1,9 @@
 ---
-title: "King oyster mushrooms"
+title: King oyster mushrooms
 type: ingredient
 aip_food_groups:
   - Mushrooms
-smoothie_status: unconfirmed
+smoothie_status: candidate
 tags:
   - nutrition
 aip_core_status: allowed
@@ -17,7 +17,7 @@ nutrition_provider: USDA
 nutrition_record_id: "2003599"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/2003599/nutrients
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
@@ -30,10 +30,8 @@ sugars_g_100g:
 sugars_g_100g_qualifier: Not reported
 sugars_g_serving:
 sugars_g_serving_qualifier: Not reported
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
 fat_g_100g: 0.308
 saturated_fat_g_100g:
 saturated_fat_g_100g_qualifier: Not reported
@@ -117,7 +115,7 @@ iodine_ug_serving_qualifier: Not reported
 water_g_100g: 88.1
 usual_form: fresh
 powder_availability: niche
-powder_form: "Dried king trumpet powder, small shaker packs"
+powder_form: Dried king trumpet powder, small shaker packs
 powder_retention: high
 ---
 

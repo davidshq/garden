@@ -28,7 +28,7 @@ fiber_g_100g: 2.2
 fiber_g_100g_source: USDA 170172
 aliases:
   - health/nutrition/ingredients/coconut-milk
-smoothie_status: candidate
+smoothie_status: rejected
 carbohydrate_g_100g: 2.81
 sugars_g_100g: 3.34
 sugars_g_100g_source: USDA 170172
@@ -75,7 +75,7 @@ iodine_ug_100g_source: AFCD F002991
 water_g_100g: 72.9
 usual_form: prepared
 powder_availability: processed-only
-powder_form: "Coconut milk powder; most brands add a carrier"
+powder_form: Coconut milk powder; most brands add a carrier
 ---
 
 ## Nutrients

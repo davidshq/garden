@@ -65,10 +65,10 @@ iodine_ug_serving:
 iodine_ug_serving_qualifier: Trace (CoFID)
 iodine_ug_100g_source: COFID 17-833
 water_g_100g: 99.4
-smoothie_status: deferred
+smoothie_status: rejected
 usual_form: prepared
 powder_availability: processed-only
-powder_form: "Instant coffee is a dried extract"
+powder_form: Instant coffee is a dried extract
 ---
 
 ## Nutrients

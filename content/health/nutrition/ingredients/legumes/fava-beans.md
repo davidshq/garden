@@ -13,7 +13,7 @@ nutrition_provider: USDA
 nutrition_record_id: "173753"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/173753/nutrients
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 170
 nutrition_serving_override_g: 170
 nutrition_calculate_servings: true
@@ -30,10 +30,8 @@ aliases:
   - health/nutrition/ingredients/fava-beans
 carbohydrate_g_100g: 19.6
 sugars_g_100g: 1.82
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
 saturated_fat_g_100g: 0.066
 monounsaturated_fat_g_100g: 0.079
 polyunsaturated_fat_g_100g: 0.164

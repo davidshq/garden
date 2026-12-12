@@ -1,13 +1,13 @@
 ---
-title: "Lion’s mane mushrooms"
+title: Lion’s mane mushrooms
 type: ingredient
 aip_food_groups:
   - Mushrooms
-smoothie_status: unconfirmed
+smoothie_status: candidate
 tags:
   - nutrition
 aliases:
-  - "Lion's mane mushrooms"
+  - Lion's mane mushrooms
 aip_core_status: allowed
 aip_review_status: reviewed
 aip_reviewed_on: 2026-12-07
@@ -19,7 +19,7 @@ nutrition_provider: USDA
 nutrition_record_id: "1999626"
 nutrition_dataset: Foundation; October 2026
 nutrition_source: https://fdc.nal.usda.gov/food-details/1999626/nutrients
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
@@ -32,10 +32,8 @@ sugars_g_100g:
 sugars_g_100g_qualifier: Not reported
 sugars_g_serving:
 sugars_g_serving_qualifier: Not reported
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
 fat_g_100g: 0.256
 saturated_fat_g_100g:
 saturated_fat_g_100g_qualifier: Not reported
@@ -119,7 +117,7 @@ iodine_ug_serving_qualifier: Not reported
 water_g_100g: 88.6
 usual_form: fresh
 powder_availability: common
-powder_form: "Dried mushroom powder; check fruiting body vs mycelium on grain"
+powder_form: Dried mushroom powder; check fruiting body vs mycelium on grain
 powder_retention: high
 powder_price_per_100g_usd: 8.59
 powder_price_source: https://www.microingredients.com/products/organic-lions-mane-mushroom-powder

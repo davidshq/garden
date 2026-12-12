@@ -15,7 +15,7 @@ nutrition_provider: "Pitaya Foods"
 nutrition_record_id: "UPC 853687004201; REF 200-062822-00"
 nutrition_dataset: "Named product label; checked December 2026"
 nutrition_source: https://www.pitayafoods.com/products/organic-dragon-fruit-snack-sized-pieces
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 140
 nutrition_energy_method: "Rounded manufacturer label"
 nutrition_comparison_status: single-source
@@ -35,10 +35,9 @@ carbohydrate_label_g_serving: 19
 fiber_g_serving: 4
 sugars_g_100g: 7.857
 sugars_g_serving: 11
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
+added_sugars_g_serving: 0
 fat_g_serving: 0.5
 saturated_fat_g_100g: 0
 saturated_fat_g_serving: 0

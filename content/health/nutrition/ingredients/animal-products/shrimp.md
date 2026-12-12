@@ -17,7 +17,7 @@ nutrition_provider: USDA
 nutrition_record_id: "171971"
 nutrition_dataset: SR Legacy; April 2018
 nutrition_source: https://fdc.nal.usda.gov/food-details/171971/nutrients
-nutrition_checked_on: 2026-12-10
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
@@ -27,10 +27,8 @@ protein_g_100g: 22.8
 carbohydrate_g_100g: 1.52
 fiber_g_100g: 0
 sugars_g_100g: 0
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
 fat_g_100g: 1.7
 saturated_fat_g_100g: 0.521
 monounsaturated_fat_g_100g: 0.361
@@ -65,10 +63,8 @@ zinc_mg_100g: 1.63
 copper_mg_100g: 0.258
 manganese_mg_100g: 0.049
 selenium_ug_100g: 49.5
-iodine_ug_100g:
-iodine_ug_100g_qualifier: Not reported
-iodine_ug_serving:
-iodine_ug_serving_qualifier: Not reported
+iodine_ug_100g: 15.2
+iodine_ug_100g_source: "USDA/FDA/NIH iodine R4, DB 132"
 water_g_100g: 71.6
 usual_form: fresh
 powder_availability: none
@@ -83,6 +79,10 @@ Source: [USDA FoodData Central 171971](https://fdc.nal.usda.gov/food-details/171
 Serving: 3 oz (USDA record), **85 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
+
+Iodine source: [^iodine-us-r4-132].
+
+[^iodine-us-r4-132]: [USDA, FDA and ODS-NIH iodine database, Release 4 Excel data](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip), DB 132: Crustaceans, shrimp, precooked, shell removed, no tail.
 
 ## AIP assessment
 

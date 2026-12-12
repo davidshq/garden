@@ -15,7 +15,7 @@ nutrition_provider: USDA
 nutrition_record_id: "169640"
 nutrition_dataset: SR Legacy; downloaded 2026-12-05
 nutrition_source: https://fdc.nal.usda.gov/food-details/169640/nutrients
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 21
 nutrition_calculate_servings: true
 nutrition_comparison_status: unresolved
@@ -31,8 +31,8 @@ aliases:
   - health/nutrition/ingredients/honey
 carbohydrate_g_100g: 82.4
 sugars_g_100g: 82.1
-added_sugars_g_100g: 0
-added_sugars_g_100g_source: AFCD F004380
+added_sugars_g_100g: 82.1
+added_sugars_g_100g_source: "FDA added sugars: single-ingredient sweetener"
 saturated_fat_g_100g: 0
 monounsaturated_fat_g_100g: 0
 polyunsaturated_fat_g_100g: 0

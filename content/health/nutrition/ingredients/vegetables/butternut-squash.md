@@ -1,7 +1,7 @@
 ---
 title: Butternut Squash
 type: ingredient
-smoothie_status: good
+smoothie_status: excellent
 tags:
   - nutrition
   - smoothies
@@ -30,7 +30,6 @@ aip_core_status: allowed
 aip_modified_status: allowed
 aliases:
   - health/nutrition/ingredients/butternut-squash
-
 carbohydrate_g_100g: 10.5
 sugars_g_100g: 2.2
 sugars_g_100g_source: USDA 169295
@@ -97,7 +96,7 @@ water_g_serving: 74.2
 folate_total_ug_100g: 55
 usual_form: fresh
 powder_availability: niche
-powder_form: "Air- or drum-dried powder, mostly wholesale"
+powder_form: Air- or drum-dried powder, mostly wholesale
 powder_retention: moderate
 raw_price_per_100g_usd: 0.392
 ---

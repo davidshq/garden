@@ -10,13 +10,10 @@ tags:
   - nutrition
   - smoothies
 ---
-
-I'm not claiming these ingredients are amazing, just sharing what I use / am considering.
-
 Ingredient notes contain product prices, sources, preparation observations, and
 open questions. Quantities belong in each recipe.
 
-![[health/nutrition/ingredients/Ingredients.base]]
+![[health/nutrition/smoothies/Smoothie Ingredients.base]]
 
 ## Ingredient status
 
@@ -27,9 +24,7 @@ open questions. Quantities belong in each recipe.
 - **Unconfirmed:** use has not been established.
 - **Rejected:** tried or evaluated and ruled out; not planned for use.
 
-See [[health/nutrition/smoothies/h-n-smoothie-recipe|the current recipe]]
-for the current ingredient list. Use the Candidates and Deferred views above
-for ingredients being considered or deferred.
+See [[health/nutrition/smoothies/h-n-smoothie-recipe|the current recipe]] for the current ingredient list. Use the Candidates and Deferred views above for ingredients being considered or deferred.
 
 ## Preparation considerations
 
@@ -45,5 +40,4 @@ These notes cover topics of personal interest and are not comprehensive. Effects
 I am not concerned about (for example, blood thinning) are often not listed.
 Research claims and uncertain AIP assessments have not been independently verified.
 
-See [[health/nutrition/nutrition-methodology|Nutrition Sources and Methodology]]
-for the recorded nutrition source, abbreviations, and treatment of less-than values.
+See [[health/nutrition/nutrition-methodology|Nutrition Sources and Methodology]] for the recorded nutrition source, abbreviations, and treatment of less-than values.

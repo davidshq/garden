@@ -13,7 +13,7 @@ nutrition_provider: CoFID
 nutrition_record_id: 13-143
 nutrition_dataset: CoFID 2021
 nutrition_source: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
-nutrition_checked_on: 2026-12-09
+nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 100
 nutrition_calculate_servings: true
 nutrition_comparison_status: single-source
@@ -35,10 +35,8 @@ fiber_g_100g_qualifier: Not reported
 fiber_g_serving:
 fiber_g_serving_qualifier: Not reported
 sugars_g_100g: 3.7
-added_sugars_g_100g:
-added_sugars_g_100g_qualifier: Not reported
-added_sugars_g_serving:
-added_sugars_g_serving_qualifier: Not reported
+added_sugars_g_100g: 0
+added_sugars_g_100g_source: "FDA added sugars: plain food"
 saturated_fat_g_100g:
 saturated_fat_g_100g_qualifier: Not reported
 saturated_fat_g_serving:
