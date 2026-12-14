@@ -84,7 +84,9 @@ powder_form: "Sold dried and ground"
 
 **Curcuminoids, especially curcumin** are the yellow polyphenolic compounds associated with turmeric's biological activity. Human studies of turmeric/curcumin products suggest possible improvements in knee osteoarthritis pain and stiffness, but the evidence is not conclusive. Most such products differ from an ordinary serving of ground turmeric in concentration and absorption. [NIH NCCIH: Turmeric](https://www.nccih.nih.gov/health/turmeric)
 
-**Safety:** concentrated curcumin products designed to increase absorption have been associated with liver injury. Oral preparations can also cause reflux or other digestive symptoms. [NIH NCCIH: Turmeric](https://www.nccih.nih.gov/health/turmeric)
+**Clinical evidence:** MSK and NCCIH identify knee osteoarthritis symptom relief as promising, but formulations and absorption differ substantially. MSK also describes preliminary findings for depressive symptoms and inflammatory bowel disease; these are not established indications for culinary turmeric. Evidence for Alzheimer's disease is not convincing. [MSK: Turmeric](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/turmeric)
+
+**Safety:** enhanced-bioavailability curcumin supplements have been associated with liver injury; concentrated preparations may also interact with anticoagulants. [NCCIH: Turmeric](https://www.nccih.nih.gov/health/turmeric)
 
 ## Nutrients
 

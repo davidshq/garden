@@ -96,7 +96,9 @@ powder_form: "Sold dried; ground or flaked"
 
 **Apigenin:** a flavone documented in parsley; human benefits from culinary amounts remain unestablished. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
 
-**Vitamin K:** the recorded fresh parsley profile contains 1,640 µg per 100 g (16.4 µg per gram); the older teaspoon estimate above is not supported without a matching serving weight and food form. Vitamin K contributes to normal clotting and bone metabolism. People taking warfarin should maintain consistent vitamin K intake rather than abruptly changing their parsley intake. [NIH ODS: Vitamin K](https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/). Clinical cancer-prevention benefits from culinary parsley are not established by its apigenin content.
+**Clinical evidence:** apigenin and other flavonoids have plausible biological mechanisms, but human therapeutic effects from parsley itself are not established. A [2023 scoping review of culinary herbs](https://pubmed.ncbi.nlm.nih.gov/38068725/) found no eligible parsley trials addressing metabolic syndrome outcomes. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
+
+**Vitamin K:** the recorded fresh parsley profile supplies 16.4 µg/g; the older teaspoon claim above requires a matching gram weight and food form. Vitamin K supports normal coagulation and bone protein function; consistent intake matters with warfarin. [NIH ODS: Vitamin K](https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/)
 
 ## Nutrients
 
