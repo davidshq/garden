@@ -6,6 +6,12 @@ tags:
   - diets
 ---
 
+# Introduction
+
+There are a number of systems for evaluating the nutritional quality of foods and diets. Some are designed to ensure adequate nutrient intake, some encourage particular dietary patterns, and others attempt to identify foods that cause symptoms. These are related but distinctly different objectives.
+
+This is a working comparison of these systems, with a particular interest in nutrient density, scientific credibility, and practical applications such as [smoothie formulation](smoothies/h-n-smoothies.md).
+
 # Types of Systems
 
 - **Nutrient profiling:** Scores individual foods according to their composition (e.g. Nutrivore, ANDI, Food Compass).
@@ -16,7 +22,22 @@ tags:
 
 # Nutrient Density and Food Scoring
 
-See [Nutrivore's scoring methodology](https://nutrivore.com/start-here/nutrivore-score/how-the-nutrivore-score-is-calculated/) (Sarah Ballantyne, PhD, medical biophysics) and [Fuhrman's Nutrient IQ methodology](https://www.drfuhrman.com/what-is-nutrient-iq) and [[health/nutrition/h-n-fuhrman|food tables]]. ANDI ranks foods relative to calories; Nutrient IQ accumulates serving-based points.
+## Nutrivore
+
+Sarah Ballantyne, PhD, developed [Nutrivore](https://nutrivore.com/) as a flexible approach to obtaining adequate nutrition without categorical food restrictions. Ballantyne has a doctorate in medical biophysics and postdoctoral biomedical research experience, as described in her [biography](https://nutrivore.com/about/the-team/).
+
+The [Nutrivore Score methodology](https://nutrivore.com/start-here/nutrivore-score/how-the-nutrivore-score-is-calculated/) aggregates the relative contributions of 33 nutrients and normalizes the result by energy content.
+
+## Nutritarian, ANDI, and Nutrient IQ
+
+Joel Fuhrman, MD, advocates a predominantly whole-plant-food diet, with particular emphasis on G-BOMBS: greens, beans, onions, mushrooms, berries, and seeds.
+
+There are two related but different scoring systems:
+
+- **Aggregate Nutrient Density Index (ANDI):** a relative ranking of nutrient density in relation to calories.
+- **Nutrient IQ:** a serving-based system in which points accumulate over a day and are adjusted according to the quantity consumed.
+
+See Fuhrman's [Nutrient IQ explanation](https://www.drfuhrman.com/what-is-nutrient-iq) and the existing [Nutrient IQ food tables](h-n-fuhrman.md).
 
 ## Comparison of Food Profiling Systems
 
@@ -63,7 +84,26 @@ Food Compass is particularly interesting because its original algorithm consider
 
 ## Autoimmune Protocol (AIP)
 
-Core and Modified AIP are elimination/reintroduction protocols, not nutrient scoring systems. Modified AIP (2024) permits additional foods including rice, seeds, most legumes, and ghee. See [[health/nutrition/h-n-aip|AIP]] and the [protocol publisher's elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) for current classifications.
+See the existing [AIP food lists](h-n-aip.md), which primarily describe the original protocol.
+
+The Autoimmune Protocol is a staged elimination and reintroduction approach intended to identify individual food tolerances in the context of autoimmune conditions. Sarah Ballantyne was instrumental in developing and popularizing the original approach. In January 2024, Mickey Trescott and the Autoimmune Wellness community [announced a less restrictive alternative](https://autoimmunewellness.com/announcing-modified-aip-a-2024-update-to-the-autoimmune-protocol/), informed by practitioner experience and existing research.
+
+| Food group | Core AIP elimination | Modified AIP elimination | Nutrivore |
+| --- | --- | --- | --- |
+| Rice | Excluded | Included | No categorical exclusion |
+| Other grains and pseudograins | Excluded | Excluded | No categorical exclusion |
+| Most legumes | Excluded | Included | No categorical exclusion |
+| Soy and peanuts | Excluded | Excluded | No categorical exclusion |
+| Seeds and seed-based spices | Excluded | Included | No categorical exclusion |
+| Nuts | Excluded | Excluded | No categorical exclusion |
+| Ghee | Excluded | Included | No categorical exclusion |
+| Other dairy | Excluded | Excluded | No categorical exclusion |
+| Eggs | Excluded | Excluded | No categorical exclusion |
+| Nightshades | Excluded | Excluded | No categorical exclusion |
+
+Check the [current protocol guide](https://autoimmunewellness.com/aip-elimination-phase-core-modified/) for details.
+
+Core AIP is the original elimination approach. Modified AIP reduces its burden by retaining several food groups. Nutrivore differs fundamentally: it aims at nutritional adequacy rather than systematically excluding potential triggers. It does not imply that individuals should ignore allergies, celiac disease, or other medically necessary restrictions.
 
 ### Evidence
 
@@ -84,6 +124,46 @@ Terry Wahls, MD, developed a modified Paleolithic dietary approach studied prima
 
 ZOE involves researchers including Sarah Berry (nutritional sciences) and Tim Spector (epidemiology). Its [2024 METHOD randomized trial](https://www.nature.com/articles/s41591-024-02951-6) compared a personalized program against general dietary advice. The program combined multiple interventions, and the study was funded by ZOE. It cannot isolate the independent effect of the personalized scores from coaching, education, and other components.
 
-# Interpretation
+# Evaluating Scientific Credibility
 
-Evidence for a dietary pattern does not independently validate a branded scoring algorithm. For recipe analysis, use [[health/nutrition/nutritional-adequacy|Nutritional Adequacy]] rather than treating a food score as an intake target. Composition and evidence standards are in [[health/nutrition/nutrition-methodology|Nutrition Sources and Methodology]].
+There are at least two distinct questions:
+
+1. Are the underlying nutritional principles supported by scientific research?
+2. Has this specific system, scoring algorithm, or intervention been validated for its intended purpose?
+
+## Evidence Priorities
+
+- Prefer independent replication, systematic reviews, controlled trials, and relevant prospective studies over testimonials.
+- For food scores, look for reproducible algorithms, appropriate nutrient data, validation against meaningful health outcomes, and sensitivity to serving size and energy density.
+- For therapeutic protocols, look for disease-specific outcomes, appropriate control groups, safety data, nutritional adequacy, and long-term follow-up.
+- Consider conflicts of interest, commercial incentives, and whether the authors were involved in developing the system.
+- Distinguish clinical outcomes from surrogate markers, and both from theoretical nutritional calculations.
+
+# Practical Applications
+
+For [smoothie formulation](smoothies/h-n-smoothie-recipe.md), I see several distinct questions worth keeping separate:
+
+- **Nutrient density:** How much nutritional value does an ingredient contribute relative to its energy content?
+- **Nutrient adequacy:** What does the actual serving contribute toward daily requirements, and what gaps remain across the whole diet?
+- **Diversity:** Are different food groups represented, rather than repeatedly selecting only the highest-scoring ingredient?
+- **Tolerance:** Is the food appropriate for an individual's needs or a particular elimination protocol and phase?
+- **Practicality:** How much does it cost, how much preparation is needed, and can it be used consistently?
+
+A useful comparison of ingredients would record the food form (raw, cooked, frozen, powdered), grams consumed, source of nutrient data, score version and reference serving, and any protocol-specific classification. [USDA FoodData Central](https://fdc.nal.usda.gov/) is a starting point for composition data. A nutrient score should supplement rather than replace an assessment of overall dietary adequacy.
+
+See also [Smoothie Ingredients](smoothies/h-n-ingredients.md), [Smoothies: Reducing Friction](smoothies/h-n-smoothies-reducing-friction.md), and [Smoothie Maths](smoothies/h-n-smoothie-maths.md).
+
+# Open Questions
+
+- Are there independent, peer-reviewed validations of Nutrivore, ANDI or Nutrient IQ against clinical outcomes?
+- How do their rankings compare when foods are evaluated per calorie, per 100 grams and per realistic serving?
+- How should missing nutrient values, bioavailability, excess intake and preparation differences be represented?
+- What clinical evidence distinguishes Modified AIP from Core AIP?
+- Which approaches offer the greatest improvement in dietary quality for the least cost and preparation effort?
+- Further investigate the Dietary Inflammatory Index, Mat Lalonde's rankings, and newer versions of the major profiling algorithms.
+
+# Bibliography
+
+The linked primary descriptions and research papers throughout this document serve as the initial bibliography. The authors' own descriptions are used to establish what their systems claim to do, not as independent confirmation of efficacy. Evidence assessments are provisional and should be revised as further research is identified.
+
+Last reviewed: 12/12/26.

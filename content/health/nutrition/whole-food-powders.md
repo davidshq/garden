@@ -1,7 +1,5 @@
 ---
 title: Food Forms and Processing
-aliases:
-  - /health/nutrition/h-n-food-forms
 type: guide
 tags:
   - nutrition
