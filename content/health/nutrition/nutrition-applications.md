@@ -6,6 +6,8 @@ tags:
   - software
 ---
 
+# AI Written
+
 Tools for building recipes, changing ingredient quantities, and comparing the resulting nutrient totals. Prices in USD, checked December 14, 2026.
 
 | Application | Nutrient coverage | Recipe analysis | Data sources | Platform | Price |
