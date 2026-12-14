@@ -1,0 +1,16 @@
+---
+title: "Calcium — infants-7-12mo"
+type: intake-reference
+reference_nutrient: "Calcium"
+reference_profile: "infants-7-12mo"
+reference_unit: "mg"
+reference_source: "https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-elements.html"
+reference_scope: "Total dietary intake"
+reference_definition: "[[health/nutrition/nutrients/calcium-mg]]"
+reference_ear: null
+reference_ai: 260
+reference_ul: 1500
+reference_ul_scope: "Total intake from food and supplements"
+---
+
+Null means not determinable in the source, not zero or unlimited.
