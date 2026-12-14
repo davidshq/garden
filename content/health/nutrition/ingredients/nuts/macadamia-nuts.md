@@ -1,6 +1,9 @@
 ---
 title: Macadamia Nuts
 type: ingredient
+food_reactions:
+  - "US: Tree nut"
+  - "Digestive: Lower FODMAP example"
 tags:
   - nutrition
 aip_food_groups:

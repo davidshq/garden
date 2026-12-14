@@ -1,6 +1,8 @@
 ---
 title: Pine Nuts
 type: ingredient
+food_reactions:
+  - "US: Tree nut"
 tags:
   - nutrition
 aip_food_groups:

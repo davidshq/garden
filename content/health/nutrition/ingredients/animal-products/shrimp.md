@@ -1,6 +1,8 @@
 ---
 title: Shrimp
 type: ingredient
+food_reactions:
+  - "US: Crustacean shellfish"
 aip_review_status: reviewed
 tags:
   - nutrition

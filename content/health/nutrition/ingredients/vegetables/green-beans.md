@@ -1,6 +1,8 @@
 ---
 title: Green Beans
 type: ingredient
+food_reactions:
+  - "Digestive: Lower FODMAP example"
 smoothie_status: candidate
 tags:
   - nutrition

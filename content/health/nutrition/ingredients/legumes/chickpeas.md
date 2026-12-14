@@ -1,6 +1,9 @@
 ---
 title: Chickpeas
 type: ingredient
+food_reactions:
+  - "Allergy: Legume reactions reported"
+  - "Digestive: GOS varies with canning and draining"
 tags:
   - nutrition
 aip_food_groups:

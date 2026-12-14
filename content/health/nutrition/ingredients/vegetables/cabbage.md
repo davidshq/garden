@@ -1,6 +1,8 @@
 ---
 title: Cabbage
 type: ingredient
+food_reactions:
+  - "Cross: Mugwort pollen"
 smoothie_status: candidate
 tags:
   - nutrition

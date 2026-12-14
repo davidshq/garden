@@ -1,6 +1,10 @@
 ---
 title: Cheese
 type: ingredient
+food_reactions:
+  - "US: Milk"
+  - "Allergy: Possible alpha-gal in dairy"
+  - "Digestive: Low lactose in butter or hard cheese"
 aip_review_status: reviewed
 tags:
   - nutrition

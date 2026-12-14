@@ -1,6 +1,9 @@
 ---
 title: Tempeh
 type: ingredient
+food_reactions:
+  - "US: Soy"
+  - "Digestive: Lower FODMAP example"
 aip_review_status: reviewed
 nutrient_status: partial
 nutrition_basis_g: 100

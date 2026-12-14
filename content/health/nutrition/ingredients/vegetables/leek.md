@@ -1,6 +1,8 @@
 ---
 title: Leek
 type: ingredient
+food_reactions:
+  - "Digestive: Fructans"
 tags:
   - nutrition
 nutrient_status: partial

@@ -1,6 +1,10 @@
 ---
 title: Potatoes
 type: ingredient
+food_reactions:
+  - "Cross: Grass pollen"
+  - "Cross: Ragweed pollen"
+  - "Digestive: Lower FODMAP example"
 tags:
   - nutrition
 aip_food_groups:

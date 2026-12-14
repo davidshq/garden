@@ -1,6 +1,11 @@
 ---
 title: Milk
 type: ingredient
+food_reactions:
+  - "US: Milk"
+  - "Allergy: Possible alpha-gal in dairy"
+  - "Immune: FPIES (primarily pediatric)"
+  - "Digestive: Lactose"
 aip_review_status: reviewed
 tags:
   - nutrition

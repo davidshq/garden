@@ -1,6 +1,8 @@
 ---
 title: Hemp
 type: ingredient
+food_reactions:
+  - "Allergy: Hemp seed case report"
 tags:
   - nutrition
 aip_food_groups:

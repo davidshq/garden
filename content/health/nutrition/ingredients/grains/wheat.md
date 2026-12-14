@@ -1,6 +1,10 @@
 ---
 title: Wheat
 type: ingredient
+food_reactions:
+  - "US: Wheat"
+  - "Immune: Celiac disease (gluten)"
+  - "Digestive: Higher FODMAP in some breads"
 tags:
   - nutrition
 aip_food_groups:

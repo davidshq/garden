@@ -1,6 +1,9 @@
 ---
 title: Onion
 type: ingredient
+food_reactions:
+  - "Cross: Mugwort pollen"
+  - "Digestive: Fructans"
 tags:
   - nutrition
 nutrient_status: partial

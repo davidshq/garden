@@ -1,6 +1,9 @@
 ---
 title: Almond Milk
 type: ingredient
+food_reactions:
+  - "US: Tree nut"
+  - "Digestive: Lower FODMAP example"
 aip_food_groups:
   - Non-Dairy
   - Nuts

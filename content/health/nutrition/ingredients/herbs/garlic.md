@@ -1,6 +1,9 @@
 ---
 title: Garlic
 type: ingredient
+food_reactions:
+  - "Cross: Mugwort pollen"
+  - "Digestive: Fructans"
 smoothie_status: candidate
 tags:
   - nutrition

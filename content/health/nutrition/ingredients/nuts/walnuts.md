@@ -1,6 +1,10 @@
 ---
 title: Walnuts
 type: ingredient
+food_reactions:
+  - "US: Tree nut"
+  - "Cross: Walnut and pecan"
+  - "Digestive: Lower FODMAP example"
 tags:
   - nutrition
 aip_food_groups:

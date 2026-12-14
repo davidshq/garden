@@ -1,6 +1,10 @@
 ---
 title: Soy Milk
 type: ingredient
+food_reactions:
+  - "US: Soy"
+  - "Immune: FPIES (primarily pediatric)"
+  - "Digestive: Higher FODMAP if whole-bean"
 aip_food_groups:
   - Non-Dairy
   - Legumes

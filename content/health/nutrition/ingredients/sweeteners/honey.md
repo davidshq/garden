@@ -1,6 +1,8 @@
 ---
 title: Honey
 type: ingredient
+food_reactions:
+  - "Digestive: Higher FODMAP example"
 smoothie_status: good
 tags:
   - nutrition

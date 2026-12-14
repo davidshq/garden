@@ -1,6 +1,10 @@
 ---
 title: Watermelon
 type: ingredient
+food_reactions:
+  - "Cross: Grass pollen"
+  - "Cross: Ragweed pollen"
+  - "Digestive: Excess fructose"
 tags:
   - nutrition
 nutrient_status: complete

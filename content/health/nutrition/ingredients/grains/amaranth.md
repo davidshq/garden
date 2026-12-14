@@ -1,6 +1,8 @@
 ---
 title: Amaranth
 type: ingredient
+food_reactions:
+  - "Allergy: Amaranth flour case report"
 tags:
   - nutrition
 aip_food_groups:

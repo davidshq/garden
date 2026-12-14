@@ -1,6 +1,8 @@
 ---
 title: Nectarines
 type: ingredient
+food_reactions:
+  - "Digestive: Higher FODMAP example"
 tags:
   - nutrition
 nutrient_status: partial

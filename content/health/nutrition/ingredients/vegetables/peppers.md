@@ -1,6 +1,9 @@
 ---
 title: Peppers
 type: ingredient
+food_reactions:
+  - "Cross: Mugwort pollen"
+  - "Digestive: Higher FODMAP example"
 tags:
   - nutrition
 aip_food_groups:

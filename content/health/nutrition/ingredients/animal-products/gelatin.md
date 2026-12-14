@@ -1,6 +1,8 @@
 ---
 title: Gelatin
 type: ingredient
+food_reactions:
+  - "Allergy: Alpha-gal if mammalian"
 aip_review_status: reviewed
 tags:
   - nutrition

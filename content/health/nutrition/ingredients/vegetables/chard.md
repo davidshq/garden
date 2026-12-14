@@ -1,6 +1,8 @@
 ---
 title: Chard
 type: ingredient
+food_reactions:
+  - "Cross: Mugwort pollen"
 tags:
   - nutrition
 nutrient_status: complete

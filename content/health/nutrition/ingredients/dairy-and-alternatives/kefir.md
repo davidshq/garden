@@ -1,6 +1,9 @@
 ---
 title: Kefir
 type: ingredient
+food_reactions:
+  - "US: Milk"
+  - "Allergy: Possible alpha-gal in dairy"
 aip_food_groups:
   - Dairy
 aip_review_status: reviewed

@@ -1,6 +1,9 @@
 ---
 title: Kiwi
 type: ingredient
+food_reactions:
+  - "Cross: Birch pollen"
+  - "Digestive: Lower FODMAP example"
 tags:
   - nutrition
 nutrient_status: partial

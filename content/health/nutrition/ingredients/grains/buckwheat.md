@@ -1,6 +1,8 @@
 ---
 title: Buckwheat
 type: ingredient
+food_reactions:
+  - "Allergy: Buckwheat allergy including anaphylaxis"
 tags:
   - nutrition
 aip_food_groups:

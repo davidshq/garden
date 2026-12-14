@@ -1,6 +1,8 @@
 ---
 title: Mandarins
 type: ingredient
+food_reactions:
+  - "Digestive: Lower FODMAP example"
 tags:
   - nutrition
 nutrient_status: partial

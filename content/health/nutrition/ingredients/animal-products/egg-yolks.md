@@ -1,6 +1,8 @@
 ---
 title: Egg Yolks
 type: ingredient
+food_reactions:
+  - "US: Egg"
 aip_food_groups:
   - Eggs
 aip_review_status: reviewed

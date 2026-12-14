@@ -1,6 +1,8 @@
 ---
 title: Beef
 type: ingredient
+food_reactions:
+  - "Allergy: Alpha-gal in mammalian meat"
 aip_review_status: reviewed
 tags:
   - nutrition

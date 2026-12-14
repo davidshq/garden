@@ -1,6 +1,9 @@
 ---
 title: Kidney Beans
 type: ingredient
+food_reactions:
+  - "Allergy: Kidney bean case report"
+  - "Digestive: GOS in pulses"
 tags:
   - nutrition
 aip_food_groups:

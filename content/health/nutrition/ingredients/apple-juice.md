@@ -1,6 +1,8 @@
 ---
 title: Apple Juice
 type: ingredient
+food_reactions:
+  - "Digestive: Higher FODMAP example"
 smoothie_status: excellent
 tags:
   - nutrition

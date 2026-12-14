@@ -1,6 +1,10 @@
 ---
 title: Peanut
 type: ingredient
+food_reactions:
+  - "US: Peanut"
+  - "Cross: Birch pollen"
+  - "Digestive: Lower FODMAP example"
 tags:
   - nutrition
 aip_food_groups:

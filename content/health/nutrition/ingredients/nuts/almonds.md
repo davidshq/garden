@@ -1,6 +1,9 @@
 ---
 title: Almonds
 type: ingredient
+food_reactions:
+  - "US: Tree nut"
+  - "Cross: Birch pollen"
 tags:
   - nutrition
 aip_food_groups:

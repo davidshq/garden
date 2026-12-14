@@ -1,6 +1,9 @@
 ---
 title: Parsley
 type: ingredient
+food_reactions:
+  - "Cross: Birch pollen"
+  - "Cross: Mugwort pollen"
 smoothie_status: candidate
 tags:
   - nutrition

@@ -1,6 +1,8 @@
 ---
 title: Apricots
 type: ingredient
+food_reactions:
+  - "Cross: Birch pollen"
 tags:
   - nutrition
 nutrient_status: complete

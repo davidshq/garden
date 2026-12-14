@@ -1,6 +1,10 @@
 ---
 title: Oats
 type: ingredient
+food_reactions:
+  - "Immune: FPIES (primarily pediatric)"
+  - "Immune: Celiac disease (check gluten cross-contact)"
+  - "Digestive: Lower FODMAP example"
 tags:
   - nutrition
 aip_food_groups:

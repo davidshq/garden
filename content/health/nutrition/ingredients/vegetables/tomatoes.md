@@ -1,6 +1,8 @@
 ---
 title: Tomatoes
 type: ingredient
+food_reactions:
+  - "Cross: Grass pollen"
 tags:
   - nutrition
 aip_food_groups:

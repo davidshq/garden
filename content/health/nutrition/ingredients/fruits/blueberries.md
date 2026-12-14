@@ -1,6 +1,8 @@
 ---
 title: Blueberries
 type: ingredient
+food_reactions:
+  - "Digestive: Lower FODMAP example"
 smoothie_status: excellent
 tags:
   - nutrition

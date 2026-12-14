@@ -1,6 +1,10 @@
 ---
 title: Soy Beans
 type: ingredient
+food_reactions:
+  - "US: Soy"
+  - "Cross: Birch pollen"
+  - "Digestive: GOS in pulses"
 tags:
   - nutrition
 aip_food_groups:

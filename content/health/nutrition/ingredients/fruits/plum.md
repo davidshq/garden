@@ -1,6 +1,9 @@
 ---
 title: Plum
 type: ingredient
+food_reactions:
+  - "Cross: Birch pollen"
+  - "Digestive: Sorbitol"
 tags:
   - nutrition
 nutrient_status: complete

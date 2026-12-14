@@ -1,6 +1,8 @@
 ---
 title: Edamame
 type: ingredient
+food_reactions:
+  - "US: Soy"
 aip_food_groups:
   - Legumes
 aip_review_status: reviewed

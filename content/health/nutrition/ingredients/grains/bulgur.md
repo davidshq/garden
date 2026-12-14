@@ -1,6 +1,9 @@
 ---
 title: Bulgur
 type: ingredient
+food_reactions:
+  - "US: Wheat"
+  - "Immune: Celiac disease (gluten)"
 tags:
   - nutrition
 aip_food_groups:

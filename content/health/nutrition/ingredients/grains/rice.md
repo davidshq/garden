@@ -1,6 +1,8 @@
 ---
 title: Rice
 type: ingredient
+food_reactions:
+  - "Immune: FPIES (primarily pediatric)"
 tags:
   - nutrition
 aip_food_groups:

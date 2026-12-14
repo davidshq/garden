@@ -1,6 +1,8 @@
 ---
 title: Xylitol
 type: ingredient
+food_reactions:
+  - "Digestive: Polyol"
 aip_food_groups:
   - Artificial Sweeteners
 tags:

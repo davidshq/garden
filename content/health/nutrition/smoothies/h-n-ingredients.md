@@ -12,6 +12,7 @@ tags:
 ---
 Ingredient notes contain product prices, sources, preparation observations, and
 open questions. Quantities belong in each recipe.
+[Compare food reactions and their sources](../food-reactions.md).
 
 ![[health/nutrition/smoothies/Smoothie Ingredients.base]]
 

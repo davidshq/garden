@@ -1,6 +1,8 @@
 ---
 title: Cauliflower
 type: ingredient
+food_reactions:
+  - "Cross: Mugwort pollen"
 smoothie_status: good
 tags:
   - nutrition

@@ -1,6 +1,9 @@
 ---
 title: Lentils
 type: ingredient
+food_reactions:
+  - "Allergy: Legume reactions reported"
+  - "Digestive: GOS varies with canning and draining"
 tags:
   - nutrition
 nutrient_status: complete

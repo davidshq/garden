@@ -1,6 +1,8 @@
 ---
 title: Honeydew Melon
 type: ingredient
+food_reactions:
+  - "Cross: Ragweed pollen"
 tags:
   - nutrition
 aip_food_groups:

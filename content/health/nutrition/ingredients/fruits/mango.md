@@ -1,6 +1,8 @@
 ---
 title: Mango
 type: ingredient
+food_reactions:
+  - "Digestive: Excess fructose"
 smoothie_status: good
 tags:
   - nutrition

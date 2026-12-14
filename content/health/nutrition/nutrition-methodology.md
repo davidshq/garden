@@ -136,6 +136,15 @@ A reviewed `unknown` is not allowance, and a missing stage
 is not inferred from a related food. Protocol publishers' food lists are guidance;
 they do not establish personal tolerance or clinical efficacy.
 
+## Food reactions
+
+Use one list, `food_reactions`, on each ingredient with a documented finding.
+The [food reactions guide](food-reactions.md) maps each exact list value to its source.
+Use only the documented values, including the prefix and space. Add a source
+there before using a new value. An empty list, missing field or blank column
+means no finding is recorded. Keep personal history, AIP classification and
+population evidence separate. Check the product form before applying a finding.
+
 ## Filling missing nutrient entries
 
 ### Added sugars

@@ -1,6 +1,8 @@
 ---
 title: Peanut Butter
 type: ingredient
+food_reactions:
+  - "US: Peanut"
 aip_food_groups:
   - Legumes
 aip_review_status: reviewed

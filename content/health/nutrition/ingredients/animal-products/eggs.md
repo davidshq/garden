@@ -1,6 +1,9 @@
 ---
 title: Eggs
 type: ingredient
+food_reactions:
+  - "US: Egg"
+  - "Immune: FPIES (primarily pediatric)"
 aip_review_status: reviewed
 tags:
   - nutrition

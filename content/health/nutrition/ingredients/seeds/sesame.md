@@ -1,6 +1,9 @@
 ---
 title: Sesame
 type: ingredient
+food_reactions:
+  - "US: Sesame"
+  - "Allergy: US population survey"
 tags:
   - nutrition
 aip_food_groups:

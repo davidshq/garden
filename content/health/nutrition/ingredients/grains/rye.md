@@ -1,6 +1,9 @@
 ---
 title: Rye
 type: ingredient
+food_reactions:
+  - "Immune: Celiac disease (gluten)"
+  - "Digestive: Higher FODMAP in some breads"
 tags:
   - nutrition
 aip_food_groups:

@@ -1,6 +1,8 @@
 ---
 title: Zucchini
 type: ingredient
+food_reactions:
+  - "Cross: Ragweed pollen"
 smoothie_status: candidate
 tags:
   - nutrition

@@ -1,6 +1,9 @@
 ---
 title: Peas
 type: ingredient
+food_reactions:
+  - "Allergy: Legume reactions reported"
+  - "Digestive: GOS in pulses"
 tags:
   - nutrition
 aip_food_groups:

@@ -1,6 +1,8 @@
 ---
 title: Broccoli
 type: ingredient
+food_reactions:
+  - "Cross: Mugwort pollen"
 smoothie_status: excellent
 tags:
   - nutrition

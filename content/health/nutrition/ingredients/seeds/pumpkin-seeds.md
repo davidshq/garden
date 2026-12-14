@@ -1,6 +1,9 @@
 ---
 title: Pumpkin Seeds
 type: ingredient
+food_reactions:
+  - "Allergy: Seed reactions reported"
+  - "Digestive: Lower FODMAP example"
 tags:
   - nutrition
 aip_food_groups:

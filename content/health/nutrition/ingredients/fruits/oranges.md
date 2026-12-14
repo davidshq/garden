@@ -1,6 +1,9 @@
 ---
 title: Oranges
 type: ingredient
+food_reactions:
+  - "Cross: Grass pollen"
+  - "Digestive: Lower FODMAP example"
 smoothie_status: candidate
 tags:
   - nutrition

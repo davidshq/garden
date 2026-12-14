@@ -1,6 +1,9 @@
 ---
 title: Cantaloupe
 type: ingredient
+food_reactions:
+  - "Cross: Ragweed pollen"
+  - "Digestive: Lower FODMAP example"
 tags:
   - nutrition
 nutrient_status: complete

@@ -1,6 +1,7 @@
 ---
 title:
 type: ingredient
+food_reactions: []
 aip_food_groups: []
 aip_core_status: unknown
 aip_modified_status: unknown

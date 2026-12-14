@@ -1,6 +1,9 @@
 ---
 title: Cucumber
 type: ingredient
+food_reactions:
+  - "Cross: Ragweed pollen"
+  - "Digestive: Lower FODMAP example"
 smoothie_status: candidate
 tags:
   - nutrition

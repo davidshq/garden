@@ -1,6 +1,8 @@
 ---
 title: Bok Choy
 type: ingredient
+food_reactions:
+  - "Digestive: Lower FODMAP example"
 tags:
   - nutrition
 nutrient_status: complete

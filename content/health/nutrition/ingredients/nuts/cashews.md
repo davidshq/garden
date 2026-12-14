@@ -1,6 +1,10 @@
 ---
 title: Cashews
 type: ingredient
+food_reactions:
+  - "US: Tree nut"
+  - "Cross: Cashew and pistachio"
+  - "Digestive: Fructans and GOS"
 tags:
   - nutrition
 aip_food_groups:

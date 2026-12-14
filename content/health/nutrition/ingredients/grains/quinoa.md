@@ -1,6 +1,8 @@
 ---
 title: Quinoa
 type: ingredient
+food_reactions:
+  - "Allergy: Quinoa case report"
 tags:
   - nutrition
 aip_food_groups:

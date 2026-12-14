@@ -1,6 +1,8 @@
 ---
 title: Bananas
 type: ingredient
+food_reactions:
+  - "Cross: Ragweed pollen"
 smoothie_status: excellent
 tags:
   - nutrition

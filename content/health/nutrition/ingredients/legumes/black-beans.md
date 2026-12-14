@@ -1,6 +1,8 @@
 ---
 title: Black Beans
 type: ingredient
+food_reactions:
+  - "Digestive: GOS in pulses"
 tags:
   - nutrition
 aip_food_groups:

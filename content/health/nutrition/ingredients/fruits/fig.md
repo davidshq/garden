@@ -1,6 +1,8 @@
 ---
 title: Fig
 type: ingredient
+food_reactions:
+  - "Digestive: Excess fructose"
 tags:
   - nutrition
 nutrient_status: partial

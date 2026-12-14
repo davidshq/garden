@@ -1,6 +1,9 @@
 ---
 title: Carrots
 type: ingredient
+food_reactions:
+  - "Cross: Birch pollen"
+  - "Digestive: Lower FODMAP example"
 smoothie_status: excellent
 tags:
   - nutrition

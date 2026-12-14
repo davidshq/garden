@@ -1,6 +1,10 @@
 ---
 title: Pears
 type: ingredient
+food_reactions:
+  - "Cross: Birch pollen"
+  - "Digestive: Excess fructose"
+  - "Digestive: Sorbitol"
 smoothie_status: candidate
 tags:
   - nutrition

@@ -1,6 +1,8 @@
 ---
 title: Pineapple
 type: ingredient
+food_reactions:
+  - "Digestive: Lower FODMAP example"
 smoothie_status: good
 tags:
   - nutrition

@@ -1,6 +1,8 @@
 ---
 title: Halibut
 type: ingredient
+food_reactions:
+  - "US: Fish"
 aip_review_status: reviewed
 tags:
   - nutrition

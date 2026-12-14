@@ -1,6 +1,9 @@
 ---
 title: Celery
 type: ingredient
+food_reactions:
+  - "Cross: Birch pollen"
+  - "Digestive: Mannitol"
 smoothie_status: candidate
 tags:
   - nutrition

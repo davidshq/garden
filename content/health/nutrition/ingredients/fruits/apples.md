@@ -1,6 +1,10 @@
 ---
 title: Apples
 type: ingredient
+food_reactions:
+  - "Cross: Birch pollen"
+  - "Digestive: Excess fructose"
+  - "Digestive: Sorbitol"
 smoothie_status: good
 tags:
   - nutrition

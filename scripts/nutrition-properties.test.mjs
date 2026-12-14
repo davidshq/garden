@@ -222,3 +222,33 @@ test("retired process properties and dated review sections are rejected", () => 
   const bloated = Object.fromEntries(Array.from({ length: 31 }, (_, i) => [`k${i}`, i]))
   assert.throws(() => checkNoteHygiene(clean, bloated, "apples"), /non-nutrient frontmatter keys/)
 })
+
+test("ingredient reaction values have sources and render in separate Base columns", () => {
+  const root = "content/health/nutrition"
+  const ingredients = YAML.parse(fs.readFileSync(root + "/ingredients/Ingredients.base", "utf8"))
+  const guide = fs.readFileSync(root + "/food-reactions.md", "utf8")
+  const documented = new Set([...guide.matchAll(/^\| `([^`]+)` \| \[.+?\]\(https:\/\//gm)].map(m => m[1]))
+  const view = ingredients.views.find(v => v.name === "Food reactions")
+  const columns = ["US", "Allergy", "Cross", "Digestive", "Immune"]
+  assert.ok(documented.size > 0)
+  for (const path of fs.globSync(root + "/ingredients/**/*.md")) {
+    const text = fs.readFileSync(path, "utf8")
+    if (!text.startsWith("---\n")) continue
+    const note = YAML.parse(text.split("---\n")[1])
+    if (note.type !== "ingredient") continue
+    const tags = note.food_reactions ?? []
+    assert.ok(Array.isArray(tags), path)
+    assert.equal(tags.length, new Set(tags).size, path)
+    for (const tag of tags) {
+      assert.ok(documented.has(tag), path + ": missing source for " + tag)
+      assert.ok(columns.some(c => tag.startsWith(c + ": ")), path)
+    }
+    for (const column of columns) {
+      const key = "reaction_" + column.toLowerCase()
+      assert.ok(view.order.includes("formula." + key))
+      const expected = tags.filter(t => t.startsWith(column + ": ")).map(t => t.slice(column.length + 2))
+      const actual = evaluate(ingredients.formulas[key], { note, file: {}, formula: {} })
+      assert.equal(actual, expected.join(", "), path + ": " + key)
+    }
+  }
+})

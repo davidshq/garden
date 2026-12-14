@@ -1,6 +1,8 @@
 ---
 title: Iceberg Lettuce
 type: ingredient
+food_reactions:
+  - "Digestive: Lower FODMAP example"
 aip_review_status: reviewed
 aip_food_groups:
   - Vegetables

@@ -1,6 +1,8 @@
 ---
 title: Anise
 type: ingredient
+food_reactions:
+  - "Cross: Mugwort pollen"
 tags:
   - nutrition
 aip_food_groups:

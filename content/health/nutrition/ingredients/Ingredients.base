@@ -3,6 +3,11 @@ filters:
     - file.inFolder("health/nutrition/ingredients")
     - note.type == "ingredient" || (note.type == "ingredient-group" && this.ingredients.contains(file.asLink()))
 formulas:
+  reaction_us: 'if(note.food_reactions, note.food_reactions.filter(value.startsWith("US: ")).map(value.slice(4)).join(", "), "")'
+  reaction_allergy: 'if(note.food_reactions, note.food_reactions.filter(value.startsWith("Allergy: ")).map(value.slice(9)).join(", "), "")'
+  reaction_cross: 'if(note.food_reactions, note.food_reactions.filter(value.startsWith("Cross: ")).map(value.slice(7)).join(", "), "")'
+  reaction_digestive: 'if(note.food_reactions, note.food_reactions.filter(value.startsWith("Digestive: ")).map(value.slice(11)).join(", "), "")'
+  reaction_immune: 'if(note.food_reactions, note.food_reactions.filter(value.startsWith("Immune: ")).map(value.slice(8)).join(", "), "")'
   serving_override_stale: (note.nutrition_calculate_servings == true || note.nutrition_serving_override_g != null) && (note.nutrition_serving_override_g == null || note.nutrition_serving_override_g != note.nutrition_serving_g)
   ingredient: link(file.path, if(note.title, note.title, file.name))
   energy_kcal_serving_calculated: note.energy_kcal_100g * note.nutrition_serving_g / 100
@@ -109,6 +114,16 @@ formulas:
   powder_fresh_equiv_per_100g_usd: if(note.powder_price_per_100g_usd != null && note.water_g_100g != null, (note.powder_price_per_100g_usd * (100 - note.water_g_100g) / 95).round(2), null)
   powder_price_ratio: if(note.powder_price_per_100g_usd != null && note.water_g_100g != null && note.raw_price_per_100g_usd > 0, (note.powder_price_per_100g_usd * (100 - note.water_g_100g) / 95 / note.raw_price_per_100g_usd).round(1), null)
 properties:
+  formula.reaction_us:
+    displayName: US major allergen source
+  formula.reaction_allergy:
+    displayName: Allergy evidence
+  formula.reaction_cross:
+    displayName: Cross-reactivity or linked allergy
+  formula.reaction_digestive:
+    displayName: Digestive considerations
+  formula.reaction_immune:
+    displayName: Specific immune conditions
   note.usual_form:
     displayName: Usual form
   note.powder_availability:
@@ -1974,6 +1989,21 @@ views:
       - selenium_ug_serving_qualifier
       - formula.iodine_ug_serving
       - iodine_ug_serving_qualifier
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Food reactions
+    order:
+      - formula.ingredient
+      - formula.reaction_us
+      - formula.reaction_allergy
+      - formula.reaction_cross
+      - formula.reaction_digestive
+      - formula.reaction_immune
+      - aip_core_status
+      - aip_modified_status
+      - smoothie_status
     sort:
       - property: file.name
         direction: ASC

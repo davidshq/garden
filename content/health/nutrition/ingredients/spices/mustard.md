@@ -1,6 +1,8 @@
 ---
 title: Mustard
 type: ingredient
+food_reactions:
+  - "Allergy: Seed reactions reported"
 tags:
   - nutrition
 aip_food_groups:

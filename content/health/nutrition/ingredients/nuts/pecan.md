@@ -1,6 +1,9 @@
 ---
 title: Pecan
 type: ingredient
+food_reactions:
+  - "US: Tree nut"
+  - "Cross: Walnut and pecan"
 tags:
   - nutrition
 aip_food_groups:

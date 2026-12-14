@@ -1,6 +1,8 @@
 ---
 title: Eggplant
 type: ingredient
+food_reactions:
+  - "Digestive: Lower FODMAP example"
 tags:
   - nutrition
 aip_food_groups:

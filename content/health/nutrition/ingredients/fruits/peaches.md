@@ -1,6 +1,10 @@
 ---
 title: Peaches
 type: ingredient
+food_reactions:
+  - "Cross: Birch pollen"
+  - "Cross: Grass pollen"
+  - "Digestive: Sorbitol"
 smoothie_status: good
 tags:
   - nutrition

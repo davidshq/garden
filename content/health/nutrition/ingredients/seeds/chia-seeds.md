@@ -1,6 +1,8 @@
 ---
 title: Chia Seeds
 type: ingredient
+food_reactions:
+  - "Allergy: Limited case reports"
 smoothie_status: excellent
 aliases:
   - health/nutrition/ingredients/chia-seeds
