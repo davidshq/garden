@@ -110,6 +110,10 @@ raw_price_per_100g_usd: 1.57
 
 **Anthocyanins**, particularly cyanidin derivatives: berry pigments studied for vascular and metabolic effects. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
 
+**Ellagitannins and ellagic acid:** alongside cyanidin-3-O-glucoside, these are characteristic blackberry polyphenols. Some ellagitannin metabolites (urolithins) are produced by gut microbes; their presence does not establish a clinical benefit. [University of Georgia review, 2020](https://doi.org/10.31665/JFB.2020.9217); [berry intake biomarker systematic review, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10416351/).
+
+**Digestive and metabolic health:** [Cleveland Clinic's dietitian summary](https://health.clevelandclinic.org/benefits-of-blackberries) emphasizes fiber for bowel regularity and blood glucose management. Blackberry-specific evidence for therapeutic effects of its polyphenols remains limited; a [University of Arkansas review](https://pubmed.ncbi.nlm.nih.gov/22082199/) describes substantial preclinical research but limited evidence of effective human intake levels.
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
