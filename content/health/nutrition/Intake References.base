@@ -1,0 +1,33 @@
+filters:
+  or:
+    - file.inFolder("health/nutrition/nutrients") && note.type == "nutrient" && note.reference_unit != null
+    - file.inFolder("health/nutrition/intake-reference-only") && note.type == "intake-reference"
+properties:
+  note.reference_dv:
+    displayName: FDA DV
+  note.reference_male:
+    displayName: Male
+  note.reference_female:
+    displayName: Female
+  note.reference_ul:
+    displayName: UL
+views:
+  - type: table
+    name: Adult Intake References
+    order:
+      - title
+      - reference_unit
+      - reference_dv
+      - reference_target_type
+      - reference_male
+      - reference_female
+      - reference_male_ear
+      - reference_female_ear
+      - reference_ul
+      - reference_cdrr
+      - reference_notes
+      - reference_dri_source
+      - reference_dv_source
+    sort:
+      - property: title
+        direction: ASC
