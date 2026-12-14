@@ -8,34 +8,33 @@ It looks like one can also easily acquire Fresh Whole Portabella Mushroom Caps (
 
 # Commercial Products
 I often like to look at the ingredients/nutrition facts behind commercial products as well as their health claims to understand a bit more what I'm looking for in some ingredient.
-## Mud\Wtr
-This is based of their "[Original](https://mudwtr.com/products/30-servings-tin?view=main2)" product.
+## Mud\Wtr Mushroom Boost
+This is based on their [Mushroom Boost](https://mudwtr.com/products/30-serving-mushroom-boost) product, which is caffeine-free.
+
 ### Nutrition
-- Serving Size: 1 tbsp (6g)
-- Calories: 20
-- Total Fat: .5g
-- Total Carbohydrates: 4g
-- Protein: <1g
-- Potassium: 110mg
-- Iron: 0.4mg
-- Sodium: 10mg
-- Mushrooms: 2,240mg
-- Caffeine: 35mg
+- Serving Size: 1 tsp (3g)
+- Calories: 10
+- Total Fat: 0g
+- Total Carbohydrates: 2g
+- Total Sugars: 0g
+- Protein: 0g
+- Sodium: 0g
+- Iron: 0.7mg
+- Mushroom Blend: 3,000mg
+- Caffeine: 0mg
+
 ### Ingredients
-- Masala Chai - 750mg - for energy
-- Cacao - 2000mg - for energy, focus, mood
-- Lion's Mane (mushroom) - 560mg - for focus and clarity
-- Chaga (mushroom) - 560mg - for immunity
-- Reishi (mushroom) - 560mg - for immunity
-- Cordyceps (mushroom) - 560mg - for energy, endurance, recovery
-- Himalayan Sea Salt - 20mg - for electrolytes
-- Mycelium (fungus)
-- Spice Blend: Cinnamon, Turmeric, Ginger, Cardamom, Black Pepper, Nutmeg, Cloves
-	- Turmeric - 420mg - for immunity, antioxidant
-	- Cinnamon - 550mg - for antioxidant
-- Black Tea Powder
+Each species is listed by the manufacturer at 375mg per serving:
+- Lion's Mane - 375mg
+- Chaga - 375mg
+- Reishi - 375mg
+- Cordyceps (Cordyceps militaris) - 375mg
+- King Trumpet - 375mg
+- Maitake - 375mg
+- Shiitake - 375mg
+- Turkey Tail - 375mg
 
-
+The blend includes mushrooms and mycelium cultured on organic oats and/or organic sorghum. The amount of residual grain is not disclosed, so the listed weights should not be treated as equivalent to pure fungal powder. This product is not suitable as a verified grain-free AIP ingredient.
 
 # Bibliography
 - [Mushrooms](https://nutritionsource.hsph.harvard.edu/food-features/mushrooms/). The Nutrition Source (Harvard T.H. Chan School of Public Health).
