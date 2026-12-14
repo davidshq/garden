@@ -9,8 +9,10 @@ reference_scope: "Total dietary intake"
 reference_definition: "[[health/nutrition/nutrients/vitamin-a-rae-ug]]"
 reference_ear: 500
 reference_rda: 700
+reference_ai: null
 reference_ul: 3000
 reference_ul_scope: "Preformed vitamin A only"
+reference_ul_unit: "ug preformed vitamin A"
 ---
 
-Null means not determinable in the source, not zero or unlimited.
+See [[health/nutrition/nutritional-intake-references|Nutritional Intake References]] for interpretation.

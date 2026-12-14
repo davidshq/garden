@@ -9,8 +9,10 @@ reference_scope: "Total dietary intake"
 reference_definition: "[[health/nutrition/nutrients/vitamin-d-d2-d3-ug]]"
 reference_ear: 10
 reference_rda: 15
+reference_ai: null
 reference_ul: 100
-reference_ul_scope: "Oral intake; assumes minimal sun exposure for adequacy"
+reference_ul_scope: "Oral intake; adequacy assumes minimal sun exposure"
+reference_ul_unit: "ug"
 ---
 
-Null means not determinable in the source, not zero or unlimited.
+See [[health/nutrition/nutritional-intake-references|Nutritional Intake References]] for interpretation.

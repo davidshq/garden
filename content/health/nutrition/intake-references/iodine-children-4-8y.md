@@ -9,8 +9,10 @@ reference_scope: "Total dietary intake"
 reference_definition: "[[health/nutrition/nutrients/iodine-ug]]"
 reference_ear: 65
 reference_rda: 90
+reference_ai: null
 reference_ul: 300
 reference_ul_scope: "Total intake from food and supplements"
+reference_ul_unit: "ug"
 ---
 
-Null means not determinable in the source, not zero or unlimited.
+See [[health/nutrition/nutritional-intake-references|Nutritional Intake References]] for interpretation.

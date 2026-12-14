@@ -9,8 +9,10 @@ reference_scope: "Total dietary intake"
 reference_definition: "[[health/nutrition/nutrients/vitamin-e-alpha-tocopherol-mg]]"
 reference_ear: 6
 reference_rda: 7
+reference_ai: null
 reference_ul: 300
-reference_ul_scope: "Supplemental alpha-tocopherol, including fortified foods"
+reference_ul_scope: "Synthetic vitamin E, all isomeric forms, from supplements and fortified foods"
+reference_ul_unit: "mg synthetic vitamin E"
 ---
 
-Null means not determinable in the source, not zero or unlimited.
+See [[health/nutrition/nutritional-intake-references|Nutritional Intake References]] for interpretation.

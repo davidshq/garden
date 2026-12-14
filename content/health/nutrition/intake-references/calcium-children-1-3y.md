@@ -9,8 +9,10 @@ reference_scope: "Total dietary intake"
 reference_definition: "[[health/nutrition/nutrients/calcium-mg]]"
 reference_ear: 500
 reference_rda: 700
+reference_ai: null
 reference_ul: 2500
 reference_ul_scope: "Total intake from food and supplements"
+reference_ul_unit: "mg"
 ---
 
-Null means not determinable in the source, not zero or unlimited.
+See [[health/nutrition/nutritional-intake-references|Nutritional Intake References]] for interpretation.
