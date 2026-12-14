@@ -124,6 +124,16 @@ powder_price_source: https://www.microingredients.com/products/organic-lions-man
 
 Listed in the [[health/nutrition/h-n-mushrooms#Ingredients|MUD/WTR ingredient notes]].
 
+## Bioactives and other valuable components
+
+**Hericenones and erinacines:** investigated for effects on nerve growth factor and neuroprotection, primarily in preclinical research.
+
+**Cognition and mood:** the Alzheimer's Drug Discovery Foundation's 2025 assessment identified seven randomized trials, with inconsistent cognitive results and small, short-duration studies. MSK notes preliminary findings for mood and memory. No established therapeutic dose; trials have used up to 3 g/day of fruiting-body material.
+
+**Safety:** edible as food; long-term supplement safety remains poorly characterized. Reported adverse effects include nausea, abdominal discomfort and rash.
+
+Sources: [ADDF Cognitive Vitality](https://www.alzdiscovery.org/cognitive-vitality/ratings/lions-mane); [Memorial Sloan Kettering](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/lions-mane-mushroom).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

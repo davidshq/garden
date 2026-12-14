@@ -19,6 +19,14 @@ powder_price_source: https://www.nutricost.com/products/nutricost-organic-cordyc
 
 Listed in the [[health/nutrition/h-n-mushrooms#Ingredients|MUD/WTR ingredient notes]].
 
+## Bioactives and other valuable components
+
+**Cordycepin and related compounds:** investigated for immune and metabolic effects. MSK's review of _Ophiocordyceps sinensis_ and related preparations describes mixed exercise-performance findings and insufficient evidence for adjunctive use in renal transplant and dialysis patients. This evidence does not establish benefits for _C. militaris_ powders or chronic fatigue.
+
+**Safety:** possible additive effects with glucose-lowering and anticoagulant/antiplatelet drugs; a bleeding case has been reported.
+
+Source: [Memorial Sloan Kettering](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/cordyceps).
+
 ## Nutrients
 
 ## AIP notes

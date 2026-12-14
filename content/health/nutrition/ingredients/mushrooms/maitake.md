@@ -92,6 +92,14 @@ powder_price_source: https://www.herbco.com/p-1463-mushroom-maitake-powder.aspx
 
 A culinary mushroom with clustered growth resembling flowering leaves.
 
+## Bioactives and other valuable components
+
+**Beta-glucans:** extracts have shown immune-modulating effects in early human studies, but clinical benefits for cancer or metabolic disease remain unestablished. Findings from concentrated extracts should not be attributed to culinary servings.
+
+**Safety:** supplements may interact with warfarin and glucose-lowering medication.
+
+Source: [Memorial Sloan Kettering](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/maitake).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

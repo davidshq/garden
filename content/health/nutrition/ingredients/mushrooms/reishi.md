@@ -19,6 +19,14 @@ powder_price_source: https://www.microingredients.com/products/organic-reishi-mu
 
 Listed in the [[health/nutrition/h-n-mushrooms#Ingredients|MUD/WTR ingredient notes]].
 
+## Bioactives and other valuable components
+
+**Beta-glucans and triterpenes:** studied for immune effects, predominantly in preclinical research. Small human studies suggest possible improvement in male urinary symptoms. A Cochrane review found no convincing benefit for cardiovascular risk factors in type 2 diabetes; another found insufficient evidence for primary cancer treatment or improved long-term survival.
+
+**Safety:** reported liver injury, nausea and insomnia; potential bleeding risk with anticoagulants and interactions with immunosuppressants. MSK also notes possible exacerbation of autoimmune skin disease, with causality uncertain.
+
+Sources: [Memorial Sloan Kettering](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/reishi-mushroom); Cochrane reviews on [cardiovascular risk](https://www.cochrane.org/evidence/CD007259_ganoderma-lucidum-mushroom-lingzhireishi-treating-cardiovascular-risk-factors) (2015) and [cancer](https://www.cochrane.org/evidence/CD007731_g-lucidum-reishi-mushroom-cancer-treatment) (2016).
+
 ## Nutrients
 
 ## AIP notes

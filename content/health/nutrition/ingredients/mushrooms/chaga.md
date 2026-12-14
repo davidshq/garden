@@ -17,6 +17,14 @@ powder_form: Dried powder; woody, usually taken as an extract
 
 Listed in the [[health/nutrition/h-n-mushrooms#Ingredients|MUD/WTR ingredient notes]].
 
+## Bioactives and other valuable components
+
+**Inotodiol and polysaccharides:** anti-inflammatory, metabolic and anticancer findings are predominantly preclinical; human efficacy is unestablished.
+
+**Oxalate:** prolonged consumption of chaga powder has been associated with severe kidney injury, including irreversible renal failure. Potential interactions with anticoagulants and glucose-lowering medicines are based mainly on preclinical evidence. A safe routine powder intake has not been established.
+
+Source: [Memorial Sloan Kettering](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/chaga-mushroom) (professional monograph).
+
 ## Nutrients
 
 ## AIP notes

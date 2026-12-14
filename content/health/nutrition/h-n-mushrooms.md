@@ -22,6 +22,15 @@ It looks like one can also easily acquire Fresh Whole Portabella Mushroom Caps (
 - [Cordyceps](ingredients/mushrooms/cordyceps.md)
 
 
+# Medicinal mushrooms
+
+- **Whole powder vs extract:** drying and milling retain fungal solids; extraction changes their composition. A stated extraction ratio does not establish clinical equivalence.
+- **Fruiting body vs mycelium:** both can contain useful compounds. Check whether grain substrate remains in mycelial products; total blend weight does not establish fungal or beta-glucan content.
+- **Turkey tail:** the [National Cancer Institute's PDQ review](https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq) describes improved outcomes in some cancer studies using PSK, a specific cultured-mycelium extract approved in Japan as an adjunct to cancer therapy. Studies in lung cancer used 3 g/day alongside chemotherapy. This is not evidence for ordinary turkey tail powder or cancer prevention; no medicinal mushroom is FDA-approved as a cancer treatment.
+- **Mixed supplements:** the 375 mg per-species quantities below cannot be equated to trial doses without matching the preparation. Increasing the blend to match one study also increases exposure to chaga, which has documented kidney risks.
+
+See the individual ingredient notes for clinical evidence and safety.
+
 # Commercial Products
 I often like to look at the ingredients/nutrition facts behind commercial products as well as their health claims to understand a bit more what I'm looking for in some ingredient.
 ## Mud\Wtr Mushroom Boost
