@@ -6,13 +6,7 @@ tags:
   - smoothies
 ---
 
-# Nutritional adequacy
-
-Nutrient density describes the concentration of nutrients in a food, diversity describes the variety consumed, and adequacy describes whether the diet supplies enough of what the body needs without excessive intake. None guarantees the others.
-
-A smoothie containing many fruits and vegetables can provide substantial vitamin C, fiber and phytochemicals while contributing relatively little vitamin D, iodine or indispensable amino acids. The relevant unit of assessment is the whole diet over time, not the score of an individual ingredient.
-
-See [[health/nutrition/h-n-nutritional-systems|Nutritional Systems and Frameworks]] for food scoring systems and [[health/nutrition/nutrition-methodology|Nutrition Sources and Methodology]] for the garden's composition data rules.
+Assess usual intake across the whole diet, not the nutrient density of one food or smoothie. Use [[health/nutrition/nutritional-intake-references|Nutritional Intake References]] for adult targets and [[health/nutrition/nutrition-methodology|Nutrition Sources and Methodology]] for composition data.
 
 ## Reference values
 
@@ -39,7 +33,7 @@ A single day below an RDA does not establish deficiency. Repeated intake below t
 
 The [2025 Dietary Guidelines Advisory Committee scientific report](https://www.dietaryguidelines.gov/2025-advisory-committee-report) identified vitamin D, calcium, potassium and fiber as widespread underconsumption concerns in the US. Its findings are population-level evidence, not a diagnosis or a statement that every individual needs supplements.
 
-The following are useful starting points for a diet rich in produce or constrained by elimination protocols. These are candidate food sources, not guaranteed sources of adequate quantities. Check the actual ingredient profile and applicable protocol phase.
+Additional nutrients worth checking in restrictive or produce-heavy diets:
 
 | Nutrient | Candidate sources | Considerations |
 | --- | --- | --- |
@@ -89,40 +83,18 @@ Sources: [NIH iron](https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/),
 
 These effects do not justify inventing fixed absorption discounts for every recipe. Intake reference values already incorporate assumptions about typical absorption. Apply specific adjustments only where the reference methodology supports them; otherwise retain composition totals and document the concern qualitatively.
 
-## Assessing a diet using the garden's data
+## Assessing intake
 
-1. Select a reference profile using the USDA DRI calculator or published DRI tables. Keep FDA DV percentages separate from personalized planning references.
-2. Record representative days of actual intake, including meals, drinks, smoothies, oils, fortified foods and supplements. A week can be a useful starting sample, but episodically consumed nutrients may need longer observation.
-3. Use edible gram weights and matching food forms from the ingredient notes. For a numeric per-100-g property, contribution = grams consumed × property / 100.
-4. For a uniformly mixed recipe, sum contributions across ingredients, then allocate according to actual finished yield and consumed portion. If cooking liquid is discarded or processing changes composition, use an appropriate prepared-food profile or defensible retention data.
-5. Sum the whole day's intake and assess usual intake across representative days. Compare energy, protein, essential fats, fiber, vitamins and minerals. Do not average away potentially unsafe individual doses.
-6. Rank recurring gaps alongside the quality of available data. Identify realistic food additions or substitutions that contribute meaningful quantities at the planned serving size.
-7. Reassess after changes, checking both adequacy and excessive intake.
-
-Use the existing [[health/nutrition/nutrition-methodology|methodology]] for source precedence, missing values, qualifiers and incompatible nutrient definitions. A missing value cannot be counted as zero. A total calculated from incomplete data is a known subtotal, not necessarily the actual total. Report coverage and flag gaps whose magnitude is uncertain. Do not double-count alternative nutrient definitions, such as total folate and DFE, or a constituent already included in an aggregate.
-
-For a smoothie intended to supply roughly one quarter of daily energy, one quarter of an intake target can serve as a rough comparison benchmark, not a requirement for each nutrient in each jar. A low vitamin D contribution may be reasonable if another meal reliably provides it. Repeating a smoothie several times per day also repeats its concentrations of ingredients and supplements.
-
-See [[health/nutrition/smoothies/h-n-smoothie-maths|Smoothie Maths]] and [[health/nutrition/whole-food-powders|Whole-Food Powders]] for batch quantities and food-form conversion.
+1. Record representative days of food, drink and supplement intake in edible grams, using matching food forms.
+2. Calculate each nutrient contribution: grams consumed × amount per 100 g ÷ 100. For mixed recipes, allocate totals by the consumed fraction of actual yield.
+3. Compare usual daily intake against [[health/nutrition/nutritional-intake-references|adult intake references]], accounting for age, sex, energy and protein needs. Evaluate recurring gaps and excesses rather than requiring every meal to meet every target.
+4. Treat incomplete composition totals as known subtotals; follow [[health/nutrition/nutrition-methodology|source and qualifier rules]].
 
 ## Supplements and excessive intake
 
 Supplements and fortified foods can address gaps that are difficult to resolve with an acceptable diet. They should be evaluated against the actual recurring gap, clinical indications where applicable, product form, dose, interactions and other sources. A missing database value alone is not a reason to supplement.
 
-Use the applicable UL and its scope rather than an arbitrary maximum percentage of DV. For example, US adult reference limits illustrate different scopes:
-
-| Nutrient | Adult UL | Scope |
-| --- | --- | --- |
-| Magnesium | 350 mg/day | Supplements and medications; excludes naturally occurring food magnesium |
-| Preformed vitamin A | 3,000 micrograms/day | Retinol and retinyl esters from food and supplements; not total carotenoids |
-| Vitamin D | 100 micrograms/day (4,000 IU) | Oral intake from food and supplements |
-
-Sources: NIH [magnesium](https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/), [vitamin A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/), [vitamin D](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/). These examples are not recommended supplement doses. Some populations have different limits or risks below them. Absence of an established UL does not imply unlimited intake is safe.
-
-Check overlapping multivitamins, single-nutrient products, fortified powders and repeated servings. Distinguish elemental nutrient amounts from compound weights. Consider iodine in seaweed, selenium in Brazil nuts and preformed vitamin A in liver when concentrating foods into repeated recipes. Do not assume that concentrating an ingredient is harmless simply because it is a whole food.
+Use the UL and its applicable source and nutrient form in [[health/nutrition/nutritional-intake-references|Nutritional Intake References]]. Check combined intake from fortified foods, supplements and repeated servings. An absent UL does not establish safety. Concentrated sources such as seaweed (iodine), Brazil nuts (selenium) and liver (preformed vitamin A) can contribute substantial amounts.
 
 Persistent suspected deficiencies, restrictive diets, medication interactions and abnormal laboratory results warrant assessment by an appropriate clinician or registered dietitian rather than escalating doses based solely on a spreadsheet.
 
-## Further work
-
-The existing shared nutrient notes define composition properties, not intake targets. A future structured reference dataset could associate each target with its reference type, authority, life stage, units, nutrient form, applicable source scope and revision. This would allow recipe comparisons without hard-coding a universal adult target or duplicating food composition values. No such schema is introduced by this guide.

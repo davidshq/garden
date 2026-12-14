@@ -1,18 +1,24 @@
 ---
-title: Whole-Food Powders
+title: Food Forms and Processing
+aliases:
+  - /health/nutrition/h-n-food-forms
 type: guide
 tags:
   - nutrition
   - smoothies
 ---
 
-# Whole-food powders
+## Fresh and frozen produce
+
+Bouzari, Holstege and Barrett compared eight refrigerated and frozen commodities, including spinach, broccoli and berries. Many measured nutrients were comparable, but results varied by food and nutrient ([vitamins](https://pubmed.ncbi.nlm.nih.gov/25526594/), [minerals, fiber and phenolics](https://pubmed.ncbi.nlm.nih.gov/25525668/)). Blanching before freezing inhibits deterioration but can reduce water-soluble nutrients. Canning also involves heating; compare the actual canned food profile, including added salt or sugar.
+
+## Whole-food powders
 
 A whole-food powder is the entire edible food dried and milled, fibre included.
-Freeze-dried is the gentlest version. Two other products share the name
+Freeze-drying often better preserves heat-sensitive compounds than thermal drying. Two other products share the name
 "powder" and are not the same thing: **juice powders** (juiced first, usually
 dried onto maltodextrin or acacia) and **extracts** (selected compounds only).
-A whole-food powder lists one ingredient.
+For an equivalent-food comparison, select a single-ingredient powder.
 
 ![[health/nutrition/ingredients/Ingredients.base#Powders]]
 
@@ -36,7 +42,9 @@ price to a fresh-equivalent price using the note's `water_g_100g` and an assumed
 `fresh-equivalent $/100 g = powder $/100 g × (100 − water) ÷ 95`
 
 `Powder ÷ raw price` is that figure divided by `raw_price_per_100g_usd`. Below 1,
-the powder is cheaper than fresh for the same amount of food.
+the powder is cheaper for equivalent dry matter, not necessarily equivalent nutrition.
+
+For recipe substitutions: powder grams = fresh edible grams × (100 − fresh water %) ÷ (100 − powder water %). Use the ingredient's recorded moisture and the product's moisture specification (5% is the Base assumption). This does not apply to extracts, juice powders, defatted products or powders on carriers.
 
 - **Leafy and cruciferous vegetables are cheaper as powder**: spinach 0.4× (air-dried
   powder; freeze-dried costs more), kale 0.5×, tomatoes 0.5×, cauliflower 0.6×, celery 0.7×, broccoli 0.8×.
@@ -58,13 +66,13 @@ blank.
 
 | Component                                          | Freeze-dried                                                                      | Hot-air or drum-dried                                                               | Source                                                                                                                                                                                         |
 | -------------------------------------------------- | --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Minerals, fibre, protein                           | Kept; only water is removed                                                       | Kept                                                                                | General composition                                                                                                                                                                            |
+| Minerals, fibre, protein                           | Generally retained in whole-food solids                                                       | Kept                                                                                | General composition                                                                                                                                                                            |
 | Vitamin C                                          | Mostly kept; the most fragile vitamin                                             | Large losses; in jujube, oven- and sun-drying lost 90–93% relative to freeze-drying | [Plants 2023](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10181298/)                                                                                                                          |
 | Anthocyanins and phenolics (berries)               | Higher than air-dried in blueberries, tart cherries, strawberries and cranberries | Lower; about 57% of freeze-dried phenolics in jujube                                | [Food Chemistry 2018](https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_2038272092), [Stevanović 2021](https://agris.fao.org/search/zh/records/6474814f79cbb2c2c1b92233) |
 | Carotenoids (lutein, β-carotene) in leaves         | Kept                                                                              | Over 70% lower when drying temperature rises from −25 °C to 75 °C                   | [HortScience 2008](https://journals.ashs.org/view/journals/hortsci/43/6/article-p1731.xml)                                                                                                     |
 | B vitamins and tocopherols in kale                 | Best preserved, especially stored cold                                            | Lower                                                                               | [Korus 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8758846/)                                                                                                                            |
 | Enzyme-dependent compounds (sulforaphane, allicin) | Depends on whether the enzyme survives processing                                 | Often lost when the food is blanched or dried hot                                   | See [[health/nutrition/ingredients/vegetables/broccoli\|Broccoli]], [[health/nutrition/ingredients/herbs/garlic\|Garlic]]                                                                      |
-| Live cultures                                      | Not present in food powders such as yogurt powder                                 | Not present                                                                         | Product labels                                                                                                                                                                                 |
+| Live cultures                                      | Depends on organism and process                                 | Depends on organism and process                                                    | Verify viable counts on product labels                                                                                                                                                                                 |
 
 Review: [Harguindeguy and Fissore 2020, Drying Technology](https://iris.polito.it/retrieve/e384c431-f30b-d4b2-e053-9f05fe0a1d67/94_DT_2020_vol38.pdf).
 Folate and vitamin K retention in dried spinach or kale is not established.
@@ -92,3 +100,10 @@ Keep powders sealed, dry and cool; refrigerate or freeze opened pouches.
   been tested with rehydrated fruit powder.
 - Fresh produce in a smoothie is already blended, so swapping in powder changes
   nutrient retention and price more than it changes structure.
+
+## Food safety and supplier checks
+
+- Freezing and freeze-drying do not reliably kill pathogens. Follow frozen-product cooking instructions and choose powders intended for direct consumption. [University of Minnesota Extension: freeze-drying](https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/freeze-drying).
+- Wash produce under running water unless labeled prewashed and ready to eat. Refrigerate prepared smoothies promptly; freeze large batches in freezer-safe containers and thaw in the refrigerator.
+- For powders, check the edible plant part or mushroom species, drying method, carriers, lot identity and storage instructions. Prefer lot-specific laboratory results for relevant pathogens and contaminants over generic quality claims. Contaminant exposure in micrograms/day equals concentration in mg/kg × grams consumed/day.
+- For smoothie substitutions, use the Base's dry-matter comparison, test a small batch for flavor and texture, and recalculate nutrient contributions only with compatible composition data. See [[health/nutrition/smoothies/h-n-smoothies-reducing-friction|Reducing Friction]].
