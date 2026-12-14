@@ -11,7 +11,6 @@ tags:
 | --- | --- | --- |
 | [USDA FoodData Central](https://fdc.nal.usda.gov/) | US food composition, downloadable datasets and API | Foundation, survey, legacy and branded records have different data origins and coverage. |
 | [UK CoFID](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) | UK food composition, including prepared foods | Check release dates and UK nutrient definitions. |
-| [ANSES-Ciqual](https://www.anses.fr/en/content/anses-ciqual-food-composition-table) | French food composition; complementary nutrient measurements | French food supply; check food identity and nutrient definitions. |
 | [Australian Food Composition Database](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd) | Australian food composition, including detailed nutrient and fatty acid data | Some values are calculated, borrowed or imputed. |
 
 See [[health/nutrition/nutrition-methodology|Nutrition Sources and Methodology]] for the garden's rules for using these databases.
