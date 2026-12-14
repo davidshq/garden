@@ -120,8 +120,11 @@ A culinary mushroom with a dark brown cap and a thin cream-colored stem.
 
 **Ergothioneine:** this species is a documented food source of the sulfur-containing antioxidant. Its possible vascular and neuroprotective roles remain under investigation. [Ergothioneine review, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9221166/)
 
+**Lentinan (beta-glucan):** investigated as an adjunct in cancer treatment, often using injected preparations; equivalent benefits from eating shiitake are unestablished. Human evidence for cholesterol reduction and infection treatment is insufficient.
 
-**Immune markers:** [Dai et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25866155/) studied 52 healthy adults consuming 5 or 10 g/day of dried whole shiitake for four weeks. Several immune-cell measures and inflammatory markers changed favorably from baseline, but there was no mushroom-free control group and no demonstration of fewer infections or other clinical benefits.
+**Safety:** raw or inadequately cooked shiitake can cause a characteristic itchy, streaked rash (shiitake dermatitis). Cook before adding to smoothies.
+
+Source: [Memorial Sloan Kettering](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/shiitake-mushroom).
 
 ## Nutrients
 

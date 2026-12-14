@@ -21,11 +21,11 @@ Listed in the [[health/nutrition/h-n-mushrooms#Ingredients|MUD/WTR ingredient no
 
 ## Bioactives and other valuable components
 
-**Polysaccharides and triterpenoids (including ganoderic acids):** investigated for immune and other biological effects. Clinical evidence is preparation-specific.
+**Beta-glucans and triterpenes:** studied for immune effects, predominantly in preclinical research. Small human studies suggest possible improvement in male urinary symptoms. A Cochrane review found no convincing benefit for cardiovascular risk factors in type 2 diabetes; another found insufficient evidence for primary cancer treatment or improved long-term survival.
 
-- [Cochrane, 2015](https://www.cochrane.org/evidence/CD007259_ganoderma-lucidum-mushroom-lingzhireishi-treating-cardiovascular-risk-factors): available controlled trials did not support treating cardiovascular risk factors in people with type 2 diabetes.
-- [Cochrane, 2016](https://www.cochrane.org/evidence/CD007731_g-lucidum-reishi-mushroom-cancer-treatment): limited evidence for adjunctive cancer treatment; insufficient evidence for first-line treatment or prolonged survival.
-- [MSK safety summary](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/reishi-mushroom): reported adverse effects include nausea, insomnia and liver injury; potential concerns with anticoagulants and immunosuppressants.
+**Safety:** reported liver injury, nausea and insomnia; potential bleeding risk with anticoagulants and interactions with immunosuppressants. MSK also notes possible exacerbation of autoimmune skin disease, with causality uncertain.
+
+Sources: [Memorial Sloan Kettering](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/reishi-mushroom); Cochrane reviews on [cardiovascular risk](https://www.cochrane.org/evidence/CD007259_ganoderma-lucidum-mushroom-lingzhireishi-treating-cardiovascular-risk-factors) (2015) and [cancer](https://www.cochrane.org/evidence/CD007731_g-lucidum-reishi-mushroom-cancer-treatment) (2016).
 
 ## Nutrients
 

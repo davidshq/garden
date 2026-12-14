@@ -19,9 +19,11 @@ Listed in the [[health/nutrition/h-n-mushrooms#Ingredients|MUD/WTR ingredient no
 
 ## Bioactives and other valuable components
 
-**Oxalate:** a clinically important safety concern with chaga (_Inonotus obliquus_) powder. A [2020 case report](https://pubmed.ncbi.nlm.nih.gov/32419395/) measured 14.2 g oxalate per 100 g in the patient's remaining powder after long-term consumption associated with kidney failure. This is a single product measurement, not a universal composition value. Additional [2014](https://pubmed.ncbi.nlm.nih.gov/23149251/) and [2022](https://pubmed.ncbi.nlm.nih.gov/35451393/) reports document oxalate-related kidney injury.
+**Inotodiol and polysaccharides:** anti-inflammatory, metabolic and anticancer findings are predominantly preclinical; human efficacy is unestablished.
 
-**Inotodiol and other compounds:** anticancer and metabolic findings largely come from laboratory or animal research; human efficacy and safe routine intake are not established. [MSK chaga monograph](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/chaga-mushroom) also describes possible interactions with anticoagulants and glucose-lowering drugs based on preclinical findings. Chaga powder is not a routine culinary mushroom substitute.
+**Oxalate:** prolonged consumption of chaga powder has been associated with severe kidney injury, including irreversible renal failure. Potential interactions with anticoagulants and glucose-lowering medicines are based mainly on preclinical evidence. A safe routine powder intake has not been established.
+
+Source: [Memorial Sloan Kettering](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/chaga-mushroom) (professional monograph).
 
 ## Nutrients
 

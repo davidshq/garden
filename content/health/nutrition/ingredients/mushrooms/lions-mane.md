@@ -126,14 +126,13 @@ Listed in the [[health/nutrition/h-n-mushrooms#Ingredients|MUD/WTR ingredient no
 
 ## Bioactives and other valuable components
 
-**Hericenones and erinacines:** compounds associated primarily with fruiting bodies and mycelium, respectively, studied for neurotrophic activity in laboratory and animal models. Human cognitive benefits remain uncertain.
+**Hericenones and erinacines:** investigated for effects on nerve growth factor and neuroprotection, primarily in preclinical research.
 
-- [Mori et al., 2009](https://pubmed.ncbi.nlm.nih.gov/18844328/): 30 adults with mild cognitive impairment received placebo or 3 g/day of tablets containing 96% dried mushroom powder for 16 weeks. Cognitive scores favored the mushroom group during treatment but declined after stopping.
-- [Docherty et al., 2023](https://pubmed.ncbi.nlm.nih.gov/38004235/): 41 healthy adults, 1.8 g/day for 28 days; one acute attention-task result favored supplementation, while the reduction in perceived stress did not reach conventional statistical significance.
-- [Surendran et al., 2025](https://pubmed.ncbi.nlm.nih.gov/40276537/): 18 healthy adults, single 3 g dose of a 10:1 fruiting-body extract; no significant improvement in overall cognition or mood versus placebo.
-- [2026 pilot](https://pubmed.ncbi.nlm.nih.gov/42884628/): 10 healthy adults, 2 g/day combined mycelium and fruiting body for 28 days; no significant change in executive function or circulating BDNF.
+**Cognition and mood:** the Alzheimer's Drug Discovery Foundation's 2025 assessment identified seven randomized trials, with inconsistent cognitive results and small, short-duration studies. MSK notes preliminary findings for mood and memory. No established therapeutic dose; trials have used up to 3 g/day of fruiting-body material.
 
-These small studies do not establish an effective dose for healthy adults or equivalence between extract and whole mushroom powder.
+**Safety:** edible as food; long-term supplement safety remains poorly characterized. Reported adverse effects include nausea, abdominal discomfort and rash.
+
+Sources: [ADDF Cognitive Vitality](https://www.alzdiscovery.org/cognitive-vitality/ratings/lions-mane); [Memorial Sloan Kettering](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/lions-mane-mushroom).
 
 ## Nutrients
 

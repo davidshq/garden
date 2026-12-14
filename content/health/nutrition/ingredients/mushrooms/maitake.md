@@ -94,7 +94,11 @@ A culinary mushroom with clustered growth resembling flowering leaves.
 
 ## Bioactives and other valuable components
 
-**Polysaccharides (including beta-glucans):** [Deng et al., 2009](https://pubmed.ncbi.nlm.nih.gov/19253021/) studied a liquid polysaccharide extract at 0.1–5 mg/kg twice daily for three weeks in 34 postmenopausal breast cancer patients after initial treatment. Some immune measures increased and others decreased; the trial assessed safety and immune markers, not cancer recurrence or survival. These extract findings do not establish benefits from culinary maitake.
+**Beta-glucans:** extracts have shown immune-modulating effects in early human studies, but clinical benefits for cancer or metabolic disease remain unestablished. Findings from concentrated extracts should not be attributed to culinary servings.
+
+**Safety:** supplements may interact with warfarin and glucose-lowering medication.
+
+Source: [Memorial Sloan Kettering](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/maitake).
 
 ## Nutrients
 
