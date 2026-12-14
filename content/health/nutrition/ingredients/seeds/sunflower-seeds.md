@@ -95,6 +95,8 @@ powder_form: "Sold ground as seed meal"
 
 **Plant lignans:** polyphenolic precursors of gut-derived enterolignans. Presence is documented; disease-prevention benefits from these seeds' lignans are unestablished. [Oregon State LPI: Lignans](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/lignans)
 
+**Vitamin E and unsaturated fats:** [Cleveland Clinic's dietitian overview](https://health.clevelandclinic.org/the-6-best-seeds-to-eat) identifies these kernels as a source of vitamin E and other micronutrients. Their vitamin E contribution is nutritionally useful; a specific therapeutic effect from sunflower kernels is not established by that summary. **Phytosterols:** seeds contribute plant sterols, which can reduce intestinal cholesterol absorption. Evidence for concentrated sterol products should not be extrapolated to ordinary kernel servings. [Oregon State LPI: Phytosterols](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/phytosterols).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

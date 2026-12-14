@@ -76,6 +76,10 @@ powder_form: "Sold ground as seed meal"
 
 **Lignans** add a polyphenol component beyond sesame's fats and minerals. Some plant lignans become enterolignans through gut microbial metabolism; their specific contribution to disease prevention remains uncertain. [Oregon State LPI: Lignans](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/lignans)
 
+**Cardiovascular health:** a [2025 GRADE-assessed systematic review](https://pubmed.ncbi.nlm.nih.gov/41089589/) found apparent improvements in blood pressure and some lipid measures in hypertensive populations, but rated certainty very low across outcomes due to heterogeneous, small and methodologically limited trials. The unusually large estimates were considered clinically uncertain by the authors. Seed, oil and concentrated preparations are not interchangeable.
+
+**Allergy:** sesame is a major food allergen recognized by the [FDA](https://www.fda.gov/food/retail-food-industryregulatory-assistance-training/addition-2022-food-code-sesame-added-major-food-allergen); grinding into tahini does not make it safe for people with sesame allergy.
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

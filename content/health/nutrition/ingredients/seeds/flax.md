@@ -77,6 +77,8 @@ powder_form: "Sold ground as seed meal"
 
 **Lignan precursors** can be converted by gut microbes into enterodiol and enterolactone, which have weak estrogenic activity. Flax is an especially concentrated food source; crushing or milling improves availability. Flax oil generally lacks lignans unless seed material is added. Disease-prevention benefits specifically attributable to lignans remain uncertain. [Oregon State LPI: Lignans](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/lignans)
 
+**Digestive and cardiovascular health:** [Mayo Clinic](https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/flaxseed/faq-20058354) describes ground flax as useful for constipation and potentially lowering LDL cholesterol. Whole seeds can pass through undigested. [NIH NCCIH's evidence summary](https://www.nccih.nih.gov/health/providers/digest/high-cholesterol-and-natural-products-science) distinguishes possible cholesterol benefits of seed and lignan preparations from the inconsistent results for flax oil. Use sufficient fluid; avoid taking flax at the same time as oral medications. NCCIH cautions against raw or unripe flaxseed. [Safety monograph](https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

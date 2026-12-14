@@ -84,6 +84,10 @@ usual_form: dry
 powder_form: "Sold ground as seed meal"
 ---
 
+## Bioactives and other valuable components
+
+**Fatty acids:** hemp hearts supply linoleic acid, ALA and gamma-linolenic acid (GLA). The [2025 cardiovascular review](https://pubmed.ncbi.nlm.nih.gov/41132555/) describes promising preclinical findings but insufficient human evidence of cardiovascular benefit. A [2026 controlled crossover trial](https://pubmed.ncbi.nlm.nih.gov/41782552/) found changes in circulating fatty acids without detectable improvements in blood pressure, lipids or glucose over four weeks. Hemp hearts are a useful food source of protein and unsaturated fat, not an established cardiovascular intervention. [Cleveland Clinic: Seeds](https://health.clevelandclinic.org/the-6-best-seeds-to-eat).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
