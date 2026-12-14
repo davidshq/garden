@@ -22,6 +22,15 @@ It looks like one can also easily acquire Fresh Whole Portabella Mushroom Caps (
 - [Cordyceps](ingredients/mushrooms/cordyceps.md)
 
 
+# Medicinal mushrooms
+
+Clinical findings depend on species, preparation and population; the quantities studied in the ingredient notes are not recommended doses.
+
+- Whole-food powder contains milled dried fungal material; an extract selects soluble compounds and may concentrate or remove constituents. Extraction ratios alone do not establish equivalent bioactive doses.
+- Fruiting body and mycelium are different fungal tissues. Mycelium is not inherently inferior: turkey tail PSK, a specific hot-water mycelial extract used alongside cancer treatment in Japan, has clinical evidence ([NCI PDQ](https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq)). This does not establish equivalent benefits from commercial turkey tail powder.
+- For mycelium grown on grain, check whether the growth substrate remains in the product. Species weight, fungal beta-glucan content and grain starch are distinct measurements.
+- A 375 mg portion of an unspecified mushroom preparation in a blend cannot be directly compared with a clinical trial using grams of another preparation. Increasing the blend to match one studied quantity also increases all other ingredients, including chaga.
+
 # Commercial Products
 I often like to look at the ingredients/nutrition facts behind commercial products as well as their health claims to understand a bit more what I'm looking for in some ingredient.
 ## Mud\Wtr Mushroom Boost

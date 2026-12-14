@@ -92,6 +92,10 @@ powder_price_source: https://www.herbco.com/p-1463-mushroom-maitake-powder.aspx
 
 A culinary mushroom with clustered growth resembling flowering leaves.
 
+## Bioactives and other valuable components
+
+**Polysaccharides (including beta-glucans):** [Deng et al., 2009](https://pubmed.ncbi.nlm.nih.gov/19253021/) studied a liquid polysaccharide extract at 0.1–5 mg/kg twice daily for three weeks in 34 postmenopausal breast cancer patients after initial treatment. Some immune measures increased and others decreased; the trial assessed safety and immune markers, not cancer recurrence or survival. These extract findings do not establish benefits from culinary maitake.
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

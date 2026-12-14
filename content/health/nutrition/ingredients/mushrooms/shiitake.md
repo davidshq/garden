@@ -120,6 +120,9 @@ A culinary mushroom with a dark brown cap and a thin cream-colored stem.
 
 **Ergothioneine:** this species is a documented food source of the sulfur-containing antioxidant. Its possible vascular and neuroprotective roles remain under investigation. [Ergothioneine review, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9221166/)
 
+
+**Immune markers:** [Dai et al., 2015](https://pubmed.ncbi.nlm.nih.gov/25866155/) studied 52 healthy adults consuming 5 or 10 g/day of dried whole shiitake for four weeks. Several immune-cell measures and inflammatory markers changed favorably from baseline, but there was no mushroom-free control group and no demonstration of fewer infections or other clinical benefits.
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
