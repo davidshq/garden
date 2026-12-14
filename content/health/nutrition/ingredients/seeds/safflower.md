@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/170558/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 28.35
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 517
 protein_g_100g: 16.2
@@ -99,16 +98,4 @@ usual_form: dry
 
 ## Nutrients
 
-Reference profile: **Seeds, safflower seed kernels, dried**. Dried safflower seed kernels, not safflower oil. The generic source placement does not identify a purchased preparation.
-
-Source: [USDA 170558](https://fdc.nal.usda.gov/food-details/170558/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 oz, **28.35 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-Source placements: Safflower in Nuts and Seeds. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
-
-This review applies to plain safflower seed kernels. The Core elimination list excludes seeds as a category. [Mickey Trescott’s explanation of Modified elimination](https://autoimmunewellness.com/aip-elimination-phase-core-modified/) includes whole seeds as a category, so the Modified assessment follows that rule.

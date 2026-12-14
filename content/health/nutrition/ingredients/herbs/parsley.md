@@ -19,7 +19,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/170416/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 60
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 36
 protein_g_100g: 2.97
 fiber_g_100g: 3.3
@@ -77,23 +76,16 @@ powder_availability: common
 powder_form: "Sold dried; ground or flaked"
 ---
 
-## Recorded nutrition
+## My notes
 
-Recorded values (unverified); units were not specified for the zero values.
+| Size  | Calories | Protein | Fat | Carbs | Fiber | Sugar | Good source of        | AIP |
+| ----- | -------- | ------- | --- | ----- | ----- | ----- | --------------------- | --- |
+| 1 tsp | 1        | 0       | 0   | 0     | 0     | 0     | A, C, K, antioxidants | Y   |
 
-| Serving | Calories | Protein | Fat | Carbs | Fiber | Sugar |
-| ------- | -------- | ------- | --- | ----- | ----- | ----- |
-| 1 tsp   | 1        | 0       | 0   | 0     | 0     | 0     |
-
-Recorded as a good source of vitamins A, C, and K, and antioxidants;
-AIP compliance marked "Y" (unverified).
-
-## Sources and consideration notes
+## Sources
 
 - [WebMD: Parsley](https://www.webmd.com/diet/health-benefits-parsley)
 - [MedicineNet: Nutrition facts and uses of parsley](https://www.medicinenet.com/21_impressive_health_benefits_and_uses_of_parsley/article.htm)
-
-Research notes (unverified):
 
 > 1 tsp provides 70% of Vitamin K. Anti-cancer, bone health, eye health (lutein, zeaxanthin). See also [MedicineNet's article on the nutrition facts of parsley](https://www.medicinenet.com/21_impressive_health_benefits_and_uses_of_parsley/article.htm) for larger servings - e.g. 30 g - where it begins to really pack a punch on the nutritional front.
 
@@ -103,40 +95,7 @@ Research notes (unverified):
 
 ## Nutrients
 
-Reference profile: **Parsley, fresh**. Fresh parsley reference; the original teaspoon observations did not establish fresh versus dried or a gram weight. They remain unverified.
-
-Source: [USDA FoodData Central 170416](https://fdc.nal.usda.gov/food-details/170416/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1  cup chopped (USDA record), **60 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons
-
-[CoFID 2021 13-844](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Parsley, fresh. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total sugars (g) | 0.85 | 2.3 | 1.45 | +170.6% | 0.87 |
-| Total fat (g) | 0.79 | 1.3 | 0.51 | +64.6% | 0.306 |
-| Vitamin C (mg) | 133 | 190 | 57 | +42.9% | 34.2 |
-| Thiamin/B1 (mg) | 0.086 | 0.23 | 0.144 | +167.4% | 0.0864 |
-| Riboflavin/B2 (mg) | 0.098 | 0.06 | -0.038 | -38.8% | -0.0228 |
-| Niacin/B3 (mg) | 1.31 | 1 | -0.31 | -23.7% | -0.186 |
-| Calcium (mg) | 138 | 200 | 62 | +44.9% | 37.2 |
-| Iron (mg) | 6.2 | 7.7 | 1.5 | +24.2% | 0.9 |
-| Magnesium (mg) | 50 | 23 | -27 | -54.0% | -16.2 |
-| Potassium (mg) | 554 | 760 | 206 | +37.2% | 123.6 |
-| Sodium (mg) | 56 | 33 | -23 | -41.1% | -13.8 |
-| Zinc (mg) | 1.07 | 0.7 | -0.37 | -34.6% | -0.222 |
-| Copper (mg) | 0.149 | 0.03 | -0.119 | -79.9% | -0.0714 |
-| Manganese (mg) | 0.16 | 0.2 | 0.04 | +25.0% | 0.024 |
-| Selenium (µg) | 0.1 | 1 | 0.9 | +900.0% | 0.54 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 170416 | Pantothenic acid (mg) | 0.4 | 0.24 |
-| CoFID 13-844 | Calcium D-pantothenate (mg) | 0.3 | 0.18 |
 
 ## Fuhrman NIQ
 

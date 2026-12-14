@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2707174/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 17
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 327
 protein_g_100g: 16.2
@@ -82,21 +81,6 @@ powder_price_source: https://www.judeesfromscratch.com/products/dried-egg-yolk-p
 
 ## Nutrients
 
-Reference profile: **Egg, yolk only, cooked, no added fat**. Cooked chicken egg yolk, no added fat. FNDDS values are largely calculated from other USDA records rather than measured directly.
-
-Source: [USDA FoodData Central 2707174](https://fdc.nal.usda.gov/food-details/2707174/nutrients), FNDDS; October 2024; record published 10/31/2024; checked December 9, 2026.
-
-Serving: 1 large yolk (USDA record), **17 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-172184], [^iodine-us-r4-354].
-
-[^nutrient-gap-usda-172184]: [USDA 172184](https://fdc.nal.usda.gov/food-details/172184/nutrients), Egg, yolk, raw, fresh.
-[^iodine-us-r4-354]: [USDA, FDA and ODS-NIH iodine database, Release 4 Excel data](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip), DB 354: Egg, yolk, raw, frozen, pasteurized.
-
-## Recorded AIP assessment
-
-Listed at stage 1 in [[h-n-aip#Forbidden|the AIP food list]] (yolks only).
-
-Yolks alone enter at stage 1 under both protocols. Eggs are excluded during both elimination phases.
+Gap-fill sources: [USDA 172184](https://fdc.nal.usda.gov/food-details/172184/nutrients) (Egg, yolk, raw, fresh); [USDA/FDA/ODS-NIH iodine database Release 4, DB 354](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip) (Egg, yolk, raw, frozen, pasteurized).

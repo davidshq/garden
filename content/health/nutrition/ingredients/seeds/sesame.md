@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/170150/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 144
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 573
 protein_g_100g: 17.7
@@ -76,63 +75,9 @@ powder_form: "Sold ground as seed meal"
 
 ## Nutrients
 
-Reference profile: **Seeds, sesame seeds, whole, dried**. Whole dried sesame seeds with hulls. UK hull status is not established; decorticated kernels and tahini need separate profiles.
-
-Source: [USDA 170150](https://fdc.nal.usda.gov/food-details/170150/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 cup, **144 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F008214].
-
-[^nutrient-gap-afcd-F008214]: [AFCD F008214](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Seed, sesame, unsalted; AFCD Release 3.
-
-## Source comparisons
-
-[CoFID 2021 14-844](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Sesame seeds. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total sugars (g) | 0.3 | 0.4 | 0.1 | +33.3% | 0.144 |
-| Saturated fat (g) | 6.96 | 10.48 | 3.52 | +50.6% | 5.069 |
-| Riboflavin/B2 (mg) | 0.247 | 0.17 | -0.077 | -31.2% | -0.1109 |
-| Calcium (mg) | 975 | 670 | -305 | -31.3% | -439.2 |
-| Iron (mg) | 14.6 | 10.4 | -4.2 | -28.8% | -6.048 |
-| Potassium (mg) | 468 | 570 | 102 | +21.8% | 146.9 |
-| Sodium (mg) | 11 | 20 | 9 | +81.8% | 12.96 |
-| Zinc (mg) | 7.75 | 5.3 | -2.45 | -31.6% | -3.528 |
-| Copper (mg) | 4.08 | 1.46 | -2.62 | -64.2% | -3.773 |
-| Manganese (mg) | 2.46 | 1.5 | -0.96 | -39.0% | -1.382 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 14-844, calcium D-pantothenate (mg) | 2.14 | 3.082 |
-
-[AFCD Release 3 F008214](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Seed, sesame, unsalted. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 17.7 | 22.2 | 4.5 | +25.42% | 6.48 |
-| Total sugars (g) | 0.3 | 0.6 | 0.3 | +100.00% | 0.432 |
-| Vitamin E, alpha-tocopherol (mg) | 0.25 | 1.7 | 1.45 | +580.00% | 2.088 |
-| Thiamin/B1 (mg) | 0.791 | 0.99 | 0.199 | +25.16% | 0.28656 |
-| Riboflavin/B2 (mg) | 0.247 | 0.18 | -0.067 | -27.13% | -0.09648 |
-| Pantothenic acid/B5 (mg) | 0.05 | 0.12 | 0.07 | +140.00% | 0.1008 |
-| Vitamin B6 (mg) | 0.79 | 0.25 | -0.54 | -68.35% | -0.7776 |
-| Calcium (mg) | 975 | 62 | -913 | -93.64% | -1314.7 |
-| Iron (mg) | 14.6 | 5.2 | -9.4 | -64.38% | -13.536 |
-| Potassium (mg) | 468 | 170 | -298 | -63.68% | -429.12 |
-| Sodium (mg) | 11 | 24 | 13 | +118.18% | 18.72 |
-| Zinc (mg) | 7.75 | 5.5 | -2.25 | -29.03% | -3.24 |
-| Copper (mg) | 4.08 | 1.7 | -2.38 | -58.33% | -3.4272 |
-| Manganese (mg) | 2.46 | 1.1 | -1.36 | -55.28% | -1.9584 |
-| Selenium (µg) | 34.4 | 22 | -12.4 | -36.05% | -17.856 |
-| Water (g) | 4.69 | 2.7 | -1.99 | -42.43% | -2.8656 |
-
-## Recorded AIP assessment
-
-Source placements: Sesame (S2) in Nuts and Seeds. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [AFCD F008214](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Seed, sesame, unsalted; AFCD Release 3).
 
 ## Fuhrman NIQ
 

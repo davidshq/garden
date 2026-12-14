@@ -18,7 +18,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2710824/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 206
 protein_g_100g: 1.81
 fat_g_100g: 20.3
@@ -97,9 +96,6 @@ raw_price_per_100g_usd: 0.673
 
 ## Product prices
 
-Blank values and `x` mean unknown.
-Package ounces are weight unless marked fl oz.
-
 | Product                             | Size  | Cost  | Pr Oz | Updated |
 | ----------------------------------- | ----- | ----- | ----- | ------- |
 | Fresh Hass Avocados                 | 1     | $0.56 | x     | 12/4/25 |
@@ -110,13 +106,9 @@ Package ounces are weight unless marked fl oz.
 - 10x + 3 cups water = 64 fl oz
 - Per Avocado: ~6.4 oz
 
-These observations include added water. They are not universal conversions for
-raw or frozen ingredients. Confirm whether the ounce measurements mean weight
-or fluid volume before converting quantities.
-
 ## Weight estimate
 
-One avocado is roughly 150 grams. Source and measurement conditions were not recorded.
+One avocado is roughly 150 grams.
 
 ## Bioactives and other valuable components
 
@@ -124,55 +116,9 @@ One avocado is roughly 150 grams. Source and measurement conditions were not rec
 
 ## Nutrients
 
-Reference profile: **Avocado, Hass, peeled, raw**. Raw peeled Hass flesh, matched to a UK Hass reference. Other cultivars and prepared guacamole are different profiles.
-
-Source: [USDA FoodData Central 2710824](https://fdc.nal.usda.gov/food-details/2710824/nutrients), Foundation; October 2026; record published 10/31/2024; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **140 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-14-386], [^nutrient-gap-afcd-F000162], [^nutrient-gap-usda-171706].
-
-[^nutrient-gap-cofid-14-386]: [COFID 14-386](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Avocado, Hass, flesh only; CoFID 2021.
-[^nutrient-gap-afcd-F000162]: [AFCD F000162](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Avocado, hass, raw; AFCD Release 3.
-[^nutrient-gap-usda-171706]: [USDA 171706](https://fdc.nal.usda.gov/food-details/171706/nutrients), Avocados, raw, California.
-
-## Source comparisons
-
-[CoFID 2021 14-386](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Avocado, Hass, flesh only. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Monounsaturated fat (g) | 14.7 | 9.98 | -4.72 | -32.1% | -6.608 |
-| Vitamin C (mg) | 0 | 1 | 1 | Zero vs positive | 1.4 |
-| Vitamin B6 (mg) | 0.167 | 0.3 | 0.133 | +79.6% | 0.1862 |
-| Calcium (mg) | 14.5 | 19 | 4.5 | +31.0% | 6.3 |
-| Phosphorus (mg) | 42.4 | 57 | 14.6 | +34.4% | 20.44 |
-| Sodium (mg) | 0 | 7 | 7 | Zero vs positive | 9.8 |
-| Zinc (mg) | 0.46 | 0.6 | 0.14 | +30.4% | 0.196 |
-| Manganese (mg) | 0.197 | 0.28 | 0.083 | +42.1% | 0.1162 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 2710824 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 14-386 | Calcium D-pantothenate (mg) | 1.34 | 1.876 |
-
-[AFCD Release 3 F000162](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Avocado, hass, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 20.3 | 14.6 | -5.7 | -28.08% | -7.98 |
-| Saturated fat (g) | 4.15 | 2.14 | -2.01 | -48.43% | -2.814 |
-| Monounsaturated fat (g) | 14.7 | 10.27 | -4.43 | -30.14% | -6.202 |
-| Polyunsaturated fat (g) | 2.8 | 1.51 | -1.29 | -46.07% | -1.806 |
-| Vitamin C (mg) | 0 | 4 | 4 | Zero vs positive | 5.6 |
-| Vitamin B6 (mg) | 0.167 | 0.1 | -0.067 | -40.12% | -0.0938 |
-| Calcium (mg) | 14.5 | 10 | -4.5 | -31.03% | -6.3 |
-| Iron (mg) | 0.613 | 0.44 | -0.173 | -28.22% | -0.2422 |
-| Phosphorus (mg) | 42.4 | 51 | 8.6 | +20.28% | 12.04 |
-| Sodium (mg) | 0 | 8 | 8 | Zero vs positive | 11.2 |
-| Copper (mg) | 0.285 | 0.227 | -0.058 | -20.35% | -0.0812 |
+Gap-fill sources: [COFID 14-386](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Avocado, Hass, flesh only; CoFID 2021); [AFCD F000162](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Avocado, hass, raw; AFCD Release 3); [USDA 171706](https://fdc.nal.usda.gov/food-details/171706/nutrients) (Avocados, raw, California).
 
 ## Fuhrman NIQ
 

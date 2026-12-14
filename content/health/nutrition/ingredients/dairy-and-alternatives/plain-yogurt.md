@@ -23,7 +23,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2647437/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 170
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 50.1
 protein_g_100g: 4.23
@@ -96,31 +95,15 @@ powder_price_per_100g_usd: 3.3
 powder_price_source: https://www.hoosierhillfarm.com/products/yogurt-powder-25lb
 ---
 
-Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Plain yogurt (fat-free or low-fat, no added sugar)**.
-
 ## Bioactives and other valuable components
 
-**Live starter cultures** can improve lactose digestion in people who have difficulty digesting lactose. The European assessment specifies living *Lactobacillus delbrueckii* subsp. *bulgaricus* and *Streptococcus thermophilus*, at least 100 million CFU/g. Whether a particular yogurt meets this depends on its cultures and processing. [European Commission: Dairy products](https://knowledge-for-policy.ec.europa.eu/dairy-products_en)
+**Live starter cultures** can improve lactose digestion in people who have difficulty digesting lactose. The European assessment specifies living _Lactobacillus delbrueckii_ subsp. _bulgaricus_ and _Streptococcus thermophilus_, at least 100 million CFU/g. Whether a particular yogurt meets this depends on its cultures and processing. [European Commission: Dairy products](https://knowledge-for-policy.ec.europa.eu/dairy-products_en)
 
 ## Nutrients
 
-Reference profile: **Yogurt, plain, nonfat**. Plain nonfat yogurt with no added sugar, matching the Fuhrman entry for fat-free or low-fat plain yogurt. Greek and whole-milk yogurts are separate profiles.
-
-Source: [USDA FoodData Central 2647437](https://fdc.nal.usda.gov/food-details/2647437/nutrients), Foundation; October 2026; record published 10/26/2023; checked December 9, 2026.
-
-Serving: USDA reference amount (RACC, USDA record), **170 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-170887].
-
-[^nutrient-gap-usda-170887]: [USDA 170887](https://fdc.nal.usda.gov/food-details/170887/nutrients), Yogurt, plain, skim milk.
-
-## Recorded AIP assessment
-
-Listed as not AIP compliant in the Fuhrman table. Listed at stage 3 in [[h-n-aip#Forbidden|the AIP food list]].
-
-Plain dairy yogurt is excluded during elimination and listed at Core Stage 3 and Modified Stage 1. This assessment covers the plain form.
+Gap-fill sources: [USDA 170887](https://fdc.nal.usda.gov/food-details/170887/nutrients) (Yogurt, plain, skim milk).
 
 ## Fuhrman NIQ
 

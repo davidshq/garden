@@ -16,7 +16,6 @@ nutrition_source: https://www.gov.uk/government/publications/composition-of-food
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 100
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: CoFID calculation
 energy_kcal_100g: 16
 protein_g_100g: 1.1
@@ -113,6 +112,7 @@ vitamin_a_re_ug_100g: 12
 vitamin_d_cofid_ug_100g: 0
 vitamin_e_equivalents_mg_100g: 0.23
 folate_total_ug_100g: 42
+pantothenate_calcium_mg_100g: 0.04
 smoothie_status: candidate
 usual_form: fresh
 powder_availability: none
@@ -120,20 +120,4 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Beans, runner, boiled in unsalted water**. Runner-bean edible pods, boiled without salt. Use the exact UK record; a USDA green snap-bean profile is not substituted.
-
-Source: [CoFID 13-654](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), CoFID 2021; checked December 5, 2026. Listed provenance: PHE, Nutrient analysis of fresh and processed fruit and vegetables with respect to fibre, 2017. Scope: 11 samples, mixture of UK and imported, fresh. Tops, tails and strings removed, boiled for 5-6 minutes.
-
-Serving: weighed reference portion (chosen for comparison), **100 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 13-654, calcium D-pantothenate (mg) | 0.04 | 0.04 |
-
-## Recorded AIP assessment
-
-Source placements: Beans / Runner (S1) in Legumes. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.

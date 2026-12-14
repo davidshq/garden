@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 150.0
 nutrition_serving_override_g: 150
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: "USDA reported energy; calculation method not specified in selected record"
 energy_kcal_100g: 44.0
 protein_g_100g: 0.88
@@ -89,43 +88,13 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Gooseberries, raw**. Raw regular gooseberries (Ribes) are the primary reference. The original nightshade-list label was ambiguous; its corrected Cape Gooseberries entry now links to the distinct Physalis note. No nightshade status is inferred for Ribes.
-
-Source: [USDA 173030](https://fdc.nal.usda.gov/food-details/173030/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 cup, **150 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-14-100].
+Gap-fill sources: [COFID 14-100](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Gooseberries, cooking, raw; CoFID 2021).
 
-[^nutrient-gap-cofid-14-100]: [COFID 14-100](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Gooseberries, cooking, raw; CoFID 2021.
+## AIP notes
 
-## Source comparisons
-
-[CoFID 2021 14-100](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Gooseberries, cooking, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.88 | 1.1 | 0.22 | +25.0% | 0.33 |
-| Total fat (g) | 0.58 | 0.4 | -0.18 | -31.0% | -0.27 |
-| Vitamin C (mg) | 27.7 | 14 | -13.7 | -49.5% | -20.55 |
-| Thiamin/B1 (mg) | 0.04 | 0.03 | -0.01 | -25.0% | -0.015 |
-| Vitamin B6 (mg) | 0.08 | 0.02 | -0.06 | -75.0% | -0.09 |
-| Magnesium (mg) | 10 | 7 | -3 | -30.0% | -4.5 |
-| Phosphorus (mg) | 27 | 34 | 7 | +25.9% | 10.5 |
-| Sodium (mg) | 1 | 2 | 1 | +100.0% | 1.5 |
-| Manganese (mg) | 0.144 | 0.1 | -0.044 | -30.6% | -0.066 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 14-100, calcium D-pantothenate (mg) | 0.29 | 0.435 |
-
-## Recorded AIP assessment
-
-Original source placement before correction: Gooseberries (S4) in Nightshade Vegetables. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. The original ambiguous placement is retained as history; the reconciled source entry links to Cape gooseberries. See the protocol review below.
-
-Regular Ribes gooseberries are included; Cape gooseberries/ground cherries (Physalis) are nightshades (Core stage 4, Modified stage 2). The nightshade-list bullet now explicitly identifies Cape gooseberries and links to [[health/nutrition/ingredients/fruits/cape-gooseberries|their separate note]]. This note uses regular Ribes gooseberries; its approved category and recorded status correction are applied, with the earlier source placement retained in recorded-history properties.
+Regular (Ribes) gooseberries. Cape gooseberries are a nightshade: see [[health/nutrition/ingredients/fruits/cape-gooseberries|Cape gooseberries]].
 
 ## Fuhrman NIQ
 

@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/170934/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 0.7
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 310
 protein_g_100g: 11.4
 fiber_g_100g: 3.9
@@ -89,26 +88,6 @@ powder_form: "Sold dried; ground or flaked"
 
 ## Nutrients
 
-Reference profile: **Spices, saffron**. Dried saffron spice reference; not saffron-infused water or a blended seasoning.
-
-Source: [USDA FoodData Central 170934](https://fdc.nal.usda.gov/food-details/170934/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1 tsp (USDA record), **0.7 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-13-852].
-
-[^nutrient-gap-cofid-13-852]: [COFID 13-852](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Saffron; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 13-852](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Saffron. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Vitamin C (mg) | 80.8 | 0 | -80.8 | -100.0% | -0.5656 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [COFID 13-852](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Saffron; CoFID 2021).

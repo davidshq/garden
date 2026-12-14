@@ -18,7 +18,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/171320/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 2.6
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 energy_kcal_100g: 247
 protein_g_100g: 3.99
 fiber_g_100g: 53.1
@@ -72,8 +71,6 @@ powder_form: "Sold dried and ground"
 
 ## Product prices
 
-Package ounces are weight unless marked fl oz.
-
 | Product                             | Size    | Cost   | Pr Oz | Updated |
 | ----------------------------------- | ------- | ------ | ----- | ------- |
 | Great Value Organic Ground Cinnamon | 1.5 oz  | $4.36  | $2.91 | 12/4/25 |
@@ -91,35 +88,9 @@ Package ounces are weight unless marked fl oz.
 
 ## Nutrients
 
-Reference profile: **Spices, cinnamon, ground**. Ground spice reference; species and the exact purchased product are not established. Do not infer cassia-versus-Ceylon composition from this generic record.
-
-Source: [USDA FoodData Central 171320](https://fdc.nal.usda.gov/food-details/171320/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1  tsp (USDA record), **2.6 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F002963].
-
-[^nutrient-gap-afcd-F002963]: [AFCD F002963](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Cinnamon, dried, ground; AFCD Release 3.
-
-## Source comparisons
-
-[CoFID 2021 13-874](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Cinnamon, ground. No rows differ more than 20% from the primary profile.
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 171320 | Pantothenic acid (mg) | 0.358 | 0.009308 |
-| CoFID 13-874 | Calcium D-pantothenate (mg) | 0.36 | 0.00936 |
-
-[AFCD Release 3 F002963](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Cinnamon, dried, ground. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Saturated fat (g) | 0.345 | 0.62 | 0.275 | +79.71% | 0.00715 |
-| Monounsaturated fat (g) | 0.246 | 0.44 | 0.194 | +78.86% | 0.005044 |
-| Polyunsaturated fat (g) | 0.068 | 0.12 | 0.052 | +76.47% | 0.001352 |
-| ALA (g) | 0.011 | 0.02 | 0.009 | +81.82% | 0.000234 |
+Gap-fill sources: [AFCD F002963](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Cinnamon, dried, ground; AFCD Release 3).
 
 ## Fuhrman NIQ
 

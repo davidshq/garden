@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/172603/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 187
 protein_g_100g: 26.4
@@ -74,14 +73,4 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Game meat, deer, ground, cooked, pan-broiled**. Ground deer meat, pan-broiled.
-
-Source: [USDA FoodData Central 172603](https://fdc.nal.usda.gov/food-details/172603/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 10, 2026.
-
-Serving: 3 oz (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## AIP assessment
-
-The [official elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) names deer (venison) under Meat in both the Core and Modified food lists; [Sarah Ballantyne's food lists, p. 12](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=12) names venison under Meat & Poultry.

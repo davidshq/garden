@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/169985/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 206
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 160
 protein_g_100g: 1.36
 fiber_g_100g: 1.8
@@ -76,35 +75,4 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Cassava, raw**. Raw cassava root is a composition reference, not a ready-to-eat serving or preparation instruction. Cooked root and cassava flour need separate profiles.
-
-Source: [USDA FoodData Central 169985](https://fdc.nal.usda.gov/food-details/169985/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1  cup (USDA record), **206 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons
-
-[CoFID 2021 13-208](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Cassava, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 1.36 | 0.6 | -0.76 | -55.9% | -1.566 |
-| Total fat (g) | 0.28 | 0.2 | -0.08 | -28.6% | -0.1648 |
-| Saturated fat (g) | 0.074 | 0.1 | 0.026 | +35.1% | 0.05356 |
-| Monounsaturated fat (g) | 0.075 | 0.1 | 0.025 | +33.3% | 0.0515 |
-| Vitamin C (mg) | 20.6 | 31 | 10.4 | +50.5% | 21.42 |
-| Thiamin/B1 (mg) | 0.087 | 0.06 | -0.027 | -31.0% | -0.05562 |
-| Riboflavin/B2 (mg) | 0.048 | 0.02 | -0.028 | -58.3% | -0.05768 |
-| Niacin/B3 (mg) | 0.854 | 0.5 | -0.354 | -41.5% | -0.7292 |
-| Iron (mg) | 0.27 | 0.5 | 0.23 | +85.2% | 0.4738 |
-| Phosphorus (mg) | 27 | 34 | 7 | +25.9% | 14.42 |
-| Potassium (mg) | 271 | 330 | 59 | +21.8% | 121.5 |
-| Sodium (mg) | 14 | 5 | -9 | -64.3% | -18.54 |
-| Zinc (mg) | 0.34 | 0.6 | 0.26 | +76.5% | 0.5356 |
-| Manganese (mg) | 0.384 | 0.2 | -0.184 | -47.9% | -0.379 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.

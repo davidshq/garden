@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/170684/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 32
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 357
 protein_g_100g: 0.3
@@ -97,14 +96,4 @@ Sold as arrowroot starch, flour or powder; the names describe the same extracted
 
 ## Nutrients
 
-Reference profile: **Arrowroot flour**. USDA does not distinguish arrowroot flour from starch.
-
-Source: [USDA FoodData Central 170684](https://fdc.nal.usda.gov/food-details/170684/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 10, 2026.
-
-Serving: 1/4 cup, **32 g**, one quarter of the USDA record's 128-g cup weight.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## AIP assessment
-
-The [official elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) names arrowroot under Roots, Tubers and Bulb Vegetables in both the Core and Modified include lists; [Sarah Ballantyne's printables, p. 24](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=24) list arrowroot starch as an AIP pantry item.

@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2747664/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 100
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 energy_kcal_100g: 26.4
 protein_g_100g: 1.31
 fiber_g_100g: 2.11
@@ -95,21 +94,9 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Radicchio, raw**. Raw radicchio; no suitable CoFID comparator was selected.
-
-Source: [USDA FoodData Central 2747664](https://fdc.nal.usda.gov/food-details/2747664/nutrients), Foundation; October 2026; record published 12/18/2025; checked December 5, 2026.
-
-Serving: weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference), **100 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-168564].
-
-[^nutrient-gap-usda-168564]: [USDA 168564](https://fdc.nal.usda.gov/food-details/168564/nutrients), Radicchio, raw.
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [USDA 168564](https://fdc.nal.usda.gov/food-details/168564/nutrients) (Radicchio, raw).
 
 ## Fuhrman NIQ
 

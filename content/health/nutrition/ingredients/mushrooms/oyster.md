@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/1999627/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 33.3
 protein_g_100g: 2.9
@@ -95,25 +94,13 @@ A culinary mushroom with a delicate, fan-shaped cap. [[health/nutrition/ingredie
 
 ## Nutrients
 
-Reference profile: **Mushroom, oyster**. Fresh, uncooked mushroom as sampled for USDA Foundation Foods; UV-treated, dried and cooked forms are separate profiles.
-
-Source: [USDA FoodData Central 1999627](https://fdc.nal.usda.gov/food-details/1999627/nutrients), Foundation; October 2026; record published 10/28/2021; checked December 9, 2026.
-
-Serving: USDA reference amount (RACC, USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-168580].
-
-[^nutrient-gap-usda-168580]: [USDA 168580](https://fdc.nal.usda.gov/food-details/168580/nutrients), Mushrooms, oyster, raw.
+Gap-fill sources: [USDA 168580](https://fdc.nal.usda.gov/food-details/168580/nutrients) (Mushrooms, oyster, raw).
 
 ## Sources
 
-- [Mushrooms — The Nutrition Source, Harvard T.H. Chan School of Public Health](https://nutritionsource.hsph.harvard.edu/food-features/mushrooms/). Accessed December 6, 2026.
-
-## AIP assessment
-
-Both elimination lists include this culinary mushroom. This assessment covers the plain edible mushroom.
+- [Mushrooms — The Nutrition Source, Harvard T.H. Chan School of Public Health](https://nutritionsource.hsph.harvard.edu/food-features/mushrooms/).
 
 ## Related notes
 

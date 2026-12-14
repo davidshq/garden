@@ -9,14 +9,13 @@ tags:
 
 I'm using the [U.S. Department of Agriculture's FoodData Central](https://fdc.nal.usda.gov/) for nutritional values.
 
-## Ingredient profiles and source comparisons
+## Ingredient profiles and sources
 
 The ingredient expansion now uses USDA alongside government food-composition databases such as
 [UK CoFID](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid),
 [ANSES-Ciqual](https://ciqual.anses.fr/cms/en/2025-anses-ciqual-table), and
 [Australian AFCD](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd).
-The ingredient notes compare exact USDA and CoFID records where matched;
-other sources remain candidates for further research. A second database may
+A second database may
 borrow USDA data and is not automatically independent evidence.
 
 Select the best match for food form, market, and nutrient definitions. Record
@@ -33,23 +32,8 @@ zero is preserved without claiming analytical absence. Preserve nutrient
 definitions, including total folate versus DFE and specific versus general
 Atwater energy. Do not infer ALA from an unspecified 18:3 value.
 
-Compare compatible values and show absolute differences and serving impact.
-Differences over 20% relative to the primary value, zero-versus-positive results,
-or practically important differences trigger review; this is an editorial screen,
-not statistical significance. Do not average conflicts automatically. Record
-borrowed values per row if used; the pilot keeps each primary profile separate.
-Follow [FAO/INFOODS matching guidance](https://www.fao.org/infoods/infoods/standards-guidelines/en/).
-
-### B5 and vitamin E definitions
-
-CoFID reports pantothenate as calcium D-pantothenate and vitamin E as
-alpha-tocopherol equivalents. These are distinct from USDA pantothenic acid and
-alpha-tocopherol mass. Retain the declared forms and units; exclude B5 from the
-cross-source percentage screen until its basis is reconciled. Ingredient notes
-show the original B5 values separately, without a derived difference. Watercress
-keeps its CoFID B5 and vitamin E measures in explicitly labeled rows; its standard
-pantothenic-acid row remains unavailable.
-[CoFID nutrient definitions, pp. 13–14](https://assets.publishing.service.gov.uk/media/60538e66d3bf7f03249bac58/McCance_and_Widdowsons_Composition_of_Foods_integrated_dataset_2021.pdf)
+Other databases fill only nutrients missing from the primary profile; ingredient
+notes do not keep cross-database comparison tables. Do not average conflicts.
 
 ### Energy comparison basis
 
@@ -124,27 +108,12 @@ above describes older recorded values, which have not been silently rewritten.
 
 ## Reviewed dates and protocol fields
 
-Each ingredient note keeps its primary source identity in properties and a
-condensed Source comparisons section: the matched CoFID and AFCD food, the rows
-that differ more than 20% from the primary profile, and separately defined B5
-measures. The per-note evidence narratives, sample-collection date ranges and
-derivation counts written during the December 2026 research pass were removed as
-process records; `nutrition_comparison_status` summarizes the outcome. Underlying
+Each ingredient note keeps its primary source identity in properties. Underlying
 measurement dates are unknown unless a source establishes them; publication,
 database release, website access and label modification dates are not
 measurement dates.
 
-Independence is assessed for the matched food and individual nutrient components.
-Two databases may reuse the same measurements. USDA-derived comparisons do not
-independently confirm USDA values; AFCD analytical components can coexist with
-borrowed or imputed components. A database name or an “Analysed” food-level label
-does not establish independence of every value. Ingredient research sections retain
-the specific provenance, matching limits and independent-source findings.
-Manufacturer labels are rounded evidence, not independent full laboratory profiles.
-Screened differences do not prove independent agreement; missing nutrients and
-unmatched food forms remain evidence limits, not measured zeros.
-
-The Nutrient Coverage view shows the reference food, research and comparison status
+The Nutrient Coverage view shows the reference food, research status
 and source. Shared evidence rules live here;
 ingredient-specific findings remain in each ingredient note.
 
@@ -166,20 +135,6 @@ The assessments and recorded stage numbers are preserved.
 A reviewed `unknown` is not allowance, and a missing stage
 is not inferred from a related food. Protocol publishers' food lists are guidance;
 they do not establish personal tolerance or clinical efficacy.
-
-## AFCD follow-up and approved corrections
-
-AFCD Release 3 comparisons use its per-100-g worksheet, exact public food keys
-and food-details sampling narratives. A food-level “Analysed” label can coexist
-with borrowed or imputed components, so independence is assessed from the
-narrative rather than the label alone. Alternative measures remain separate
-from the primary profile and Base numbers. Numeric differences use unrounded
-source values; mg EPA/DHA are converted to g. Missing/qualified primary values
-are not converted to exact zeros.
-
-Approved classification corrections are reflected in `aip_core_status` and
-`aip_modified_status`, with their corresponding stage fields. In particular,
-regular Ribes gooseberries and Cape gooseberries are distinct ingredient notes.
 
 ## Filling missing nutrient entries
 
@@ -208,7 +163,6 @@ with a source footnote on each filled row. Existing values remain unchanged.
 These tables are explicitly multisource references, not single measured samples.
 Standard nutrient coverage is `complete` only when all 39 standard rows have a
 sourced value or qualifier; that status does not resolve source disagreements.
-Existing comparison logs retain their original source-to-source basis.
 
 USDA Legacy matches reuse the corresponding food identifier or a named compatible
 form. CoFID and AFCD values retain their definitions and provenance, including
@@ -270,11 +224,9 @@ definition notes supply row names and ordering, not copies of ingredient values.
 Notes with no serving values use the per-100-g view. Serving-only label profiles use
 `_serving` properties and the Serving Only view; they have no `_100g` properties
 unless a sourced mass or density establishes that conversion. The serving views
-show recorded gram and mL quantities separately. Source footnotes and research
-comparisons remain in the ingredient notes. Edit the ingredient's properties to
+show recorded gram and mL quantities separately. Gap-fill source links remain in the ingredient notes. Edit the ingredient's properties to
 update both its embedded table and the Ingredients Base; there is no separate
-handwritten profile table to maintain. The source-comparison tables retain their
-separate research values.
+handwritten profile table to maintain.
 
 Run `node scripts/nutrition-properties.mjs` from the repository root to validate
 the properties, qualifiers, source links, row definitions, and embedded formulas.

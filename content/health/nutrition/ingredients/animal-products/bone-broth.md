@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/172884/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 240
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 36
 protein_g_100g: 2.52
@@ -82,14 +81,8 @@ powder_retention: high
 
 ## Nutrients
 
-Reference profile: **Soup, stock, chicken, home-prepared**. Home-prepared chicken stock. Commercial broths and beef bone broth are separate profiles.
-
-Source: [USDA FoodData Central 172884](https://fdc.nal.usda.gov/food-details/172884/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 10, 2026.
-
-Serving: 1 cup (USDA record), **240 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-## AIP assessment
+## AIP notes
 
-The [official elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) lists bones under Offal in both the Core and Modified food lists; [Sarah Ballantyne's food lists, p. 12](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=12) names bone broth under Organ Meats. Commercial broths need their ingredients checked.
+Check commercial broths for added ingredients.

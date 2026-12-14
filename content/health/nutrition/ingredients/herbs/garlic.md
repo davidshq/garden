@@ -19,7 +19,6 @@ nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 143
 protein_g_100g: 6.62
 fiber_g_100g: 2.7
@@ -107,10 +106,9 @@ powder_form: Garlic powder or granules
 powder_retention: high
 ---
 
-## Consideration notes
+## My notes
 
-Deferred; no reason was recorded. No source, serving size, nutrition values,
-or AIP assessment were recorded.
+On my "Maybe Not" list.
 
 ## Powder form
 
@@ -122,39 +120,6 @@ Allicin forms from alliin only when the enzyme alliinase is active. Allicin pote
 
 ## Nutrients
 
-Reference profile: **Garlic, raw**. Raw garlic reference; not dried powder or garlic oil. The earlier consideration note is preserved as a historical observation.
-
-Source: [USDA FoodData Central 1104647](https://fdc.nal.usda.gov/food-details/1104647/nutrients), Foundation; October 2026; record published 10/30/2020; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-169230], [^nutrient-gap-afcd-F004193], [^nutrient-gap-cofid-13-244].
-
-[^nutrient-gap-usda-169230]: [USDA 169230](https://fdc.nal.usda.gov/food-details/169230/nutrients), Garlic, raw.
-[^nutrient-gap-afcd-F004193]: [AFCD F004193](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Garlic, peeled, fresh, raw; AFCD Release 3.
-[^nutrient-gap-cofid-13-244]: [COFID 13-244](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Garlic, raw; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 13-244](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Garlic, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 0.38 | 0.6 | 0.22 | +57.9% | 0.187 |
-| Vitamin C (mg) | 10 | 17 | 7 | +70.0% | 5.95 |
-| Selenium (µg) | 9.8 | 2 | -7.8 | -79.6% | -6.63 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 1104647 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 13-244 | Calcium D-pantothenate (mg) | Unquantified (CoFID N) | Unquantified (CoFID N) |
-
-[AFCD Release 3 F004193](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Garlic, peeled, fresh, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 2.7 | 16.9 | 14.2 | +525.93% | 12.07 |
-| Total fat (g) | 0.38 | 2.8 | 2.42 | +636.84% | 2.057 |
-| Selenium (µg) | 9.8 | 14.2 | 4.4 | +44.90% | 3.74 |
+Gap-fill sources: [USDA 169230](https://fdc.nal.usda.gov/food-details/169230/nutrients) (Garlic, raw); [AFCD F004193](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Garlic, peeled, fresh, raw; AFCD Release 3); [COFID 13-244](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Garlic, raw; CoFID 2021).

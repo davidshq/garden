@@ -23,7 +23,6 @@ nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 45
 nutrition_serving_override_g: 45
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 490
 protein_g_100g: 17
 fat_g_100g: 32.9
@@ -107,18 +106,9 @@ powder_form: "Sold ground as seed meal"
 
 ## Nutrition sources
 
-- [Mayorga Organics chia seeds](https://www.amazon.com/Mayorga-Organics-Certified-Gluten-Free-Verified/dp/B07WCPWPYQ), the product source recorded with the [[health/nutrition/smoothies/versions/smoothie-2025-05-01-mix-1|May 1, 2025 recipe]]. Its original serving-specific nutrition remains in that snapshot.
-- The smoothie overview recorded chia as not AIP compliant; see [[h-n-aip|AIP notes]].
-
-## Preparation and measured conversions
-
-No measured weight-to-volume conversion or preparation state was recorded. Keep
-each recipe's tablespoons in that recipe; do not assume a gram equivalent.
+- [Mayorga Organics chia seeds](https://www.amazon.com/Mayorga-Organics-Certified-Gluten-Free-Verified/dp/B07WCPWPYQ), the product source recorded with the [[health/nutrition/smoothies/versions/smoothie-2025-05-01-mix-1|May 1, 2025 recipe]].
 
 ## Product prices
-
-These are recorded prices from December 4, 2025, not live prices. Package ounces
-are weight unless marked fl oz; blank values were not recorded.
 
 | Product                                  | Size          | Cost  | Pr Oz | Updated |
 | ---------------------------------------- | ------------- | ----- | ----- | ------- |
@@ -128,38 +118,11 @@ are weight unless marked fl oz; blank values were not recorded.
 - Mayorga Organics Chia Seeds, 3 lbs.
   - I usually get from Costco. It's organic and "small former direct" which at least sounds nice.
 
-## AIP source groups
-
-The [published AIP food list](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) lists chia under both grains/pseudograins and seeds. Both source groups are recorded.
-
 ## Nutrients
-
-Reference profile: **Chia seeds, dry, raw**. Dry raw chia reference; not hydrated gel or the specific Mayorga product. No CoFID chia comparator was found in the core workbook.
-
-Source: [USDA FoodData Central 2710819](https://fdc.nal.usda.gov/food-details/2710819/nutrients), Foundation; October 2026; record published 10/31/2024; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **45 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-170554], [^nutrient-gap-afcd-F008209].
-
-[^nutrient-gap-usda-170554]: [USDA 170554](https://fdc.nal.usda.gov/food-details/170554/nutrients), Seeds, chia seeds, dried.
-[^nutrient-gap-afcd-F008209]: [AFCD F008209](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Seed, chia, dried; AFCD Release 3.
-
-## Source comparisons
-
-[AFCD Release 3 F008209](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Seed, chia, dried. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 17 | 23.8 | 6.8 | +40.00% | 3.06 |
-| Thiamin/B1 (mg) | 0.5 | 0.24 | -0.26 | -52.00% | -0.117 |
-| Vitamin B6 (mg) | 0.202 | 0.12 | -0.082 | -40.59% | -0.0369 |
-| Iron (mg) | 6.04 | 13 | 6.96 | +115.23% | 3.132 |
-| Phosphorus (mg) | 691 | 830 | 139 | +20.12% | 62.55 |
-| Manganese (mg) | 7.56 | 4.3 | -3.26 | -43.12% | -1.467 |
-| Water (g) | 7.45 | 5.6 | -1.85 | -24.83% | -0.8325 |
+Gap-fill sources: [USDA 170554](https://fdc.nal.usda.gov/food-details/170554/nutrients) (Seeds, chia seeds, dried); [AFCD F008209](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Seed, chia, dried; AFCD Release 3).
 
 ## Fuhrman NIQ
 

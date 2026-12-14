@@ -3,7 +3,6 @@ title: Endive
 type: ingredient
 aip_review_status: reviewed
 nutrient_status: partial
-nutrition_comparison_status: pending
 nutrition_basis_g: 100
 nutrition_form: Endive, raw
 nutrition_provider: USDA
@@ -72,19 +71,11 @@ usual_form: fresh
 powder_availability: none
 ---
 
-Raw endive reference. USDA lists ½ cup chopped as 25 g; the 1-cup column doubles that weight. This is separate from [[health/nutrition/ingredients/vegetables/chicory|chicory]].
+Separate from [[health/nutrition/ingredients/vegetables/chicory|chicory]].
 
 ## Nutrients
 
-[USDA FoodData Central 168412](https://fdc.nal.usda.gov/food-details/168412/nutrients), **Endive, raw**, SR Legacy; April 2018; record published 4/1/2019. Downloaded database checked December 6, 2026.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-Listed as AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
-
-Endive falls under the leafy vegetables included in both elimination lists.
 
 ## Fuhrman NIQ
 

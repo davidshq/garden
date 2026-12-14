@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2436566/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 24
 nutrition_energy_method: Rounded manufacturer label
-nutrition_comparison_status: single-source
 energy_kcal_100g: 250
 protein_g_100g: 0
 fiber_g_100g: 0
@@ -162,14 +161,6 @@ powder_retention: high
 
 ## Nutrients
 
-Reference product: **Big Tree Farms Organic Amber Coconut Nectar**. Archived US label record, modified September 27, 2018 and published December 22, 2022; neither date is an analytical date. Primary profile uses the sourced 24-g serving and rounded label amounts. Current formulation is not verified. Coconut Secret record 2604948 reports 55 kcal and 13 g sugars per 15 mL; its lack of serving mass makes it unsuitable for an independent per-100-g comparison. Its standardized per-100-g values are not used to infer density.
-
-Source: [USDA / Big Tree Farms label](https://fdc.nal.usda.gov/food-details/2436566/nutrients), USDA branded 2436566; UPC 873204107505; checked December 5, 2026.
-
-Serving mass: **24 g**, as declared in this reference. Label zeros and qualifiers are retained. Per-100-g values are calculated from rounded label amounts and are not an analytical assay; `Not reported` is not zero. Carbohydrate is shown as declared on the label without assuming a by-difference definition. The reference serving is not a recommendation to consume it.
+Reference product: Big Tree Farms Organic Amber Coconut Nectar, 24 g serving (2018 label).
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-The recorded source-list assessment is preserved separately from the protocol review below. Brand ingredients and preparation can change its applicability.

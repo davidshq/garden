@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 protein_g_100g: 0.888
 fiber_g_100g: 2.9
 nutrition_energy_method: Supplementary USDA 168454; USDA reported energy; calculation method not specified
@@ -104,56 +103,9 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Rutabaga, peeled, raw**. Raw peeled rutabaga, called swede in CoFID; not cooked or mashed rutabaga.
-
-Source: [USDA FoodData Central 2727580](https://fdc.nal.usda.gov/food-details/2727580/nutrients), Foundation; October 2026; record published 4/24/2025; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-168454], [^nutrient-gap-afcd-F009021].
-
-[^nutrient-gap-usda-168454]: [USDA 168454](https://fdc.nal.usda.gov/food-details/168454/nutrients), Rutabagas, raw.
-[^nutrient-gap-afcd-F009021]: [AFCD F009021](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Swede, peeled, fresh, raw; AFCD Release 3.
-
-## Source comparisons
-
-[CoFID 2021 13-359](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Swede, flesh only, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.888 | 0.7 | -0.188 | -21.2% | -0.1598 |
-| Calcium (mg) | 42 | 53 | 11 | +26.2% | 9.35 |
-| Iron (mg) | 0.137 | 0.1 | -0.037 | -27.0% | -0.03145 |
-| Magnesium (mg) | 15.4 | 9 | -6.4 | -41.6% | -5.44 |
-| Potassium (mg) | 267 | 170 | -97 | -36.3% | -82.45 |
-| Sodium (mg) | 4.59 | 15 | 10.41 | +226.8% | 8.848 |
-| Zinc (mg) | 0.211 | 0.3 | 0.089 | +42.2% | 0.07565 |
-| Copper (mg) | 0.024 | 0.01 | -0.014 | -58.3% | -0.0119 |
-| Manganese (mg) | 0.078 | 0.1 | 0.022 | +28.2% | 0.0187 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 2727580 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 13-359 | Calcium D-pantothenate (mg) | 0.11 | 0.0935 |
-
-[AFCD Release 3 F009021](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Swede, peeled, fresh, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 2.9 | 2.2 | -0.7 | -24.14% | -0.595 |
-| Total sugars (g) | 6.01 | 3.4 | -2.61 | -43.43% | -2.2185 |
-| Vitamin B6 (mg) | 0.199 | 0.11 | -0.089 | -44.72% | -0.07565 |
-| Calcium (mg) | 42 | 22 | -20 | -47.62% | -17 |
-| Iron (mg) | 0.137 | 0.3 | 0.163 | +118.98% | 0.13855 |
-| Magnesium (mg) | 15.4 | 11 | -4.4 | -28.57% | -3.74 |
-| Phosphorus (mg) | 38.9 | 54 | 15.1 | +38.82% | 12.835 |
-| Sodium (mg) | 4.59 | 12 | 7.41 | +161.44% | 6.2985 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [USDA 168454](https://fdc.nal.usda.gov/food-details/168454/nutrients) (Rutabagas, raw); [AFCD F009021](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Swede, peeled, fresh, raw; AFCD Release 3).
 
 ## Fuhrman NIQ
 

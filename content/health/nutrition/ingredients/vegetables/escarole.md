@@ -3,7 +3,6 @@ title: Escarole
 type: ingredient
 aip_review_status: reviewed
 nutrient_status: partial
-nutrition_comparison_status: pending
 nutrition_basis_g: 100
 nutrition_form: Endive, raw
 nutrition_provider: USDA
@@ -72,19 +71,11 @@ usual_form: fresh
 powder_availability: none
 ---
 
-Shared raw-endive reference, rather than a cultivar-specific escarole analysis. [Health Canada groups raw escarole and endive together](https://aliments-nutrition.canada.ca/cnf-fce/serving-portion?id=2090) as Cichorium endivia (CNF food 2090); the downloaded CNF record maps it to USDA NDB 11213, the same raw-endive record used here. The serving weight is doubled from USDA’s ½ cup chopped (25 g), not from Health Canada’s 250 mL measure. [[health/nutrition/ingredients/vegetables/endive|Endive]] remains a separate note. A distinct raw-escarole profile remains a research gap; the USDA cooked-escarole record is not substituted.
+Uses the raw endive profile; Health Canada groups escarole and endive together as Cichorium endivia. See [[health/nutrition/ingredients/vegetables/endive|Endive]].
 
 ## Nutrients
 
-[USDA FoodData Central 168412](https://fdc.nal.usda.gov/food-details/168412/nutrients), **Endive, raw**, SR Legacy; April 2018; record published 4/1/2019. Downloaded database checked December 6, 2026.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-Listed as AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
-
-Escarole, a form of endive falls under the leafy vegetables included in both elimination lists.
 
 ## Fuhrman NIQ
 

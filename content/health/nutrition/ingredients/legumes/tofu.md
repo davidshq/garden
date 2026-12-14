@@ -3,7 +3,6 @@ title: Tofu
 type: ingredient
 aip_review_status: reviewed
 nutrient_status: partial
-nutrition_comparison_status: pending
 nutrition_basis_g: 100
 nutrition_form: Tofu, raw, firm, prepared with calcium sulfate
 nutrition_provider: USDA
@@ -102,7 +101,7 @@ usual_form: prepared
 powder_availability: none
 ---
 
-Firm tofu prepared with calcium sulfate. Calcium content depends on coagulant and product; this profile does not describe all tofu. USDA lists ½ cup as 126 g, so the Fuhrman table’s 1-cup serving would be 252 g for this reference.
+Firm tofu made with calcium sulfate; calcium depends on the coagulant.
 
 ## Bioactives and other valuable components
 
@@ -110,19 +109,9 @@ Firm tofu prepared with calcium sulfate. Calcium content depends on coagulant an
 
 ## Nutrients
 
-[USDA FoodData Central 172475](https://fdc.nal.usda.gov/food-details/172475/nutrients), **Tofu, raw, firm, prepared with calcium sulfate**, SR Legacy; April 2018; record published 4/1/2019. Downloaded database checked December 6, 2026.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-172476].
-
-[^nutrient-gap-usda-172476]: [USDA 172476](https://fdc.nal.usda.gov/food-details/172476/nutrients), Tofu, raw, regular, prepared with calcium sulfate.
-
-## Recorded AIP assessment
-
-Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
-
-The Modified elimination list names this soy food, and its reintroduction guide assigns it no stage. The assessment covers the plain soy product.
+Gap-fill sources: [USDA 172476](https://fdc.nal.usda.gov/food-details/172476/nutrients) (Tofu, raw, regular, prepared with calcium sulfate).
 
 ## Fuhrman NIQ
 

@@ -16,7 +16,6 @@ nutrition_source: https://wholesale.frontiercoop.com/products/frontier-co-op-ash
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 2.1
 nutrition_energy_method: Rounded manufacturer label
-nutrition_comparison_status: single-source
 energy_kcal_100g: 238.09523809523807
 aip_reviewed_on: 2026-12-05
 aip_core_status: reintroduction - 4
@@ -180,14 +179,8 @@ powder_form: "Root powder; extracts sold separately"
 
 ## Nutrients
 
-Reference product: **Frontier Co-op ashwagandha root powder, Withania somnifera**. Manufacturer confirms identity, root powder form and SKU; the limited nutrition panel is a matching retailer transcription, not a manufacturer assay or a current label image. The reported tablespoon weight is retained as a label reference, not a conversion rule. Confirm the panel before using it for precise totals. The authored source spelling Ashwaganda is preserved in the AIP list.
+Reference product: Frontier Co-op ashwagandha root powder (Withania somnifera). The nutrition panel comes from a retailer transcription.
 
-Source: [Frontier Co-op / HerbsPro label transcription](https://wholesale.frontiercoop.com/products/frontier-co-op-ashwagandha-root-powder-1-lb), SKU 1329; UPC 089836013293; checked December 5, 2026. [Label image or transcription](https://www.herbspro.com/products/ashwagandha-root-powder-251684).
-
-Serving mass: **2.1 g**, as declared in this reference. Label zeros and qualifiers are retained. Per-100-g values are calculated from rounded label amounts and are not an analytical assay; `Not reported` is not zero. Carbohydrate is shown as declared on the label without assuming a by-difference definition. The reference serving is not a recommendation to consume it.
+[Label image or transcription](https://www.herbspro.com/products/ashwagandha-root-powder-251684).
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-The recorded source-list assessment is preserved separately from the protocol review below. Brand ingredients and preparation can change its applicability.

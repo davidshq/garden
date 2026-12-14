@@ -18,7 +18,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2346411/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 57.4
 protein_g_100g: 0.703
 fat_g_100g: 0.306
@@ -105,13 +104,7 @@ raw_price_per_100g_usd: 1.191
 
 > 48 oz (3 lbs) of frozen blueberries (microwaved for 2 mins) + 2c water = 7.9 cups
 
-The 48 oz (3 lbs) refers to weight; the output is cups of blended mixture. This
-includes the added water; it is not a conversion for a cup of frozen or raw berries.
-
 ## Product prices
-
-These are recorded prices from December 4, 2025, not live prices. Package ounces
-are weight unless marked fl oz; blank values were not recorded.
 
 | Product                          | Size  | Cost  | Pr Oz | Updated |
 | -------------------------------- | ----- | ----- | ----- | ------- |
@@ -127,51 +120,9 @@ In a 12-week trial in adults aged 65–80, 26 g a day of freeze-dried wild blueb
 
 ## Nutrients
 
-Reference profile: **Blueberries, raw**. Raw fruit reference; not sweetened or diluted blended berries.
-
-Source: [USDA FoodData Central 2346411](https://fdc.nal.usda.gov/food-details/2346411/nutrients), Foundation; October 2026; record published 10/28/2022; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **140 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-171711], [^nutrient-gap-afcd-F001290], [^nutrient-gap-cofid-14-325].
-
-[^nutrient-gap-usda-171711]: [USDA 171711](https://fdc.nal.usda.gov/food-details/171711/nutrients), Blueberries, raw.
-[^nutrient-gap-afcd-F001290]: [AFCD F001290](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Blueberry, raw; AFCD Release 3.
-[^nutrient-gap-cofid-14-325]: [COFID 14-325](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Blueberries; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 14-325](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Blueberries. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.703 | 0.9 | 0.197 | +28.0% | 0.2758 |
-| Total fat (g) | 0.306 | 0.2 | -0.106 | -34.6% | -0.1484 |
-| Vitamin C (mg) | 8.06 | 6 | -2.06 | -25.6% | -2.884 |
-| Iron (mg) | 0.34 | 0.55 | 0.21 | +61.8% | 0.294 |
-| Phosphorus (mg) | 13 | 16 | 3 | +23.1% | 4.2 |
-| Potassium (mg) | 85.6 | 66 | -19.6 | -22.9% | -27.44 |
-| Sodium (mg) | 0 | 2 | 2 | Zero vs positive | 2.8 |
-| Copper (mg) | 0.046 | 0.06 | 0.014 | +30.4% | 0.0196 |
-| Manganese (mg) | 0.423 | 0.69 | 0.267 | +63.1% | 0.3738 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 2346411 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 14-325 | Calcium D-pantothenate (mg) | 0.2 | 0.28 |
-
-[AFCD Release 3 F001290](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Blueberry, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.703 | 0.5 | -0.203 | -28.88% | -0.2842 |
-| Total fat (g) | 0.306 | 0 | -0.306 | -100.00% | -0.4284 |
-| Vitamin C (mg) | 8.06 | 2 | -6.06 | -75.19% | -8.484 |
-| Sodium (mg) | 0 | 2 | 2 | Zero vs positive | 2.8 |
-| Copper (mg) | 0.046 | 0.035 | -0.011 | -23.91% | -0.0154 |
-| Manganese (mg) | 0.423 | 0.082 | -0.341 | -80.61% | -0.4774 |
+Gap-fill sources: [USDA 171711](https://fdc.nal.usda.gov/food-details/171711/nutrients) (Blueberries, raw); [AFCD F001290](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Blueberry, raw; AFCD Release 3); [COFID 14-325](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Blueberries; CoFID 2021).
 
 ## Fuhrman NIQ
 

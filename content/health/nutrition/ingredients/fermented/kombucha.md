@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2710509/nutrients
 nutrition_checked_on: 2026-12-10
 nutrition_serving_g: 372
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 16
 protein_g_100g: 0.1
@@ -82,14 +81,10 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Tea, kombucha**. Generic unflavored kombucha. FNDDS values are largely calculated from other USDA records rather than measured directly; flavored and juice-added kombuchas carry more sugar.
-
-Source: [USDA FoodData Central 2710509](https://fdc.nal.usda.gov/food-details/2710509/nutrients), FNDDS; October 2024; record published 10/28/2022; checked December 10, 2026.
-
-Serving: 1 bottle (12 fl oz) (USDA record), **372 g**.
+Flavored and juice-added kombuchas have more sugar.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-## AIP assessment
+## AIP notes
 
-The [official elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) lists "kombucha, kvass, lacto-fermented fruits and vegetables, non-dairy kefir, sauerkraut" under Probiotic Foods in both the Core and Modified include lists, with the instruction to check additional ingredients. Kombucha also appears under Beverages. [Sarah Ballantyne's printables, p. 13](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=13) list kombucha under Fermented Foods. Flavored products can add excluded ingredients such as natural flavors.
+Flavored kombucha can add excluded ingredients such as natural flavors.

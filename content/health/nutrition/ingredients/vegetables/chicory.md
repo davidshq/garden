@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 45
 nutrition_serving_override_g: 45
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 17
 protein_g_100g: 0.9
 fiber_g_100g: 3.1
@@ -99,38 +98,6 @@ powder_form: "Root products only (inulin, roasted root); no leaf powder"
 
 ## Nutrients
 
-Reference profile: **Chicory, witloof, raw**. Raw witloof/pale chicory is the selected reference. It does not represent all chicory greens, chicory root or roasted chicory; the broad source name remains unchanged.
-
-Source: [USDA FoodData Central 170404](https://fdc.nal.usda.gov/food-details/170404/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 0.5  cup (USDA record), **45 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-13-225].
-
-[^nutrient-gap-cofid-13-225]: [COFID 13-225](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Chicory, pale variety, raw; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 13-225](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Chicory, pale variety, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.9 | 0.5 | -0.4 | -44.4% | -0.18 |
-| Total fat (g) | 0.1 | 0.6 | 0.5 | +500.0% | 0.225 |
-| Saturated fat (g) | 0.024 | 0.2 | 0.176 | +733.3% | 0.0792 |
-| Polyunsaturated fat (g) | 0.044 | 0.3 | 0.256 | +581.8% | 0.1152 |
-| Vitamin C (mg) | 2.8 | 5 | 2.2 | +78.6% | 0.99 |
-| Thiamin/B1 (mg) | 0.062 | 0.14 | 0.078 | +125.8% | 0.0351 |
-| Niacin/B3 (mg) | 0.16 | 0.1 | -0.06 | -37.5% | -0.027 |
-| Vitamin B6 (mg) | 0.042 | 0.01 | -0.032 | -76.2% | -0.0144 |
-| Iron (mg) | 0.24 | 0.4 | 0.16 | +66.7% | 0.072 |
-| Magnesium (mg) | 10 | 6 | -4 | -40.0% | -1.8 |
-| Sodium (mg) | 2 | 1 | -1 | -50.0% | -0.45 |
-| Zinc (mg) | 0.16 | 0.2 | 0.04 | +25.0% | 0.018 |
-| Manganese (mg) | 0.1 | 0.3 | 0.2 | +200.0% | 0.09 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [COFID 13-225](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Chicory, pale variety, raw; CoFID 2021).

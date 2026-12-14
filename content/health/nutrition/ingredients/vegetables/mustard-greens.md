@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/169256/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 56
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 27
 protein_g_100g: 2.86
 fiber_g_100g: 3.2
@@ -83,34 +82,7 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Mustard greens, raw**. Raw mustard leaves; cultivar and maturity may differ across the US and UK records. Mustard seed and prepared mustard are separate foods.
-
-Source: [USDA FoodData Central 169256](https://fdc.nal.usda.gov/food-details/169256/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1  cup, chopped (USDA record), **56 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons
-
-[CoFID 2021 13-298](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Mustard leaves, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total sugars (g) | 1.32 | 0.8 | -0.52 | -39.4% | -0.2912 |
-| Total fat (g) | 0.42 | 0.3 | -0.12 | -28.6% | -0.0672 |
-| Polyunsaturated fat (g) | 0.038 | 0.1 | 0.062 | +163.2% | 0.03472 |
-| Iron (mg) | 1.64 | 2.1 | 0.46 | +28.0% | 0.2576 |
-| Phosphorus (mg) | 58 | 45 | -13 | -22.4% | -7.28 |
-| Sodium (mg) | 20 | 25 | 5 | +25.0% | 2.8 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 13-298, calcium D-pantothenate (mg) | 0.21 | 0.1176 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
 
 ## Fuhrman NIQ
 

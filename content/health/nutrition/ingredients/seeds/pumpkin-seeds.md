@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2515380/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 30
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 515
 protein_g_100g: 29.9
@@ -96,43 +95,9 @@ powder_form: "Sold ground as seed meal"
 
 ## Nutrients
 
-Reference profile: **Seeds, pumpkin seeds (pepitas), raw**. Raw hulled pumpkin-seed kernels (pepitas), not whole in-shell seeds. UK hull status and preparation need checking.
-
-Source: [USDA 2515380](https://fdc.nal.usda.gov/food-details/2515380/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 4/20/2023.
-
-Serving: USDA reference amount, **30 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-170556], [^nutrient-gap-afcd-F008212].
-
-[^nutrient-gap-usda-170556]: [USDA 170556](https://fdc.nal.usda.gov/food-details/170556/nutrients), Seeds, pumpkin and squash seed kernels, dried.
-[^nutrient-gap-afcd-F008212]: [AFCD F008212](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Seed, pumpkin, hulled & dried; AFCD Release 3.
-
-## Source comparisons
-
-[CoFID 2021 14-842](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Pumpkin seeds. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Magnesium (mg) | 500 | 270 | -230 | -46.0% | -69 |
-| Phosphorus (mg) | 1150 | 850 | -300 | -26.1% | -90 |
-| Sodium (mg) | 0 | 18 | 18 | Zero vs positive | 5.4 |
-| Copper (mg) | 1.22 | 1.57 | 0.35 | +28.7% | 0.105 |
-| Selenium (µg) | 20.5 | 6 | -14.5 | -70.7% | -4.35 |
-
-[AFCD Release 3 F008212](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Seed, pumpkin, hulled & dried. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Sodium (mg) | 0 | 1 | 1 | Zero vs positive | 0.3 |
-| Selenium (µg) | 20.5 | 15 | -5.5 | -26.83% | -1.65 |
-
-## Recorded AIP assessment
-
-Source placements: Pumpkin Seeds in Nuts and Seeds. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
-
-The approved correction is applied to `aip_core_status` as `reintroduction - 2` (Core stage 2).
+Gap-fill sources: [USDA 170556](https://fdc.nal.usda.gov/food-details/170556/nutrients) (Seeds, pumpkin and squash seed kernels, dried); [AFCD F008212](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Seed, pumpkin, hulled & dried; AFCD Release 3).
 
 ## Fuhrman NIQ
 

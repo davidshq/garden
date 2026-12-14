@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 17
 protein_g_100g: 1.02
 fiber_g_100g: 1.26
@@ -102,38 +101,9 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Cabbage, bok choy, raw**. Raw bok choy. The available CoFID pak-choi entry is steamed, so it is not used as a raw-food comparator.
-
-Source: [USDA FoodData Central 2685572](https://fdc.nal.usda.gov/food-details/2685572/nutrients), Foundation; October 2026; record published 4/18/2024; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-170390], [^nutrient-gap-afcd-F001301].
-
-[^nutrient-gap-usda-170390]: [USDA 170390](https://fdc.nal.usda.gov/food-details/170390/nutrients), Cabbage, chinese (pak-choi), raw.
-[^nutrient-gap-afcd-F001301]: [AFCD F001301](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Bok choy, raw; AFCD Release 3.
-
-## Source comparisons
-
-[AFCD Release 3 F001301](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Bok choy, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 1.02 | 2.5 | 1.48 | +145.10% | 1.258 |
-| Dietary fiber (g) | 1.26 | 2.4 | 1.14 | +90.48% | 0.969 |
-| Calcium (mg) | 61.9 | 83 | 21.1 | +34.09% | 17.935 |
-| Iron (mg) | 0.439 | 1.4 | 0.961 | +218.91% | 0.81685 |
-| Magnesium (mg) | 13.6 | 18 | 4.4 | +32.35% | 3.74 |
-| Sodium (mg) | 14.3 | 57 | 42.7 | +298.60% | 36.295 |
-| Zinc (mg) | 0.274 | 0.36 | 0.086 | +31.39% | 0.0731 |
-| Copper (mg) | 0.028 | 0.041 | 0.013 | +46.43% | 0.01105 |
-| Manganese (mg) | 0.196 | 0.265 | 0.069 | +35.20% | 0.05865 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [USDA 170390](https://fdc.nal.usda.gov/food-details/170390/nutrients) (Cabbage, chinese (pak-choi), raw); [AFCD F001301](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Bok choy, raw; AFCD Release 3).
 
 ## Fuhrman NIQ
 

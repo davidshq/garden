@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2346394/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 30
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 679
 protein_g_100g: 14.6
@@ -90,49 +89,9 @@ powder_form: "Sold as nut meal or flour; too oily to freeze-dry"
 
 ## Nutrients
 
-Reference profile: **Nuts, walnuts, English, halves, raw**. Raw English walnut halves, not black walnuts or roasted/sweetened nuts.
-
-Source: [USDA 2346394](https://fdc.nal.usda.gov/food-details/2346394/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 10/28/2022.
-
-Serving: USDA reference amount, **30 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-170187], [^nutrient-gap-afcd-F006116], [^nutrient-gap-cofid-14-879].
-
-[^nutrient-gap-usda-170187]: [USDA 170187](https://fdc.nal.usda.gov/food-details/170187/nutrients), Nuts, walnuts, english.
-[^nutrient-gap-afcd-F006116]: [AFCD F006116](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, walnut, raw, unsalted; AFCD Release 3.
-[^nutrient-gap-cofid-14-879]: [COFID 14-879](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Walnuts, kernel only; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 14-879](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Walnuts, kernel only. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Saturated fat (g) | 6.05 | 7.47 | 1.42 | +23.5% | 0.426 |
-| Thiamin/B1 (mg) | 0.23 | 0.4 | 0.17 | +73.9% | 0.051 |
-| Iron (mg) | 2.24 | 2.9 | 0.66 | +29.5% | 0.198 |
-| Sodium (mg) | 0 | 7 | 7 | Zero vs positive | 2.1 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 14-879, calcium D-pantothenate (mg) | 1.6 | 0.48 |
-
-[AFCD Release 3 F006116](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, walnut, raw, unsalted. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 5.21 | 6.4 | 1.19 | +22.84% | 0.357 |
-| Saturated fat (g) | 6.05 | 4.43 | -1.62 | -26.78% | -0.486 |
-| Monounsaturated fat (g) | 9.62 | 12.11 | 2.49 | +25.88% | 0.747 |
-| Thiamin/B1 (mg) | 0.23 | 0.33 | 0.1 | +43.48% | 0.03 |
-| Vitamin B6 (mg) | 0.66 | 0.43 | -0.23 | -34.85% | -0.069 |
-| Sodium (mg) | 0 | 3 | 3 | Zero vs positive | 0.9 |
-
-## Recorded AIP assessment
-
-Source placements: Walnuts (S2) in Nuts and Seeds. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [USDA 170187](https://fdc.nal.usda.gov/food-details/170187/nutrients) (Nuts, walnuts, english); [AFCD F006116](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Nut, walnut, raw, unsalted; AFCD Release 3); [COFID 14-879](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Walnuts, kernel only; CoFID 2021).
 
 ## Fuhrman NIQ
 

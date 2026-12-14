@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/168410/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 109
 protein_g_100g: 11.2
@@ -86,31 +85,15 @@ usual_form: fresh
 powder_availability: none
 ---
 
-Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Edamame**.
-
 ## Bioactives and other valuable components
 
 **Isoflavones**, including genistein and daidzein: green soybeans supplies these phytoestrogens, studied for menopausal symptoms and vascular function. Effects depend on preparation and metabolism; benefits of whole soy cannot all be attributed to isoflavones. [Oregon State LPI: Soy isoflavones](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/soy-isoflavones)
 
 ## Nutrients
 
-Reference profile: **Edamame, frozen, unprepared**. Raw edamame as sold frozen (green soybeans, shelled or in pods per package), before cooking. Cooked edamame is a separate profile.
-
-Source: [USDA FoodData Central 168410](https://fdc.nal.usda.gov/food-details/168410/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 9, 2026.
-
-Serving: FDA reference amount for vegetables, **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-169282].
-
-[^nutrient-gap-usda-169282]: [USDA 169282](https://fdc.nal.usda.gov/food-details/169282/nutrients), Soybeans, green, raw.
-
-## Recorded AIP assessment
-
-Listed as not AIP compliant in the Fuhrman table.
-
-The Modified elimination list names this soy food, and its reintroduction guide assigns it no stage. The assessment covers the plain soy product.
+Gap-fill sources: [USDA 169282](https://fdc.nal.usda.gov/food-details/169282/nutrients) (Soybeans, green, raw).
 
 ## Fuhrman NIQ
 

@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 protein_g_100g: 0.792
 fiber_g_100g: 1.4
 nutrition_energy_method: Supplementary USDA 169298; USDA reported energy; calculation method not specified
@@ -107,21 +106,9 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Squash, spaghetti, peeled, seeded, raw**. Raw peeled and seeded spaghetti squash; not cooked strands. No suitable CoFID comparator was selected.
-
-Source: [USDA FoodData Central 2727579](https://fdc.nal.usda.gov/food-details/2727579/nutrients), Foundation; October 2026; record published 4/24/2025; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-169298].
-
-[^nutrient-gap-usda-169298]: [USDA 169298](https://fdc.nal.usda.gov/food-details/169298/nutrients), Squash, winter, spaghetti, raw.
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [USDA 169298](https://fdc.nal.usda.gov/food-details/169298/nutrients) (Squash, winter, spaghetti, raw).
 
 ## Fuhrman NIQ
 

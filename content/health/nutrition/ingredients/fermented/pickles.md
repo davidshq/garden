@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/168558/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 35
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 12
 protein_g_100g: 0.5
@@ -74,18 +73,12 @@ Cucumber pickles; see [[health/nutrition/ingredients/vegetables/cucumber|cucumbe
 
 ## Nutrients
 
-Reference profile: **Pickles, cucumber, dill or kosher dill**. USDA does not state whether the record is brine-fermented or vinegar-packed; vinegar-packed, pasteurized pickles carry no live cultures. SR Legacy 169379 (sour pickles) is the alternative and reports 1,208 mg sodium per 100 g against 809 mg here.
-
-Source: [USDA FoodData Central 168558](https://fdc.nal.usda.gov/food-details/168558/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 10, 2026.
-
-Serving: 1 small spear (USDA record), **35 g**.
+Vinegar-packed, pasteurized pickles have no live cultures. Sour pickles (USDA 169379) run higher in sodium: 1,208 vs 809 mg per 100 g.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Iodine source: [^iodine-us-r4-89].
+Iodine source: [USDA/FDA/ODS-NIH iodine database Release 4, DB 89](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip) (Pickles, dill, cucumber).
 
-[^iodine-us-r4-89]: [USDA, FDA and ODS-NIH iodine database, Release 4 Excel data](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip), DB 89: Pickles, dill, cucumber.
+## AIP notes
 
-## AIP assessment
-
-The [official elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) lists "kombucha, kvass, lacto-fermented fruits and vegetables, non-dairy kefir, sauerkraut" under Probiotic Foods in both the Core and Modified include lists, with the instruction to check additional ingredients. [Sarah Ballantyne's printables, p. 13](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=13) list raw, unpasteurized, lacto-fermented vegetables, including pickles. The allowance covers lacto-fermented pickles. Dill seed and mustard seed, common in pickling spice, are seed spices excluded in Core but not in Modified.
+Only lacto-fermented pickles qualify. Dill and mustard seed in pickling spice are excluded in Core but not Modified.

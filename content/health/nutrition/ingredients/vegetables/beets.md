@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 41
 protein_g_100g: 1.69
 fiber_g_100g: 3.12
@@ -112,57 +111,9 @@ Nitrate survives drying but varies widely between products: beet juice products 
 
 ## Nutrients
 
-Reference profile: **Beets, raw**. Raw beet root; not beet greens or pickled beets.
-
-Source: [USDA FoodData Central 2685576](https://fdc.nal.usda.gov/food-details/2685576/nutrients), Foundation; October 2026; record published 4/18/2024; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-169145].
-
-[^nutrient-gap-usda-169145]: [USDA 169145](https://fdc.nal.usda.gov/food-details/169145/nutrients), Beets, raw.
-
-## Source comparisons
-
-[CoFID 2021 13-164](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Beetroot, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total sugars (g) | 5.1 | 7 | 1.9 | +37.3% | 1.615 |
-| Total fat (g) | 0.302 | 0.1 | -0.202 | -66.9% | -0.1717 |
-| Calcium (mg) | 13.8 | 20 | 6.2 | +44.9% | 5.27 |
-| Iron (mg) | 0.428 | 1 | 0.572 | +133.6% | 0.4862 |
-| Magnesium (mg) | 21 | 11 | -10 | -47.6% | -8.5 |
-| Phosphorus (mg) | 33.6 | 51 | 17.4 | +51.8% | 14.79 |
-| Sodium (mg) | 112 | 66 | -46 | -41.1% | -39.1 |
-| Zinc (mg) | 0.31 | 0.4 | 0.09 | +29.0% | 0.0765 |
-| Copper (mg) | 0.161 | 0.02 | -0.141 | -87.6% | -0.1199 |
-| Manganese (mg) | 0.257 | 0.7 | 0.443 | +172.4% | 0.3765 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 2685576 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 13-164 | Calcium D-pantothenate (mg) | 0.12 | 0.102 |
-
-[AFCD Release 3 F001015](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Beetroot, fresh, purple, peeled, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Total sugars (g) | 5.1 | 9.3 | 4.2 | +82.35% | 3.57 |
-| Total fat (g) | 0.302 | 0.6 | 0.298 | +98.68% | 0.2533 |
-| Vitamin C (mg) | 4.6 | 3 | -1.6 | -34.78% | -1.36 |
-| Iron (mg) | 0.428 | 0.66 | 0.232 | +54.21% | 0.1972 |
-| Magnesium (mg) | 21 | 26 | 5 | +23.81% | 4.25 |
-| Sodium (mg) | 112 | 32 | -80 | -71.43% | -68 |
-| Zinc (mg) | 0.31 | 0.64 | 0.33 | +106.45% | 0.2805 |
-| Copper (mg) | 0.161 | 0.059 | -0.102 | -63.35% | -0.0867 |
-| Manganese (mg) | 0.257 | 0.37 | 0.113 | +43.97% | 0.09605 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [USDA 169145](https://fdc.nal.usda.gov/food-details/169145/nutrients) (Beets, raw).
 
 ## Fuhrman NIQ
 

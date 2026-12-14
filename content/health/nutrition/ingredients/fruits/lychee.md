@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 190
 nutrition_serving_override_g: 190
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 66
 protein_g_100g: 0.83
 fiber_g_100g: 1.3
@@ -85,27 +84,4 @@ powder_price_source: https://www.walmart.com/ip/15600903888
 
 ## Nutrients
 
-Reference profile: **Litchis, raw**. Raw lychee flesh; skin and stone excluded. Not canned fruit in syrup.
-
-Source: [USDA FoodData Central 169086](https://fdc.nal.usda.gov/food-details/169086/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1  cup (USDA record), **190 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons
-
-[CoFID 2021 14-142](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Lychees, raw, flesh only. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 0.44 | 0.1 | -0.34 | -77.3% | -0.646 |
-| Vitamin C (mg) | 71.5 | 45 | -26.5 | -37.1% | -50.35 |
-| Thiamin/B1 (mg) | 0.011 | 0.04 | 0.029 | +263.6% | 0.0551 |
-| Iron (mg) | 0.31 | 0.5 | 0.19 | +61.3% | 0.361 |
-| Zinc (mg) | 0.07 | 0.3 | 0.23 | +328.6% | 0.437 |
-| Manganese (mg) | 0.055 | 0.1 | 0.045 | +81.8% | 0.0855 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.

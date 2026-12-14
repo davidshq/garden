@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/174032/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 250
 protein_g_100g: 25.9
@@ -71,14 +70,4 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Beef, ground, 85% lean meat / 15% fat, patty, cooked, broiled**. Ground beef, 85% lean / 15% fat, broiled patty. Leaner or fattier blends and whole cuts are separate profiles.
-
-Source: [USDA FoodData Central 174032](https://fdc.nal.usda.gov/food-details/174032/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 10, 2026.
-
-Serving: 3 oz (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## AIP assessment
-
-The [official elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) names cattle (beef, veal) under Meat in both the Core and Modified food lists; [Sarah Ballantyne's food lists, p. 12](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=12) names beef under Meat & Poultry.

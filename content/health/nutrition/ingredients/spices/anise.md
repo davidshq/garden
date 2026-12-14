@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/171316/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 6.7
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 337
 protein_g_100g: 17.6
@@ -88,23 +87,4 @@ powder_form: "Sold dried and ground"
 
 ## Nutrients
 
-Reference profile: **Spices, anise seed**. Dried anise seed, not star anise or anise-flavored extract.
-
-Source: [USDA 171316](https://fdc.nal.usda.gov/food-details/171316/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 tbsp, whole, **6.7 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons
-
-[CoFID 2021 13-802](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Anise seeds. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Saturated fat (g) | 0.586 | 2.3 | 1.714 | +292.5% | 0.1148 |
-| Vitamin C (mg) | 21 | 0 | -21 | -100.0% | -1.407 |
-
-## Recorded AIP assessment
-
-Source placements: Anise (S1) in Spices. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.

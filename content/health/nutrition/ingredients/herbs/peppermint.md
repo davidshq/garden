@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/173474/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 0.1
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 energy_kcal_100g: 70
 protein_g_100g: 3.75
 fiber_g_100g: 8
@@ -103,14 +102,4 @@ Some human evidence supports enteric-coated peppermint oil for IBS symptoms, but
 
 ## Nutrients
 
-Reference profile: **Peppermint, fresh**. Fresh peppermint leaves. The CoFID mint entry does not establish peppermint species and is not selected as a direct match; seek a species-matched independent source.
-
-Source: [USDA FoodData Central 173474](https://fdc.nal.usda.gov/food-details/173474/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 2  leaves (USDA record), **0.1 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.

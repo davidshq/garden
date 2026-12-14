@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2003600/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 36.7
 protein_g_100g: 2.42
@@ -97,25 +96,13 @@ A culinary mushroom with long, thin white stems and small caps.
 
 ## Nutrients
 
-Reference profile: **Mushroom, enoki**. Fresh, uncooked mushroom as sampled for USDA Foundation Foods; UV-treated, dried and cooked forms are separate profiles.
-
-Source: [USDA FoodData Central 2003600](https://fdc.nal.usda.gov/food-details/2003600/nutrients), Foundation; October 2026; record published 10/28/2021; checked December 9, 2026.
-
-Serving: USDA reference amount (RACC, USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-169382].
-
-[^nutrient-gap-usda-169382]: [USDA 169382](https://fdc.nal.usda.gov/food-details/169382/nutrients), Mushrooms, enoki, raw.
+Gap-fill sources: [USDA 169382](https://fdc.nal.usda.gov/food-details/169382/nutrients) (Mushrooms, enoki, raw).
 
 ## Sources
 
-- [Mushrooms — The Nutrition Source, Harvard T.H. Chan School of Public Health](https://nutritionsource.hsph.harvard.edu/food-features/mushrooms/). Accessed December 6, 2026.
-
-## AIP assessment
-
-Both elimination lists include edible mushrooms. [Sarah Ballantyne’s edible fungi list](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=13) identifies this culinary variety. This assessment covers the plain edible mushroom.
+- [Mushrooms — The Nutrition Source, Harvard T.H. Chan School of Public Health](https://nutritionsource.hsph.harvard.edu/food-features/mushrooms/).
 
 ## Related notes
 

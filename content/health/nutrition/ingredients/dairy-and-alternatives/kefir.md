@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/170904/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 243
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 43
 protein_g_100g: 3.79
@@ -77,16 +76,4 @@ powder_retention: low
 
 ## Nutrients
 
-Reference profile: **Kefir, lowfat, plain, LIFEWAY**. Plain low-fat cow's-milk kefir (USDA record based on Lifeway). Water kefir is a different, non-dairy drink.
-
-Source: [USDA FoodData Central 170904](https://fdc.nal.usda.gov/food-details/170904/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 9, 2026.
-
-Serving: 1 cup (approximate), **243 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-Listed at stage 3 in [[h-n-aip#Forbidden|the AIP food list]].
-
-The Modified elimination list excludes this dairy food, and the reintroduction guide names it at Modified Stage 1. This assessment covers the plain form.

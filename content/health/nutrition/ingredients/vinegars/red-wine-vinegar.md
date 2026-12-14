@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/172240/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 14.9
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 19
 protein_g_100g: 0.04
@@ -127,14 +126,4 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Vinegar, red wine**. Generic red wine vinegar reference; not red wine or a vinaigrette.
-
-Source: [USDA 172240](https://fdc.nal.usda.gov/food-details/172240/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 tbsp, **14.9 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-Source placements: Red Wine Vinegar in Vinegars. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.

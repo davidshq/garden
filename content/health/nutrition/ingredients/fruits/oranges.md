@@ -18,7 +18,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/746771/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 47
 protein_g_100g: 0.91
 fiber_g_100g: 2
@@ -95,59 +94,9 @@ raw_price_per_100g_usd: 0.467
 
 ## Nutrients
 
-Reference profile: **Oranges, raw, navels**. Raw navel-orange flesh. UK mixed oranges are a near-match; juice is a different ingredient.
-
-Source: [USDA FoodData Central 746771](https://fdc.nal.usda.gov/food-details/746771/nutrients), Foundation; October 2026; record published 12/16/2019; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **140 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F006276], [^nutrient-gap-usda-169917], [^nutrient-gap-cofid-14-327], [^nutrient-gap-usda-169918].
-
-[^nutrient-gap-afcd-F006276]: [AFCD F006276](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Orange, navel, peeled, raw; AFCD Release 3.
-[^nutrient-gap-usda-169917]: [USDA 169917](https://fdc.nal.usda.gov/food-details/169917/nutrients), Oranges, raw, navels (Includes foods for USDA's Food Distribution Program).
-[^nutrient-gap-cofid-14-327]: [COFID 14-327](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Oranges, flesh only; CoFID 2021.
-[^nutrient-gap-usda-169918]: [USDA 169918](https://fdc.nal.usda.gov/food-details/169918/nutrients), Oranges, raw, Florida.
-
-## Source comparisons
-
-[CoFID 2021 14-327](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Oranges, flesh only. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 2 | 1.2 | -0.8 | -40.0% | -1.12 |
-| Total fat (g) | 0.15 | 0.2 | 0.05 | +33.3% | 0.07 |
-| Thiamin/B1 (mg) | 0.068 | 0.22 | 0.152 | +223.5% | 0.2128 |
-| Riboflavin/B2 (mg) | 0.051 | 0.03 | -0.021 | -41.2% | -0.0294 |
-| Vitamin B6 (mg) | 0.079 | 0.05 | -0.029 | -36.7% | -0.0406 |
-| Calcium (mg) | 43 | 24 | -19 | -44.2% | -26.6 |
-| Iron (mg) | 0.33 | 0.11 | -0.22 | -66.7% | -0.308 |
-| Magnesium (mg) | 10.7 | 8 | -2.7 | -25.2% | -3.78 |
-| Phosphorus (mg) | 23 | 16 | -7 | -30.4% | -9.8 |
-| Potassium (mg) | 166 | 122 | -44 | -26.5% | -61.6 |
-| Sodium (mg) | 9 | 1 | -8 | -88.9% | -11.2 |
-| Copper (mg) | 0.064 | 0.03 | -0.034 | -53.1% | -0.0476 |
-| Manganese (mg) | 0.029 | 0.02 | -0.009 | -31.0% | -0.0126 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 746771 | Pantothenic acid (mg) | 0.261 | 0.3654 |
-| CoFID 14-327 | Calcium D-pantothenate (mg) | 0.27 | 0.378 |
-
-[AFCD Release 3 F006276](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Orange, navel, peeled, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 0.15 | 0 | -0.15 | -100.00% | -0.21 |
-| Riboflavin/B2 (mg) | 0.051 | 0.02 | -0.031 | -60.78% | -0.0434 |
-| Niacin/B3 (mg) | 0.425 | 0 | -0.425 | -100.00% | -0.595 |
-| Pantothenic acid/B5 (mg) | 0.261 | 0.1 | -0.161 | -61.69% | -0.2254 |
-| Calcium (mg) | 43 | 25 | -18 | -41.86% | -25.2 |
-| Iron (mg) | 0.33 | 0 | -0.33 | -100.00% | -0.462 |
-| Sodium (mg) | 9 | 1 | -8 | -88.89% | -11.2 |
-| Zinc (mg) | 0.11 | 0.06 | -0.05 | -45.45% | -0.07 |
-| Copper (mg) | 0.064 | 0.04 | -0.024 | -37.50% | -0.0336 |
+Gap-fill sources: [AFCD F006276](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Orange, navel, peeled, raw; AFCD Release 3); [USDA 169917](https://fdc.nal.usda.gov/food-details/169917/nutrients) (Oranges, raw, navels (Includes foods for USDA's Food Distribution Program)); [COFID 14-327](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Oranges, flesh only; CoFID 2021); [USDA 169918](https://fdc.nal.usda.gov/food-details/169918/nutrients) (Oranges, raw, Florida).
 
 ## Fuhrman NIQ
 

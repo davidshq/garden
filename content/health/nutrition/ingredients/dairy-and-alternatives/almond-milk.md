@@ -6,7 +6,6 @@ aip_food_groups:
   - Nuts
 aip_review_status: reviewed
 nutrient_status: complete
-nutrition_comparison_status: pending
 nutrition_basis_g: 100
 nutrition_form: Almond milk, unsweetened, plain, shelf stable
 nutrition_provider: USDA
@@ -74,31 +73,17 @@ usual_form: prepared
 powder_availability: none
 ---
 
-Unsweetened, plain, shelf-stable beverage reference. This is separate from [[health/nutrition/ingredients/nuts/almonds|almonds]]. Brand, fortification and refrigeration can change the profile.
-
-## AIP source groups
-
-The [published AIP food list](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) includes almonds and products derived from nuts in its nut group. Almond milk also retains its Non-Dairy navigation group.
+Unsweetened, plain. Separate from [[health/nutrition/ingredients/nuts/almonds|almonds]].
 
 ## Nutrients
 
-[USDA FoodData Central 1999631](https://fdc.nal.usda.gov/food-details/1999631/nutrients), **Almond milk, unsweetened, plain, shelf stable**, Foundation; October 2026; record published 10/28/2021. Downloaded database checked December 6, 2026.
-
-The selected record has no serving gram weight. No cup-to-gram conversion is assumed; the Fuhrman table’s 1-cup portion is not calculated here.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per 100 g]]
 
-Supplementary sources: [^nutrient-gap-afcd-F009824], [^nutrient-gap-usda-174832].
+Gap-fill sources: [AFCD F009824](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Almond beverage, no added sugar, unfortified; AFCD Release 3); [USDA 174832](https://fdc.nal.usda.gov/food-details/174832/nutrients) (Beverages, almond milk, unsweetened, shelf stable).
 
-[^nutrient-gap-afcd-F009824]: [AFCD F009824](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Almond beverage, no added sugar, unfortified; AFCD Release 3.
+## AIP notes
 
-[^nutrient-gap-usda-174832]: [USDA 174832](https://fdc.nal.usda.gov/food-details/174832/nutrients), Beverages, almond milk, unsweetened, shelf stable.
-
-## Recorded AIP assessment
-
-Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
-
-Modified Stage 1 covers almonds and their derivatives, including a plain almond beverage. Check any packaged formulation for ingredients that the protocol excludes.
+Plain almond milk is Modified stage 1; check packaged versions for gums and other excluded additives.
 
 ## Fuhrman NIQ
 

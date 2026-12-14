@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2515379/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 30
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 561
 protein_g_100g: 20.5
@@ -96,31 +95,9 @@ powder_form: "Sold as nut meal or flour; too oily to freeze-dry"
 
 ## Nutrients
 
-Reference profile: **Nuts, pistachio nuts, raw**. Raw pistachio kernels. CoFID roasted/salted pistachios are a different preparation and are not used as an equivalent.
-
-Source: [USDA 2515379](https://fdc.nal.usda.gov/food-details/2515379/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 4/20/2023.
-
-Serving: USDA reference amount, **30 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-170184], [^nutrient-gap-afcd-F006113].
-
-[^nutrient-gap-usda-170184]: [USDA 170184](https://fdc.nal.usda.gov/food-details/170184/nutrients), Nuts, pistachio nuts, raw.
-[^nutrient-gap-afcd-F006113]: [AFCD F006113](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, pistachio, raw, unsalted; AFCD Release 3.
-
-## Source comparisons
-
-[AFCD Release 3 F006113](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, pistachio, raw, unsalted. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Manganese (mg) | 1.05 | 1.3 | 0.25 | +23.81% | 0.075 |
-| Selenium (µg) | 23.1 | 4.6 | -18.5 | -80.09% | -5.55 |
-
-## Recorded AIP assessment
-
-Source placements: Pistachios (S2) in Nuts and Seeds. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [USDA 170184](https://fdc.nal.usda.gov/food-details/170184/nutrients) (Nuts, pistachio nuts, raw); [AFCD F006113](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Nut, pistachio, raw, unsalted; AFCD Release 3).
 
 ## Fuhrman NIQ
 

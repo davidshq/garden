@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/790646/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 38
 protein_g_100g: 0.83
 fiber_g_100g: 1.9
@@ -110,57 +109,9 @@ raw_price_per_100g_usd: 0.26
 
 ## Nutrients
 
-Reference profile: **Onions, yellow, raw**. Raw yellow onion is the reference form; UK mixed onions are a near-match, and red/white onions are not interchangeable assays.
-
-Source: [USDA FoodData Central 790646](https://fdc.nal.usda.gov/food-details/790646/nutrients), Foundation; October 2026; record published 4/1/2020; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F006225], [^nutrient-gap-cofid-13-499].
-
-[^nutrient-gap-afcd-F006225]: [AFCD F006225](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Onion, mature, brown skinned, peeled, raw; AFCD Release 3.
-[^nutrient-gap-cofid-13-499]: [COFID 13-499](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Onions, raw; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 13-499](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Onions, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.83 | 1 | 0.17 | +20.5% | 0.1445 |
-| Total fat (g) | 0.05 | 0.1 | 0.05 | +100.0% | 0.0425 |
-| Vitamin C (mg) | 8.2 | 3 | -5.2 | -63.4% | -4.42 |
-| Calcium (mg) | 15 | 30 | 15 | +100.0% | 12.75 |
-| Phosphorus (mg) | 34 | 23 | -11 | -32.4% | -9.35 |
-| Potassium (mg) | 182 | 138 | -44 | -24.2% | -37.4 |
-| Sodium (mg) | 1 | 3 | 2 | +200.0% | 1.7 |
-| Zinc (mg) | 0.2 | 0.1 | -0.1 | -50.0% | -0.085 |
-| Manganese (mg) | 0.144 | 0.1 | -0.044 | -30.6% | -0.0374 |
-| Iodine (µg) | 0 | 2 | 2 | Zero vs positive | 1.7 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 790646 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 13-499 | Calcium D-pantothenate (mg) | 0.04 | 0.034 |
-
-[AFCD Release 3 F006225](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Onion, mature, brown skinned, peeled, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.83 | 1.3 | 0.47 | +56.63% | 0.3995 |
-| Dietary fiber (g) | 1.9 | 2.3 | 0.4 | +21.05% | 0.34 |
-| Total fat (g) | 0.05 | 0 | -0.05 | -100.00% | -0.0425 |
-| Calcium (mg) | 15 | 23 | 8 | +53.33% | 6.8 |
-| Magnesium (mg) | 9 | 12 | 3 | +33.33% | 2.55 |
-| Phosphorus (mg) | 34 | 44 | 10 | +29.41% | 8.5 |
-| Sodium (mg) | 1 | 8 | 7 | +700.00% | 5.95 |
-| Copper (mg) | 0.035 | 0.048 | 0.013 | +37.14% | 0.01105 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [AFCD F006225](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Onion, mature, brown skinned, peeled, raw; AFCD Release 3); [COFID 13-499](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Onions, raw; CoFID 2021).
 
 ## Fuhrman NIQ
 

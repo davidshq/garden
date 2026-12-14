@@ -19,7 +19,6 @@ nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 22.9
 protein_g_100g: 1.64
 fiber_g_100g: 1.95
@@ -112,44 +111,9 @@ Cauliflower: Marketside, ready to eat.
 
 ## Nutrients
 
-Reference profile: **Cauliflower, raw**. Raw cauliflower reference; not a branded ready-to-eat assay or cooked/frozen cauliflower.
-
-Source: [USDA FoodData Central 2685573](https://fdc.nal.usda.gov/food-details/2685573/nutrients), Foundation; October 2026; record published 4/18/2024; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-169986], [^nutrient-gap-afcd-F002378].
-
-[^nutrient-gap-usda-169986]: [USDA 169986](https://fdc.nal.usda.gov/food-details/169986/nutrients), Cauliflower, raw.
-[^nutrient-gap-afcd-F002378]: [AFCD F002378](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Cauliflower, fresh, raw; AFCD Release 3.
-
-## Source comparisons
-
-[CoFID 2021 13-512](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Cauliflower, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 1.64 | 2.5 | 0.86 | +52.4% | 0.731 |
-| Total fat (g) | 0.238 | 0.4 | 0.162 | +68.1% | 0.1377 |
-| Iron (mg) | 0.334 | 0.42 | 0.086 | +25.7% | 0.0731 |
-| Sodium (mg) | 20 | 7 | -13 | -65.0% | -11.05 |
-| Zinc (mg) | 0.234 | 0.3 | 0.066 | +28.2% | 0.0561 |
-| Copper (mg) | 0.024 | 0.03 | 0.006 | +25.0% | 0.0051 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 2685573 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 13-512 | Calcium D-pantothenate (mg) | 1.04 | 0.884 |
-
-[AFCD Release 3 F002378](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Cauliflower, fresh, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 1.95 | 1.2 | -0.75 | -38.46% | -0.6375 |
-| Vitamin C (mg) | 67.1 | 42 | -25.1 | -37.41% | -21.335 |
-| Sodium (mg) | 20 | 40 | 20 | +100.00% | 17 |
+Gap-fill sources: [USDA 169986](https://fdc.nal.usda.gov/food-details/169986/nutrients) (Cauliflower, raw); [AFCD F002378](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Cauliflower, fresh, raw; AFCD Release 3).
 
 ## Fuhrman NIQ
 

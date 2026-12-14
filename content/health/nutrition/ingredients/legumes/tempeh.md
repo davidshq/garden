@@ -3,7 +3,6 @@ title: Tempeh
 type: ingredient
 aip_review_status: reviewed
 nutrient_status: partial
-nutrition_comparison_status: pending
 nutrition_basis_g: 100
 nutrition_form: Tempeh
 nutrition_provider: USDA
@@ -109,23 +108,13 @@ usual_form: prepared
 powder_availability: none
 ---
 
-Generic tempeh reference; USDA does not specify a cooking state in this record. The separate “Tempeh, cooked” record is not mixed into this table. Product ingredients and preparation may differ.
-
 ## Bioactives and other valuable components
 
 **Isoflavones**, including genistein and daidzein: tempeh supplies these phytoestrogens, studied for menopausal symptoms and vascular function. Effects depend on preparation and metabolism; benefits of whole soy cannot all be attributed to isoflavones. [Oregon State LPI: Soy isoflavones](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/soy-isoflavones)
 
 ## Nutrients
 
-[USDA FoodData Central 174272](https://fdc.nal.usda.gov/food-details/174272/nutrients), **Tempeh**, SR Legacy; April 2018; record published 4/1/2019. Downloaded database checked December 6, 2026.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
-
-The Modified elimination list names this soy food, and its reintroduction guide assigns it no stage. The assessment covers the plain soy product.
 
 ## Fuhrman NIQ
 

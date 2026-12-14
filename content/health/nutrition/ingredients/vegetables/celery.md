@@ -19,7 +19,6 @@ nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 14.8
 protein_g_100g: 0.492
 fat_g_100g: 0.162
@@ -104,52 +103,9 @@ raw_price_per_100g_usd: 0.401
 
 ## Nutrients
 
-Reference profile: **Celery, raw**. Raw edible celery; not juice or a salted cooked preparation.
-
-Source: [USDA FoodData Central 2346405](https://fdc.nal.usda.gov/food-details/2346405/nutrients), Foundation; October 2026; record published 10/28/2022; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-169988], [^nutrient-gap-afcd-F002390], [^nutrient-gap-cofid-13-636].
-
-[^nutrient-gap-usda-169988]: [USDA 169988](https://fdc.nal.usda.gov/food-details/169988/nutrients), Celery, raw.
-[^nutrient-gap-afcd-F002390]: [AFCD F002390](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Celery, fresh, raw; AFCD Release 3.
-[^nutrient-gap-cofid-13-636]: [COFID 13-636](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Celery, raw; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 13-636](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Celery, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 0.162 | 0.1 | -0.062 | -38.3% | -0.0527 |
-| Vitamin B6 (mg) | 0.052 | 0.03 | -0.022 | -42.3% | -0.0187 |
-| Iron (mg) | 0 | 0.06 | 0.06 | Zero vs positive | 0.051 |
-| Magnesium (mg) | 10.9 | 6 | -4.9 | -45.0% | -4.165 |
-| Sodium (mg) | 97.2 | 77 | -20.2 | -20.8% | -17.17 |
-| Copper (mg) | 0 | 0.01 | 0.01 | Zero vs positive | 0.0085 |
-| Manganese (mg) | 0.076 | 0.06 | -0.016 | -21.1% | -0.0136 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 2346405 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 13-636 | Calcium D-pantothenate (mg) | 0.29 | 0.2465 |
-
-[AFCD Release 3 F002390](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Celery, fresh, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.492 | 0.6 | 0.108 | +21.95% | 0.0918 |
-| Total fat (g) | 0.162 | 0.1 | -0.062 | -38.27% | -0.0527 |
-| Vitamin B6 (mg) | 0.052 | 0.04 | -0.012 | -23.08% | -0.0102 |
-| Iron (mg) | 0 | 0.22 | 0.22 | Zero vs positive | 0.187 |
-| Phosphorus (mg) | 21.6 | 28 | 6.4 | +29.63% | 5.44 |
-| Zinc (mg) | 0.093 | 0.19 | 0.097 | +104.30% | 0.08245 |
-| Copper (mg) | 0 | 0.025 | 0.025 | Zero vs positive | 0.02125 |
-| Manganese (mg) | 0.076 | 0.14 | 0.064 | +84.21% | 0.0544 |
-| Selenium (µg) | 0 | 1.5 | 1.5 | Zero vs positive | 1.275 |
+Gap-fill sources: [USDA 169988](https://fdc.nal.usda.gov/food-details/169988/nutrients) (Celery, raw); [AFCD F002390](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Celery, fresh, raw; AFCD Release 3); [COFID 13-636](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Celery, raw; CoFID 2021).
 
 ## Fuhrman NIQ
 

@@ -18,7 +18,6 @@ nutrition_source: https://www.nowfoods.com/products/supplements/spirulina-organi
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 3.3
 nutrition_energy_method: "Rounded manufacturer label"
-nutrition_comparison_status: single-source
 energy_kcal_100g: 454.54545454545456
 protein_g_100g: 60.60606060606061
 fat_g_100g: 0.0
@@ -167,85 +166,69 @@ powder_price_per_100g_usd: 4.84
 powder_price_source: https://www.microingredients.com/products/organic-spirulina-powder
 ---
 
-## Recorded nutrition
+## My notes
 
-Recorded values (unverified).
+| Size   | Calories | Protein | Fat | Carbs | Fiber | Sugar | Good source of           | AIP |
+| ------ | -------- | ------- | --- | ----- | ----- | ----- | ------------------------ | --- |
+| 1 tbsp | 20       | 4 g     | 1 g | 2 g   | 0 g   | 0 g   | B1, B2, B3, copper, iron | Y?  |
 
-| Serving | Calories | Protein | Fat | Carbs | Fiber | Sugar |
-| ------- | -------- | ------- | --- | ----- | ----- | ----- |
-| 1 tbsp  | 20       | 4 g     | 1 g | 2 g   | 0 g   | 0 g   |
-
-Recorded as a good source of thiamine (B1), riboflavin (B2), niacin (B3),
-copper, and iron; AIP compliance marked "Y?" (uncertain).
-
-## Sources and consideration notes
+## Sources
 
 - [WebMD: Spirulina](https://www.webmd.com/diet/spirulina-health-benefits)
-
-Research notes (unverified):
 
 > Anti-cancer, heart health, allergy relief, healthy immune system, eye health (zeaxanthin), oral health, weight loss. Could worsen autoimmune diseases
 
 ## Nutrients
 
-Reference product: **NOW organic spirulina powder**. Named reference product authorized by the user, separate from the generic USDA dried profile retained below. Species/strain and lot analysis are not declared. Older retailer panels make vitamin A/B12 claims absent from the current manufacturer panel; those values are not imported or treated as verified nutrient activity.
-
-Source: [NOW Foods](https://www.nowfoods.com/products/supplements/spirulina-organic-powder), UPC 733739026903; checked December 5, 2026.
-
-Serving mass: **3.3 g**, as declared in this reference. Label zeros and qualifiers are retained. Per-100-g values are calculated from rounded label amounts and are not an analytical assay; `Not reported` is not zero. Carbohydrate is shown as declared on the label without assuming a by-difference definition. The reference serving is not a recommendation to consume it.
+Reference product: NOW organic spirulina powder. Older retailer panels claim vitamin A and B12 that the current label doesn't list.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
 ## Generic dried spirulina profile (secondary)
 
-Reference profile: **Seaweed, spirulina, dried**. Generic dried spirulina is a secondary composition reference; the primary purchased-product reference is added separately. It does not verify a brand, strain or contaminant assay.
+[USDA 170495](https://fdc.nal.usda.gov/food-details/170495/nutrients), dried spirulina, per 1 cup (112 g).
 
-Source: [USDA 170495](https://fdc.nal.usda.gov/food-details/170495/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 cup, **112 g**. This is a composition reference, not a conversion of a recipe volume. Values refer to edible food; serving amounts are calculated from unrounded source values. Missing values and reported zeros remain distinct. See [[health/nutrition/nutrition-methodology|methodology]].
-
-| Nutrient | Per 100 g | Per 1 cup (112 g), calculated |
-| --- | --- | --- |
-| Energy (kcal) | 290 | 324.8 |
-| Protein (g) | 57.5 | 64.4 |
-| Total carbohydrate, by difference (g) | 23.9 | 26.77 |
-| Dietary fiber (g) | 3.6 | 4.032 |
-| Total sugars (g) | 3.1 | 3.472 |
-| Added sugars (g) | Not reported | Not reported |
-| Total fat (g) | 7.72 | 8.646 |
-| Saturated fat (g) | 2.65 | 2.968 |
-| Monounsaturated fat (g) | 0.675 | 0.756 |
-| Polyunsaturated fat (g) | 2.08 | 2.33 |
-| Cholesterol (mg) | 0 | 0 |
-| ALA (g) | Not reported | Not reported |
-| EPA (g) | 0 | 0 |
-| DHA (g) | 0 | 0 |
-| Vitamin A (µg RAE) | 29 | 32.48 |
-| Vitamin C (mg) | 10.1 | 11.31 |
-| Vitamin D, D2 + D3 (µg) | 0 | 0 |
-| Vitamin E, alpha-tocopherol (mg) | 5 | 5.6 |
-| Vitamin K, phylloquinone (µg) | 25.5 | 28.56 |
-| Thiamin/B1 (mg) | 2.38 | 2.666 |
-| Riboflavin/B2 (mg) | 3.67 | 4.11 |
-| Niacin/B3 (mg) | 12.8 | 14.34 |
-| Pantothenic acid/B5 (mg) | 3.48 | 3.898 |
-| Vitamin B6 (mg) | 0.364 | 0.4077 |
-| Folate (µg DFE) | 94 | 105.3 |
-| Vitamin B12 (µg) | 0 | 0 |
-| Choline (mg) | 66 | 73.92 |
-| Calcium (mg) | 120 | 134.4 |
-| Iron (mg) | 28.5 | 31.92 |
-| Magnesium (mg) | 195 | 218.4 |
-| Phosphorus (mg) | 118 | 132.2 |
-| Potassium (mg) | 1360 | 1523 |
-| Sodium (mg) | 1050 | 1176 |
-| Zinc (mg) | 2 | 2.24 |
-| Copper (mg) | 6.1 | 6.832 |
-| Manganese (mg) | 1.9 | 2.128 |
-| Selenium (µg) | 7.2 | 8.064 |
-| Iodine (µg) | Not reported | Not reported |
-| Water (g) | 4.68 | 5.242 |
-
+| Nutrient                              | Per 100 g    | Per 1 cup (112 g), calculated |
+| ------------------------------------- | ------------ | ----------------------------- |
+| Energy (kcal)                         | 290          | 324.8                         |
+| Protein (g)                           | 57.5         | 64.4                          |
+| Total carbohydrate, by difference (g) | 23.9         | 26.77                         |
+| Dietary fiber (g)                     | 3.6          | 4.032                         |
+| Total sugars (g)                      | 3.1          | 3.472                         |
+| Added sugars (g)                      | Not reported | Not reported                  |
+| Total fat (g)                         | 7.72         | 8.646                         |
+| Saturated fat (g)                     | 2.65         | 2.968                         |
+| Monounsaturated fat (g)               | 0.675        | 0.756                         |
+| Polyunsaturated fat (g)               | 2.08         | 2.33                          |
+| Cholesterol (mg)                      | 0            | 0                             |
+| ALA (g)                               | Not reported | Not reported                  |
+| EPA (g)                               | 0            | 0                             |
+| DHA (g)                               | 0            | 0                             |
+| Vitamin A (µg RAE)                    | 29           | 32.48                         |
+| Vitamin C (mg)                        | 10.1         | 11.31                         |
+| Vitamin D, D2 + D3 (µg)               | 0            | 0                             |
+| Vitamin E, alpha-tocopherol (mg)      | 5            | 5.6                           |
+| Vitamin K, phylloquinone (µg)         | 25.5         | 28.56                         |
+| Thiamin/B1 (mg)                       | 2.38         | 2.666                         |
+| Riboflavin/B2 (mg)                    | 3.67         | 4.11                          |
+| Niacin/B3 (mg)                        | 12.8         | 14.34                         |
+| Pantothenic acid/B5 (mg)              | 3.48         | 3.898                         |
+| Vitamin B6 (mg)                       | 0.364        | 0.4077                        |
+| Folate (µg DFE)                       | 94           | 105.3                         |
+| Vitamin B12 (µg)                      | 0            | 0                             |
+| Choline (mg)                          | 66           | 73.92                         |
+| Calcium (mg)                          | 120          | 134.4                         |
+| Iron (mg)                             | 28.5         | 31.92                         |
+| Magnesium (mg)                        | 195          | 218.4                         |
+| Phosphorus (mg)                       | 118          | 132.2                         |
+| Potassium (mg)                        | 1360         | 1523                          |
+| Sodium (mg)                           | 1050         | 1176                          |
+| Zinc (mg)                             | 2            | 2.24                          |
+| Copper (mg)                           | 6.1          | 6.832                         |
+| Manganese (mg)                        | 1.9          | 2.128                         |
+| Selenium (µg)                         | 7.2          | 8.064                         |
+| Iodine (µg)                           | Not reported | Not reported                  |
+| Water (g)                             | 4.68         | 5.242                         |
 
 ## AIP assessment
 

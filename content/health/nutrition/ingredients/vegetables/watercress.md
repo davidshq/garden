@@ -16,7 +16,6 @@ nutrition_source: https://www.gov.uk/government/publications/composition-of-food
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 30
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 10
 protein_g_100g: 1.9
 fiber_g_100g: 1.5
@@ -100,75 +99,9 @@ powder_price_source: https://www.herbco.com/p-1341-watercress-herb-powder.aspx
 
 ## Nutrients
 
-Reference profile: **Watercress, raw**. Raw edible watercress. The primary table uses the UK food record and retains its nutrient definitions.
-
-Source: [CoFID 2021](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), food **13-669**; checked December 5, 2026. The workbook cites: PHE, Nutrient analysis of fresh and processed fruit and vegetables with respect to fibre, 2017. Description: 11 samples, UK and imported. This is not a 2021 sampling-date claim. The exact underlying sample dates remain unverified.
-
-Serving: illustrative weighed portion, **30 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-170068], [^nutrient-gap-afcd-F009532].
-
-[^nutrient-gap-usda-170068]: [USDA 170068](https://fdc.nal.usda.gov/food-details/170068/nutrients), Watercress, raw.
-[^nutrient-gap-afcd-F009532]: [AFCD F009532](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Watercress, raw; AFCD Release 3.
-
-## Source comparisons
-
-[CoFID 2021 13-669](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Watercress, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | CoFID /100 g | USDA /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 1.9 | 2.3 | 0.4 | +21.1% | 0.12 |
-| Dietary fiber (g) | 1.5 | 0.5 | -1 | -66.7% | -0.3 |
-| Total fat (g) | 0.3 | 0.1 | -0.2 | -66.7% | -0.06 |
-| Saturated fat (g) | 0.09 | 0.027 | -0.063 | -70.0% | -0.0189 |
-| Monounsaturated fat (g) | 0.03 | 0.008 | -0.022 | -73.3% | -0.0066 |
-| Polyunsaturated fat (g) | 0.12 | 0.035 | -0.085 | -70.8% | -0.0255 |
-| Vitamin C (mg) | 62 | 43 | -19 | -30.6% | -5.7 |
-| Thiamin/B1 (mg) | 0.16 | 0.09 | -0.07 | -43.8% | -0.021 |
-| Riboflavin/B2 (mg) | 0.06 | 0.12 | 0.06 | +100.0% | 0.018 |
-| Niacin/B3 (mg) | 0.3 | 0.2 | -0.1 | -33.3% | -0.03 |
-| Vitamin B6 (mg) | 0.23 | 0.129 | -0.101 | -43.9% | -0.0303 |
-| Iron (mg) | 0.72 | 0.2 | -0.52 | -72.2% | -0.156 |
-| Magnesium (mg) | 16 | 21 | 5 | +31.2% | 1.5 |
-| Zinc (mg) | 0.5 | 0.11 | -0.39 | -78.0% | -0.117 |
-| Copper (mg) | 0.05 | 0.077 | 0.027 | +54.0% | 0.0081 |
-| Manganese (mg) | 0.34 | 0.244 | -0.096 | -28.2% | -0.0288 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 170068 | Pantothenic acid (mg) | 0.31 | 0.093 |
-| CoFID 13-669 | Calcium D-pantothenate (mg) | 0.1 | 0.03 |
-
-[AFCD Release 3 F009532](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Watercress, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 1.9 | 2.9 | 1 | +52.63% | 0.3 |
-| Dietary fiber (g) | 1.5 | 3.8 | 2.3 | +153.33% | 0.69 |
-| Total fat (g) | 0.3 | 0.4 | 0.1 | +33.33% | 0.03 |
-| Saturated fat (g) | 0.09 | 0 | -0.09 | -100.00% | -0.027 |
-| Monounsaturated fat (g) | 0.03 | 0 | -0.03 | -100.00% | -0.009 |
-| Polyunsaturated fat (g) | 0.12 | 0 | -0.12 | -100.00% | -0.036 |
-| Vitamin C (mg) | 62 | 101 | 39 | +62.90% | 11.7 |
-| Thiamin/B1 (mg) | 0.16 | 0.02 | -0.14 | -87.50% | -0.042 |
-| Riboflavin/B2 (mg) | 0.06 | 0.16 | 0.1 | +166.67% | 0.03 |
-| Niacin/B3 (mg) | 0.3 | 0.8 | 0.5 | +166.67% | 0.15 |
-| Vitamin B6 (mg) | 0.23 | 0.06 | -0.17 | -73.91% | -0.051 |
-| Calcium (mg) | 138 | 85 | -53 | -38.41% | -15.9 |
-| Iron (mg) | 0.72 | 3 | 2.28 | +316.67% | 0.684 |
-| Magnesium (mg) | 16 | 23 | 7 | +43.75% | 2.1 |
-| Phosphorus (mg) | 61 | 31 | -30 | -49.18% | -9 |
-| Potassium (mg) | 300 | 570 | 270 | +90.00% | 81 |
-| Sodium (mg) | 37 | 48 | 11 | +29.73% | 3.3 |
-| Zinc (mg) | 0.5 | 0.7 | 0.2 | +40.00% | 0.06 |
-| Selenium (µg) | 1 | 0.6 | -0.4 | -40.00% | -0.12 |
-| Iodine (µg) | 7 | 0 | -7 | -100.00% | -2.1 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [USDA 170068](https://fdc.nal.usda.gov/food-details/170068/nutrients) (Watercress, raw); [AFCD F009532](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Watercress, raw; AFCD Release 3).
 
 ## Fuhrman NIQ
 

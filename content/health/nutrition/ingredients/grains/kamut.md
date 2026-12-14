@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/169743/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 186
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 337
 protein_g_100g: 14.5
@@ -88,16 +87,4 @@ powder_form: "Sold as whole-grain flour"
 
 ## Nutrients
 
-Reference profile: **Wheat, khorasan, uncooked**. Dry khorasan wheat reference, not puffed Kamut. Kamut is a trade name; this generic record does not verify a branded lot.
-
-Source: [USDA 169743](https://fdc.nal.usda.gov/food-details/169743/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 cup, **186 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-Source placements: Kamut (S4) in Grains and Pseudo-Grains. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
-
-The approved correction is applied to `aip_core_status`; no reintroduction stage is assigned.

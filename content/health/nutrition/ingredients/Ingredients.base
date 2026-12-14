@@ -147,8 +147,6 @@ properties:
     displayName: Reference food / form
   note.nutrition_checked_on:
     displayName: Nutrients checked
-  note.nutrition_comparison_status:
-    displayName: Source comparison
   note.nutrition_source:
     displayName: Nutrition source
   note.aip_food_groups:
@@ -723,7 +721,6 @@ views:
       - aip_reviewed_on
       - nutrition_basis_g
       - nutrition_checked_on
-      - nutrition_comparison_status
       - nutrition_dataset
       - nutrition_form
       - tags
@@ -787,7 +784,6 @@ views:
       - nutrition_checked_on
       - nutrition_serving_g
       - nutrition_calculate_servings
-      - nutrition_comparison_status
       - nutrition_energy_method
       - aliases
       - nutrition_serving_ml
@@ -1179,7 +1175,6 @@ views:
       - file.name
       - nutrient_status
       - nutrition_form
-      - nutrition_comparison_status
       - nutrition_source
       - nutrition_checked_on
     sort:
@@ -1194,7 +1189,6 @@ views:
     order:
       - file.name
       - nutrient_status
-      - nutrition_comparison_status
     sort:
       - property: file.name
         direction: ASC

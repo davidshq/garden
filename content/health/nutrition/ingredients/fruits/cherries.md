@@ -18,7 +18,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2346399/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 63.3
 protein_g_100g: 1.04
 fat_g_100g: 0.192
@@ -100,57 +99,15 @@ raw_price_per_100g_usd: 0.877
 
 ## Product prices
 
-Package ounces are weight unless marked fl oz.
-
 | Product                                | Size  | Cost  | Pr Oz | Updated |
 | -------------------------------------- | ----- | ----- | ----- | ------- |
 | Great Value Pitted Dark Sweet Cherries | 40 oz | $9.12 | $0.23 | 12/4/25 |
 
 ## Nutrients
 
-Reference profile: **Cherries, sweet, dark red, raw**. Raw dark-red sweet cherries; UK averaged cherries are a near-match, not a cultivar-specific assay.
-
-Source: [USDA FoodData Central 2346399](https://fdc.nal.usda.gov/food-details/2346399/nutrients), Foundation; October 2026; record published 10/28/2022; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **140 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-171719], [^nutrient-gap-afcd-F002522], [^nutrient-gap-cofid-14-382].
-
-[^nutrient-gap-usda-171719]: [USDA 171719](https://fdc.nal.usda.gov/food-details/171719/nutrients), Cherries, sweet, raw.
-[^nutrient-gap-afcd-F002522]: [AFCD F002522](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Cherry, raw; AFCD Release 3.
-[^nutrient-gap-cofid-14-382]: [COFID 14-382](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Cherries, flesh and skin, raw; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 14-382](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Cherries, flesh and skin, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 0.192 | 0.4 | 0.208 | +108.3% | 0.2912 |
-| Vitamin C (mg) | 10.4 | 3 | -7.4 | -71.2% | -10.36 |
-| Vitamin B6 (mg) | 0.049 | 0.1 | 0.051 | +104.1% | 0.0714 |
-| Iron (mg) | 0.105 | 0.25 | 0.145 | +138.1% | 0.203 |
-| Magnesium (mg) | 12.1 | 9.39 | -2.71 | -22.4% | -3.794 |
-| Zinc (mg) | 0.065 | 0.05 | -0.015 | -23.1% | -0.021 |
-| Copper (mg) | 0.069 | 0.09 | 0.021 | +30.4% | 0.0294 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 2346399 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 14-382 | Calcium D-pantothenate (mg) | 0.25 | 0.35 |
-
-[AFCD Release 3 F002522](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Cherry, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 0.192 | 0 | -0.192 | -100.00% | -0.2688 |
-| Vitamin C (mg) | 10.4 | 8 | -2.4 | -23.08% | -3.36 |
-| Vitamin B6 (mg) | 0.049 | 0 | -0.049 | -100.00% | -0.0686 |
-| Iron (mg) | 0.105 | 0.21 | 0.105 | +100.00% | 0.147 |
-| Zinc (mg) | 0.065 | 0.09 | 0.025 | +38.46% | 0.035 |
-| Manganese (mg) | 0.073 | 0.15 | 0.077 | +105.48% | 0.1078 |
+Gap-fill sources: [USDA 171719](https://fdc.nal.usda.gov/food-details/171719/nutrients) (Cherries, sweet, raw); [AFCD F002522](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Cherry, raw; AFCD Release 3); [COFID 14-382](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Cherries, flesh and skin, raw; CoFID 2021).
 
 ## Fuhrman NIQ
 

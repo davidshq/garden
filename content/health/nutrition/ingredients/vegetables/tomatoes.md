@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 27
 protein_g_100g: 0.83
@@ -129,49 +128,7 @@ raw_price_per_100g_usd: 0.519
 
 ## Nutrients
 
-Reference profile: **Tomatoes, grape, raw**. Raw grape tomatoes are the selected reference, compared with UK cherry tomatoes. Different small-fruited cultivars limit comparison; not canned tomatoes.
-
-Source: [USDA 321360](https://fdc.nal.usda.gov/food-details/321360/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: USDA reference amount, **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons
-
-[CoFID 2021 13-519](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Tomatoes, cherry, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.83 | 1.1 | 0.27 | +32.5% | 0.2295 |
-| Dietary fiber (g) | 2.1 | 1.3 | -0.8 | -38.1% | -0.68 |
-| Total fat (g) | 0.63 | 0.5 | -0.13 | -20.6% | -0.1105 |
-| Vitamin C (mg) | 27.2 | 15 | -12.2 | -44.9% | -10.37 |
-| Thiamin/B1 (mg) | 0.075 | 0.05 | -0.025 | -33.3% | -0.02125 |
-| Riboflavin/B2 (mg) | 0.065 | 0.02 | -0.045 | -69.2% | -0.03825 |
-| Niacin/B3 (mg) | 0.805 | 0.4 | -0.405 | -50.3% | -0.3443 |
-| Sodium (mg) | 6 | 4 | -2 | -33.3% | -1.7 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 13-519, calcium D-pantothenate (mg) | 0.19 | 0.1615 |
-
-[AFCD Release 3 F009190](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Tomato, cherry, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 0.63 | 0 | -0.63 | -100.00% | -0.5355 |
-| Vitamin E, alpha-tocopherol (mg) | 0.98 | 0.2 | -0.78 | -79.59% | -0.663 |
-| Thiamin/B1 (mg) | 0.075 | 0 | -0.075 | -100.00% | -0.06375 |
-| Riboflavin/B2 (mg) | 0.065 | 0 | -0.065 | -100.00% | -0.05525 |
-| Niacin/B3 (mg) | 0.805 | 0 | -0.805 | -100.00% | -0.68425 |
-| Vitamin B6 (mg) | 0.06 | 0.02 | -0.04 | -66.67% | -0.034 |
-| Calcium (mg) | 11 | 14 | 3 | +27.27% | 2.55 |
-| Iron (mg) | 0.33 | 0.63 | 0.3 | +90.91% | 0.255 |
-
-## Recorded AIP assessment
-
-Source placements: Tomatoes (S4) in Nightshade Vegetables. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
 
 ## Fuhrman NIQ
 

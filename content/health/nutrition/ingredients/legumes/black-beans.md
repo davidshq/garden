@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/173735/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 172
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 132
 protein_g_100g: 8.86
@@ -80,14 +79,4 @@ powder_form: "Sold as bean flour"
 
 ## Nutrients
 
-Reference profile: **Beans, black, mature seeds, cooked, boiled, without salt**. Mature black beans, boiled without salt; not dry beans or canned beans in brine. CoFID black-eyed beans are a different food and are not used.
-
-Source: [USDA 173735](https://fdc.nal.usda.gov/food-details/173735/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 cup, **172 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-Source placements: Beans / Black (S4) in Legumes. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.

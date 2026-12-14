@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/171477/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 165
 protein_g_100g: 31
@@ -72,18 +71,6 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Chicken, broilers or fryers, breast, meat only, cooked, roasted**. Roasted chicken breast, meat only, no skin.
-
-Source: [USDA FoodData Central 171477](https://fdc.nal.usda.gov/food-details/171477/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 10, 2026.
-
-Serving: 3 oz (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Iodine source: [^iodine-us-r4-130].
-
-[^iodine-us-r4-130]: [USDA, FDA and ODS-NIH iodine database, Release 4 Excel data](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip), DB 130: Chicken breast, oven-roasted (skin removed).
-
-## AIP assessment
-
-The [official elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) names chicken under Poultry in both the Core and Modified food lists; [Sarah Ballantyne's food lists, p. 12](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=12) names chicken under Meat & Poultry.
+Iodine source: [USDA/FDA/ODS-NIH iodine database Release 4, DB 130](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip) (Chicken breast, oven-roasted (skin removed)).

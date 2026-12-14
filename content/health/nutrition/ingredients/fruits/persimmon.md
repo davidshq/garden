@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/169941/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 168
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 70
 protein_g_100g: 0.58
 fiber_g_100g: 3.6
@@ -79,31 +78,4 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Persimmons, japanese, raw**. Raw Japanese persimmon is a species-specific reference. UK Sharon fruit is a narrower cultivated product, so cultivar, edible peel and ripeness limit comparison; native American persimmon needs a separate profile.
-
-Source: [USDA FoodData Central 169941](https://fdc.nal.usda.gov/food-details/169941/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1  fruit (2-1/2" dia) (USDA record), **168 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons
-
-[CoFID 2021 14-259](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Sharon fruit, flesh only. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.58 | 0.8 | 0.22 | +37.9% | 0.3696 |
-| Total sugars (g) | 12.5 | 18.6 | 6.1 | +48.8% | 10.25 |
-| Vitamin C (mg) | 7.5 | 19 | 11.5 | +153.3% | 19.32 |
-| Riboflavin/B2 (mg) | 0.02 | 0.05 | 0.03 | +150.0% | 0.0504 |
-| Niacin/B3 (mg) | 0.1 | 0.3 | 0.2 | +200.0% | 0.336 |
-| Calcium (mg) | 8 | 10 | 2 | +25.0% | 3.36 |
-| Iron (mg) | 0.15 | 0.1 | -0.05 | -33.3% | -0.084 |
-| Magnesium (mg) | 9 | 11 | 2 | +22.2% | 3.36 |
-| Potassium (mg) | 161 | 210 | 49 | +30.4% | 82.32 |
-| Sodium (mg) | 1 | 5 | 4 | +400.0% | 6.72 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.

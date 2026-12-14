@@ -17,7 +17,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/173469/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 5
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 21
 protein_g_100g: 0
@@ -78,16 +77,6 @@ powder_form: "Vinegar powder on maltodextrin"
 
 ## Nutrients
 
-Reference profile: **Vinegar, cider**. Cider vinegar reference, not apple cider beverage. Acidity and brand formulation remain unspecified. Only raw, unfiltered vinegar with the mother carries live cultures; filtered or pasteurized vinegar does not, and the nutrient profile does not distinguish them.
-
-Source: [USDA 173469](https://fdc.nal.usda.gov/food-details/173469/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 tsp, **5 g**.
+Only raw, unfiltered vinegar with the mother has live cultures.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-Source placements: Apple Cider in Vinegars. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
-
-[Sarah Ballantyne's printables, p. 21](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=21) list apple cider vinegar among raw fermented foods.

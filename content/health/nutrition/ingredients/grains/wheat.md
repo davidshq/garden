@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/168890/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 192
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 327
 protein_g_100g: 12.6
@@ -80,32 +79,4 @@ powder_form: "Sold as whole-grain flour"
 
 ## Nutrients
 
-Reference profile: **Wheat, hard red winter**. Dry hard red winter wheat grain reference, not flour or every wheat variety.
-
-Source: [USDA 168890](https://fdc.nal.usda.gov/food-details/168890/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 cup, **192 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons
-
-[AFCD Release 3 F009537](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Wheat, whole, uncooked. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Total sugars (g) | 0.41 | 1.3 | 0.89 | +217.07% | 1.7088 |
-| Total fat (g) | 1.54 | 2.4 | 0.86 | +55.84% | 1.6512 |
-| Saturated fat (g) | 0.269 | 0.36 | 0.091 | +33.83% | 0.17472 |
-| Monounsaturated fat (g) | 0.2 | 0.36 | 0.16 | +80.00% | 0.3072 |
-| Polyunsaturated fat (g) | 0.627 | 1.08 | 0.453 | +72.25% | 0.86976 |
-| Niacin/B3 (mg) | 5.46 | 4.18 | -1.28 | -23.44% | -2.4576 |
-| Vitamin B6 (mg) | 0.3 | 0.2 | -0.1 | -33.33% | -0.192 |
-| Calcium (mg) | 29 | 35 | 6 | +20.69% | 11.52 |
-| Zinc (mg) | 2.65 | 2 | -0.65 | -24.53% | -1.248 |
-| Selenium (µg) | 70.7 | 15.6 | -55.1 | -77.93% | -105.79 |
-| Water (g) | 13.1 | 10.3 | -2.8 | -21.37% | -5.376 |
-
-## Recorded AIP assessment
-
-Source placements: Wheat in Grains and Pseudo-Grains. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.

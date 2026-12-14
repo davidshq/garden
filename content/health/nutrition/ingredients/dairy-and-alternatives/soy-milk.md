@@ -6,7 +6,6 @@ aip_food_groups:
   - Legumes
 aip_review_status: reviewed
 nutrient_status: complete
-nutrition_comparison_status: pending
 nutrition_basis_g: 100
 nutrition_form: Soy milk, unsweetened, plain, shelf stable
 nutrition_provider: USDA
@@ -76,11 +75,7 @@ powder_form: "Soy milk powder"
 powder_retention: high
 ---
 
-Unsweetened, plain, shelf-stable beverage reference. This is separate from [[health/nutrition/ingredients/legumes/soy-beans|soy beans]]. Brand, fortification and refrigeration can change the profile.
-
-## AIP source groups
-
-The [published AIP food list](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) includes soybeans and other soy products under legumes. Soy milk also retains its Non-Dairy navigation group.
+Unsweetened, plain. Separate from [[health/nutrition/ingredients/legumes/soy-beans|soy beans]].
 
 ## Bioactives and other valuable components
 
@@ -88,21 +83,9 @@ The [published AIP food list](https://theautoimmuneprotocol.com/aip-elimination-
 
 ## Nutrients
 
-[USDA FoodData Central 1999630](https://fdc.nal.usda.gov/food-details/1999630/nutrients), **Soy milk, unsweetened, plain, shelf stable**, Foundation; October 2026; record published 10/28/2021. Downloaded database checked December 6, 2026.
-
-The selected record has no serving gram weight. No cup-to-gram conversion is assumed; the Fuhrman table’s 1-cup portion is not calculated here.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per 100 g]]
 
-Supplementary sources: [^nutrient-gap-usda-172446].
-
-[^nutrient-gap-usda-172446]: [USDA 172446](https://fdc.nal.usda.gov/food-details/172446/nutrients), Soymilk, original and vanilla, unfortified.
-
-## Recorded AIP assessment
-
-Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
-
-The Modified elimination list specifically excludes soy milk. Its reintroduction guide assigns soy milk no stage.
+Gap-fill sources: [USDA 172446](https://fdc.nal.usda.gov/food-details/172446/nutrients) (Soymilk, original and vanilla, unfortified).
 
 ## Fuhrman NIQ
 

@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/169279/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 142
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 19
 protein_g_100g: 0.91
@@ -76,14 +75,10 @@ Fermented [[health/nutrition/ingredients/vegetables/cabbage|cabbage]].
 
 ## Nutrients
 
-Reference profile: **Sauerkraut, canned, solids and liquids**. Canned sauerkraut is heat-treated, so it is a nutrient reference only; live cultures need raw, refrigerated sauerkraut. Sodium varies with the brine.
-
-Source: [USDA FoodData Central 169279](https://fdc.nal.usda.gov/food-details/169279/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 10, 2026.
-
-Serving: 1 cup (USDA record), **142 g**.
+Canned sauerkraut is heat-treated; live cultures need raw, refrigerated sauerkraut. Sodium varies with the brine.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-## AIP assessment
+## AIP notes
 
-The [official elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) lists "kombucha, kvass, lacto-fermented fruits and vegetables, non-dairy kefir, sauerkraut" under Probiotic Foods in both the Core and Modified include lists, with the instruction to check additional ingredients. [Sarah Ballantyne's printables, p. 13](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=13) specify raw, unpasteurized sauerkraut.
+Raw, unpasteurized sauerkraut.

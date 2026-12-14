@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 protein_g_100g: 1.47
 fiber_g_100g: 3
 nutrition_energy_method: Supplementary USDA 169246; USDA reported energy; calculation method not specified
@@ -105,37 +104,6 @@ powder_retention: moderate
 
 ## Nutrients
 
-Reference profile: **Leeks, bulb and greens, root removed, raw**. Raw leek bulb and greens with root removed; edible-part differences need checking against the UK entry.
-
-Source: [USDA FoodData Central 2727584](https://fdc.nal.usda.gov/food-details/2727584/nutrients), Foundation; October 2026; record published 4/24/2025; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-169246], [^nutrient-gap-cofid-13-624].
-
-[^nutrient-gap-usda-169246]: [USDA 169246](https://fdc.nal.usda.gov/food-details/169246/nutrients), Leeks, (bulb and lower leaf-portion), raw.
-[^nutrient-gap-cofid-13-624]: [COFID 13-624](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Leeks, raw; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 13-624](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Leeks, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total sugars (g) | 3.15 | 3.8 | 0.65 | +20.6% | 0.5525 |
-| Iron (mg) | 0.761 | 0.42 | -0.341 | -44.8% | -0.2899 |
-| Magnesium (mg) | 15.7 | 7 | -8.7 | -55.4% | -7.395 |
-| Phosphorus (mg) | 34.6 | 23 | -11.6 | -33.5% | -9.86 |
-| Potassium (mg) | 319 | 230 | -89 | -27.9% | -75.65 |
-| Manganese (mg) | 0.124 | 0.2 | 0.076 | +61.3% | 0.0646 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 2727584 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 13-624 | Calcium D-pantothenate (mg) | 0.15 | 0.1275 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [USDA 169246](https://fdc.nal.usda.gov/food-details/169246/nutrients) (Leeks, (bulb and lower leaf-portion), raw); [COFID 13-624](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Leeks, raw; CoFID 2021).

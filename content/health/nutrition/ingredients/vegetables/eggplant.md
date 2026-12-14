@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 22.4
 protein_g_100g: 0.852
@@ -95,52 +94,9 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Eggplant, raw**. Raw eggplant flesh and skin. CoFID aubergine is a near-match with cultivar and maturity unverified.
-
-Source: [USDA 2685577](https://fdc.nal.usda.gov/food-details/2685577/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 4/18/2024.
-
-Serving: USDA reference amount, **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F003761], [^nutrient-gap-usda-169228], [^nutrient-gap-cofid-13-161].
-
-[^nutrient-gap-afcd-F003761]: [AFCD F003761](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Eggplant, unpeeled, fresh, raw; AFCD Release 3.
-[^nutrient-gap-usda-169228]: [USDA 169228](https://fdc.nal.usda.gov/food-details/169228/nutrients), Eggplant, raw.
-[^nutrient-gap-cofid-13-161]: [COFID 13-161](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Aubergine, raw; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 13-161](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Aubergine, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 0.12 | 0.4 | 0.28 | +233.3% | 0.238 |
-| Vitamin C (mg) | 0.8 | 4 | 3.2 | +400.0% | 2.72 |
-| Iron (mg) | 0 | 0.3 | 0.3 | Zero vs positive | 0.255 |
-| Phosphorus (mg) | 22.8 | 16 | -6.8 | -29.8% | -5.78 |
-| Sodium (mg) | 0.442 | 2 | 1.558 | +352.5% | 1.324 |
-| Zinc (mg) | 0.119 | 0.2 | 0.081 | +68.1% | 0.06885 |
-| Copper (mg) | 0.061 | 0.01 | -0.051 | -83.6% | -0.04335 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 13-161, calcium D-pantothenate (mg) | 0.08 | 0.068 |
-
-[AFCD Release 3 F003761](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Eggplant, unpeeled, fresh, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 0.12 | 0.2 | 0.08 | +66.67% | 0.068 |
-| Vitamin C (mg) | 0.8 | 2 | 1.2 | +150.00% | 1.02 |
-| Calcium (mg) | 11.1 | 16 | 4.9 | +44.14% | 4.165 |
-| Iron (mg) | 0 | 0.22 | 0.22 | Zero vs positive | 0.187 |
-| Sodium (mg) | 0.442 | 7 | 6.558 | +1483.71% | 5.5743 |
-| Manganese (mg) | 0.106 | 0.13 | 0.024 | +22.64% | 0.0204 |
-
-## Recorded AIP assessment
-
-Source placements: Eggplant (S4) in Nightshade Vegetables. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [AFCD F003761](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Eggplant, unpeeled, fresh, raw; AFCD Release 3); [USDA 169228](https://fdc.nal.usda.gov/food-details/169228/nutrients) (Eggplant, raw); [COFID 13-161](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Aubergine, raw; CoFID 2021).
 
 ## Fuhrman NIQ
 

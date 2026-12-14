@@ -18,7 +18,6 @@ nutrition_source: https://www.nowfoods.com/products/supplements/chlorella-organi
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 3
 nutrition_energy_method: "Rounded manufacturer label"
-nutrition_comparison_status: single-source
 energy_kcal_100g: 500.0
 protein_g_100g: 66.66666666666667
 fat_g_100g: 16.666666666666668
@@ -171,18 +170,15 @@ powder_price_per_100g_usd: 6.39
 powder_price_source: https://www.nutricost.com/products/nutricost-chlorella-powder
 ---
 
-## Consideration notes
+## My notes
 
-AIP compliance is uncertain (recorded as "N?").
-No source, serving size, or nutrition values were recorded.
+| Size | Calories | Protein | Fat | Carbs | Fiber | Sugar | Good source of | AIP |
+| ---- | -------- | ------- | --- | ----- | ----- | ----- | -------------- | --- |
+|      |          |         |     |       |       |       |                | N?  |
 
 ## Nutrients
 
-Reference product: **NOW organic broken-cell-wall chlorella powder**. Named reference product authorized by the user. The manufacturer does not identify the species in this page; it is not inferred from retailer descriptions. The <1-g carbohydrate qualifier is retained. Nutrients described only as not significant remain unquantified, not zero.
-
-Source: [NOW Foods](https://www.nowfoods.com/products/supplements/chlorella-organic-powder), UPC 733739026361; checked December 5, 2026.
-
-Serving mass: **3 g**, as declared in this reference. Label zeros and qualifiers are retained. Per-100-g values are calculated from rounded label amounts and are not an analytical assay; `Not reported` is not zero. Carbohydrate is shown as declared on the label without assuming a by-difference definition. The reference serving is not a recommendation to consume it.
+Reference product: NOW organic broken-cell-wall chlorella powder. The manufacturer doesn't name the species.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 

@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/169599/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 7
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 335
 protein_g_100g: 85.6
@@ -74,14 +73,10 @@ powder_form: "Sold as powder"
 
 ## Nutrients
 
-Reference profile: **Gelatins, dry powder, unsweetened**. Unsweetened dry gelatin powder; source animal unspecified. Flavored gelatin dessert mixes are separate profiles. Gelatin is not a complete protein: USDA reports 0 g tryptophan.
-
-Source: [USDA FoodData Central 169599](https://fdc.nal.usda.gov/food-details/169599/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 10, 2026.
-
-Serving: 1 envelope, 1 tbsp (USDA record), **7 g**.
+Gelatin is not a complete protein: USDA reports 0 g tryptophan.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-## AIP assessment
+## AIP notes
 
-Neither the [official elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) nor Sarah Ballantyne's food lists name gelatin. Autoimmune Wellness lists gelatin in its [AIP pantry guide](https://autoimmunewellness.com/stocking-the-aip-pantry/) and labels its [gelatin gummies](https://autoimmunewellness.com/lemon-raspberry-gelatin-gummies/) Core AIP and suitable for the Elimination Phase. Gelatin is made from animal collagen, and both current protocols include beef and pork. Protein is the animal-protein mapping also used for collagen peptides; no published group names gelatin.
+Neither AIP list names gelatin; Autoimmune Wellness stocks it in its [AIP pantry guide](https://autoimmunewellness.com/stocking-the-aip-pantry/) as Core AIP.

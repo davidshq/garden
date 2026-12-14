@@ -19,7 +19,6 @@ nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 27.9
 protein_g_100g: 0.961
 fat_g_100g: 0.228
@@ -106,52 +105,9 @@ raw_price_per_100g_usd: 0.234
 
 ## Nutrients
 
-Reference profile: **Cabbage, green, raw**. Raw green-cabbage reference; not red cabbage or fermented cabbage.
-
-Source: [USDA FoodData Central 2346407](https://fdc.nal.usda.gov/food-details/2346407/nutrients), Foundation; October 2026; record published 10/28/2022; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-169975], [^nutrient-gap-afcd-F002015], [^nutrient-gap-cofid-13-510].
-
-[^nutrient-gap-usda-169975]: [USDA 169975](https://fdc.nal.usda.gov/food-details/169975/nutrients), Cabbage, raw.
-[^nutrient-gap-afcd-F002015]: [AFCD F002015](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Cabbage, white, raw; AFCD Release 3.
-[^nutrient-gap-cofid-13-510]: [COFID 13-510](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Cabbage, green, raw; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 13-510](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Cabbage, green, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.961 | 2.4 | 1.439 | +149.7% | 1.223 |
-| Calcium (mg) | 41.8 | 56 | 14.2 | +34.0% | 12.07 |
-| Iron (mg) | 0.066 | 0.52 | 0.454 | +687.9% | 0.3859 |
-| Phosphorus (mg) | 26.9 | 37 | 10.1 | +37.5% | 8.585 |
-| Potassium (mg) | 207 | 288 | 81 | +39.1% | 68.85 |
-| Sodium (mg) | 16.1 | 7 | -9.1 | -56.5% | -7.735 |
-| Zinc (mg) | 0.211 | 0.3 | 0.089 | +42.2% | 0.07565 |
-| Copper (mg) | 0 | 0.04 | 0.04 | Zero vs positive | 0.034 |
-| Manganese (mg) | 0.248 | 0.18 | -0.068 | -27.4% | -0.0578 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 2346407 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 13-510 | Calcium D-pantothenate (mg) | 0.36 | 0.306 |
-
-[AFCD Release 3 F002015](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Cabbage, white, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.961 | 1.2 | 0.239 | +24.87% | 0.20315 |
-| Total fat (g) | 0.228 | 0 | -0.228 | -100.00% | -0.1938 |
-| Vitamin B6 (mg) | 0.138 | 0.1 | -0.038 | -27.54% | -0.0323 |
-| Iron (mg) | 0.066 | 0.33 | 0.264 | +400.00% | 0.2244 |
-| Phosphorus (mg) | 26.9 | 33 | 6.1 | +22.68% | 5.185 |
-| Copper (mg) | 0 | 0.017 | 0.017 | Zero vs positive | 0.01445 |
-| Manganese (mg) | 0.248 | 0.135 | -0.113 | -45.56% | -0.09605 |
+Gap-fill sources: [USDA 169975](https://fdc.nal.usda.gov/food-details/169975/nutrients) (Cabbage, raw); [AFCD F002015](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Cabbage, white, raw; AFCD Release 3); [COFID 13-510](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Cabbage, green, raw; CoFID 2021).
 
 ## Fuhrman NIQ
 

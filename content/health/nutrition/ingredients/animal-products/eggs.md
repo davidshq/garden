@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/173424/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 50
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 155
 protein_g_100g: 12.6
@@ -74,29 +73,11 @@ powder_price_per_100g_usd: 7.63
 powder_price_source: https://www.judeesfromscratch.com/products/dried-whole-egg-powder
 ---
 
-Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Eggs**.
-
 ## Nutrients
-
-Reference profile: **Egg, whole, cooked, hard-boiled**. Whole chicken egg, hard-boiled, no added fat or salt. Fried, scrambled and omelet eggs include added fat and are separate profiles.
-
-Source: [USDA FoodData Central 173424](https://fdc.nal.usda.gov/food-details/173424/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 9, 2026.
-
-Serving: 1 large egg (USDA record), **50 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-748967].
-
-[^nutrient-gap-usda-748967]: [USDA 748967](https://fdc.nal.usda.gov/food-details/748967/nutrients), Eggs, Grade A, Large, egg whole.
-
-## Recorded AIP assessment
-
-Listed as not AIP compliant in the Fuhrman table.
-
-The AIP food list records stage 2 for whites or whole eggs; excluded during elimination.
-
-Whole eggs or egg whites enter at stage 2 under both protocols. Eggs are excluded during both elimination phases.
+Gap-fill sources: [USDA 748967](https://fdc.nal.usda.gov/food-details/748967/nutrients) (Eggs, Grade A, Large, egg whole).
 
 ## Fuhrman NIQ
 

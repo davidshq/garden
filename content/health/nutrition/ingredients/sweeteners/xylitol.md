@@ -16,7 +16,6 @@ nutrition_source: https://www.nowfoods.com/products/natural-foods/xylitol
 nutrition_checked_on: 2026-12-05
 nutrition_serving_g: 8
 nutrition_energy_method: Rounded manufacturer label
-nutrition_comparison_status: single-source
 energy_kcal_100g: 250
 protein_g_100g: 0
 fat_g_100g: 0
@@ -173,14 +172,6 @@ powder_form: "Sold as granules"
 
 ## Nutrients
 
-Reference product: **NOW Real Food pure xylitol**. The label lists 8 g xylitol per 8-g serving. Its 20 rounded kcal scales to 250 kcal/100 g; FDA factor 2.4 kcal/g gives 19.2 kcal per serving or 240 kcal/100 g. These are distinct label-rounding and calculation bases, not conflicting chemical assays. Other unlisted nutrients remain unavailable.
-
-Source: [NOW Foods](https://www.nowfoods.com/products/natural-foods/xylitol), UPC 733739069832; checked December 5, 2026.
-
-Serving mass: **8 g**, as declared in this reference. Label zeros and qualifiers are retained. Per-100-g values are calculated from rounded label amounts and are not an analytical assay; `Not reported` is not zero. Carbohydrate is shown as declared on the label without assuming a by-difference definition. The reference serving is not a recommendation to consume it.
+Reference product: NOW Real Food pure xylitol, 8 g serving. FDA factor 2.4 kcal/g gives 240 kcal/100 g; the label's rounded 20 kcal implies 250.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-The recorded source-list assessment is preserved separately from the protocol review below. Brand ingredients and preparation can change its applicability.

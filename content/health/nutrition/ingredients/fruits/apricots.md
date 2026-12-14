@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2710815/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 43.5
 protein_g_100g: 0.961
 fiber_g_100g: 1.51
@@ -94,53 +93,9 @@ raw_price_per_100g_usd: 0.902
 
 ## Nutrients
 
-Reference profile: **Apricot, with skin, raw**. Raw apricot flesh and skin; stones excluded. Not dried or stewed apricots.
-
-Source: [USDA FoodData Central 2710815](https://fdc.nal.usda.gov/food-details/2710815/nutrients), Foundation; October 2026; record published 10/31/2024; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **140 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F000134], [^nutrient-gap-usda-171697].
-
-[^nutrient-gap-afcd-F000134]: [AFCD F000134](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Apricot, raw; AFCD Release 3.
-[^nutrient-gap-usda-171697]: [USDA 171697](https://fdc.nal.usda.gov/food-details/171697/nutrients), Apricots, raw.
-
-## Source comparisons
-
-[CoFID 2021 14-025](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Apricots, raw, flesh and skin. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 0.405 | 0.1 | -0.305 | -75.3% | -0.427 |
-| Vitamin C (mg) | 3.07 | 6 | 2.93 | +95.4% | 4.102 |
-| Calcium (mg) | 11.6 | 15 | 3.4 | +29.3% | 4.76 |
-| Iron (mg) | 0.163 | 0.5 | 0.337 | +206.7% | 0.4718 |
-| Magnesium (mg) | 8.88 | 11 | 2.12 | +23.9% | 2.968 |
-| Sodium (mg) | 0 | 2 | 2 | Zero vs positive | 2.8 |
-| Zinc (mg) | 0.148 | 0.1 | -0.048 | -32.4% | -0.0672 |
-| Manganese (mg) | 0.054 | 0.1 | 0.046 | +85.2% | 0.0644 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 14-025, calcium D-pantothenate (mg) | 0.24 | 0.336 |
-
-[AFCD Release 3 F000134](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Apricot, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.961 | 0.2 | -0.761 | -79.19% | -1.0654 |
-| Vitamin C (mg) | 3.07 | 2 | -1.07 | -34.85% | -1.498 |
-| Iron (mg) | 0.163 | 0.25 | 0.087 | +53.37% | 0.1218 |
-| Magnesium (mg) | 8.88 | 11 | 2.12 | +23.87% | 2.968 |
-| Sodium (mg) | 0 | 1 | 1 | Zero vs positive | 1.4 |
-| Copper (mg) | 0.056 | 0.074 | 0.018 | +32.14% | 0.0252 |
-| Manganese (mg) | 0.054 | 0.125 | 0.071 | +131.48% | 0.0994 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [AFCD F000134](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Apricot, raw; AFCD Release 3); [USDA 171697](https://fdc.nal.usda.gov/food-details/171697/nutrients) (Apricots, raw).
 
 ## Fuhrman NIQ
 

@@ -179,7 +179,7 @@ test("both Bases calculate serving values and honor explicit overrides", () => {
 })
 
 test("retired process properties and dated review sections are rejected", () => {
-  const clean = "---\ntitle: Apples\n---\n\n## Nutrients\n\n## Source comparisons\n"
+  const clean = "---\ntitle: Apples\n---\n\n## Nutrients\n\n## AIP notes\n"
   assert.doesNotThrow(() =>
     checkNoteHygiene(clean, { title: "Apples", nutrition_checked_on: "2026-12-05" }, "apples"),
   )
@@ -199,6 +199,21 @@ test("retired process properties and dated review sections are rejected", () => 
     () =>
       checkNoteHygiene(clean + "\n## Nutrition evidence review — December 5, 2026\n", {}, "apples"),
     /retired section/,
+  )
+  for (const heading of [
+    "Source comparisons",
+    "Recorded AIP assessment",
+    "Consideration notes",
+    "AIP source groups",
+  ]) {
+    assert.throws(
+      () => checkNoteHygiene(clean + `\n## ${heading}\n`, {}, "apples"),
+      /retired section/,
+    )
+  }
+  assert.throws(
+    () => checkNoteHygiene(clean, { nutrition_comparison_status: "unresolved" }, "apples"),
+    /retired property/,
   )
   assert.throws(
     () => checkNoteHygiene(clean + "\n## Second look — March 2027\n", {}, "apples"),

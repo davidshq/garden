@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/171314/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 13
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 900
 protein_g_100g: 0
@@ -96,20 +95,8 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Butter, Clarified butter (ghee)**. Clarified butter (ghee). Gaps are filled from anhydrous butter oil, the same milk fat with water and milk solids removed.
-
-Source: [USDA FoodData Central 171314](https://fdc.nal.usda.gov/food-details/171314/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 9, 2026.
-
-Serving: 1 tablespoon (USDA record), **13 g**.
+Gaps are filled from anhydrous butter oil.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-173412].
-
-[^nutrient-gap-usda-173412]: [USDA 173412](https://fdc.nal.usda.gov/food-details/173412/nutrients), Butter oil, anhydrous.
-
-## Recorded AIP assessment
-
-Listed at stage 1 in [[h-n-aip#Forbidden|the AIP food list]].
-
-The publisher includes ghee during Modified elimination and lists it at Core Stage 1.
+Gap-fill sources: [USDA 173412](https://fdc.nal.usda.gov/food-details/173412/nutrients) (Butter oil, anhydrous).

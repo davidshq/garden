@@ -20,8 +20,8 @@ Non-dairy kefir cultured from coconut milk or coconut water; distinct from dairy
 
 ## Nutrients
 
-A nutrient profile has not yet been added. USDA has no coconut-kefir record; its Branded Foods matches (December 2025) are coconut-flavored dairy kefirs, which are not this food. A named coconut-milk or coconut-water kefir label is needed.
+No profile yet: USDA has no coconut kefir record (its matches are coconut-flavored dairy kefir).
 
-## AIP assessment
+## AIP notes
 
-The [official elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) lists "kombucha, kvass, lacto-fermented fruits and vegetables, non-dairy kefir, sauerkraut" under Probiotic Foods in both the Core and Modified include lists, with the instruction to check additional ingredients. [Sarah Ballantyne's printables, p. 13](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=13) list coconut milk kefir and water kefir under Fermented Foods. Commercial products can add gums or flavorings that the elimination guide excludes.
+Commercial versions can add gums or flavorings excluded during elimination.

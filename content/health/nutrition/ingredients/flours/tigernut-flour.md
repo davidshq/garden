@@ -19,7 +19,6 @@ nutrition_dataset: USDA Branded Foods; December 2025
 nutrition_source: https://fdc.nal.usda.gov/food-details/2636345/nutrients
 nutrition_checked_on: 2026-12-10
 nutrition_serving_g: 15
-nutrition_comparison_status: single-source
 nutrition_energy_method: Rounded manufacturer label
 energy_kcal_100g: 467
 energy_kcal_serving: 70
@@ -157,14 +156,6 @@ Tigernut is a tuber (_Cyperus esculentus_), not a tree nut.
 
 ## Nutrients
 
-Reference product: **Pamela's Organic Tiger Nut Flour**. Single-ingredient label (organic tiger nut flour). USDA has no Foundation, SR Legacy or FNDDS record for tigernut or its flour.
-
-Source: [USDA FoodData Central 2636345](https://fdc.nal.usda.gov/food-details/2636345/nutrients), USDA Branded Foods (December 2025 release); UPC 093709355533; label modified June 13, 2023, published September 14, 2023; checked December 10, 2026.
-
-Serving: 1/8 cup, **15 g**, as declared on the label. Per-100-g values are USDA's conversion of rounded label amounts; serving values are recalculated from them. `Not reported` is not zero.
+Reference product: Pamela's Organic Tiger Nut Flour. USDA has no tigernut record.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## AIP assessment
-
-The [official elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) names tigernut under Roots, Tubers and Bulb Vegetables in both the Core and Modified include lists; [Sarah Ballantyne's printables, p. 13](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=13) list tiger nut with roots and tubers. Neither names the flour itself; this assessment covers single-ingredient flour.

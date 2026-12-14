@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2003602/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 31
 protein_g_100g: 2.2
@@ -95,25 +94,13 @@ A culinary mushroom with clustered growth resembling flowering leaves.
 
 ## Nutrients
 
-Reference profile: **Mushroom, maitake**. Fresh, uncooked mushroom as sampled for USDA Foundation Foods; UV-treated, dried and cooked forms are separate profiles.
-
-Source: [USDA FoodData Central 2003602](https://fdc.nal.usda.gov/food-details/2003602/nutrients), Foundation; October 2026; record published 10/28/2021; checked December 9, 2026.
-
-Serving: USDA reference amount (RACC, USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-169403].
-
-[^nutrient-gap-usda-169403]: [USDA 169403](https://fdc.nal.usda.gov/food-details/169403/nutrients), Mushrooms, maitake, raw.
+Gap-fill sources: [USDA 169403](https://fdc.nal.usda.gov/food-details/169403/nutrients) (Mushrooms, maitake, raw).
 
 ## Sources
 
-- [Mushrooms — The Nutrition Source, Harvard T.H. Chan School of Public Health](https://nutritionsource.hsph.harvard.edu/food-features/mushrooms/). Accessed December 6, 2026.
-
-## AIP assessment
-
-Both elimination lists include edible mushrooms. [Sarah Ballantyne’s edible fungi list](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=13) identifies this culinary variety. This assessment covers the plain edible mushroom.
+- [Mushrooms — The Nutrition Source, Harvard T.H. Chan School of Public Health](https://nutritionsource.hsph.harvard.edu/food-features/mushrooms/).
 
 ## Related notes
 

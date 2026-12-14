@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2515373/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 30
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 621
 protein_g_100g: 15
@@ -92,45 +91,11 @@ powder_form: "Sold as nut meal or flour; too oily to freeze-dry"
 
 ## Nutrients
 
-Reference profile: **Nuts, brazilnuts, raw**. Raw Brazil-nut kernels. Selenium varies across samples and origin; the mean is not a guarantee for an individual nut.
-
-Source: [USDA 2515373](https://fdc.nal.usda.gov/food-details/2515373/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 4/20/2023.
-
-Serving: USDA reference amount, **30 g**.
+Raw Brazil-nut kernels. Selenium varies across samples and origin; the mean is not a guarantee for an individual nut.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-14-871], [^nutrient-gap-afcd-F006087], [^nutrient-gap-usda-170569].
-
-[^nutrient-gap-cofid-14-871]: [COFID 14-871](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Brazil nuts, kernel only; CoFID 2021.
-[^nutrient-gap-afcd-F006087]: [AFCD F006087](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, brazil, raw or blanched, unsalted; AFCD Release 3.
-[^nutrient-gap-usda-170569]: [USDA 170569](https://fdc.nal.usda.gov/food-details/170569/nutrients), Nuts, brazilnuts, dried, unblanched.
-
-## Source comparisons
-
-[CoFID 2021 14-871](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Brazil nuts, kernel only. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Sodium (mg) | 0 | 3 | 3 | Zero vs positive | 0.9 |
-| Water (g) | 2.26 | 2.8 | 0.54 | +23.9% | 0.162 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 14-871, calcium D-pantothenate (mg) | 0.41 | 0.123 |
-
-[AFCD Release 3 F006087](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, brazil, raw or blanched, unsalted. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 5.98 | 8.5 | 2.52 | +42.14% | 0.756 |
-| Sodium (mg) | 0 | 2 | 2 | Zero vs positive | 0.6 |
-| Manganese (mg) | 1.26 | 0.84 | -0.42 | -33.33% | -0.126 |
-| Selenium (µg) | 280 | 1917 | 1637 | +584.64% | 491.1 |
-
-## Recorded AIP assessment
-
-Source placements: Brazil Nut (S2) in Nuts and Seeds. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [COFID 14-871](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Brazil nuts, kernel only; CoFID 2021); [AFCD F006087](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Nut, brazil, raw or blanched, unsalted; AFCD Release 3); [USDA 170569](https://fdc.nal.usda.gov/food-details/170569/nutrients) (Nuts, brazilnuts, dried, unblanched).
 
 ## Fuhrman NIQ
 

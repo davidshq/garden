@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2346392/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 30
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 643
 protein_g_100g: 15.7
@@ -89,46 +88,9 @@ powder_form: "Sold as nut meal or flour; too oily to freeze-dry"
 
 ## Nutrients
 
-Reference profile: **Nuts, pine nuts, raw**. Raw pine-nut kernels. Species/origin are not established across these records.
-
-Source: [USDA 2346392](https://fdc.nal.usda.gov/food-details/2346392/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 10/28/2022.
-
-Serving: USDA reference amount, **30 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-170591], [^nutrient-gap-afcd-F006112].
-
-[^nutrient-gap-usda-170591]: [USDA 170591](https://fdc.nal.usda.gov/food-details/170591/nutrients), Nuts, pine nuts, dried.
-[^nutrient-gap-afcd-F006112]: [AFCD F006112](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, pine, raw, unsalted; AFCD Release 3.
-
-## Source comparisons
-
-[CoFID 2021 14-839](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Pine nuts, kernel only. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Calcium (mg) | 8.74 | 11 | 2.26 | +25.9% | 0.678 |
-| Magnesium (mg) | 206 | 270 | 64 | +31.1% | 19.2 |
-| Phosphorus (mg) | 540 | 650 | 110 | +20.4% | 33 |
-| Sodium (mg) | 0 | 1 | 1 | Zero vs positive | 0.3 |
-| Manganese (mg) | 10.2 | 7.9 | -2.3 | -22.5% | -0.69 |
-| Water (g) | 1.92 | 2.7 | 0.78 | +40.6% | 0.234 |
-
-[AFCD Release 3 F006112](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, pine, raw, unsalted. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 3.94 | 5.1 | 1.16 | +29.44% | 0.348 |
-| Vitamin B6 (mg) | 0.255 | 0.02 | -0.235 | -92.16% | -0.0705 |
-| Calcium (mg) | 8.74 | 11 | 2.26 | +25.86% | 0.678 |
-| Iron (mg) | 5.36 | 4.1 | -1.26 | -23.51% | -0.378 |
-| Sodium (mg) | 0 | 3 | 3 | Zero vs positive | 0.9 |
-| Manganese (mg) | 10.2 | 6.9 | -3.3 | -32.35% | -0.99 |
-
-## Recorded AIP assessment
-
-Source placements: Pine nuts (S2) in Nuts and Seeds. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [USDA 170591](https://fdc.nal.usda.gov/food-details/170591/nutrients) (Nuts, pine nuts, dried); [AFCD F006112](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Nut, pine, raw, unsalted; AFCD Release 3).
 
 ## Fuhrman NIQ
 

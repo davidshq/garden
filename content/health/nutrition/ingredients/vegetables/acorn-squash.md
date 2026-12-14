@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 energy_kcal_100g: 42
 protein_g_100g: 1.25
 fiber_g_100g: 2.64
@@ -111,21 +110,9 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Squash, winter, acorn, raw**. Raw edible acorn-squash flesh; no suitable CoFID acorn-squash comparator was selected.
-
-Source: [USDA FoodData Central 2685571](https://fdc.nal.usda.gov/food-details/2685571/nutrients), Foundation; October 2026; record published 4/18/2024; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-168472].
-
-[^nutrient-gap-usda-168472]: [USDA 168472](https://fdc.nal.usda.gov/food-details/168472/nutrients), Squash, winter, acorn, raw.
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [USDA 168472](https://fdc.nal.usda.gov/food-details/168472/nutrients) (Squash, winter, acorn, raw).
 
 ## Fuhrman NIQ
 

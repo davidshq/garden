@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2003599/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 38.5
 protein_g_100g: 2.41
@@ -119,7 +118,7 @@ powder_form: Dried king trumpet powder, small shaker packs
 powder_retention: high
 ---
 
-A separate ingredient entry from [[health/nutrition/ingredients/mushrooms/oyster|oyster mushrooms]]. Species identification and a matching food-composition reference remain to be researched.
+A separate ingredient entry from [[health/nutrition/ingredients/mushrooms/oyster|oyster mushrooms]].
 
 ## Bioactives and other valuable components
 
@@ -127,17 +126,7 @@ A separate ingredient entry from [[health/nutrition/ingredients/mushrooms/oyster
 
 ## Nutrients
 
-Reference profile: **Mushroom, king oyster**. Fresh, uncooked mushroom as sampled for USDA Foundation Foods; UV-treated, dried and cooked forms are separate profiles.
-
-Source: [USDA FoodData Central 2003599](https://fdc.nal.usda.gov/food-details/2003599/nutrients), Foundation; October 2026; record published 10/28/2021; checked December 9, 2026.
-
-Serving: USDA reference amount (RACC, USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## AIP assessment
-
-Both elimination lists include edible mushrooms. [Sarah Ballantyne’s edible fungi list](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=13) identifies this culinary variety. This assessment covers the plain edible mushroom.
 
 ## Related notes
 

@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2346412/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 77.2
 protein_g_100g: 0.914
 fat_g_100g: 0.164
@@ -101,39 +100,9 @@ raw_price_per_100g_usd: 0.516
 
 ## Nutrients
 
-Reference profile: **Grapes, red, seedless, raw**. Raw red seedless grapes with skin are the reference form. This does not describe green or seeded grapes; UK red grapes are a near-match with cultivar and seed status unverified.
-
-Source: [USDA FoodData Central 2346412](https://fdc.nal.usda.gov/food-details/2346412/nutrients), Foundation; October 2026; record published 10/28/2022; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **140 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-174683].
-
-[^nutrient-gap-usda-174683]: [USDA 174683](https://fdc.nal.usda.gov/food-details/174683/nutrients), Grapes, red or green (European type, such as Thompson seedless), raw.
-
-## Source comparisons
-
-[CoFID 2021 14-323](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Grapes, red. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.914 | 0.6 | -0.314 | -34.4% | -0.4396 |
-| Total fat (g) | 0.164 | 0.1 | -0.064 | -39.0% | -0.0896 |
-| Iron (mg) | 0.162 | 0.24 | 0.078 | +48.1% | 0.1092 |
-| Phosphorus (mg) | 24.9 | 18 | -6.9 | -27.7% | -9.66 |
-| Sodium (mg) | 7 | 1 | -6 | -85.7% | -8.4 |
-| Copper (mg) | 0.081 | 0.1 | 0.019 | +23.5% | 0.0266 |
-| Manganese (mg) | 0.098 | 0.06 | -0.038 | -38.8% | -0.0532 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 14-323, calcium D-pantothenate (mg) | 0.12 | 0.168 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [USDA 174683](https://fdc.nal.usda.gov/food-details/174683/nutrients) (Grapes, red or green (European type, such as Thompson seedless), raw).
 
 ## Fuhrman NIQ
 

@@ -19,7 +19,6 @@ nutrition_dataset: USDA Branded Foods; December 2025
 nutrition_source: https://fdc.nal.usda.gov/food-details/2116467/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 113
-nutrition_comparison_status: single-source
 nutrition_energy_method: Rounded manufacturer label
 energy_kcal_100g: 22
 energy_kcal_serving: 25
@@ -170,14 +169,10 @@ Salt-brine fermented beet drink; see [[health/nutrition/ingredients/vegetables/b
 
 ## Nutrients
 
-Reference product: **Oregon Brineworks Beet Kvass**. Ingredients: filtered water, organic red beets, Himalayan pink salt, organic caraway seeds, organic rosemary. USDA has no generic kvass record. The label is sparse, and sodium is high (504 mg per 100 g).
-
-Source: [USDA FoodData Central 2116467](https://fdc.nal.usda.gov/food-details/2116467/nutrients), USDA Branded Foods (December 2025 release); UPC 855453005108; label modified June 27, 2021, published October 28, 2021; checked December 10, 2026.
-
-Serving: 4 oz, **113 g**, as declared on the label. Per-100-g values are USDA's conversion of rounded label amounts; serving values are recalculated from them. `Not reported` is not zero.
+Reference product: Oregon Brineworks Beet Kvass (water, beets, pink salt, caraway, rosemary). High sodium: 504 mg per 100 g.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-## AIP assessment
+## AIP notes
 
-The [official elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) lists "kombucha, kvass, lacto-fermented fruits and vegetables, non-dairy kefir, sauerkraut" under Probiotic Foods in both the Core and Modified include lists, with the instruction to check additional ingredients. [Sarah Ballantyne's printables, p. 13](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=13) list beet and other vegetable kvasses under Fermented Foods. This assessment covers beet kvass made with only beets, salt and water. The reference product's caraway is a seed spice excluded in Core but not in Modified.
+The Oregon Brineworks kvass contains caraway, a seed spice excluded in Core but not Modified.

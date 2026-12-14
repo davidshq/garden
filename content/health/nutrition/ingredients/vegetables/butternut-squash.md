@@ -19,7 +19,6 @@ nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 41.7
 protein_g_100g: 1.15
 fiber_g_100g: 1.96
@@ -103,50 +102,9 @@ raw_price_per_100g_usd: 0.392
 
 ## Nutrients
 
-Reference profile: **Squash, winter, butternut, raw**. Raw edible butternut flesh; not baked squash or a blended recipe volume.
-
-Source: [USDA FoodData Central 2685570](https://fdc.nal.usda.gov/food-details/2685570/nutrients), Foundation; October 2026; record published 4/18/2024; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-169295], [^nutrient-gap-afcd-F007535].
-
-[^nutrient-gap-usda-169295]: [USDA 169295](https://fdc.nal.usda.gov/food-details/169295/nutrients), Squash, winter, butternut, raw.
-[^nutrient-gap-afcd-F007535]: [AFCD F007535](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Pumpkin, butternut, peeled, fresh, raw; AFCD Release 3.
-
-## Source comparisons
-
-[CoFID 2021 13-355](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Squash, butternut, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 0.168 | 0.1 | -0.068 | -40.5% | -0.0578 |
-| Vitamin C (mg) | 7.6 | 21 | 13.4 | +176.3% | 11.39 |
-| Calcium (mg) | 21.7 | 48 | 26.3 | +121.2% | 22.36 |
-| Iron (mg) | 0.213 | 0.7 | 0.487 | +228.6% | 0.4139 |
-| Magnesium (mg) | 15 | 34 | 19 | +126.7% | 16.15 |
-| Phosphorus (mg) | 26.5 | 33 | 6.5 | +24.5% | 5.525 |
-| Sodium (mg) | 0 | 4 | 4 | Zero vs positive | 3.4 |
-| Zinc (mg) | 0.193 | 0.1 | -0.093 | -48.2% | -0.07905 |
-| Manganese (mg) | 0.075 | 0.1 | 0.025 | +33.3% | 0.02125 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 2685570 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 13-355 | Calcium D-pantothenate (mg) | 0.4 | 0.34 |
-
-[AFCD Release 3 F007535](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Pumpkin, butternut, peeled, fresh, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 1.15 | 2.1 | 0.95 | +82.61% | 0.8075 |
-| Total fat (g) | 0.168 | 0.6 | 0.432 | +257.14% | 0.3672 |
-| Iron (mg) | 0.213 | 0.32 | 0.107 | +50.23% | 0.09095 |
-| Phosphorus (mg) | 26.5 | 52 | 25.5 | +96.23% | 21.675 |
-| Sodium (mg) | 0 | 1 | 1 | Zero vs positive | 0.85 |
-| Manganese (mg) | 0.075 | 0.13 | 0.055 | +73.33% | 0.04675 |
+Gap-fill sources: [USDA 169295](https://fdc.nal.usda.gov/food-details/169295/nutrients) (Squash, winter, butternut, raw); [AFCD F007535](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Pumpkin, butternut, peeled, fresh, raw; AFCD Release 3).
 
 ## Fuhrman NIQ
 

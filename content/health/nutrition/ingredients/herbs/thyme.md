@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/173470/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 0.8
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 energy_kcal_100g: 101
 protein_g_100g: 5.56
 fiber_g_100g: 14
@@ -87,55 +86,6 @@ powder_form: "Sold dried; ground or flaked"
 
 ## Nutrients
 
-Reference profile: **Thyme, fresh**. Fresh thyme leaves; not dried ground thyme.
-
-Source: [USDA FoodData Central 173470](https://fdc.nal.usda.gov/food-details/173470/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1 tsp (USDA record), **0.8 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-13-893], [^nutrient-gap-afcd-F010466].
-
-[^nutrient-gap-cofid-13-893]: [COFID 13-893](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Thyme, fresh; CoFID 2021.
-[^nutrient-gap-afcd-F010466]: [AFCD F010466](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Thyme, fresh, raw; AFCD Release 3.
-
-## Source comparisons
-
-[CoFID 2021 13-893](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Thyme, fresh. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 5.56 | 3 | -2.56 | -46.0% | -0.02048 |
-| Total fat (g) | 1.68 | 2.5 | 0.82 | +48.8% | 0.00656 |
-| Saturated fat (g) | 0.467 | 1.2 | 0.733 | +157.0% | 0.005864 |
-| Monounsaturated fat (g) | 0.081 | 0.2 | 0.119 | +146.9% | 0.000952 |
-| Vitamin C (mg) | 160 | 17 | -143 | -89.4% | -1.144 |
-| Thiamin/B1 (mg) | 0.048 | 0.16 | 0.112 | +233.3% | 0.000896 |
-| Riboflavin/B2 (mg) | 0.471 | 0.13 | -0.341 | -72.4% | -0.002728 |
-| Vitamin B6 (mg) | 0.348 | 0.18 | -0.168 | -48.3% | -0.001344 |
-| Calcium (mg) | 405 | 630 | 225 | +55.6% | 1.8 |
-| Magnesium (mg) | 160 | 73 | -87 | -54.4% | -0.696 |
-| Phosphorus (mg) | 106 | 67 | -39 | -36.8% | -0.312 |
-| Potassium (mg) | 609 | 270 | -339 | -55.7% | -2.712 |
-| Sodium (mg) | 9 | 18 | 9 | +100.0% | 0.072 |
-| Manganese (mg) | 1.72 | 2.62 | 0.9 | +52.3% | 0.0072 |
-
-[AFCD Release 3 F010466](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Thyme, fresh, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Saturated fat (g) | 0.467 | 0 | -0.467 | -100.00% | -0.003736 |
-| Monounsaturated fat (g) | 0.081 | 0 | -0.081 | -100.00% | -0.000648 |
-| Polyunsaturated fat (g) | 0.532 | 0 | -0.532 | -100.00% | -0.004256 |
-| Pantothenic acid/B5 (mg) | 0.409 | 0.3 | -0.109 | -26.65% | -0.000872 |
-| Calcium (mg) | 405 | 120 | -285 | -70.37% | -2.28 |
-| Iron (mg) | 17.4 | 3.9 | -13.5 | -77.59% | -0.108 |
-| Magnesium (mg) | 160 | 43 | -117 | -73.12% | -0.936 |
-| Sodium (mg) | 9 | 150 | 141 | +1566.67% | 1.128 |
-| Zinc (mg) | 1.81 | 0.91 | -0.9 | -49.72% | -0.0072 |
-| Manganese (mg) | 1.72 | 0.9 | -0.82 | -47.67% | -0.00656 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [COFID 13-893](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Thyme, fresh; CoFID 2021); [AFCD F010466](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Thyme, fresh, raw; AFCD Release 3).

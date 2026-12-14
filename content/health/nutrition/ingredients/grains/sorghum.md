@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 45
 nutrition_serving_override_g: 45
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 341
 protein_g_100g: 10.1
@@ -101,31 +100,6 @@ powder_form: "Sold as whole-grain flour"
 
 ## Nutrients
 
-Reference profile: **Sorghum, whole grain, white, dry, raw**. Dry whole-grain white sorghum, not pearled grain or flour.
-
-Source: [USDA 2710842](https://fdc.nal.usda.gov/food-details/2710842/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 10/31/2024.
-
-Serving: USDA reference amount, **45 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F008474].
-
-[^nutrient-gap-afcd-F008474]: [AFCD F008474](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Sorghum, grain, uncooked; AFCD Release 3.
-
-## Source comparisons
-
-[AFCD Release 3 F008474](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Sorghum, grain, uncooked. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Niacin/B3 (mg) | 6.1 | 4.05 | -2.05 | -33.61% | -0.9225 |
-| Vitamin B6 (mg) | 0.191 | 0.1 | -0.091 | -47.64% | -0.04095 |
-| Calcium (mg) | 14.9 | 10 | -4.9 | -32.89% | -2.205 |
-| Iron (mg) | 3.9 | 2.25 | -1.65 | -42.31% | -0.7425 |
-| Sodium (mg) | 0.329 | 1 | 0.671 | +203.95% | 0.30195 |
-| Zinc (mg) | 1.77 | 1.35 | -0.42 | -23.73% | -0.189 |
-
-## Recorded AIP assessment
-
-Source placements: Sorghum (S4) in Grains and Pseudo-Grains. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [AFCD F008474](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Sorghum, grain, uncooked; AFCD Release 3).

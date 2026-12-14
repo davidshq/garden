@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2710816/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 32.9
 protein_g_100g: 0.531
@@ -93,37 +92,9 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Melons, honeydew, raw**. Raw honeydew flesh is a named representative, not a profile for all melons. Cantaloupe and watermelon remain separate notes.
-
-Source: [USDA 2710816](https://fdc.nal.usda.gov/food-details/2710816/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 10/31/2024.
-
-Serving: USDA reference amount, **140 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-169911], [^nutrient-gap-afcd-F005515].
-
-[^nutrient-gap-usda-169911]: [USDA 169911](https://fdc.nal.usda.gov/food-details/169911/nutrients), Melons, honeydew, raw.
-[^nutrient-gap-afcd-F005515]: [AFCD F005515](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Melon, honey dew, peeled, raw; AFCD Release 3.
-
-## Source comparisons
-
-[AFCD Release 3 F005515](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Melon, honey dew, peeled, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.531 | 0.4 | -0.131 | -24.67% | -0.1834 |
-| Total fat (g) | 0.216 | 0 | -0.216 | -100.00% | -0.3024 |
-| Vitamin C (mg) | 15.7 | 11 | -4.7 | -29.94% | -6.58 |
-| Calcium (mg) | 6.58 | 10 | 3.42 | +51.98% | 4.788 |
-| Iron (mg) | 0 | 0.72 | 0.72 | Zero vs positive | 1.008 |
-| Magnesium (mg) | 9.5 | 12 | 2.5 | +26.32% | 3.5 |
-| Potassium (mg) | 209 | 160 | -49 | -23.44% | -68.6 |
-| Copper (mg) | 0.009 | 0.025 | 0.016 | +177.78% | 0.0224 |
-
-## Recorded AIP assessment
-
-Source placements: Melon in Fruits. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [USDA 169911](https://fdc.nal.usda.gov/food-details/169911/nutrients) (Melons, honeydew, raw); [AFCD F005515](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Melon, honey dew, peeled, raw; AFCD Release 3).
 
 ## Fuhrman NIQ
 

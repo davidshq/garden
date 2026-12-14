@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2758977/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 100
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 fiber_g_100g: 0.652
 nutrition_energy_method: Supplementary USDA 173033; USDA reported energy; calculation method not specified
 aip_reviewed_on: 2026-12-05
@@ -101,41 +100,9 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Grapefruit, raw**. Raw edible grapefruit flesh. UK averaged grapefruit may differ by flesh color and cultivar; not grapefruit juice.
-
-Source: [USDA FoodData Central 2758977](https://fdc.nal.usda.gov/food-details/2758977/nutrients), Foundation; October 2026; record published 4/30/2026; checked December 5, 2026.
-
-Serving: weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference), **100 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-14-384], [^nutrient-gap-usda-173033].
-
-[^nutrient-gap-cofid-14-384]: [COFID 14-384](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Grapefruit, flesh only, raw; CoFID 2021.
-[^nutrient-gap-usda-173033]: [USDA 173033](https://fdc.nal.usda.gov/food-details/173033/nutrients), Grapefruit, raw, pink and red and white, all areas.
-
-## Source comparisons
-
-[CoFID 2021 14-384](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Grapefruit, flesh only, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 0.652 | 0.9 | 0.248 | +38.0% | 0.248 |
-| Riboflavin/B2 (mg) | 0.1 | 0.02 | -0.08 | -80.0% | -0.08 |
-| Vitamin B6 (mg) | 0.06 | 0.02 | -0.04 | -66.7% | -0.04 |
-| Iron (mg) | 0 | 0.09 | 0.09 | Zero vs positive | 0.09 |
-| Sodium (mg) | 0 | 0.78 | 0.78 | Zero vs positive | 0.78 |
-| Zinc (mg) | 0.029 | 0.05 | 0.021 | +72.4% | 0.021 |
-| Copper (mg) | 0.026 | 0.04 | 0.014 | +53.8% | 0.014 |
-| Manganese (mg) | 0.016 | 0.03 | 0.014 | +87.5% | 0.014 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 14-384, calcium D-pantothenate (mg) | 0.31 | 0.31 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [COFID 14-384](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Grapefruit, flesh only, raw; CoFID 2021); [USDA 173033](https://fdc.nal.usda.gov/food-details/173033/nutrients) (Grapefruit, raw, pink and red and white, all areas).
 
 ## Fuhrman NIQ
 

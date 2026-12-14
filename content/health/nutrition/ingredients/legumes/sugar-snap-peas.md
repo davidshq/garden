@@ -16,7 +16,6 @@ nutrition_source: https://www.gov.uk/government/publications/composition-of-food
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 100
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: CoFID calculation
 energy_kcal_100g: 34
 protein_g_100g: 3.4
@@ -129,17 +128,7 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Peas, sugar-snap, raw**. Raw sugar-snap peas, edible pods and seeds, using the exact UK record. Do not substitute shelled green peas or a generic podded-pea profile.
-
-Source: [CoFID 13-143](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), CoFID 2021; checked December 5, 2026. Listed provenance: LGC, Fruit and vegetables, 1989-1990. Scope: Whole pods, ends trimmed; 4 samples.
-
-Serving: weighed reference portion (chosen for comparison), **100 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-Source placements: Peas / Sugar Snap (S1) in Legumes. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
 
 ## Fuhrman NIQ
 

@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2758989/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 32
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 639
 protein_g_100g: 25.6
@@ -95,31 +94,13 @@ powder_availability: processed-only
 powder_form: "Powdered peanut butter is defatted"
 ---
 
-Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Peanut butter**.
-
 ## Nutrients
 
-Reference profile: **Peanut butter, Creamy**. Creamy peanut butter as commonly sold in the US; salt, sugar and added oils vary by brand. Natural peanuts-only butter is lower in sodium and sugar. See [[health/nutrition/ingredients/legumes/peanut|peanuts]].
-
-Source: [USDA FoodData Central 2758989](https://fdc.nal.usda.gov/food-details/2758989/nutrients), Foundation; October 2026; record published 4/30/2026; checked December 9, 2026.
-
-Serving: 2 tablespoons, FDA reference amount, **32 g**.
+Salt, sugar and added oils vary by brand; peanuts-only butter is lower in sodium and sugar.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-174265], [^nutrient-gap-usda-2262072], [^iodine-us-r4-38].
-
-[^iodine-us-r4-38]: [USDA, FDA and ODS-NIH iodine database, Release 4 Excel data](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip), DB 38: Peanut butter, smooth/creamy.
-
-[^nutrient-gap-usda-174265]: [USDA 174265](https://fdc.nal.usda.gov/food-details/174265/nutrients), Peanut butter, chunk style, with salt.
-
-[^nutrient-gap-usda-2262072]: [USDA 2262072](https://fdc.nal.usda.gov/food-details/2262072/nutrients), Peanut butter, creamy.
-
-## Recorded AIP assessment
-
-Listed as not AIP compliant in the Fuhrman table.
-
-The Modified elimination list excludes peanuts and their products, which covers peanut butter. No Modified reintroduction stage is assigned.
+Gap-fill sources: [USDA 174265](https://fdc.nal.usda.gov/food-details/174265/nutrients) (Peanut butter, chunk style, with salt); [USDA 2262072](https://fdc.nal.usda.gov/food-details/2262072/nutrients) (Peanut butter, creamy); [USDA/FDA/ODS-NIH iodine database Release 4, DB 38](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip) (Peanut butter, smooth/creamy).
 
 ## Fuhrman NIQ
 

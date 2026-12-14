@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 1.7
 nutrition_serving_override_g: 1.7
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 energy_kcal_100g: 131
 protein_g_100g: 3.31
 fiber_g_100g: 14.1
@@ -89,40 +88,6 @@ powder_form: "Sold dried; ground or flaked"
 
 ## Nutrients
 
-Reference profile: **Rosemary, fresh**. Fresh rosemary leaves; not dried rosemary or an extract.
-
-Source: [USDA FoodData Central 173473](https://fdc.nal.usda.gov/food-details/173473/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1 tbsp (USDA record), **1.7 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F007716], [^nutrient-gap-cofid-13-892].
-
-[^nutrient-gap-afcd-F007716]: [AFCD F007716](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Rosemary, fresh, raw; AFCD Release 3.
-[^nutrient-gap-cofid-13-892]: [COFID 13-892](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Rosemary, fresh; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 13-892](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Rosemary, fresh. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 3.31 | 1.4 | -1.91 | -57.7% | -0.03247 |
-| Total fat (g) | 5.86 | 4.4 | -1.46 | -24.9% | -0.02482 |
-| Saturated fat (g) | 2.84 | 2.15 | -0.69 | -24.3% | -0.01173 |
-| Monounsaturated fat (g) | 1.16 | 0.88 | -0.28 | -24.1% | -0.00476 |
-| Polyunsaturated fat (g) | 0.901 | 0.68 | -0.221 | -24.5% | -0.003757 |
-| Thiamin/B1 (mg) | 0.036 | 0.1 | 0.064 | +177.8% | 0.001088 |
-| Niacin/B3 (mg) | 0.912 | 0.3 | -0.612 | -67.1% | -0.0104 |
-| Vitamin B6 (mg) | 0.336 | 0.51 | 0.174 | +51.8% | 0.002958 |
-| Iron (mg) | 6.65 | 8.5 | 1.85 | +27.8% | 0.03145 |
-| Magnesium (mg) | 91 | 64 | -27 | -29.7% | -0.459 |
-| Phosphorus (mg) | 66 | 20 | -46 | -69.7% | -0.782 |
-| Potassium (mg) | 668 | 280 | -388 | -58.1% | -6.596 |
-| Sodium (mg) | 26 | 15 | -11 | -42.3% | -0.187 |
-| Manganese (mg) | 0.96 | 0.54 | -0.42 | -43.7% | -0.00714 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [AFCD F007716](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Rosemary, fresh, raw; AFCD Release 3); [COFID 13-892](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Rosemary, fresh; CoFID 2021).

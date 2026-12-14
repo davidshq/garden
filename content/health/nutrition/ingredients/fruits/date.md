@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/168191/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 24
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 277
 protein_g_100g: 1.81
@@ -87,38 +86,6 @@ powder_retention: high
 
 ## Nutrients
 
-Reference profile: **Dates, medjool**. Medjool dates are the selected reference variety, edible flesh without pits. The generic source name does not establish cultivar or fresh/dried state; CoFID raw/dried mixed dates are not assumed equivalent.
-
-Source: [USDA 168191](https://fdc.nal.usda.gov/food-details/168191/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 date, pitted, **24 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-171726].
-
-[^nutrient-gap-usda-171726]: [USDA 171726](https://fdc.nal.usda.gov/food-details/171726/nutrients), Dates, deglet noor.
-
-## Source comparisons
-
-[AFCD Release 3 F003496](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Date, dried. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 6.7 | 9.7 | 3 | +44.78% | 0.72 |
-| Total fat (g) | 0.15 | 0.2 | 0.05 | +33.33% | 0.012 |
-| Vitamin C (mg) | 0 | 5 | 5 | Zero vs positive | 1.2 |
-| Thiamin/B1 (mg) | 0.05 | 0 | -0.05 | -100.00% | -0.012 |
-| Riboflavin/B2 (mg) | 0.06 | 0.1 | 0.04 | +66.67% | 0.0096 |
-| Vitamin B6 (mg) | 0.249 | 0.16 | -0.089 | -35.74% | -0.02136 |
-| Calcium (mg) | 64 | 47 | -17 | -26.56% | -4.08 |
-| Iron (mg) | 0.9 | 2.6 | 1.7 | +188.89% | 0.408 |
-| Sodium (mg) | 1 | 14 | 13 | +1300.00% | 3.12 |
-| Zinc (mg) | 0.44 | 0.6 | 0.16 | +36.36% | 0.0384 |
-| Copper (mg) | 0.362 | 0.19 | -0.172 | -47.51% | -0.04128 |
-| Manganese (mg) | 0.296 | 0.47 | 0.174 | +58.78% | 0.04176 |
-| Water (g) | 21.3 | 16 | -5.3 | -24.88% | -1.272 |
-
-## Recorded AIP assessment
-
-Source placements: Date in Fruits. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [USDA 171726](https://fdc.nal.usda.gov/food-details/171726/nutrients) (Dates, deglet noor).

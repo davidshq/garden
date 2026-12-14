@@ -19,7 +19,6 @@ nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 16
 protein_g_100g: 0.984
 fiber_g_100g: 0.752
@@ -96,49 +95,9 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Squash, summer, green, zucchini, includes skin, raw**. Raw green zucchini with skin; not yellow squash or cooked/drained zucchini.
-
-Source: [USDA FoodData Central 2685568](https://fdc.nal.usda.gov/food-details/2685568/nutrients), Foundation; October 2026; record published 4/18/2024; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-13-627], [^nutrient-gap-afcd-F009775], [^nutrient-gap-usda-169291].
-
-[^nutrient-gap-cofid-13-627]: [COFID 13-627](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Courgette, raw; CoFID 2021.
-[^nutrient-gap-afcd-F009775]: [AFCD F009775](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Zucchini, green skin, fresh, unpeeled, raw; AFCD Release 3.
-[^nutrient-gap-usda-169291]: [USDA 169291](https://fdc.nal.usda.gov/food-details/169291/nutrients), Squash, summer, zucchini, includes skin, raw.
-
-## Source comparisons
-
-[CoFID 2021 13-627](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Courgette, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.984 | 1.3 | 0.316 | +32.1% | 0.2686 |
-| Dietary fiber (g) | 0.752 | 0.5 | -0.252 | -33.5% | -0.2142 |
-| Vitamin C (mg) | 15 | 5 | -10 | -66.7% | -8.5 |
-| Calcium (mg) | 20.8 | 27 | 6.2 | +29.8% | 5.27 |
-| Iron (mg) | 0.194 | 0.42 | 0.226 | +116.5% | 0.1921 |
-| Magnesium (mg) | 15.3 | 24 | 8.7 | +56.9% | 7.395 |
-| Phosphorus (mg) | 32.9 | 40 | 7.1 | +21.6% | 6.035 |
-| Potassium (mg) | 226 | 341 | 115 | +50.9% | 97.75 |
-| Copper (mg) | 0.064 | 0.08 | 0.016 | +25.0% | 0.0136 |
-| Manganese (mg) | 0.149 | 0.1 | -0.049 | -32.9% | -0.04165 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 2685568 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 13-627 | Calcium D-pantothenate (mg) | 0.18 | 0.153 |
-
-[AFCD Release 3 F009775](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Zucchini, green skin, fresh, unpeeled, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 0.752 | 1 | 0.248 | +32.98% | 0.2108 |
-| Iron (mg) | 0.194 | 0.43 | 0.236 | +121.65% | 0.2006 |
-| Zinc (mg) | 0.26 | 0.32 | 0.06 | +23.08% | 0.051 |
+Gap-fill sources: [COFID 13-627](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Courgette, raw; CoFID 2021); [AFCD F009775](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Zucchini, green skin, fresh, unpeeled, raw; AFCD Release 3); [USDA 169291](https://fdc.nal.usda.gov/food-details/169291/nutrients) (Squash, summer, zucchini, includes skin, raw).
 
 ## Fuhrman NIQ
 

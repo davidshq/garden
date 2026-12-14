@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/171715/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 70
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 31
 protein_g_100g: 1.04
 fiber_g_100g: 2.8
@@ -76,33 +75,4 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Carambola, (starfruit), raw**. Raw edible carambola (star fruit); not juice or a sweetened preparation.
-
-Source: [USDA FoodData Central 171715](https://fdc.nal.usda.gov/food-details/171715/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1  small (3-1/8" long) (USDA record), **70 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons
-
-[CoFID 2021 14-059](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Star fruit. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 1.04 | 0.5 | -0.54 | -51.9% | -0.378 |
-| Total sugars (g) | 3.98 | 7.1 | 3.12 | +78.4% | 2.184 |
-| Saturated fat (g) | 0.019 | 0.1 | 0.081 | +426.3% | 0.0567 |
-| Monounsaturated fat (g) | 0.03 | 0.1 | 0.07 | +233.3% | 0.049 |
-| Polyunsaturated fat (g) | 0.184 | 0.1 | -0.084 | -45.7% | -0.0588 |
-| Thiamin/B1 (mg) | 0.014 | 0.03 | 0.016 | +114.3% | 0.0112 |
-| Riboflavin/B2 (mg) | 0.016 | 0.03 | 0.014 | +87.5% | 0.0098 |
-| Calcium (mg) | 3 | 5 | 2 | +66.7% | 1.4 |
-| Iron (mg) | 0.08 | 0.6 | 0.52 | +650.0% | 0.364 |
-| Magnesium (mg) | 10 | 6 | -4 | -40.0% | -2.8 |
-| Phosphorus (mg) | 12 | 15 | 3 | +25.0% | 2.1 |
-| Manganese (mg) | 0.037 | 0.1 | 0.063 | +170.3% | 0.0441 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.

@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2747659/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 100
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 87.1
 protein_g_100g: 1.27
 fiber_g_100g: 5.35
@@ -93,54 +92,9 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Parsnips, raw**. Raw parsnip reference; not cooked parsnip or an added-water blend.
-
-Source: [USDA FoodData Central 2747659](https://fdc.nal.usda.gov/food-details/2747659/nutrients), Foundation; October 2026; record published 12/18/2025; checked December 5, 2026.
-
-Serving: weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference), **100 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F006328], [^nutrient-gap-usda-170417].
-
-[^nutrient-gap-afcd-F006328]: [AFCD F006328](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Parsnip, peeled, fresh, raw; AFCD Release 3.
-[^nutrient-gap-usda-170417]: [USDA 170417](https://fdc.nal.usda.gov/food-details/170417/nutrients), Parsnips, raw.
-
-## Source comparisons
-
-[CoFID 2021 13-312](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Parsnip, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 1.27 | 1.8 | 0.53 | +41.7% | 0.53 |
-| Total sugars (g) | 10.5 | 5.7 | -4.8 | -45.7% | -4.8 |
-| Total fat (g) | 0.538 | 1.1 | 0.562 | +104.5% | 0.562 |
-| Vitamin C (mg) | 11.8 | 17 | 5.2 | +44.1% | 5.2 |
-| Sodium (mg) | 0.491 | 10 | 9.509 | +1936.7% | 9.509 |
-| Copper (mg) | 0.116 | 0.05 | -0.066 | -56.9% | -0.066 |
-| Manganese (mg) | 0.239 | 0.5 | 0.261 | +109.2% | 0.261 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 2747659 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 13-312 | Calcium D-pantothenate (mg) | 0.5 | 0.5 |
-
-[AFCD Release 3 F006328](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Parsnip, peeled, fresh, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 1.27 | 1.6 | 0.33 | +25.98% | 0.33 |
-| Dietary fiber (g) | 5.35 | 4.1 | -1.25 | -23.36% | -1.25 |
-| Total sugars (g) | 10.5 | 5.6 | -4.9 | -46.67% | -4.9 |
-| Total fat (g) | 0.538 | 0.4 | -0.138 | -25.65% | -0.138 |
-| Iron (mg) | 0.505 | 0.28 | -0.225 | -44.55% | -0.225 |
-| Sodium (mg) | 0.491 | 17 | 16.509 | +3362.32% | 16.509 |
-| Copper (mg) | 0.116 | 0.074 | -0.042 | -36.21% | -0.042 |
-| Manganese (mg) | 0.239 | 0.15 | -0.089 | -37.24% | -0.089 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [AFCD F006328](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Parsnip, peeled, fresh, raw; AFCD Release 3); [USDA 170417](https://fdc.nal.usda.gov/food-details/170417/nutrients) (Parsnips, raw).
 
 ## Fuhrman NIQ
 

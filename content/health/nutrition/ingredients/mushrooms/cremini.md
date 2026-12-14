@@ -23,7 +23,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2003601/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 23.7
 protein_g_100g: 3.09
@@ -95,35 +94,19 @@ raw_price_per_100g_usd: 0.944
 
 Baby bella and cremini refer to the same mushroom variety, the young form of [[health/nutrition/ingredients/mushrooms/portobello|portobello]].
 
-## Recorded use and research
-
-Fresh Sliced Baby Bella Mushrooms are recorded in the [[health/nutrition/h-n-mushrooms#Options|mushroom options]]; historical prices remain in the [[health/nutrition/ingredients/mushrooms/mushrooms#Product prices|shared product table]].
-
 ## Bioactives and other valuable components
 
-**Ergothioneine and glutathione:** sulfur-containing antioxidants measured in *Agaricus bisporus*. Amounts vary with growing conditions and harvest; this food-composition study did not establish clinical benefits from eating them. [Kalaras et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28530594/)
+**Ergothioneine and glutathione:** sulfur-containing antioxidants measured in _Agaricus bisporus_. Amounts vary with growing conditions and harvest; this food-composition study did not establish clinical benefits from eating them. [Kalaras et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28530594/)
 
 ## Nutrients
 
-Reference profile: **Mushroom, crimini**. Fresh, uncooked mushroom as sampled for USDA Foundation Foods; UV-treated, dried and cooked forms are separate profiles.
-
-Source: [USDA FoodData Central 2003601](https://fdc.nal.usda.gov/food-details/2003601/nutrients), Foundation; October 2026; record published 10/28/2021; checked December 9, 2026.
-
-Serving: USDA reference amount (RACC, USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-168434].
-
-[^nutrient-gap-usda-168434]: [USDA 168434](https://fdc.nal.usda.gov/food-details/168434/nutrients), Mushrooms, brown, italian, or crimini, raw.
+Gap-fill sources: [USDA 168434](https://fdc.nal.usda.gov/food-details/168434/nutrients) (Mushrooms, brown, italian, or crimini, raw).
 
 ## Sources
 
-- [Mushrooms — The Nutrition Source, Harvard T.H. Chan School of Public Health](https://nutritionsource.hsph.harvard.edu/food-features/mushrooms/). Accessed December 6, 2026.
-
-## AIP assessment
-
-Both elimination lists include this culinary mushroom. This assessment covers the plain edible mushroom.
+- [Mushrooms — The Nutrition Source, Harvard T.H. Chan School of Public Health](https://nutritionsource.hsph.harvard.edu/food-features/mushrooms/).
 
 ## Related notes
 

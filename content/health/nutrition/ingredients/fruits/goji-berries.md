@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/173032/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 28
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 349
 protein_g_100g: 14.3
@@ -103,35 +102,9 @@ powder_price_source: https://www.microingredients.com/products/organic-goji-berr
 
 ## Nutrients
 
-Reference profile: **Goji berries, dried**. Dried goji berries reference; not fresh berries or sweetened juice.
-
-Source: [USDA 173032](https://fdc.nal.usda.gov/food-details/173032/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 5 tbsp, **28 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F004244].
-
-[^nutrient-gap-afcd-F004244]: [AFCD F004244](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Goji berry, dried; AFCD Release 3.
-
-## Source comparisons
-
-[AFCD Release 3 F004244](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Goji berry, dried. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 0.39 | 3.7 | 3.31 | +848.72% | 0.9268 |
-| Saturated fat (g) | 0 | 0.64 | 0.64 | Zero vs positive | 0.1792 |
-| Vitamin C (mg) | 48.4 | 6 | -42.4 | -87.60% | -11.872 |
-| Calcium (mg) | 190 | 53 | -137 | -72.11% | -38.36 |
-| Iron (mg) | 6.8 | 3.7 | -3.1 | -45.59% | -0.868 |
-| Sodium (mg) | 298 | 450 | 152 | +51.01% | 42.56 |
-| Water (g) | 7.5 | 15.2 | 7.7 | +102.67% | 2.156 |
-
-## Recorded AIP assessment
-
-Source placements: Goji Berries (S4) in Nightshade Vegetables. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [AFCD F004244](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Goji berry, dried; AFCD Release 3).
 
 ## Fuhrman NIQ
 

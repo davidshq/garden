@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2710832/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 55.6
 protein_g_100g: 1.04
 fiber_g_100g: 1.33
@@ -100,34 +99,9 @@ raw_price_per_100g_usd: 0.454
 
 ## Nutrients
 
-Reference profile: **Mandarin, seedless, peeled, raw**. Raw peeled seedless mandarin reference. No matching raw mandarin entry was selected in CoFID; canned oranges and other citrus are not direct replacements.
-
-Source: [USDA FoodData Central 2710832](https://fdc.nal.usda.gov/food-details/2710832/nutrients), Foundation; October 2026; record published 10/31/2024; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **140 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F005293].
-
-[^nutrient-gap-afcd-F005293]: [AFCD F005293](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Mandarin, peeled, raw; AFCD Release 3.
-
-## Source comparisons
-
-[AFCD Release 3 F005293](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Mandarin, peeled, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 1.04 | 0.8 | -0.24 | -23.08% | -0.336 |
-| Dietary fiber (g) | 1.33 | 1.6 | 0.27 | +20.30% | 0.378 |
-| Total fat (g) | 0.458 | 0.2 | -0.258 | -56.33% | -0.3612 |
-| Vitamin C (mg) | 21.2 | 28 | 6.8 | +32.08% | 9.52 |
-| Calcium (mg) | 44 | 26 | -18 | -40.91% | -25.2 |
-| Sodium (mg) | 0 | 3 | 3 | Zero vs positive | 4.2 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [AFCD F005293](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Mandarin, peeled, raw; AFCD Release 3).
 
 ## Fuhrman NIQ
 

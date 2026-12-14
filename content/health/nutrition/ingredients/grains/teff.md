@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/169747/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 193
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 367
 protein_g_100g: 13.3
@@ -78,26 +77,6 @@ powder_form: "Sold as whole-grain flour"
 
 ## Nutrients
 
-Reference profile: **Teff, uncooked**. Dry uncooked teff grain, not flour or cooked grain.
-
-Source: [USDA 169747](https://fdc.nal.usda.gov/food-details/169747/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 cup, **193 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F009860].
-
-[^nutrient-gap-afcd-F009860]: [AFCD F009860](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Teff, uncooked; AFCD Release 3.
-
-## Source comparisons
-
-[AFCD Release 3 F009860](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Teff, uncooked. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Vitamin E, alpha-tocopherol (mg) | 0.08 | 0.1 | 0.02 | +25.00% | 0.0386 |
-
-## Recorded AIP assessment
-
-Source placements: Teff (S4) in Grains and Pseudo-Grains. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [AFCD F009860](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Teff, uncooked; AFCD Release 3).

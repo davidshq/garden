@@ -120,14 +120,14 @@ export function supplementarySourceUrl(label) {
 // nutrition-methodology.md and must not come back as per-note process records.
 export const retiredProperties = [
   /_source_url$/,
-  /^nutrition_(afcd_id|afcd_derivation|afcd_checked_on|gap_filled_on|profile_type|reviewed_on|acquisition_start|acquisition_end|table_basis|serving_description|publication_date)$/,
+  /^nutrition_(afcd_id|afcd_derivation|afcd_checked_on|gap_filled_on|profile_type|reviewed_on|acquisition_start|acquisition_end|table_basis|serving_description|publication_date|comparison_status)$/,
   /^(?:profile_.+_)?nutrition_(table_basis|serving_description)$/,
   /^energy_kcal_label$/,
   /^energy_atwater_general_kcal/,
   /^profile_70_cocoa_/,
 ]
 export const retiredSections =
-  /^## (Nutrition evidence review|Current protocol review|AFCD follow-up|Source comparisons and disagreements)\b/m
+  /^## (Nutrition evidence review|Current protocol review|AFCD follow-up|Source comparisons|Recorded AIP assessment|Consideration notes|AIP source groups)\b/m
 export const maxMetadataKeys = 30
 const nutrientKey =
   /^(?:profile_.+_)?[a-z0-9_]+_(?:100g|serving)(?:_qualifier|_source|_label)?$|_label$/

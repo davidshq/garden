@@ -19,7 +19,6 @@ nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 20.7
 protein_g_100g: 2.85
 fiber_g_100g: 1.56
@@ -96,39 +95,17 @@ powder_price_source: https://www.nutricost.com/products/nutricost-spinach-powder
 raw_price_per_100g_usd: 0.992
 ---
 
-## Nutrition sources and open questions
+## Notes
 
-Open question: oxalates; no source or conclusion recorded. The [[health/nutrition/nutrition-methodology|nutrition source notes]]
-identify USDA FoodData Central generally. The profile below now selects a baby-spinach
-record; the oxalate question remains open.
+Open question: oxalates.
 
 ## Preparation and measured conversions
 
 > 2x 13 oz frozen spinach (microwaved) + 4 cups water = 48 oz
 
-The input and output ounces were not explicitly labeled as weight or fluid volume
-in the original observation. The output was recorded in a blending-volume context.
-Retain this as an observation, not a universal conversion; confirm the units before
-using it to convert quantities. The note did not specify packaging.
-
-The same note reported:
-
 > I found 13 oz of frozen spinach that had been microwaved to still be a hefty load for my Vitamix - and I was parceling it in probably 1/4th at a time.
 
-Water and spinach were divided over several blender runs.
-
-The [[health/nutrition/smoothies/h-n-next-smoothie-recipe|Next Smoothie Recipe]] suggested 0.25 cups of frozen then blended
-spinach as a kale substitution. Its starting amount and water content were not
-measured there. No measured conversion to one cup of raw spinach was recorded.
-
-The [[health/nutrition/smoothies/versions/smoothie-2025-08|August 2025 snapshot]]
-also recorded an estimate attributed to ChatGPT: one cup of spinach approximately
-1.5 oz. The ounce type and preparation state were not specified; it is unverified.
-
 ## Product prices
-
-These are recorded prices from December 4, 2025, not live prices. Package ounces
-are weight unless marked fl oz; blank values were not recorded.
 
 | Product                                      | Size  | Cost  | Pr Oz | Updated |
 | -------------------------------------------- | ----- | ----- | ----- | ------- |
@@ -148,56 +125,9 @@ Carotenoid content in spinach and kale leaves fell by more than 70% as drying te
 
 ## Nutrients
 
-Reference profile: **Spinach, baby**. This is a fresh/raw reference, not a cooked, frozen, or pre-blended recipe profile.
-
-Source: [USDA FoodData Central 1999632](https://fdc.nal.usda.gov/food-details/1999632/nutrients), Foundation, record published 10/28/2021; retrieved December 5, 2026. Dataset release: October 2026. Serving weight: USDA reference portion, 85 g, from this USDA record.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F008749], [^nutrient-gap-usda-168462].
-
-[^nutrient-gap-afcd-F008749]: [AFCD F008749](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Spinach, baby, fresh, raw; AFCD Release 3.
-[^nutrient-gap-usda-168462]: [USDA 168462](https://fdc.nal.usda.gov/food-details/168462/nutrients), Spinach, raw.
-
-## Source comparisons
-
-[CoFID 2021 13-521](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Spinach, baby, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | CoFID − USDA /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 1.56 | 1 | -0.56 | -35.9% | -0.476 |
-| Niacin/B3 (mg) | 0.551 | 1 | 0.449 | +81.5% | 0.3816 |
-| Vitamin B6 (mg) | 0.195 | 0.12 | -0.075 | -38.5% | -0.06375 |
-| Calcium (mg) | 68.4 | 119 | 50.6 | +74.0% | 43.01 |
-| Iron (mg) | 1.26 | 1.89 | 0.63 | +50.0% | 0.5355 |
-| Sodium (mg) | 111 | 30 | -81 | -73.0% | -68.85 |
-| Zinc (mg) | 0.447 | 0.9 | 0.453 | +101.3% | 0.3851 |
-| Copper (mg) | 0.082 | 0.16 | 0.078 | +95.1% | 0.0663 |
-| Manganese (mg) | 0.488 | 0.86 | 0.372 | +76.2% | 0.3162 |
-| Selenium (µg) | 0 | 5 | 5 | Zero vs positive | 4.25 |
-| Iodine (µg) | 0 | 4 | 4 | Zero vs positive | 3.4 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 1999632 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 13-521 | Calcium D-pantothenate (mg) | 0.28 | 0.238 |
-
-[AFCD Release 3 F008749](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Spinach, baby, fresh, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 1.56 | 2.5 | 0.94 | +60.26% | 0.799 |
-| Total fat (g) | 0.619 | 0 | -0.619 | -100.00% | -0.52615 |
-| Riboflavin/B2 (mg) | 0.194 | 0.04 | -0.154 | -79.38% | -0.1309 |
-| Niacin/B3 (mg) | 0.551 | 0 | -0.551 | -100.00% | -0.46835 |
-| Vitamin B6 (mg) | 0.195 | 0.15 | -0.045 | -23.08% | -0.03825 |
-| Calcium (mg) | 68.4 | 91 | 22.6 | +33.04% | 19.21 |
-| Iron (mg) | 1.26 | 1.7 | 0.44 | +34.92% | 0.374 |
-| Phosphorus (mg) | 39 | 52 | 13 | +33.33% | 11.05 |
-| Sodium (mg) | 111 | 86 | -25 | -22.52% | -21.25 |
-| Zinc (mg) | 0.447 | 0.76 | 0.313 | +70.02% | 0.26605 |
-| Copper (mg) | 0.082 | 0.134 | 0.052 | +63.41% | 0.0442 |
-| Iodine (µg) | 0 | 7.3 | 7.3 | Zero vs positive | 6.205 |
+Gap-fill sources: [AFCD F008749](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Spinach, baby, fresh, raw; AFCD Release 3); [USDA 168462](https://fdc.nal.usda.gov/food-details/168462/nutrients) (Spinach, raw).
 
 ## Fuhrman NIQ
 

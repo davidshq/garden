@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 170
 nutrition_serving_override_g: 170
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 110
 protein_g_100g: 7.6
@@ -78,14 +77,4 @@ powder_form: "Sold as bean flour"
 
 ## Nutrients
 
-Reference profile: **Broadbeans (fava beans), mature seeds, cooked, boiled, without salt**. Mature dried fava beans, boiled without salt. CoFID fresh broad beans do not match mature dried beans.
-
-Source: [USDA 173753](https://fdc.nal.usda.gov/food-details/173753/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 cup, **170 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-Source placements: Beans / Fava (S4) in Legumes. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.

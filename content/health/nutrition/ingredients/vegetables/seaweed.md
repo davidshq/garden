@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/168456/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 10
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 49
 protein_g_100g: 1.51
@@ -80,30 +79,8 @@ powder_price_source: https://www.microingredients.com/products/organic-kelp-powd
 
 ## Nutrients
 
-Reference profile: **Seaweed, irishmoss, raw**. Raw Irish moss reference only; other seaweed species and dried seaweeds need separate profiles. Iodine is not inferred from kelp or nori.
-
-Source: [USDA 168456](https://fdc.nal.usda.gov/food-details/168456/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 2 tbsp (1/8 cup), **10 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-## Source comparisons
+## AIP notes
 
-[CoFID 2021 13-338](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Seaweed, Irish moss, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 0.16 | 0.2 | 0.04 | +25.0% | 0.004 |
-| Polyunsaturated fat (g) | 0.055 | 0.1 | 0.045 | +81.8% | 0.0045 |
-| Thiamin/B1 (mg) | 0.015 | 0.01 | -0.005 | -33.3% | -0.0005 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 13-338, calcium D-pantothenate (mg) | 0.18 | 0.018 |
-
-## Recorded AIP assessment
-
-Source placements: Seaweed in Vegetables. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
-
-Both protocols include sea vegetables as a food group. The FAO identifies raw Irish moss as an edible seaweed, so the assessment applies to the whole sea vegetable in this note. The elimination guides separately exclude extracted carrageenan used as an additive. [AIP elimination overview](https://autoimmunewellness.com/aip-elimination-phase-core-modified/) · [FAO Irish moss reference](https://www.fao.org/4/y4765e/y4765e0b.htm)
+Whole Irish moss counts as a sea vegetable; extracted carrageenan, the additive, is excluded.

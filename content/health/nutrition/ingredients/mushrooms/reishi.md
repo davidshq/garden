@@ -19,17 +19,11 @@ powder_price_source: https://www.microingredients.com/products/organic-reishi-mu
 
 Listed in the [[health/nutrition/h-n-mushrooms#Ingredients|MUD/WTR ingredient notes]].
 
-## Recorded use and research
-
-Confirm the species and product form before selecting a nutrient reference. Keep powder and extract profiles separate from whole-mushroom references; the recorded marketing claims need their own evidence review.
-
 ## Nutrients
 
-A nutrient profile for this variety and preparation has not yet been added.
+## AIP notes
 
-## AIP assessment
-
-The guides cover culinary mushrooms. They give no matching rule for this supplement or extract, and the note does not establish a single finished formulation.
+The AIP guides cover culinary mushrooms, not supplements or extracts.
 
 ## Related notes
 

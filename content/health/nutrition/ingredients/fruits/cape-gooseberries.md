@@ -20,7 +20,6 @@ nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
-nutrition_comparison_status: single-source
 energy_kcal_100g: 53
 protein_g_100g: 1.9
 fat_g_100g: 0.7
@@ -143,12 +142,4 @@ powder_price_source: https://nwwildfoods.com/products/organic-goldenberry-powder
 
 ## Nutrients
 
-Reference: **Groundcherries, (cape-gooseberries or poha), raw**, [USDA SR Legacy 173043](https://fdc.nal.usda.gov/food-details/173043/nutrients), April 2018; published April 1, 2019; checked December 5, 2026. This Physalis food is separate from [[health/nutrition/ingredients/fruits/gooseberries|regular Ribes gooseberries]]. The original nightshade entry has been clarified to Cape gooseberries.
-
-Serving: an explicitly chosen weighed comparison portion, **140 g**;
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## AIP assessment
-
-The [elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) excludes Cape gooseberries as nightshades. The [reintroduction guide](https://theautoimmuneprotocol.com/aip-reintroduction-phase-guide/) lists Core stage 4 and Modified stage 2. These are the publishers' protocol rules, not personal tolerance findings.

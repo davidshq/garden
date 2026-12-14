@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/171328/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 1
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 energy_kcal_100g: 265
 protein_g_100g: 9
 fiber_g_100g: 42.5
@@ -75,26 +74,6 @@ powder_form: "Sold dried; ground or flaked"
 
 ## Nutrients
 
-Reference profile: **Spices, oregano, dried**. Dried oregano spice reference; not fresh oregano leaves. Species/cultivar is not established by the generic food name.
-
-Source: [USDA FoodData Central 171328](https://fdc.nal.usda.gov/food-details/171328/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1 tsp, leaves (USDA record), **1 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F006281].
-
-[^nutrient-gap-afcd-F006281]: [AFCD F006281](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Oregano, dried; AFCD Release 3.
-
-## Source comparisons
-
-[CoFID 2021 13-878](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Oregano, dried, ground. No rows differ more than 20% from the primary profile.
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 13-878, calcium D-pantothenate (mg) | 0.92 | 0.0092 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [AFCD F006281](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Oregano, dried; AFCD Release 3).

@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 55
 nutrition_serving_override_g: 55
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 68
 protein_g_100g: 2.55
 fiber_g_100g: 5.4
@@ -82,38 +81,4 @@ powder_retention: moderate
 
 ## Nutrients
 
-Reference profile: **Guavas, common, raw**. Raw common guava reference. The UK flesh-only entry may exclude edible skin/seeds present in the USDA portion; resolve the edible-part mismatch before interpreting differences.
-
-Source: [USDA FoodData Central 173044](https://fdc.nal.usda.gov/food-details/173044/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1  fruit, without refuse (USDA record), **55 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons
-
-[CoFID 2021 14-118](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Guava, flesh only, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 2.55 | 0.8 | -1.75 | -68.6% | -0.9625 |
-| Total sugars (g) | 8.92 | 4.9 | -4.02 | -45.1% | -2.211 |
-| Total fat (g) | 0.95 | 0.5 | -0.45 | -47.4% | -0.2475 |
-| Thiamin/B1 (mg) | 0.067 | 0.04 | -0.027 | -40.3% | -0.01485 |
-| Vitamin B6 (mg) | 0.11 | 0.14 | 0.03 | +27.3% | 0.0165 |
-| Calcium (mg) | 18 | 13 | -5 | -27.8% | -2.75 |
-| Iron (mg) | 0.26 | 0.4 | 0.14 | +53.8% | 0.077 |
-| Magnesium (mg) | 22 | 12 | -10 | -45.5% | -5.5 |
-| Phosphorus (mg) | 40 | 25 | -15 | -37.5% | -8.25 |
-| Potassium (mg) | 417 | 230 | -187 | -44.8% | -102.8 |
-| Sodium (mg) | 2 | 5 | 3 | +150.0% | 1.65 |
-| Copper (mg) | 0.23 | 0.1 | -0.13 | -56.5% | -0.0715 |
-| Manganese (mg) | 0.15 | 0.1 | -0.05 | -33.3% | -0.0275 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 14-118, calcium D-pantothenate (mg) | 0.15 | 0.0825 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.

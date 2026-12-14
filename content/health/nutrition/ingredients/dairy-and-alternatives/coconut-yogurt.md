@@ -22,7 +22,6 @@ nutrition_dataset: USDA Branded Foods; December 2025
 nutrition_source: https://fdc.nal.usda.gov/food-details/2664679/nutrients
 nutrition_checked_on: 2026-12-10
 nutrition_serving_g: 113
-nutrition_comparison_status: single-source
 nutrition_energy_method: Rounded manufacturer label
 energy_kcal_100g: 80
 energy_kcal_serving: 90
@@ -160,14 +159,10 @@ Cultured coconut; see [[health/nutrition/ingredients/dairy-and-alternatives/coco
 
 ## Nutrients
 
-Reference product: **GT's Cocoyo Pure Living Coconut Yogurt**. Ingredients: raw young coconut, raw young coconut water, probiotic cultures. Unfortified, so it is not a calcium or vitamin D source; the earlier So Delicious reference was fortified but contained rice starch and locust bean gum.
-
-Source: [USDA FoodData Central 2664679](https://fdc.nal.usda.gov/food-details/2664679/nutrients), USDA Branded Foods (December 2025 release); UPC 855097002082; label modified March 9, 2023, published November 16, 2023; checked December 10, 2026.
-
-Serving: 1/2 cup, **113 g**, as declared on the label. Per-100-g values are USDA's conversion of rounded label amounts; serving values are recalculated from them. `Not reported` is not zero.
+Reference product: GT's Cocoyo Pure Living Coconut Yogurt (coconut, coconut water, cultures). Unfortified, so not a calcium or vitamin D source.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-## AIP assessment
+## AIP notes
 
-[Sarah Ballantyne's printables, p. 13](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=13) list coconut milk yogurt under Fermented Foods. The [official elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) does not name coconut yogurt; its Probiotic Foods list in both Core and Modified names non-dairy kefir and lacto-fermented foods, and it includes coconut milk. This reference product has no gums, starches or sweeteners. Many coconut yogurts add starches or gums such as rice starch, tapioca, pectin, guar or locust bean gum; [Autoimmune Wellness addresses the gum question](https://autoimmunewellness.com/whats-in-whats-out-on-aip-answers-to-tricky-foods/).
+GT's Cocoyo has no gums, starches or sweeteners; many coconut yogurts add rice starch, tapioca, pectin, guar or locust bean gum ([Autoimmune Wellness on gums](https://autoimmunewellness.com/whats-in-whats-out-on-aip-answers-to-tricky-foods/)).

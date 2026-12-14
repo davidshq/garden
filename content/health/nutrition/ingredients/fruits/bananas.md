@@ -18,7 +18,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/1105314/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 97
 protein_g_100g: 0.74
 fiber_g_100g: 1.7
@@ -90,13 +89,10 @@ raw_price_per_100g_usd: 0.21
 
 ## Product prices
 
-Blank values and `x` mean unknown.
-Package ounces are weight unless marked fl oz.
-
-| Product                          | Size | Cost  | Pr Lb | Updated |
-| -------------------------------- | ---- | ----- | ----- | ------- |
-| Fresh Banana                     | 1    | $0.21 | $0.54 | 12/4/25 |
-| [Marketside Fresh Organic Bananas ](https://www.walmart.com/ip/Marketside-Fresh-Organic-Bananas-Bunch/51259338)| 1 bunch | $1.74 (est.) | $0.74 | 12/5/26 |
+| Product                                                                                                         | Size    | Cost         | Pr Lb | Updated |
+| --------------------------------------------------------------------------------------------------------------- | ------- | ------------ | ----- | ------- |
+| Fresh Banana                                                                                                    | 1       | $0.21        | $0.54 | 12/4/25 |
+| [Marketside Fresh Organic Bananas ](https://www.walmart.com/ip/Marketside-Fresh-Organic-Bananas-Bunch/51259338) | 1 bunch | $1.74 (est.) | $0.74 | 12/5/26 |
 
 ## Preparation and measured conversions
 
@@ -105,66 +101,15 @@ Package ounces are weight unless marked fl oz.
 
 This can vary a good bit based on the size of the bananas. I'd probably order 20x just to be safe.
 
-These observations include added water. They are not universal conversions for
-raw or frozen ingredients. Confirm whether the ounce measurements mean weight
-or fluid volume before converting quantities.
-
 ## Bioactives and other valuable components
 
 **Resistant starch:** bananas supply starch available for colonic fermentation rather than small-intestinal digestion. The amount in the particular banana/preparation is not established here. [Oregon State LPI: Fiber](https://lpi.oregonstate.edu/mic/other-nutrients/fiber)
 
 ## Nutrients
 
-Reference profile: **Bananas, ripe and slightly ripe, raw**. Ripe/slightly ripe raw flesh; do not substitute for overripe or cooked banana.
-
-Source: [USDA FoodData Central 1105314](https://fdc.nal.usda.gov/food-details/1105314/nutrients), Foundation; October 2026; record published 4/1/2020; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **140 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F000262], [^nutrient-gap-usda-173944].
-
-[^nutrient-gap-afcd-F000262]: [AFCD F000262](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Banana, cavendish, peeled, raw; AFCD Release 3.
-[^nutrient-gap-usda-173944]: [USDA 173944](https://fdc.nal.usda.gov/food-details/173944/nutrients), Bananas, raw.
-
-## Source comparisons
-
-[CoFID 2021 14-318](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Bananas, flesh only. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.74 | 1.2 | 0.46 | +62.2% | 0.644 |
-| Total fat (g) | 0.29 | 0.1 | -0.19 | -65.5% | -0.266 |
-| Vitamin C (mg) | 12.3 | 9 | -3.3 | -26.8% | -4.62 |
-| Thiamin/B1 (mg) | 0.056 | 0.15 | 0.094 | +167.9% | 0.1316 |
-| Riboflavin/B2 (mg) | 0 | 0.04 | 0.04 | Zero vs positive | 0.056 |
-| Vitamin B6 (mg) | 0.209 | 0.31 | 0.101 | +48.3% | 0.1414 |
-| Iron (mg) | 0 | 0.27 | 0.27 | Zero vs positive | 0.378 |
-| Zinc (mg) | 0.16 | 0.2 | 0.04 | +25.0% | 0.056 |
-| Manganese (mg) | 0.258 | 0.36 | 0.102 | +39.5% | 0.1428 |
-| Iodine (µg) | 0 | 3 | 3 | Zero vs positive | 4.2 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 1105314 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 14-318 | Calcium D-pantothenate (mg) | 0.35 | 0.49 |
-
-[AFCD Release 3 F000262](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Banana, cavendish, peeled, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.74 | 1.4 | 0.66 | +89.19% | 0.924 |
-| Dietary fiber (g) | 1.7 | 2.2 | 0.5 | +29.41% | 0.7 |
-| Total fat (g) | 0.29 | 0.2 | -0.09 | -31.03% | -0.126 |
-| Vitamin C (mg) | 12.3 | 5 | -7.3 | -59.35% | -10.22 |
-| Thiamin/B1 (mg) | 0.056 | 0.02 | -0.036 | -64.29% | -0.0504 |
-| Riboflavin/B2 (mg) | 0 | 0.047 | 0.047 | Zero vs positive | 0.0658 |
-| Niacin/B3 (mg) | 0.662 | 0.26 | -0.402 | -60.73% | -0.5628 |
-| Iron (mg) | 0 | 0.29 | 0.29 | Zero vs positive | 0.406 |
-| Manganese (mg) | 0.258 | 0.379 | 0.121 | +46.90% | 0.1694 |
-| Selenium (µg) | 0 | 0.2 | 0.2 | Zero vs positive | 0.28 |
-| Iodine (µg) | 0 | 0.4 | 0.4 | Zero vs positive | 0.56 |
+Gap-fill sources: [AFCD F000262](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Banana, cavendish, peeled, raw; AFCD Release 3); [USDA 173944](https://fdc.nal.usda.gov/food-details/173944/nutrients) (Bananas, raw).
 
 ## Fuhrman NIQ
 

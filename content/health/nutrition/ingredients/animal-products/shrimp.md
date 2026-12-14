@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/171971/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 119
 protein_g_100g: 22.8
@@ -72,18 +71,10 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture)**. Mixed-species shrimp, cooked with moist heat. USDA notes the shrimp may contain additives to retain moisture, which can raise sodium.
-
-Source: [USDA FoodData Central 171971](https://fdc.nal.usda.gov/food-details/171971/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 10, 2026.
-
-Serving: 3 oz (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Iodine source: [^iodine-us-r4-132].
+Iodine source: [USDA/FDA/ODS-NIH iodine database Release 4, DB 132](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip) (Crustaceans, shrimp, precooked, shell removed, no tail).
 
-[^iodine-us-r4-132]: [USDA, FDA and ODS-NIH iodine database, Release 4 Excel data](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip), DB 132: Crustaceans, shrimp, precooked, shell removed, no tail.
+## AIP notes
 
-## AIP assessment
-
-The [official elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) names shrimp under Shellfish in both the Core and Modified food lists; [Sarah Ballantyne's food lists, p. 12](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=12) names shrimp under Other Seafood. Moisture-retaining additives are not addressed by either list.
+Neither AIP list addresses the moisture-retaining additives in some shrimp.

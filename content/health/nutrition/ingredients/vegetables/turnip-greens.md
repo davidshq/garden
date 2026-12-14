@@ -3,7 +3,6 @@ title: Turnip Greens
 type: ingredient
 aip_review_status: reviewed
 nutrient_status: partial
-nutrition_comparison_status: pending
 nutrition_basis_g: 100
 nutrition_form: Turnip greens, raw
 nutrition_provider: USDA
@@ -85,15 +84,7 @@ The edible leaves are separate from [[health/nutrition/ingredients/vegetables/tu
 
 ## Nutrients
 
-[USDA FoodData Central 170061](https://fdc.nal.usda.gov/food-details/170061/nutrients), **Turnip greens, raw**, SR Legacy; April 2018; record published 4/1/2019. Downloaded database checked December 6, 2026.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-Listed as AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
-
-Turnip greens falls under the leafy vegetables included in both elimination lists.
 
 ## Fuhrman NIQ
 

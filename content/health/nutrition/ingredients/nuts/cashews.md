@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2515374/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 30
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 533
 protein_g_100g: 17.4
@@ -94,51 +93,9 @@ powder_form: "Sold as nut meal or flour; too oily to freeze-dry"
 
 ## Nutrients
 
-Reference profile: **Nuts, cashew nuts, raw**. Raw cashew kernels, not roasted/salted nuts or cashew butter.
-
-Source: [USDA 2515374](https://fdc.nal.usda.gov/food-details/2515374/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 4/20/2023.
-
-Serving: USDA reference amount, **30 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-170162], [^nutrient-gap-afcd-F006088], [^nutrient-gap-cofid-14-811].
-
-[^nutrient-gap-usda-170162]: [USDA 170162](https://fdc.nal.usda.gov/food-details/170162/nutrients), Nuts, cashew nuts, raw.
-[^nutrient-gap-afcd-F006088]: [AFCD F006088](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, cashew, raw, unsalted; AFCD Release 3.
-[^nutrient-gap-cofid-14-811]: [COFID 14-811](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Cashew nuts, kernel only, plain; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 14-811](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Cashew nuts, kernel only, plain. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 38.9 | 48.2 | 9.3 | +23.9% | 2.79 |
-| Calcium (mg) | 42 | 32 | -10 | -23.8% | -3 |
-| Sodium (mg) | 4.76 | 15 | 10.24 | +215.1% | 3.072 |
-| Selenium (µg) | 20.7 | 29 | 8.3 | +40.1% | 2.49 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 14-811, calcium D-pantothenate (mg) | 1.06 | 0.318 |
-
-[AFCD Release 3 F006088](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, cashew, raw, unsalted. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 4.1 | 5.9 | 1.8 | +43.90% | 0.54 |
-| Total fat (g) | 38.9 | 49.2 | 10.3 | +26.48% | 3.09 |
-| Sodium (mg) | 4.76 | 11 | 6.24 | +131.09% | 1.872 |
-| Manganese (mg) | 1.95 | 1.4 | -0.55 | -28.21% | -0.165 |
-| Selenium (µg) | 20.7 | 33 | 12.3 | +59.42% | 3.69 |
-| Water (g) | 4.81 | 3.5 | -1.31 | -27.23% | -0.393 |
-
-## Recorded AIP assessment
-
-Source placements: Cashews in Nuts and Seeds. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
-
-Both elimination lists exclude cashews. Neither published reintroduction stage list explicitly assigns cashews; no stage is inferred from other tree nuts.
+Gap-fill sources: [USDA 170162](https://fdc.nal.usda.gov/food-details/170162/nutrients) (Nuts, cashew nuts, raw); [AFCD F006088](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Nut, cashew, raw, unsalted; AFCD Release 3); [COFID 14-811](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Cashew nuts, kernel only, plain; CoFID 2021).
 
 ## Fuhrman NIQ
 

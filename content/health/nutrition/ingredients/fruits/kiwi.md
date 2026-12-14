@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2710831/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 58.5
 protein_g_100g: 1.01
 fiber_g_100g: 2.13
@@ -114,52 +113,9 @@ raw_price_per_100g_usd: 0.822
 
 ## Nutrients
 
-Reference profile: **Kiwifruit (kiwi), green, peeled, raw**. Raw peeled green kiwifruit flesh; not gold kiwi or skin-on whole fruit.
-
-Source: [USDA FoodData Central 2710831](https://fdc.nal.usda.gov/food-details/2710831/nutrients), Foundation; October 2026; record published 10/31/2024; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **140 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F004816], [^nutrient-gap-cofid-14-371].
-
-[^nutrient-gap-afcd-F004816]: [AFCD F004816](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Kiwifruit, green (hayward), peeled, raw; AFCD Release 3.
-[^nutrient-gap-cofid-14-371]: [COFID 14-371](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Kiwi fruit, flesh only, raw; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 14-371](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Kiwi fruit, flesh only, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 1.01 | 0.8 | -0.21 | -20.8% | -0.294 |
-| Dietary fiber (g) | 2.13 | 2.7 | 0.57 | +26.8% | 0.798 |
-| Total fat (g) | 0.64 | 0.9 | 0.26 | +40.6% | 0.364 |
-| Vitamin C (mg) | 58.8 | 71 | 12.2 | +20.7% | 17.08 |
-| Calcium (mg) | 24.4 | 33 | 8.6 | +35.2% | 12.04 |
-| Iron (mg) | 0.037 | 0.22 | 0.183 | +494.6% | 0.2562 |
-| Sodium (mg) | 2.28 | 1 | -1.28 | -56.1% | -1.792 |
-| Zinc (mg) | 0.455 | 0.1 | -0.355 | -78.0% | -0.497 |
-| Copper (mg) | 0.128 | 0.17 | 0.042 | +32.8% | 0.0588 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 14-371, calcium D-pantothenate (mg) | 0.42 | 0.588 |
-
-[AFCD Release 3 F004816](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Kiwifruit, green (hayward), peeled, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 2.13 | 3 | 0.87 | +40.85% | 1.218 |
-| Vitamin C (mg) | 58.8 | 85 | 26.2 | +44.56% | 36.68 |
-| Iron (mg) | 0.037 | 0.26 | 0.223 | +602.70% | 0.3122 |
-| Zinc (mg) | 0.455 | 0.1 | -0.355 | -78.02% | -0.497 |
-| Manganese (mg) | 0.068 | 0.13 | 0.062 | +91.18% | 0.0868 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [AFCD F004816](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Kiwifruit, green (hayward), peeled, raw; AFCD Release 3); [COFID 14-371](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Kiwi fruit, flesh only, raw; CoFID 2021).
 
 ## Fuhrman NIQ
 

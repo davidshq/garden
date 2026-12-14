@@ -18,7 +18,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/1750341/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 54.9
 protein_g_100g: 0.133
 fiber_g_100g: 2.11
@@ -103,56 +102,9 @@ Historically I've used apple juice, but I'm trying to move to apples and water.
 
 ## Nutrients
 
-Reference profile: **Apples, gala, with skin, raw**. Gala apple with skin is a named reference variety. The UK comparator combines eating apples; this does not identify every apple used in recipes.
-
-Source: [USDA FoodData Central 1750341](https://fdc.nal.usda.gov/food-details/1750341/nutrients), Foundation; October 2026; record published 10/30/2020; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **140 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F000111], [^nutrient-gap-usda-168204], [^nutrient-gap-usda-171688].
-
-[^nutrient-gap-afcd-F000111]: [AFCD F000111](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Apple, royal gala, unpeeled, raw; AFCD Release 3.
-[^nutrient-gap-usda-168204]: [USDA 168204](https://fdc.nal.usda.gov/food-details/168204/nutrients), Apples, raw, gala, with skin (Includes foods for USDA's Food Distribution Program).
-[^nutrient-gap-usda-171688]: [USDA 171688](https://fdc.nal.usda.gov/food-details/171688/nutrients), Apples, raw, with skin (Includes foods for USDA's Food Distribution Program).
-
-## Source comparisons
-
-[CoFID 2021 14-319](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Apples, eating, raw, flesh and skin. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.133 | 0.6 | 0.467 | +351.1% | 0.6538 |
-| Dietary fiber (g) | 2.11 | 1.2 | -0.91 | -43.1% | -1.274 |
-| Total fat (g) | 0.15 | 0.5 | 0.35 | +233.3% | 0.49 |
-| Thiamin/B1 (mg) | 0.011 | 0.04 | 0.029 | +263.6% | 0.0406 |
-| Riboflavin/B2 (mg) | 0.069 | 0.04 | -0.029 | -42.0% | -0.0406 |
-| Vitamin B6 (mg) | 0.032 | 0.07 | 0.038 | +118.8% | 0.0532 |
-| Calcium (mg) | 6.64 | 5 | -1.64 | -24.7% | -2.296 |
-| Iron (mg) | 0.06 | 0.09 | 0.03 | +50.0% | 0.042 |
-| Sodium (mg) | 0.279 | 1 | 0.721 | +258.4% | 1.009 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 1750341 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 14-319 | Calcium D-pantothenate (mg) | 0.1 | 0.14 |
-
-[AFCD Release 3 F000111](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Apple, royal gala, unpeeled, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.133 | 0.4 | 0.267 | +200.75% | 0.3738 |
-| Total fat (g) | 0.15 | 0 | -0.15 | -100.00% | -0.21 |
-| Thiamin/B1 (mg) | 0.011 | 0.025 | 0.014 | +127.27% | 0.0196 |
-| Riboflavin/B2 (mg) | 0.069 | 0.025 | -0.044 | -63.77% | -0.0616 |
-| Niacin/B3 (mg) | 0.089 | 0.25 | 0.161 | +180.90% | 0.2254 |
-| Vitamin B6 (mg) | 0.032 | 0.02 | -0.012 | -37.50% | -0.0168 |
-| Calcium (mg) | 6.64 | 5 | -1.64 | -24.70% | -2.296 |
-| Magnesium (mg) | 4.95 | 6 | 1.05 | +21.21% | 1.47 |
-| Sodium (mg) | 0.279 | 1 | 0.721 | +258.42% | 1.0094 |
-| Zinc (mg) | 0.024 | 0.03 | 0.006 | +25.00% | 0.0084 |
-| Manganese (mg) | 0.04 | 0.067 | 0.027 | +67.50% | 0.0378 |
+Gap-fill sources: [AFCD F000111](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Apple, royal gala, unpeeled, raw; AFCD Release 3); [USDA 168204](https://fdc.nal.usda.gov/food-details/168204/nutrients) (Apples, raw, gala, with skin (Includes foods for USDA's Food Distribution Program)); [USDA 171688](https://fdc.nal.usda.gov/food-details/171688/nutrients) (Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)).
 
 ## Fuhrman NIQ
 

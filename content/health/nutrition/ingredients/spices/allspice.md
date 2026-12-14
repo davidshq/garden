@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/171315/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 1.9
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 263
 protein_g_100g: 6.09
@@ -91,23 +90,4 @@ powder_form: "Sold dried and ground"
 
 ## Nutrients
 
-Reference profile: **Spices, allspice, ground**. Dried ground allspice berry, not a mixed spice blend.
-
-Source: [USDA 171315](https://fdc.nal.usda.gov/food-details/171315/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 tsp, **1.9 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons
-
-[CoFID 2021 13-801](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Allspice, ground. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Vitamin C (mg) | 39.2 | 0 | -39.2 | -100.0% | -0.7448 |
-| Manganese (mg) | 2.94 | 1.7 | -1.24 | -42.2% | -0.02356 |
-
-## Recorded AIP assessment
-
-Source placements: Allspice (S1) in Spices. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.

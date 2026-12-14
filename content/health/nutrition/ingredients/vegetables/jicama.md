@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/170073/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 6
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 energy_kcal_100g: 38
 protein_g_100g: 0.72
 fiber_g_100g: 4.9
@@ -76,14 +75,4 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Yambean (jicama), raw**. Raw edible yambean (jicama) root. No jicama entry was selected in the CoFID core workbook; seek a second matched source.
-
-Source: [USDA FoodData Central 170073](https://fdc.nal.usda.gov/food-details/170073/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1  slice (USDA record), **6 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.

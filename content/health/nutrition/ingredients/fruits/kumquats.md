@@ -3,7 +3,6 @@ title: Kumquats
 type: ingredient
 aip_review_status: reviewed
 nutrient_status: partial
-nutrition_comparison_status: pending
 nutrition_basis_g: 100
 nutrition_form: Kumquats, raw
 nutrition_provider: USDA
@@ -75,19 +74,9 @@ usual_form: fresh
 powder_availability: none
 ---
 
-Raw edible fruit; USDA’s serving excludes refuse.
-
 ## Nutrients
 
-[USDA FoodData Central 168154](https://fdc.nal.usda.gov/food-details/168154/nutrients), **Kumquats, raw**, SR Legacy; April 2018; record published 4/1/2019. Downloaded database checked December 6, 2026.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-Listed as AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
-
-Both elimination lists name kumquats among the citrus fruits.
 
 ## Fuhrman NIQ
 

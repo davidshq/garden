@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/171323/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 5.8
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 345
 protein_g_100g: 15.8
@@ -103,24 +102,4 @@ powder_form: "Sold dried and ground"
 
 ## Nutrients
 
-Reference profile: **Spices, fennel seed**. Dried fennel seed; fennel bulb is a separate ingredient.
-
-Source: [USDA 171323](https://fdc.nal.usda.gov/food-details/171323/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 tbsp, whole, **5.8 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons
-
-[CoFID 2021 13-827](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Fennel seeds. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Vitamin C (mg) | 21 | 0 | -21 | -100.0% | -1.218 |
-| Niacin/B3 (mg) | 6.05 | 10.3 | 4.25 | +70.2% | 0.2465 |
-| Iron (mg) | 18.5 | 12.3 | -6.2 | -33.5% | -0.3596 |
-
-## Recorded AIP assessment
-
-Source placements: Fennel Seed (S1) in Spices. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.

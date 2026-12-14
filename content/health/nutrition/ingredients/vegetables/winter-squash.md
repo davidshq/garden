@@ -23,10 +23,6 @@ smoothie_status: candidate
 
 Each variety has its own nutrient profile and powder availability.
 
-## Recorded AIP assessment
-
-Source placements: Squash / Winter in Vegetables. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance.
-
 ## Fuhrman NIQ
 
 Fuhrman scores acorn, butternut and spaghetti squash together.

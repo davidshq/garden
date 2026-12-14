@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2346393/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 30
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 584
 protein_g_100g: 21.5
@@ -86,44 +85,9 @@ powder_form: Sold as nut meal or flour; too oily to freeze-dry
 
 ## Nutrients
 
-Reference profile: **Nuts, almonds, whole, raw**. Raw whole almond kernels, not roasted nuts or almond butter.
-
-Source: [USDA 2346393](https://fdc.nal.usda.gov/food-details/2346393/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 10/28/2022.
-
-Serving: USDA reference amount, **30 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-170567], [^nutrient-gap-afcd-F006081], [^nutrient-gap-cofid-14-896].
-
-[^nutrient-gap-usda-170567]: [USDA 170567](https://fdc.nal.usda.gov/food-details/170567/nutrients), Nuts, almonds.
-[^nutrient-gap-afcd-F006081]: [AFCD F006081](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, almond, with skin, raw, unsalted; AFCD Release 3.
-[^nutrient-gap-cofid-14-896]: [COFID 14-896](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Almonds, whole kernels; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 14-896](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Almonds, whole kernels. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Thiamin/B1 (mg) | 0.16 | 0.21 | 0.05 | +31.2% | 0.015 |
-| Vitamin B6 (mg) | 0.101 | 0.14 | 0.039 | +38.6% | 0.0117 |
-| Sodium (mg) | 0 | 1 | 1 | Zero vs positive | 0.3 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 14-896, calcium D-pantothenate (mg) | 0.47 | 0.141 |
-
-[AFCD Release 3 F006081](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, almond, with skin, raw, unsalted. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Zinc (mg) | 2.86 | 3.55 | 0.69 | +24.13% | 0.207 |
-| Manganese (mg) | 2.15 | 2.956 | 0.806 | +37.49% | 0.2418 |
-
-## Recorded AIP assessment
-
-Source placements: Almonds (S2) in Nuts and Seeds. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [USDA 170567](https://fdc.nal.usda.gov/food-details/170567/nutrients) (Nuts, almonds); [AFCD F006081](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Nut, almond, with skin, raw, unsalted; AFCD Release 3); [COFID 14-896](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Almonds, whole kernels; CoFID 2021).
 
 ## Fuhrman NIQ
 

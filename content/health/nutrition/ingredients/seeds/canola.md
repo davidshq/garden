@@ -18,7 +18,6 @@ nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 4.5
 nutrition_serving_override_g: 4.5
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 884
 protein_g_100g: 0
@@ -72,35 +71,12 @@ usual_form: prepared
 powder_availability: none
 ---
 
-## AIP source groups
-
-The named canola-oil nutrient reference is also listed under processed vegetable oils in the [published AIP food list](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/). The original Nuts and Seeds placement remains recorded.
-
 ## Nutrients
-
-Reference profile: **Oil, canola**. Canola oil is an explicitly named reference only. Placement under Nuts and Seeds does not establish whether the source intended seed or oil; the recorded identity remains unresolved.
-
-Source: [USDA 172336](https://fdc.nal.usda.gov/food-details/172336/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 tsp, **4.5 g**.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F006159].
+Gap-fill sources: [AFCD F006159](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Oil, canola; AFCD Release 3).
 
-[^nutrient-gap-afcd-F006159]: [AFCD F006159](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Oil, canola; AFCD Release 3.
+## AIP notes
 
-## Source comparisons
-
-[AFCD Release 3 F006159](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Oil, canola. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Calcium (mg) | 0 | 1 | 1 | Zero vs positive | 0.045 |
-| Zinc (mg) | 0 | 0.04 | 0.04 | Zero vs positive | 0.0018 |
-
-## Recorded AIP assessment
-
-Source placements: Canola in Nuts and Seeds. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. The ambiguous original identity is kept unknown; its source placement is retained above. See the protocol review below.
-
-This review applies to the named canola oil reference. The Core elimination list excludes it by name. [Mickey Trescott explicitly clarified that the Modified protocol includes seed and vegetable oils](https://autoimmunewellness.com/announcing-modified-aip-a-2024-update-to-the-autoimmune-protocol/), in response to a question naming canola oil.
+Core excludes canola oil by name; [Modified includes seed and vegetable oils](https://autoimmunewellness.com/announcing-modified-aip-a-2024-update-to-the-autoimmune-protocol/).

@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/171324/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 3.7
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 323
 protein_g_100g: 23
@@ -99,32 +98,6 @@ powder_form: "Sold dried and ground"
 
 ## Nutrients
 
-Reference profile: **Spices, fenugreek seed**. Dried fenugreek seed, not leaves or an extract.
-
-Source: [USDA 171324](https://fdc.nal.usda.gov/food-details/171324/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 tsp, **3.7 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-13-828].
-
-[^nutrient-gap-cofid-13-828]: [COFID 13-828](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Fenugreek seeds; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 13-828](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Fenugreek seeds. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Saturated fat (g) | 1.46 | 1.1 | -0.36 | -24.7% | -0.01332 |
-| Niacin/B3 (mg) | 1.64 | 1.3 | -0.34 | -20.7% | -0.01258 |
-| Calcium (mg) | 176 | 130 | -46 | -26.1% | -1.702 |
-| Iron (mg) | 33.5 | 23.3 | -10.2 | -30.4% | -0.3774 |
-| Sodium (mg) | 67 | 43 | -24 | -35.8% | -0.888 |
-| Zinc (mg) | 2.5 | 6.9 | 4.4 | +176.0% | 0.1628 |
-| Copper (mg) | 1.11 | 1.8 | 0.69 | +62.2% | 0.02553 |
-
-## Recorded AIP assessment
-
-Source placements: Fenugreek (S1) in Spices. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [COFID 13-828](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Fenugreek seeds; CoFID 2021).

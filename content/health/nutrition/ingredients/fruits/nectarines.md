@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/327357/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 140
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 39
 protein_g_100g: 1.06
 fiber_g_100g: 1.5
@@ -80,46 +79,9 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Nectarines, raw**. Raw nectarine flesh and skin, stone excluded; UK varieties may differ.
-
-Source: [USDA FoodData Central 327357](https://fdc.nal.usda.gov/food-details/327357/nutrients), Foundation; October 2026; record published 4/1/2019; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **140 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-169914], [^nutrient-gap-cofid-14-380].
-
-[^nutrient-gap-usda-169914]: [USDA 169914](https://fdc.nal.usda.gov/food-details/169914/nutrients), Nectarines, raw.
-[^nutrient-gap-cofid-14-380]: [COFID 14-380](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Nectarines, flesh and skin, raw; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 14-380](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Nectarines, flesh and skin, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total sugars (g) | 7.89 | 9.8 | 1.91 | +24.2% | 2.674 |
-| Saturated fat (g) | 0 | 0.02 | 0.02 | Zero vs positive | 0.028 |
-| Monounsaturated fat (g) | 0 | 0.08 | 0.08 | Zero vs positive | 0.112 |
-| Polyunsaturated fat (g) | 0 | 0.11 | 0.11 | Zero vs positive | 0.154 |
-| Thiamin/B1 (mg) | 0.034 | 0.02 | -0.014 | -41.2% | -0.0196 |
-| Riboflavin/B2 (mg) | 0.027 | 0.02 | -0.007 | -25.9% | -0.0098 |
-| Niacin/B3 (mg) | 1.12 | 0.7 | -0.42 | -37.5% | -0.588 |
-| Vitamin B6 (mg) | 0.025 | 0.04 | 0.015 | +60.0% | 0.021 |
-| Calcium (mg) | 2 | 7 | 5 | +250.0% | 7 |
-| Iron (mg) | 0.3 | 0.2 | -0.1 | -33.3% | -0.14 |
-| Potassium (mg) | 131 | 257 | 126 | +96.2% | 176.4 |
-| Zinc (mg) | 0.21 | 0.1 | -0.11 | -52.4% | -0.154 |
-| Manganese (mg) | 0.047 | 0.08 | 0.033 | +70.2% | 0.0462 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 14-380, calcium D-pantothenate (mg) | 0.39 | 0.546 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [USDA 169914](https://fdc.nal.usda.gov/food-details/169914/nutrients) (Nectarines, raw); [COFID 14-380](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Nectarines, flesh and skin, raw; CoFID 2021).
 
 ## Fuhrman NIQ
 

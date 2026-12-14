@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2515378/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 30
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 669
 protein_g_100g: 7.79
@@ -96,29 +95,6 @@ powder_form: "Sold as nut meal or flour; too oily to freeze-dry"
 
 ## Nutrients
 
-Reference profile: **Nuts, macadamia nuts, raw**. Raw macadamia kernels. CoFID salted macadamias are not selected as an equivalent; the source spelling Macademia Nuts is preserved.
-
-Source: [USDA 2515378](https://fdc.nal.usda.gov/food-details/2515378/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 4/20/2023.
-
-Serving: USDA reference amount, **30 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-170178], [^nutrient-gap-afcd-F006099].
-
-[^nutrient-gap-usda-170178]: [USDA 170178](https://fdc.nal.usda.gov/food-details/170178/nutrients), Nuts, macadamia nuts, raw.
-[^nutrient-gap-afcd-F006099]: [AFCD F006099](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, macadamia, raw, unsalted; AFCD Release 3.
-
-## Source comparisons
-
-[AFCD Release 3 F006099](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, macadamia, raw, unsalted. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Sodium (mg) | 0 | 1 | 1 | Zero vs positive | 0.3 |
-| Manganese (mg) | 11.3 | 4.1 | -7.2 | -63.72% | -2.16 |
-| Selenium (µg) | 32.6 | 11 | -21.6 | -66.26% | -6.48 |
-
-## Recorded AIP assessment
-
-Source placements: Macademia Nuts (S2) in Nuts and Seeds. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [USDA 170178](https://fdc.nal.usda.gov/food-details/170178/nutrients) (Nuts, macadamia nuts, raw); [AFCD F006099](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Nut, macadamia, raw, unsalted; AFCD Release 3).

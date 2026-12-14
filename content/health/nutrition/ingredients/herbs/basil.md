@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 5.3
 nutrition_serving_override_g: 5.3
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 23
 protein_g_100g: 3.15
 fiber_g_100g: 1.6
@@ -80,62 +79,9 @@ powder_form: "Sold dried; ground or flaked"
 
 ## Nutrients
 
-Reference profile: **Basil, fresh**. Fresh basil leaves; dried basil has a different water and serving basis.
-
-Source: [USDA FoodData Central 172232](https://fdc.nal.usda.gov/food-details/172232/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 2  tbsp, chopped (USDA record), **5.3 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F000396].
-
-[^nutrient-gap-afcd-F000396]: [AFCD F000396](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Basil, green, fresh, raw; AFCD Release 3.
-
-## Source comparisons
-
-[CoFID 2021 13-804](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Basil, fresh. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 0.64 | 0.8 | 0.16 | +25.0% | 0.00848 |
-| Vitamin C (mg) | 18 | 26 | 8 | +44.4% | 0.424 |
-| Thiamin/B1 (mg) | 0.034 | 0.08 | 0.046 | +135.3% | 0.002438 |
-| Riboflavin/B2 (mg) | 0.076 | 0.31 | 0.234 | +307.9% | 0.0124 |
-| Niacin/B3 (mg) | 0.902 | 1.1 | 0.198 | +22.0% | 0.01049 |
-| Calcium (mg) | 177 | 250 | 73 | +41.2% | 3.869 |
-| Iron (mg) | 3.17 | 5.5 | 2.33 | +73.5% | 0.1235 |
-| Magnesium (mg) | 64 | 11 | -53 | -82.8% | -2.809 |
-| Phosphorus (mg) | 56 | 37 | -19 | -33.9% | -1.007 |
-| Sodium (mg) | 4 | 9 | 5 | +125.0% | 0.265 |
-
-[AFCD Release 3 F000396](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Basil, green, fresh, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 1.6 | 3.3 | 1.7 | +106.25% | 0.0901 |
-| Total sugars (g) | 0.3 | 0 | -0.3 | -100.00% | -0.0159 |
-| Total fat (g) | 0.64 | 0.5 | -0.14 | -21.88% | -0.00742 |
-| Saturated fat (g) | 0.041 | 0.03 | -0.011 | -26.83% | -0.000583 |
-| Monounsaturated fat (g) | 0.088 | 0.07 | -0.018 | -20.45% | -0.000954 |
-| Polyunsaturated fat (g) | 0.389 | 0.3 | -0.089 | -22.88% | -0.004717 |
-| Vitamin C (mg) | 18 | 6 | -12 | -66.67% | -0.636 |
-| Vitamin E, alpha-tocopherol (mg) | 0.8 | 2.1 | 1.3 | +162.50% | 0.0689 |
-| Thiamin/B1 (mg) | 0.034 | 0.05 | 0.016 | +47.06% | 0.000848 |
-| Riboflavin/B2 (mg) | 0.076 | 0.1 | 0.024 | +31.58% | 0.001272 |
-| Niacin/B3 (mg) | 0.902 | 0 | -0.902 | -100.00% | -0.047806 |
-| Pantothenic acid/B5 (mg) | 0.209 | 0.15 | -0.059 | -28.23% | -0.003127 |
-| Vitamin B6 (mg) | 0.155 | 0.07 | -0.085 | -54.84% | -0.004505 |
-| Calcium (mg) | 177 | 220 | 43 | +24.29% | 2.279 |
-| Phosphorus (mg) | 56 | 91 | 35 | +62.50% | 1.855 |
-| Potassium (mg) | 295 | 440 | 145 | +49.15% | 7.685 |
-| Sodium (mg) | 4 | 10 | 6 | +150.00% | 0.318 |
-| Copper (mg) | 0.385 | 0.22 | -0.165 | -42.86% | -0.008745 |
-| Selenium (µg) | 0.3 | 0 | -0.3 | -100.00% | -0.0159 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [AFCD F000396](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Basil, green, fresh, raw; AFCD Release 3).
 
 ## Fuhrman NIQ
 

@@ -39,8 +39,6 @@ UV treatment is a preparation distinction to record within the relevant variety;
 
 ## Product prices
 
-Package ounces are weight unless marked fl oz.
-
 | Product                                 | Size | Cost  | Pr Oz | Updated |
 | --------------------------------------- | ---- | ----- | ----- | ------- |
 | Fresh Guaranteed Sliced White Mushrooms | 8 oz | $1.94 | $0.24 | 12/4/25 |
@@ -50,13 +48,9 @@ Package ounces are weight unless marked fl oz.
 
 - 4x 8 oz mushrooms + 2 cups water = 7 cups
 
-These observations include added water. They are not universal conversions for
-raw or frozen ingredients. Confirm whether the ounce measurements mean weight
-or fluid volume before converting quantities.
-
 ## Weight estimate
 
-One cup of white button mushrooms is roughly 70 grams. Source and measurement conditions were not recorded.
+One cup of white button mushrooms is roughly 70 grams.
 
 ## Powder form
 
@@ -65,7 +59,3 @@ Check the label for fruiting body; many mushroom powders are mycelium grown on g
 ## Nutrients
 
 See [[health/nutrition/ingredients/mushrooms/white-button#Nutrients|White button mushrooms — nutrients]].
-
-## Source comparisons
-
-See [[health/nutrition/ingredients/mushrooms/white-button#Source comparisons|White button mushrooms — source comparisons]].

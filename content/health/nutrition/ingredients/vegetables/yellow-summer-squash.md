@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 19
 protein_g_100g: 0.891
@@ -99,21 +98,9 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Squash, summer, yellow, includes skin, raw**. Raw yellow summer squash with skin is a representative form; zucchini remains in its existing note. This is not a nutrient profile for every summer squash.
-
-Source: [USDA 2685569](https://fdc.nal.usda.gov/food-details/2685569/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 4/18/2024.
-
-Serving: USDA reference amount, **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-168464].
-
-[^nutrient-gap-usda-168464]: [USDA 168464](https://fdc.nal.usda.gov/food-details/168464/nutrients), Squash, summer, crookneck and straightneck, raw.
-
-## Recorded AIP assessment
-
-Source placements: Squash / Summer in Vegetables. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [USDA 168464](https://fdc.nal.usda.gov/food-details/168464/nutrients) (Squash, summer, crookneck and straightneck, raw).
 
 ## Fuhrman NIQ
 

@@ -16,7 +16,6 @@ nutrition_source: https://dsld.od.nih.gov/label/311031
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 3
 nutrition_energy_method: FDA mannitol factor, 1.6 kcal/g; calculated
-nutrition_comparison_status: single-source
 energy_kcal_100g: 160
 aip_reviewed_on: 2026-12-05
 aip_core_status: excluded
@@ -184,14 +183,6 @@ powder_form: "Sold as powder"
 
 ## Nutrients
 
-Reference product: **BulkSupplements pure mannitol powder reference**. The archived label reference declares 3 g mannitol per 3-g serving, not a full nutrition assay. Energy is calculated separately using FDA factor 1.6 kcal/g: 4.8 kcal per 3 g and 160 kcal/100 g assuming pure mannitol. Other nutrients are not inferred. Health Canada also lists 1.6 kcal/g. This is a calculation reference, not a verified current product formulation.
-
-Source: [NIH DSLD / FDA factor](https://dsld.od.nih.gov/label/311031), NIH DSLD 311031; 3-g declared mannitol serving; checked December 5, 2026.
-
-Serving mass: **3 g**, as declared in this reference. Label zeros and qualifiers are retained. Per-100-g values are calculated from rounded label amounts and are not an analytical assay; `Not reported` is not zero. Carbohydrate is shown as declared on the label without assuming a by-difference definition. The reference serving is not a recommendation to consume it.
+Reference product: BulkSupplements pure mannitol. Energy uses the FDA factor of 1.6 kcal/g (160 kcal/100 g).
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Recorded AIP assessment
-
-The recorded source-list assessment is preserved separately from the protocol review below. Brand ingredients and preparation can change its applicability.

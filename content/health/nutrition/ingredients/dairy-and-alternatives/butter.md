@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/790508/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 14
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 717
 energy_kcal_100g_source: USDA 173410
@@ -79,20 +78,8 @@ powder_form: Butter powder with milk solids
 
 ## Nutrients
 
-Reference profile: **Butter, stick, salted**. Salted stick butter. Unsalted butter has the same profile apart from sodium.
-
-Source: [USDA FoodData Central 790508](https://fdc.nal.usda.gov/food-details/790508/nutrients), Foundation; October 2026; record published 4/1/2020; checked December 9, 2026.
-
-Serving: 1 tablespoon, FDA reference amount, **14 g**.
+Salted; unsalted butter differs only in sodium.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-173410].
-
-[^nutrient-gap-usda-173410]: [USDA 173410](https://fdc.nal.usda.gov/food-details/173410/nutrients), Butter, salted.
-
-## Recorded AIP assessment
-
-Listed at stage 2 in [[h-n-aip#Forbidden|the AIP food list]].
-
-The Modified elimination list excludes this dairy food, and the reintroduction guide names it at Modified Stage 1. This assessment covers the plain form.
+Gap-fill sources: [USDA 173410](https://fdc.nal.usda.gov/food-details/173410/nutrients) (Butter, salted).

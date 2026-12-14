@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/169991/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 48
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 19
 protein_g_100g: 1.8
 fiber_g_100g: 1.6
@@ -72,56 +71,6 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Chard, swiss, raw**. Raw Swiss chard edible leaf and stalk reference; not cooked/drained chard.
-
-Source: [USDA FoodData Central 169991](https://fdc.nal.usda.gov/food-details/169991/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1  leaf (USDA record), **48 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F008267].
-
-[^nutrient-gap-afcd-F008267]: [AFCD F008267](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Silverbeet, fresh, raw; AFCD Release 3.
-
-## Source comparisons
-
-[CoFID 2021 13-223](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Chard, Swiss, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total sugars (g) | 1.1 | 0.6 | -0.5 | -45.5% | -0.24 |
-| Polyunsaturated fat (g) | 0.07 | 0.1 | 0.03 | +42.9% | 0.0144 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 169991 | Pantothenic acid (mg) | 0.172 | 0.08256 |
-| CoFID 13-223 | Calcium D-pantothenate (mg) | 0.17 | 0.0816 |
-
-[AFCD Release 3 F008267](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Silverbeet, fresh, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 1.6 | 2.3 | 0.7 | +43.75% | 0.336 |
-| Total sugars (g) | 1.1 | 1.4 | 0.3 | +27.27% | 0.144 |
-| Saturated fat (g) | 0.03 | 0 | -0.03 | -100.00% | -0.0144 |
-| Monounsaturated fat (g) | 0.04 | 0 | -0.04 | -100.00% | -0.0192 |
-| Polyunsaturated fat (g) | 0.07 | 0 | -0.07 | -100.00% | -0.0336 |
-| Vitamin C (mg) | 30 | 13 | -17 | -56.67% | -8.16 |
-| Vitamin E, alpha-tocopherol (mg) | 1.89 | 0.6 | -1.29 | -68.25% | -0.6192 |
-| Thiamin/B1 (mg) | 0.04 | 0.03 | -0.01 | -25.00% | -0.0048 |
-| Riboflavin/B2 (mg) | 0.09 | 0.115 | 0.025 | +27.78% | 0.012 |
-| Niacin/B3 (mg) | 0.4 | 0.1 | -0.3 | -75.00% | -0.144 |
-| Pantothenic acid/B5 (mg) | 0.172 | 0.11 | -0.062 | -36.05% | -0.02976 |
-| Vitamin B6 (mg) | 0.099 | 0.48 | 0.381 | +384.85% | 0.18288 |
-| Calcium (mg) | 51 | 72 | 21 | +41.18% | 10.08 |
-| Magnesium (mg) | 81 | 37 | -44 | -54.32% | -21.12 |
-| Potassium (mg) | 379 | 295 | -84 | -22.16% | -40.32 |
-| Sodium (mg) | 213 | 158 | -55 | -25.82% | -26.4 |
-| Zinc (mg) | 0.36 | 0.57 | 0.21 | +58.33% | 0.1008 |
-| Manganese (mg) | 0.366 | 1.025 | 0.659 | +180.05% | 0.31632 |
-| Selenium (µg) | 0.9 | 0 | -0.9 | -100.00% | -0.432 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [AFCD F008267](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Silverbeet, fresh, raw; AFCD Release 3).

@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2346401/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 110
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 81
 protein_g_100g: 2.27
@@ -92,44 +91,13 @@ raw_price_per_100g_usd: 0.25
 
 ## Nutrients
 
-Reference profile: **Potatoes, russet, without skin, raw**. Raw peeled russet potato flesh. UK old potatoes are a mixed-variety near-match. Skin-on and cooked potatoes require separate profiles.
-
-Source: [USDA 2346401](https://fdc.nal.usda.gov/food-details/2346401/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 10/28/2022.
-
-Serving: USDA reference amount, **110 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-13-489], [^nutrient-gap-usda-170027].
+Gap-fill sources: [COFID 13-489](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Potatoes, old, raw, flesh only; CoFID 2021); [USDA 170027](https://fdc.nal.usda.gov/food-details/170027/nutrients) (Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program)).
 
-[^nutrient-gap-cofid-13-489]: [COFID 13-489](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Potatoes, old, raw, flesh only; CoFID 2021.
-[^nutrient-gap-usda-170027]: [USDA 170027](https://fdc.nal.usda.gov/food-details/170027/nutrients), Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program).
+## AIP notes
 
-## Source comparisons
-
-[CoFID 2021 13-489](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Potatoes, old, raw, flesh only. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total sugars (g) | 0.526 | 0.9 | 0.374 | +71.1% | 0.4114 |
-| Total fat (g) | 0.36 | 0.1 | -0.26 | -72.2% | -0.286 |
-| Vitamin C (mg) | 10.9 | 14 | 3.1 | +28.4% | 3.41 |
-| Thiamin/B1 (mg) | 0.074 | 0.2 | 0.126 | +170.3% | 0.1386 |
-| Niacin/B3 (mg) | 1.5 | 0.3 | -1.2 | -80.0% | -1.32 |
-| Phosphorus (mg) | 55.2 | 34 | -21.2 | -38.4% | -23.32 |
-| Sodium (mg) | 2.74 | 2 | -0.74 | -27.0% | -0.814 |
-| Zinc (mg) | 0.378 | 0.3 | -0.078 | -20.6% | -0.0858 |
-| Copper (mg) | 0.091 | 0.06 | -0.031 | -34.1% | -0.0341 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 13-489, calcium D-pantothenate (mg) | 0.44 | 0.484 |
-
-## Recorded AIP assessment
-
-Source placements: Potatoes (S3) in Nightshade Vegetables. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
-
-Stages shown apply to peeled potatoes (Core 3, Modified 1). The guides list other potato/nightshade forms at later stages (Core 4, Modified 2); preparation matters.
+Stages apply to peeled potatoes (Core 3, Modified 1); other potato forms are Core 4, Modified 2.
 
 ## Fuhrman NIQ
 

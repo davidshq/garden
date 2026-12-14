@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/173021/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 50
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 74
 protein_g_100g: 0.75
 fiber_g_100g: 2.9
@@ -80,39 +79,7 @@ powder_price_source: https://www.judeesfromscratch.com/products/judees-fig-powde
 
 ## Nutrients
 
-Reference profile: **Figs, raw**. Fresh raw edible figs. UK whole green figs may differ in variety; dried figs have a different water basis.
-
-Source: [USDA FoodData Central 173021](https://fdc.nal.usda.gov/food-details/173021/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1  medium (2-1/4" dia) (USDA record), **50 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons
-
-[CoFID 2021 14-091](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Figs, whole green fruit, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.75 | 1.3 | 0.55 | +73.3% | 0.275 |
-| Total sugars (g) | 16.3 | 9.5 | -6.8 | -41.7% | -3.4 |
-| Saturated fat (g) | 0.06 | 0.1 | 0.04 | +66.7% | 0.02 |
-| Monounsaturated fat (g) | 0.066 | 0.1 | 0.034 | +51.5% | 0.017 |
-| Polyunsaturated fat (g) | 0.144 | 0.1 | -0.044 | -30.6% | -0.022 |
-| Thiamin/B1 (mg) | 0.06 | 0.03 | -0.03 | -50.0% | -0.015 |
-| Riboflavin/B2 (mg) | 0.05 | 0.03 | -0.02 | -40.0% | -0.01 |
-| Vitamin B6 (mg) | 0.113 | 0.08 | -0.033 | -29.2% | -0.0165 |
-| Sodium (mg) | 1 | 3 | 2 | +200.0% | 1 |
-| Zinc (mg) | 0.15 | 0.3 | 0.15 | +100.0% | 0.075 |
-| Manganese (mg) | 0.128 | 0.1 | -0.028 | -21.9% | -0.014 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 14-091, calcium D-pantothenate (mg) | 0.22 | 0.11 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
 
 ## Fuhrman NIQ
 

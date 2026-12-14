@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/171326/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 7
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 525
 protein_g_100g: 5.84
@@ -75,27 +74,6 @@ powder_form: "Sold dried and ground"
 
 ## Nutrients
 
-Reference profile: **Spices, nutmeg, ground**. Dried ground nutmeg, not mace or a mixed seasoning.
-
-Source: [USDA 171326](https://fdc.nal.usda.gov/food-details/171326/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 tbsp, **7 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F006118].
-
-[^nutrient-gap-afcd-F006118]: [AFCD F006118](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nutmeg, dried, ground; AFCD Release 3.
-
-## Source comparisons
-
-[CoFID 2021 13-877](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Nutmeg, ground. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total sugars (g) | 2.99 | 28.5 | 25.51 | +853.2% | 1.786 |
-| Selenium (µg) | 1.6 | 2 | 0.4 | +25.0% | 0.028 |
-
-## Recorded AIP assessment
-
-Source placements: Nutmeg (S1) in Spices. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [AFCD F006118](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Nutmeg, dried, ground; AFCD Release 3).

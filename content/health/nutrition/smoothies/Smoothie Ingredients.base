@@ -44,7 +44,6 @@ views:
       - aip_reviewed_on
       - nutrition_basis_g
       - nutrition_checked_on
-      - nutrition_comparison_status
       - nutrition_dataset
       - nutrition_form
       - tags

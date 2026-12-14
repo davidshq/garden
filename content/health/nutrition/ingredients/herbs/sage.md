@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/170935/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 0.7
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 315
 protein_g_100g: 10.6
 fiber_g_100g: 40.3
@@ -83,23 +82,4 @@ powder_form: "Sold dried; ground or flaked"
 
 ## Nutrients
 
-Reference profile: **Spices, sage, ground**. Dried ground sage; not fresh leaves or an extract.
-
-Source: [USDA FoodData Central 170935](https://fdc.nal.usda.gov/food-details/170935/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1 tsp (USDA record), **0.7 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons
-
-[CoFID 2021 13-854](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Sage, dried, ground. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Vitamin C (mg) | 32.4 | 0 | -32.4 | -100.0% | -0.2268 |
-| Manganese (mg) | 3.13 | 25 | 21.87 | +698.7% | 0.1531 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.

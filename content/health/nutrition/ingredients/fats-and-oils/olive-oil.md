@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 13.5
 nutrition_serving_override_g: 13.5
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 884
 protein_g_100g: 0
 fiber_g_100g: 0
@@ -81,44 +80,6 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Oil, olive, salad or cooking**.
-
-Source: [USDA FoodData Central 171413](https://fdc.nal.usda.gov/food-details/171413/nutrients), SR Legacy, record published 4/1/2019; retrieved December 5, 2026. Dataset release: April 2018. Serving weight: 1 tbsp, 13.5 g, from this USDA record.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F006177], [^nutrient-gap-cofid-17-038], [^nutrient-gap-usda-748608].
-
-[^nutrient-gap-afcd-F006177]: [AFCD F006177](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Oil, olive; AFCD Release 3.
-[^nutrient-gap-cofid-17-038]: [COFID 17-038](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Oil, olive; CoFID 2021.
-[^nutrient-gap-usda-748608]: [USDA 748608](https://fdc.nal.usda.gov/food-details/748608/nutrients), Oil, olive, extra virgin.
-
-## Source comparisons
-
-[CoFID 2021 17-038](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Oil, olive. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | CoFID − USDA /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Polyunsaturated fat (g) | 10.5 | 8.2 | -2.3 | -21.9% | -0.3105 |
-| Iron (mg) | 0.56 | 0.4 | -0.16 | -28.6% | -0.0216 |
-| Copper (mg) | 0 | 0.01 | 0.01 | Zero vs positive | 0.00135 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 171413 | Pantothenic acid (mg) | 0 | 0 |
-| CoFID 17-038 | Calcium D-pantothenate (mg) | Trace (CoFID) | Trace (CoFID) |
-
-[AFCD Release 3 F006177](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Oil, olive. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Calcium (mg) | 1 | 0 | -1 | -100.00% | -0.135 |
-| Iron (mg) | 0.56 | 0 | -0.56 | -100.00% | -0.0756 |
-| Phosphorus (mg) | 0 | 1 | 1 | Zero vs positive | 0.135 |
-| Potassium (mg) | 1 | 0 | -1 | -100.00% | -0.135 |
-| Sodium (mg) | 2 | 0 | -2 | -100.00% | -0.27 |
-| Zinc (mg) | 0 | 0.01 | 0.01 | Zero vs positive | 0.00135 |
-
-## Recorded AIP assessment
-
-Status and any stage are copied from [[h-n-aip|the existing AIP list]], not independently verified against Core or Modified guidance. AIP review remains pending.
+Gap-fill sources: [AFCD F006177](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Oil, olive; AFCD Release 3); [COFID 17-038](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Oil, olive; CoFID 2021); [USDA 748608](https://fdc.nal.usda.gov/food-details/748608/nutrients) (Oil, olive, extra virgin).

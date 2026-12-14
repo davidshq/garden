@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 energy_kcal_100g: 38.8
 protein_g_100g: 2.97
 fiber_g_100g: 3.82
@@ -109,17 +108,9 @@ raw_price_per_100g_usd: 0.547
 
 ## Nutrients
 
-Reference profile: **Collards, raw**. Raw collards. UK spring greens are not assumed to be collards; no suitable CoFID comparator was selected.
-
-Source: [USDA FoodData Central 2685574](https://fdc.nal.usda.gov/food-details/2685574/nutrients), Foundation; October 2026; record published 4/18/2024; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-170406].
-
-[^nutrient-gap-usda-170406]: [USDA 170406](https://fdc.nal.usda.gov/food-details/170406/nutrients), Collards, raw.
+Gap-fill sources: [USDA 170406](https://fdc.nal.usda.gov/food-details/170406/nutrients) (Collards, raw).
 
 ## Fuhrman NIQ
 

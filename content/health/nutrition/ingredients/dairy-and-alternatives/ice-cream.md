@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/167575/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 66
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 207
 protein_g_100g: 3.5
@@ -74,20 +73,10 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Ice creams, vanilla**. Regular vanilla ice cream. Flavors, light and premium styles are separate profiles.
-
-Source: [USDA FoodData Central 167575](https://fdc.nal.usda.gov/food-details/167575/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 9, 2026.
-
-Serving: 1/2 cup (USDA record), **66 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Iodine source: [^iodine-us-r4-143].
+Iodine source: [USDA/FDA/ODS-NIH iodine database Release 4, DB 143](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip) (Ice cream, regular (not lowfat), vanilla).
 
-[^iodine-us-r4-143]: [USDA, FDA and ODS-NIH iodine database, Release 4 Excel data](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip), DB 143: Ice cream, regular (not lowfat), vanilla.
+## AIP notes
 
-## Recorded AIP assessment
-
-Listed at stage 3 in [[h-n-aip#Forbidden|the AIP food list]].
-
-The Modified elimination list explicitly excludes dairy ice cream. The Modified reintroduction list names several dairy foods but does not assign ice cream a stage. The existing Core stage reflects the older food-list entry.
+Modified AIP excludes dairy ice cream and gives it no reintroduction stage.

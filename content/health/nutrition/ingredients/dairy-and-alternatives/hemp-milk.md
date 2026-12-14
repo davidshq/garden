@@ -6,7 +6,6 @@ aip_food_groups:
   - Seeds
 aip_review_status: reviewed
 nutrient_status: partial
-nutrition_comparison_status: single-source
 nutrition_form: Pacific Foods Unsweetened Original Hemp Milk
 nutrition_provider: Pacific Foods
 nutrition_dataset: Manufacturer nutrition label; publication date not stated
@@ -91,25 +90,17 @@ usual_form: prepared
 powder_availability: none
 ---
 
-Unsweetened beverage reference; separate from [[health/nutrition/ingredients/seeds/hemp|hemp seeds]].
-
-## AIP source groups
-
-The [published AIP food list](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) includes hemp and seed products in its seed group. Hemp milk also retains its Non-Dairy navigation group.
+Separate from [[health/nutrition/ingredients/seeds/hemp|hemp seeds]].
 
 ## Nutrients
 
-[Pacific Foods Unsweetened Original Hemp Milk](https://www.pacificfoods.com/products/pacific-foods/hemp-unsweetened-original-beverage/), manufacturer label checked December 6, 2026. Serving: **1 cup (240 mL)**. Label publication and underlying analysis dates are not stated. The ingredient list identifies added vitamin D2 and tricalcium phosphate.
-
-No serving mass or density was established, so no per-100-g values are calculated. Rounded label zeros and the `<1 g` sugar qualifier are retained. Unlisted nutrients remain `Not reported`; the ALA marketing claim is not converted to a numeric amount.
+The ingredient list identifies added vitamin D2 and tricalcium phosphate.
 
 ![[health/nutrition/nutrients/Nutrients.base#Serving Only]]
 
-## Recorded AIP assessment
+## AIP notes
 
-Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
-
-Modified AIP includes hemp seeds, but the [Pacific Foods ingredient panel](https://www.pacificfoods.com/products/pacific-foods/hemp-unsweetened-original-beverage/) lists xanthan gum and natural flavoring. The Modified elimination guide excludes both.
+The [Pacific Foods version](https://www.pacificfoods.com/products/pacific-foods/hemp-unsweetened-original-beverage/) contains xanthan gum and natural flavoring, both excluded during Modified elimination.
 
 ## Fuhrman NIQ
 

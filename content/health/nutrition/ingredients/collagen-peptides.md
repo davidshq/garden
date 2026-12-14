@@ -15,7 +15,6 @@ nutrition_dataset: Manufacturer label; label date unverified
 nutrition_source: https://dsld.od.nih.gov/label/309503
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 20
-nutrition_comparison_status: single-source
 energy_kcal_100g: 350
 protein_g_100g: 90
 nutrition_energy_method: Manufacturer label (rounded)
@@ -178,8 +177,6 @@ powder_form: "Sold as powder"
 
 ## Product prices
 
-Package ounces are weight unless marked fl oz.
-
 | Product                                         | Size    | Cost   | Pr Oz | Updated |
 | ----------------------------------------------- | ------- | ------ | ----- | ------- |
 | Vital Proteins Collagen Peptides Unflavored     | 20 oz   | $33.27 | $1.66 | 12/4/25 |
@@ -195,14 +192,12 @@ Package ounces are weight unless marked fl oz.
 
 ## Nutrients
 
-Reference product: **Vital Proteins unflavored bovine collagen peptides**, 20 g serving. This profile does not represent the marine product, fortified/flavored versions, or every product in the price table.
+Reference product: Vital Proteins unflavored bovine collagen peptides, 20 g (two scoops).
 
-Sources checked December 5, 2026: [manufacturer comparison chart](https://www.vitalproteins.com/cdn/shop/t/1555/assets/SingleIngredient_ComparisonChart_FINAL.pdf?v=40161692486218672461778785783), and [NIH DSLD label record 309503](https://dsld.od.nih.gov/label/309503) ([label image PDF](https://cdn.hellopharmacist.com/images/dsld/supplements/pdfs/309503.pdf)). The label lists 70 kcal, 18 g protein, 110 mg sodium, and 20 g collagen peptides per 20 g serving. The chart specifies two scoops; scoop sizes can differ among formulations. Label currency and the exact purchased tub remain unverified.
-
-The per-100-g column is calculated from the rounded label, not a laboratory assay. Unlisted nutrients remain `Not reported`; 20 g collagen peptides is an ingredient amount, not 20 g labeled protein. This is an incomplete protein.
+Label: 70 kcal, 18 g protein, 110 mg sodium per 20 g. Collagen is an incomplete protein.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-## AIP assessment
+## AIP notes
 
-The [manufacturer’s comparison sheet](https://www.vitalproteins.com/cdn/shop/t/1526/assets/SingleIngredient_ComparisonChart_FINAL.pdf?v=40161692486218672461769014323#page=1) identifies one ingredient, bovine hide collagen peptides. [Sarah Ballantyne’s Core AIP resource](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=28) names this product, and both current protocols include beef. This is an ingredient-based assessment for the unflavored single-ingredient reference.
+Single ingredient: bovine hide collagen peptides.

@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2515381/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 30
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 571
 protein_g_100g: 18.9
@@ -96,44 +95,9 @@ powder_form: "Sold ground as seed meal"
 
 ## Nutrients
 
-Reference profile: **Seeds, sunflower seed, kernel, raw**. Raw hulled sunflower kernels, not in-shell, salted or roasted seeds. UK processing needs checking.
-
-Source: [USDA 2515381](https://fdc.nal.usda.gov/food-details/2515381/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 4/20/2023.
-
-Serving: USDA reference amount, **30 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-170562], [^nutrient-gap-afcd-F008215].
-
-[^nutrient-gap-usda-170562]: [USDA 170562](https://fdc.nal.usda.gov/food-details/170562/nutrients), Seeds, sunflower seed kernels, dried.
-[^nutrient-gap-afcd-F008215]: [AFCD F008215](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Seed, sunflower; AFCD Release 3.
-
-## Source comparisons
-
-[CoFID 2021 14-845](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Sunflower seeds. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Iron (mg) | 4.37 | 6.4 | 2.03 | +46.5% | 0.609 |
-| Magnesium (mg) | 302 | 390 | 88 | +29.1% | 26.4 |
-| Sodium (mg) | 0 | 3 | 3 | Zero vs positive | 0.9 |
-| Copper (mg) | 1.88 | 2.27 | 0.39 | +20.7% | 0.117 |
-| Selenium (µg) | 17.8 | 49 | 31.2 | +175.3% | 9.36 |
-
-[AFCD Release 3 F008215](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Seed, sunflower. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 18.9 | 24.7 | 5.8 | +30.69% | 1.74 |
-| Dietary fiber (g) | 7.22 | 13 | 5.78 | +80.06% | 1.734 |
-| Magnesium (mg) | 302 | 370 | 68 | +22.52% | 20.4 |
-| Manganese (mg) | 2.63 | 2.1 | -0.53 | -20.15% | -0.159 |
-| Selenium (µg) | 17.8 | 7.5 | -10.3 | -57.87% | -3.09 |
-
-## Recorded AIP assessment
-
-Source placements: Sunflower Seeds (S2) in Nuts and Seeds. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [USDA 170562](https://fdc.nal.usda.gov/food-details/170562/nutrients) (Seeds, sunflower seed kernels, dried); [AFCD F008215](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Seed, sunflower; AFCD Release 3).
 
 ## Fuhrman NIQ
 

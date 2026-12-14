@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/169108/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 18
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 97
 protein_g_100g: 2.2
 fiber_g_100g: 10.4
@@ -84,30 +83,4 @@ powder_retention: moderate
 
 ## Nutrients
 
-Reference profile: **Passion-fruit, (granadilla), purple, raw**. Raw purple passion-fruit flesh and edible seeds; rind excluded. UK fruit color/variety is not established; juice-only records are different forms.
-
-Source: [USDA FoodData Central 169108](https://fdc.nal.usda.gov/food-details/169108/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1  fruit without refuse (USDA record), **18 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
-
-## Source comparisons
-
-[CoFID 2021 14-178](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Passion fruit, flesh and pips. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total sugars (g) | 11.2 | 5.8 | -5.4 | -48.2% | -0.972 |
-| Total fat (g) | 0.7 | 0.4 | -0.3 | -42.9% | -0.054 |
-| Saturated fat (g) | 0.059 | 0.1 | 0.041 | +69.5% | 0.00738 |
-| Polyunsaturated fat (g) | 0.411 | 0.1 | -0.311 | -75.7% | -0.05598 |
-| Vitamin C (mg) | 30 | 23 | -7 | -23.3% | -1.26 |
-| Thiamin/B1 (mg) | 0 | 0.03 | 0.03 | Zero vs positive | 0.0054 |
-| Potassium (mg) | 348 | 200 | -148 | -42.5% | -26.64 |
-| Sodium (mg) | 28 | 19 | -9 | -32.1% | -1.62 |
-| Zinc (mg) | 0.1 | 0.8 | 0.7 | +700.0% | 0.126 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.

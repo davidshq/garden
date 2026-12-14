@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: Supplementary USDA 168566; USDA reported energy; calculation method not specified
 protein_g_100g: 1.06
 fiber_g_100g: 1.7
@@ -104,18 +103,6 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Tomatillos, dehusked, raw**. Raw dehusked tomatillos, not tomatoes or prepared salsa.
-
-Source: [USDA 2727582](https://fdc.nal.usda.gov/food-details/2727582/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 4/24/2025.
-
-Serving: USDA reference amount, **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-168566].
-
-[^nutrient-gap-usda-168566]: [USDA 168566](https://fdc.nal.usda.gov/food-details/168566/nutrients), Tomatillos, raw.
-
-## Recorded AIP assessment
-
-Source placements: Tomatillos (S4) in Nightshade Vegetables. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [USDA 168566](https://fdc.nal.usda.gov/food-details/168566/nutrients) (Tomatillos, raw).

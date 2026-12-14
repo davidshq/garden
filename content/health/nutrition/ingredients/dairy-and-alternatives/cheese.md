@@ -22,7 +22,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/328637/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 30
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 408
 protein_g_100g: 23.3
@@ -75,31 +74,13 @@ powder_availability: processed-only
 powder_form: Cheese powder with whey, salt and emulsifying salts
 ---
 
-Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Cheese**.
-
 ## Nutrients
 
-Reference profile: **Cheese, cheddar**. Cheddar, used as a representative hard cheese. Other cheeses differ, especially in sodium and fat.
-
-Source: [USDA FoodData Central 328637](https://fdc.nal.usda.gov/food-details/328637/nutrients), Foundation; October 2026; record published 4/1/2019; checked December 9, 2026.
-
-Serving: USDA reference amount (RACC, USDA record), **30 g**.
+Cheddar stands in for hard cheese; others differ in sodium and fat.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-173414], [^iodine-us-r4-25].
-
-[^iodine-us-r4-25]: [USDA, FDA and ODS-NIH iodine database, Release 4 Excel data](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip), DB 25: Cheese, cheddar (sharp/mild).
-
-[^nutrient-gap-usda-173414]: [USDA 173414](https://fdc.nal.usda.gov/food-details/173414/nutrients), Cheese, cheddar (Includes foods for USDA's Food Distribution Program).
-
-## Recorded AIP assessment
-
-Listed as not AIP compliant in the Fuhrman table.
-
-The AIP food list records stage 3; excluded during elimination.
-
-The Modified elimination list excludes this dairy food, and the reintroduction guide names it at Modified Stage 1. This assessment covers the plain form.
+Gap-fill sources: [USDA 173414](https://fdc.nal.usda.gov/food-details/173414/nutrients) (Cheese, cheddar (Includes foods for USDA's Food Distribution Program)); [USDA/FDA/ODS-NIH iodine database Release 4, DB 25](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip) (Cheese, cheddar (sharp/mild)).
 
 ## Fuhrman NIQ
 

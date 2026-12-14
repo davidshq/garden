@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/172241/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 16
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 88
 protein_g_100g: 0.49
@@ -97,18 +96,6 @@ powder_form: "Vinegar powder on maltodextrin"
 
 ## Nutrients
 
-Reference profile: **Vinegar, balsamic**. Generic balsamic vinegar reference; concentrated glazes and sweetened products have different composition.
-
-Source: [USDA 172241](https://fdc.nal.usda.gov/food-details/172241/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 tbsp, **16 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F009499].
-
-[^nutrient-gap-afcd-F009499]: [AFCD F009499](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Vinegar, balsamic; AFCD Release 3.
-
-## Recorded AIP assessment
-
-Source placements: Balsamic in Vinegars. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [AFCD F009499](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Vinegar, balsamic; AFCD Release 3).

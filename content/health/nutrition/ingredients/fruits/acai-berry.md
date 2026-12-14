@@ -18,7 +18,6 @@ nutrition_source: https://www.pitayafoods.com/pages/acai-energy-smoothie-packs
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 100
 nutrition_energy_method: "Rounded manufacturer label"
-nutrition_comparison_status: single-source
 energy_kcal_100g: 100.0
 protein_g_100g: 1.0
 fiber_g_100g: 3.0
@@ -164,22 +163,18 @@ powder_price_source: https://terrasoul.com/products/acai-freeze-dried-powder
 
 ## Product prices
 
-Package ounces are weight unless marked fl oz.
-
 | Product                                    | Size  | Cost  | Pr Oz | Updated |
 | ------------------------------------------ | ----- | ----- | ----- | ------- |
 | Pitaya Foods Acai Berry Packs with Guarana | 14 oz | $6.24 | $0.45 | 12/4/25 |
 
 ## Nutrients
 
-Reference product: **Pitaya Plus Acai Guarana smoothie pack**. Exact product family in the recorded price table; the manufacturer image was visually checked. Ingredients include acai pulp, guarana, cane sugar and citric acid. Vitamin D is printed in mg on this image; the standard D2+D3 row is left unavailable rather than silently repairing the label. Label revision and the purchased package are unverified. This is not unsweetened acai pulp.
+Reference product: Pitaya Plus Acai Guarana pack (acai, guarana, cane sugar, citric acid); not unsweetened acai. The label prints vitamin D in mg, so it's left out.
 
-Source: [Pitaya Foods](https://www.pitayafoods.com/pages/acai-energy-smoothie-packs), manufacturer Acai Guarana label, 100 g packet; checked December 5, 2026. [Label image or transcription](https://cdn.shopify.com/s/files/1/0063/1202/files/Pitaya-Plus-Acai-Guarana-Nutritional-Facts.png).
-
-Serving mass: **100 g**, as declared in this reference. Label zeros and qualifiers are retained. Per-100-g values are calculated from rounded label amounts and are not an analytical assay; `Not reported` is not zero. Carbohydrate is shown as declared on the label without assuming a by-difference definition. The reference serving is not a recommendation to consume it.
+[Label image or transcription](https://cdn.shopify.com/s/files/1/0063/1202/files/Pitaya-Plus-Acai-Guarana-Nutritional-Facts.png).
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-## AIP assessment
+## AIP notes
 
-Both elimination lists include plain açaí. The [Pitaya Foods formula](https://www.pitayafoods.com/products/organic-acai-traditional-smoothie-packs) adds cane sugar and guarana. [Autoimmune Wellness distinguishes refined sugar from the preferred sweeteners](https://autoimmunewellness.com/whats-in-whats-out-on-aip-answers-to-tricky-foods/). The label does not specify the sugar processing or the guarana plant part, and the guides give no determination for this blend.
+Plain açaí is allowed; the Pitaya pack adds cane sugar and guarana, which the guides don't rule on.

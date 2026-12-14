@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/169926/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 157
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 43
 protein_g_100g: 0.47
 fiber_g_100g: 1.7
@@ -82,45 +81,9 @@ raw_price_per_100g_usd: 0.464
 
 ## Nutrients
 
-Reference profile: **Papayas, raw**. Raw ripe papaya flesh; peel and seeds excluded. Not unripe green papaya.
-
-Source: [USDA FoodData Central 169926](https://fdc.nal.usda.gov/food-details/169926/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1  fruit, small (USDA record), **157 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-14-390].
-
-[^nutrient-gap-cofid-14-390]: [COFID 14-390](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Papaya, flesh only, raw; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 14-390](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Papaya, flesh only, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.47 | 0.7 | 0.23 | +48.9% | 0.3611 |
-| Total sugars (g) | 7.82 | 9.5 | 1.68 | +21.5% | 2.638 |
-| Total fat (g) | 0.26 | 0.6 | 0.34 | +130.8% | 0.5338 |
-| Saturated fat (g) | 0.081 | 0.19 | 0.109 | +134.6% | 0.1711 |
-| Monounsaturated fat (g) | 0.072 | 0.17 | 0.098 | +136.1% | 0.1539 |
-| Polyunsaturated fat (g) | 0.058 | 0.13 | 0.072 | +124.1% | 0.113 |
-| Thiamin/B1 (mg) | 0.023 | 0.03 | 0.007 | +30.4% | 0.01099 |
-| Riboflavin/B2 (mg) | 0.027 | 0.04 | 0.013 | +48.1% | 0.02041 |
-| Vitamin B6 (mg) | 0.038 | 0.03 | -0.008 | -21.1% | -0.01256 |
-| Sodium (mg) | 8 | 14 | 6 | +75.0% | 9.42 |
-| Copper (mg) | 0.045 | 0.03 | -0.015 | -33.3% | -0.02355 |
-| Manganese (mg) | 0.04 | 0.02 | -0.02 | -50.0% | -0.0314 |
-| Selenium (µg) | 0.6 | 1 | 0.4 | +66.7% | 0.628 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 14-390, calcium D-pantothenate (mg) | 0.22 | 0.3454 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [COFID 14-390](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Papaya, flesh only, raw; CoFID 2021).
 
 ## Fuhrman NIQ
 

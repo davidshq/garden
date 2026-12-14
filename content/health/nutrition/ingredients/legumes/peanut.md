@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2515376/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 30
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 551
 protein_g_100g: 23.2
@@ -92,33 +91,9 @@ powder_form: "Peanut flour (often defatted)"
 
 ## Nutrients
 
-Reference profile: **Peanuts, raw**. Raw peanuts reference, not roasted/salted peanuts or peanut butter.
-
-Source: [USDA 2515376](https://fdc.nal.usda.gov/food-details/2515376/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 4/20/2023.
-
-Serving: USDA reference amount, **30 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-172430], [^nutrient-gap-afcd-F006107].
-
-[^nutrient-gap-usda-172430]: [USDA 172430](https://fdc.nal.usda.gov/food-details/172430/nutrients), Peanuts, all types, raw.
-[^nutrient-gap-afcd-F006107]: [AFCD F006107](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, peanut, with skin, raw, unsalted; AFCD Release 3.
-
-## Source comparisons
-
-[AFCD Release 3 F006107](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Nut, peanut, with skin, raw, unsalted. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Iron (mg) | 1.55 | 2.3 | 0.75 | +48.39% | 0.225 |
-| Sodium (mg) | 1.49 | 1 | -0.49 | -32.89% | -0.147 |
-| Copper (mg) | 0.46 | 0.81 | 0.35 | +76.09% | 0.105 |
-| Selenium (µg) | 17.8 | 12 | -5.8 | -32.58% | -1.74 |
-
-## Recorded AIP assessment
-
-Source placements: Peanut (S4) in Legumes. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [USDA 172430](https://fdc.nal.usda.gov/food-details/172430/nutrients) (Peanuts, all types, raw); [AFCD F006107](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Nut, peanut, with skin, raw, unsalted; AFCD Release 3).
 
 ## Fuhrman NIQ
 

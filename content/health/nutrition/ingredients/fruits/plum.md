@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/169949/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 151
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 46
 protein_g_100g: 0.7
 fiber_g_100g: 1.4
@@ -80,54 +79,9 @@ raw_price_per_100g_usd: 0.623
 
 ## Nutrients
 
-Reference profile: **Plums, raw**. Raw plum flesh and skin; stone excluded. UK dessert plums are a near-match with cultivar unverified.
-
-Source: [USDA FoodData Central 169949](https://fdc.nal.usda.gov/food-details/169949/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1  NLEA serving (USDA record), **151 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F006832], [^nutrient-gap-cofid-14-372].
-
-[^nutrient-gap-afcd-F006832]: [AFCD F006832](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Plum, unpeeled, raw; AFCD Release 3.
-[^nutrient-gap-cofid-14-372]: [COFID 14-372](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Plums, dessert, flesh and skin, raw; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 14-372](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Plums, dessert, flesh and skin, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Vitamin C (mg) | 9.5 | 1.4 | -8.1 | -85.3% | -12.23 |
-| Riboflavin/B2 (mg) | 0.026 | 0.01 | -0.016 | -61.5% | -0.02416 |
-| Niacin/B3 (mg) | 0.417 | 0.9 | 0.483 | +115.8% | 0.7293 |
-| Vitamin B6 (mg) | 0.029 | 0.02 | -0.009 | -31.0% | -0.01359 |
-| Iron (mg) | 0.17 | 0.12 | -0.05 | -29.4% | -0.0755 |
-| Zinc (mg) | 0.1 | 0.06 | -0.04 | -40.0% | -0.0604 |
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 14-372, calcium D-pantothenate (mg) | 0.2 | 0.302 |
-
-[AFCD Release 3 F006832](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Plum, unpeeled, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 1.4 | 2 | 0.6 | +42.86% | 0.906 |
-| Total fat (g) | 0.28 | 0 | -0.28 | -100.00% | -0.4228 |
-| Saturated fat (g) | 0.017 | 0 | -0.017 | -100.00% | -0.02567 |
-| Monounsaturated fat (g) | 0.134 | 0 | -0.134 | -100.00% | -0.20234 |
-| Polyunsaturated fat (g) | 0.044 | 0 | -0.044 | -100.00% | -0.06644 |
-| Vitamin C (mg) | 9.5 | 4 | -5.5 | -57.89% | -8.305 |
-| Riboflavin/B2 (mg) | 0.026 | 0.032 | 0.006 | +23.08% | 0.00906 |
-| Vitamin B6 (mg) | 0.029 | 0.04 | 0.011 | +37.93% | 0.01661 |
-| Sodium (mg) | 0 | 1 | 1 | Zero vs positive | 1.51 |
-| Manganese (mg) | 0.052 | 0.081 | 0.029 | +55.77% | 0.04379 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [AFCD F006832](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Plum, unpeeled, raw; AFCD Release 3); [COFID 14-372](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Plums, dessert, flesh and skin, raw; CoFID 2021).
 
 ## Fuhrman NIQ
 

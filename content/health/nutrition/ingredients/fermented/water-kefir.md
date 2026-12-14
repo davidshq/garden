@@ -18,7 +18,6 @@ nutrition_dataset: USDA Branded Foods; December 2025
 nutrition_source: https://fdc.nal.usda.gov/food-details/2510958/nutrients
 nutrition_checked_on: 2026-12-10
 nutrition_serving_ml: 355
-nutrition_comparison_status: single-source
 nutrition_energy_method: Rounded manufacturer label
 energy_kcal_serving: 39
 protein_g_serving: 0
@@ -96,14 +95,10 @@ Sugar water fermented with water kefir grains; distinct from dairy [[health/nutr
 
 ## Nutrients
 
-Reference product: **Drift West Grapefruit Tangerine Water Kefir**. Ingredients: raw cultured water kefir (filtered water, kefir cultures, organic cane sugar, sea salt), organic grapefruit, tangerine-orange, lemon and lime juices. USDA has no generic water-kefir record, and the unflavored branded record (Farmstead Ferments) omits calories and sugars. The label reports 1.1 g added sugars per 100 mL.
-
-Source: [USDA FoodData Central 2510958](https://fdc.nal.usda.gov/food-details/2510958/nutrients), USDA Branded Foods (December 2025 release); UPC 855300007033; label modified June 24, 2022, published March 16, 2023; checked December 10, 2026.
-
-Serving: 1 bottle, **355 mL**, as declared on the label. No serving mass or density was established, so no per-100-g values are shown; serving values are recalculated from USDA's rounded per-100-mL values and can differ slightly from the printed label. `Not reported` is not zero.
+Reference product: Drift West Grapefruit Tangerine Water Kefir, 355 mL bottle. 1.1 g added sugars per 100 mL.
 
 ![[health/nutrition/nutrients/Nutrients.base#Serving Only]]
 
-## AIP assessment
+## AIP notes
 
-The [official elimination guide](https://theautoimmuneprotocol.com/aip-elimination-phase-guide/) lists "kombucha, kvass, lacto-fermented fruits and vegetables, non-dairy kefir, sauerkraut" under Probiotic Foods in both the Core and Modified include lists, with the instruction to check additional ingredients. [Sarah Ballantyne's printables, p. 13](https://www.thepaleomom.com/wp-content/uploads/wampum_protected_uploads/Autoimmune-Protocol-Ebook-Practical-Printables-6-19-1.pdf#page=13) list water kefir under Fermented Foods. Flavored products can add excluded ingredients such as natural flavors or stevia.
+Flavored water kefir can add natural flavors or stevia.

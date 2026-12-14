@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/169593/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 5.4
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: USDA reported energy; calculation method not specified in selected record
 energy_kcal_100g: 228
 protein_g_100g: 19.6
@@ -80,55 +79,9 @@ Evidence for preventing cardiovascular disease is much weaker: FDA's qualified c
 
 ## Nutrients
 
-Reference profile: **Cocoa, dry powder, unsweetened**. Unsweetened non-alkalized cocoa powder is the reference. CoFID cocoa processing is not established; chocolate and sweetened cocoa mixes are separate foods.
-
-Source: [USDA 169593](https://fdc.nal.usda.gov/food-details/169593/nutrients), SR Legacy; April 2018; checked December 5, 2026. Record published 4/1/2019.
-
-Serving: 1 tbsp, **5.4 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F002980].
-
-[^nutrient-gap-afcd-F002980]: [AFCD F002980](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Cocoa powder; AFCD Release 3.
-
-## Source comparisons
-
-[CoFID 2021 12-545](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Cocoa powder. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 13.7 | 21.7 | 8 | +58.4% | 0.432 |
-| Saturated fat (g) | 8.07 | 12.8 | 4.73 | +58.6% | 0.2554 |
-| Monounsaturated fat (g) | 4.57 | 7.2 | 2.63 | +57.5% | 0.142 |
-| Polyunsaturated fat (g) | 0.44 | 0.6 | 0.16 | +36.4% | 0.00864 |
-| Thiamin/B1 (mg) | 0.078 | 0.16 | 0.082 | +105.1% | 0.004428 |
-| Riboflavin/B2 (mg) | 0.241 | 0.06 | -0.181 | -75.1% | -0.009774 |
-| Niacin/B3 (mg) | 2.18 | 1.7 | -0.48 | -22.0% | -0.02592 |
-| Vitamin B6 (mg) | 0.118 | 0.07 | -0.048 | -40.7% | -0.002592 |
-| Iron (mg) | 13.9 | 10.5 | -3.4 | -24.5% | -0.1836 |
-
-[AFCD Release 3 F002980](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Cocoa powder. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 37 | 27.7 | -9.3 | -25.14% | -0.5022 |
-| Thiamin/B1 (mg) | 0.078 | 0 | -0.078 | -100.00% | -0.004212 |
-| Riboflavin/B2 (mg) | 0.241 | 0.1 | -0.141 | -58.51% | -0.007614 |
-| Niacin/B3 (mg) | 2.18 | 1.7 | -0.48 | -22.02% | -0.02592 |
-| Pantothenic acid/B5 (mg) | 0.254 | 0.53 | 0.276 | +108.66% | 0.014904 |
-| Vitamin B6 (mg) | 0.118 | 0.3 | 0.182 | +154.24% | 0.009828 |
-| Calcium (mg) | 128 | 170 | 42 | +32.81% | 2.268 |
-| Iron (mg) | 13.9 | 30 | 16.1 | +115.83% | 0.8694 |
-| Potassium (mg) | 1520 | 4400 | 2880 | +189.47% | 155.52 |
-| Sodium (mg) | 21 | 81 | 60 | +285.71% | 3.24 |
-| Manganese (mg) | 3.84 | 4.8 | 0.96 | +25.00% | 0.05184 |
-| Selenium (µg) | 14.3 | 10 | -4.3 | -30.07% | -0.2322 |
-| Water (g) | 3 | 4.1 | 1.1 | +36.67% | 0.0594 |
-
-## Recorded AIP assessment
-
-Source placements: Cocoa (S1) in Nuts and Seeds. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [AFCD F002980](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Cocoa powder; AFCD Release 3).
 
 ## Fuhrman NIQ
 

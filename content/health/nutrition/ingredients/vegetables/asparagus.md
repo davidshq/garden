@@ -17,7 +17,6 @@ nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 85
 nutrition_serving_override_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 23.5
 protein_g_100g: 1.44
 fiber_g_100g: 1.88
@@ -103,57 +102,6 @@ raw_price_per_100g_usd: 1.434
 
 ## Nutrients
 
-Reference profile: **Asparagus, green, raw**. Raw green asparagus; do not substitute for cooked spears or other color varieties.
-
-Source: [USDA FoodData Central 2710823](https://fdc.nal.usda.gov/food-details/2710823/nutrients), Foundation; October 2026; record published 10/31/2024; checked December 5, 2026.
-
-Serving: USDA reference amount (USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-cofid-13-157], [^nutrient-gap-afcd-F000155], [^nutrient-gap-usda-168389].
-
-[^nutrient-gap-cofid-13-157]: [COFID 13-157](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Asparagus, raw; CoFID 2021.
-[^nutrient-gap-afcd-F000155]: [AFCD F000155](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Asparagus, green, raw; AFCD Release 3.
-[^nutrient-gap-usda-168389]: [USDA 168389](https://fdc.nal.usda.gov/food-details/168389/nutrients), Asparagus, raw.
-
-## Source comparisons
-
-[CoFID 2021 13-157](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Asparagus, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 1.44 | 2.9 | 1.46 | +101.4% | 1.241 |
-| Total fat (g) | 0.216 | 0.6 | 0.384 | +177.8% | 0.3264 |
-| Vitamin C (mg) | 9.15 | 12 | 2.85 | +31.1% | 2.422 |
-| Thiamin/B1 (mg) | 0.069 | 0.16 | 0.091 | +131.9% | 0.07735 |
-| Calcium (mg) | 20.6 | 27 | 6.4 | +31.1% | 5.44 |
-| Iron (mg) | 0.444 | 0.7 | 0.256 | +57.7% | 0.2176 |
-| Phosphorus (mg) | 53.9 | 72 | 18.1 | +33.6% | 15.39 |
-| Sodium (mg) | 2.46 | 1 | -1.46 | -59.3% | -1.241 |
-| Copper (mg) | 0.132 | 0.08 | -0.052 | -39.4% | -0.0442 |
-| Manganese (mg) | 0.146 | 0.2 | 0.054 | +37.0% | 0.0459 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 2710823 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 13-157 | Calcium D-pantothenate (mg) | 0.17 | 0.1445 |
-
-[AFCD Release 3 F000155](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Asparagus, green, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 1.44 | 2.5 | 1.06 | +73.61% | 0.901 |
-| Total fat (g) | 0.216 | 0.1 | -0.116 | -53.70% | -0.0986 |
-| Vitamin C (mg) | 9.15 | 15 | 5.85 | +63.93% | 4.9725 |
-| Thiamin/B1 (mg) | 0.069 | 0.15 | 0.081 | +117.39% | 0.06885 |
-| Calcium (mg) | 20.6 | 11 | -9.6 | -46.60% | -8.16 |
-| Iron (mg) | 0.444 | 1 | 0.556 | +125.23% | 0.4726 |
-| Phosphorus (mg) | 53.9 | 43 | -10.9 | -20.22% | -9.265 |
-| Zinc (mg) | 0.596 | 0.2 | -0.396 | -66.44% | -0.3366 |
-| Copper (mg) | 0.132 | 0.07 | -0.062 | -46.97% | -0.0527 |
-| Manganese (mg) | 0.146 | 0.19 | 0.044 | +30.14% | 0.0374 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [COFID 13-157](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Asparagus, raw; CoFID 2021); [AFCD F000155](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Asparagus, green, raw; AFCD Release 3); [USDA 168389](https://fdc.nal.usda.gov/food-details/168389/nutrients) (Asparagus, raw).

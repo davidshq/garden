@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2346388/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 85
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 14.5
 protein_g_100g: 0.742
@@ -94,23 +93,9 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Lettuce, iceberg, raw**. Raw iceberg lettuce leaves as sampled for USDA Foundation Foods; other crisphead and leaf lettuces are separate profiles.
-
-Source: [USDA FoodData Central 2346388](https://fdc.nal.usda.gov/food-details/2346388/nutrients), Foundation; October 2026; record published 10/28/2022; checked December 9, 2026.
-
-Serving: USDA reference amount (RACC, USDA record), **85 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-169248], [^iodine-us-r4-71].
-
-[^iodine-us-r4-71]: [USDA, FDA and ODS-NIH iodine database, Release 4 Excel data](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip), DB 71: Lettuce, iceberg, raw.
-
-[^nutrient-gap-usda-169248]: [USDA 169248](https://fdc.nal.usda.gov/food-details/169248/nutrients), Lettuce, iceberg (includes crisphead types), raw.
-
-## AIP assessment
-
-Iceberg lettuce falls under the leafy vegetables included in both elimination lists.
+Gap-fill sources: [USDA 169248](https://fdc.nal.usda.gov/food-details/169248/nutrients) (Lettuce, iceberg (includes crisphead types), raw); [USDA/FDA/ODS-NIH iodine database Release 4, DB 71](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Iodine/IODINE_RELEASE_4.zip) (Lettuce, iceberg, raw).
 
 ## Related ingredients
 

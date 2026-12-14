@@ -22,7 +22,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/746772/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 246
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 43
 protein_g_100g: 3.38
@@ -74,29 +73,13 @@ powder_form: Dry whole or nonfat milk
 powder_retention: high
 ---
 
-Reference food in [[health/nutrition/h-n-fuhrman|the Fuhrman list]]: **Milk, skim or 1%**.
-
 ## Nutrients
 
-Reference profile: **Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D**. Low-fat (1%) cow's milk with added vitamins A and D, matching the Fuhrman entry for skim or 1% milk. Whole and 2% milk differ mainly in fat and vitamin A.
-
-Source: [USDA FoodData Central 746772](https://fdc.nal.usda.gov/food-details/746772/nutrients), Foundation; October 2026; record published 12/16/2019; checked December 9, 2026.
-
-Serving: 1 cup (USDA record), **246 g**.
+1% milk with added vitamins A and D.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-170872].
-
-[^nutrient-gap-usda-170872]: [USDA 170872](https://fdc.nal.usda.gov/food-details/170872/nutrients), Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D.
-
-## Recorded AIP assessment
-
-Listed as not AIP compliant in the Fuhrman table.
-
-The AIP food list records stage 3; excluded during elimination.
-
-The Modified elimination list excludes this dairy food, and the reintroduction guide names it at Modified Stage 1. This assessment covers the plain form.
+Gap-fill sources: [USDA 170872](https://fdc.nal.usda.gov/food-details/170872/nutrients) (Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D).
 
 ## Fuhrman NIQ
 

@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2747665/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 100
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 19.6
 protein_g_100g: 0.656
 fiber_g_100g: 1.31
@@ -95,54 +94,9 @@ powder_availability: none
 
 ## Nutrients
 
-Reference profile: **Radishes, red, raw**. Raw red radish; not white/mooli radish or radish leaves.
-
-Source: [USDA FoodData Central 2747665](https://fdc.nal.usda.gov/food-details/2747665/nutrients), Foundation; October 2026; record published 12/18/2025; checked December 5, 2026.
-
-Serving: weighed reference portion (chosen for comparison) (USDA record or explicit weighed reference), **100 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F007606], [^nutrient-gap-usda-169276], [^nutrient-gap-cofid-13-656].
-
-[^nutrient-gap-afcd-F007606]: [AFCD F007606](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Radish, red skinned, unpeeled, raw; AFCD Release 3.
-[^nutrient-gap-usda-169276]: [USDA 169276](https://fdc.nal.usda.gov/food-details/169276/nutrients), Radishes, raw.
-[^nutrient-gap-cofid-13-656]: [COFID 13-656](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Radish, red, flesh and skin, raw; CoFID 2021.
-
-## Source comparisons
-
-[CoFID 2021 13-656](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Radish, red, flesh and skin, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | USDA /100 g | CoFID /100 g | Other − primary /100 g | Relative difference | Difference per serving |
-| --- | --- | --- | --- | --- | --- |
-| Total sugars (g) | 2.64 | 1.4 | -1.24 | -47.0% | -1.24 |
-| Total fat (g) | 0.083 | 0.4 | 0.317 | +381.9% | 0.317 |
-| Iron (mg) | 0 | 0.19 | 0.19 | Zero vs positive | 0.19 |
-| Magnesium (mg) | 8.94 | 6 | -2.94 | -32.9% | -2.94 |
-| Sodium (mg) | 51.2 | 21 | -30.2 | -59.0% | -30.2 |
-| Copper (mg) | 0.002 | 0.01 | 0.008 | +400.0% | 0.008 |
-| Manganese (mg) | 0.07 | 0.04 | -0.03 | -42.9% | -0.03 |
-
-| Source | Reported B5 measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- | --- |
-| USDA 2747665 | Pantothenic acid (mg) | Not reported | Not reported |
-| CoFID 13-656 | Calcium D-pantothenate (mg) | 0.18 | 0.18 |
-
-[AFCD Release 3 F007606](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Radish, red skinned, unpeeled, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 0.656 | 0.8 | 0.144 | +21.95% | 0.144 |
-| Total sugars (g) | 2.64 | 1.9 | -0.74 | -28.03% | -0.74 |
-| Total fat (g) | 0.083 | 0.2 | 0.117 | +140.96% | 0.117 |
-| Vitamin C (mg) | 17.8 | 23 | 5.2 | +29.21% | 5.2 |
-| Iron (mg) | 0 | 1.1 | 1.1 | Zero vs positive | 1.1 |
-| Sodium (mg) | 51.2 | 20 | -31.2 | -60.94% | -31.2 |
-| Zinc (mg) | 0.104 | 0.2 | 0.096 | +92.31% | 0.096 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [AFCD F007606](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Radish, red skinned, unpeeled, raw; AFCD Release 3); [USDA 169276](https://fdc.nal.usda.gov/food-details/169276/nutrients) (Radishes, raw); [COFID 13-656](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) (Radish, red, flesh and skin, raw; CoFID 2021).
 
 ## Fuhrman NIQ
 

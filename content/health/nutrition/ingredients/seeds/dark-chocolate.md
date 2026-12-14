@@ -20,7 +20,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/170273/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 42.525
 nutrition_calculate_servings: true
-nutrition_comparison_status: single-source
 nutrition_energy_method: USDA reported energy; calculation method not specified
 energy_kcal_100g: 598
 protein_g_100g: 7.79
@@ -83,7 +82,7 @@ usual_form: prepared
 powder_availability: none
 ---
 
-The USDA reference covers dark chocolate with 70–85% cacao solids. It overlaps both Fuhrman ranges (85–100% and 65–80%) without matching either exactly, and it is not a named brand. It is separate from [[health/nutrition/ingredients/seeds/cocoa|unsweetened cocoa powder]].
+70–85% cacao; Fuhrman scores 65–80% and 85–100% separately. See [[health/nutrition/ingredients/seeds/cocoa|cocoa powder]].
 
 ## Bioactives and other valuable components
 
@@ -93,19 +92,11 @@ FDA's qualified cardiovascular-disease claim for high-flavanol cocoa powder expl
 
 ## Nutrients
 
-Reference profile: **Chocolate, dark, 70-85% cacao solids**. Generic US dark chocolate, 70–85% cacao solids; brand formulations and added-sugar content vary.
-
-Source: [USDA FoodData Central 170273](https://fdc.nal.usda.gov/food-details/170273/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 9, 2026.
-
-Serving: 1.5 oz, the Fuhrman table portion (1 oz = 28.35 g per the USDA record), **42.525 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-## Recorded AIP assessment
+## AIP notes
 
-Listed as not AIP compliant in [[health/nutrition/h-n-fuhrman|the Fuhrman table]]. This records that table’s assessment;
-
-The Modified guide includes chocolate. Dark chocolate bars in this cacao range usually contain added sugar; check the ingredient list of the product actually bought. [Autoimmune Wellness distinguishes chocolate from refined sugar in its ingredient guidance](https://autoimmunewellness.com/whats-in-whats-out-on-aip-answers-to-tricky-foods/), so the general chocolate allowance does not settle both sweetened formulations.
+Modified includes chocolate, but most 70–85% bars contain added sugar; check the label.
 
 ## Fuhrman NIQ
 

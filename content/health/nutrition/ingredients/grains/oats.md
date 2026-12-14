@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2346396/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 40
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 379
 protein_g_100g: 13.5
@@ -101,31 +100,6 @@ powder_form: "Sold as whole-grain flour"
 
 ## Nutrients
 
-Reference profile: **Oats, whole grain, rolled, old fashioned**. Dry old-fashioned rolled oats, not cooked porridge or instant fortified cereal.
-
-Source: [USDA 2346396](https://fdc.nal.usda.gov/food-details/2346396/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 10/28/2022.
-
-Serving: USDA reference amount, **40 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-169705], [^nutrient-gap-afcd-F006143].
-
-[^nutrient-gap-usda-169705]: [USDA 169705](https://fdc.nal.usda.gov/food-details/169705/nutrients), Oats (Includes foods for USDA's Food Distribution Program).
-[^nutrient-gap-afcd-F006143]: [AFCD F006143](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Oats, rolled, uncooked; AFCD Release 3.
-
-## Source comparisons
-
-[AFCD Release 3 F006143](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Oats, rolled, uncooked. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Total fat (g) | 5.89 | 9.5 | 3.61 | +61.29% | 1.444 |
-| Niacin/B3 (mg) | 0.993 | 1.25 | 0.257 | +25.88% | 0.1028 |
-| Vitamin B6 (mg) | 0.135 | 0.2 | 0.065 | +48.15% | 0.026 |
-| Sodium (mg) | 0.668 | 2 | 1.332 | +199.40% | 0.5328 |
-| Selenium (µg) | 25.4 | 6.5 | -18.9 | -74.41% | -7.56 |
-
-## Recorded AIP assessment
-
-Source placements: Oats (S4) in Grains and Pseudo-Grains. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [USDA 169705](https://fdc.nal.usda.gov/food-details/169705/nutrients) (Oats (Includes foods for USDA's Food Distribution Program)); [AFCD F006143](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Oats, rolled, uncooked; AFCD Release 3).

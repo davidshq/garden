@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/169994/nutrients
 nutrition_checked_on: 2026-12-09
 nutrition_serving_g: 1
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 energy_kcal_100g: 30
 protein_g_100g: 3.27
 fiber_g_100g: 2.5
@@ -73,46 +72,6 @@ powder_form: "Sold dried; ground or flaked"
 
 ## Nutrients
 
-Reference profile: **Chives, raw**. Fresh raw chives; not dried or freeze-dried chives.
-
-Source: [USDA FoodData Central 169994](https://fdc.nal.usda.gov/food-details/169994/nutrients), SR Legacy; April 2018; record published 4/1/2019; checked December 5, 2026.
-
-Serving: 1 tsp chopped (USDA record), **1 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-afcd-F002907].
-
-[^nutrient-gap-afcd-F002907]: [AFCD F002907](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Chives, raw; AFCD Release 3.
-
-## Source comparisons
-
-[CoFID 2021 13-887](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), Chives, fresh. No rows differ more than 20% from the primary profile.
-
-| Source measure | Per 100 g | Per reference serving, calculated |
-| --- | --- | --- |
-| CoFID 13-887, calcium D-pantothenate (mg) | 0.33 | 0.0033 |
-
-[AFCD Release 3 F002907](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Chives, raw. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Protein (g) | 3.27 | 1.5 | -1.77 | -54.13% | -0.0177 |
-| Dietary fiber (g) | 2.5 | 4.7 | 2.2 | +88.00% | 0.022 |
-| Total sugars (g) | 1.85 | 2.6 | 0.75 | +40.54% | 0.0075 |
-| Total fat (g) | 0.73 | 0.3 | -0.43 | -58.90% | -0.0043 |
-| Saturated fat (g) | 0.146 | 0 | -0.146 | -100.00% | -0.00146 |
-| Monounsaturated fat (g) | 0.095 | 0 | -0.095 | -100.00% | -0.00095 |
-| Polyunsaturated fat (g) | 0.267 | 0 | -0.267 | -100.00% | -0.00267 |
-| Vitamin C (mg) | 58.1 | 29 | -29.1 | -50.09% | -0.291 |
-| Thiamin/B1 (mg) | 0.078 | 0.06 | -0.018 | -23.08% | -0.00018 |
-| Riboflavin/B2 (mg) | 0.115 | 0.21 | 0.095 | +82.61% | 0.00095 |
-| Iron (mg) | 1.6 | 2.8 | 1.2 | +75.00% | 0.012 |
-| Magnesium (mg) | 42 | 12 | -30 | -71.43% | -0.3 |
-| Potassium (mg) | 296 | 210 | -86 | -29.05% | -0.86 |
-| Sodium (mg) | 3 | 7 | 4 | +133.33% | 0.04 |
-| Zinc (mg) | 0.56 | 0.4 | -0.16 | -28.57% | -0.0016 |
-
-## Recorded AIP assessment
-
-The allowed status is copied from [[h-n-aip|the existing AIP list]], not independently verified against current Core or Modified rules. No personal tolerance or smoothie status is inferred.
+Gap-fill sources: [AFCD F002907](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files) (Chives, raw; AFCD Release 3).

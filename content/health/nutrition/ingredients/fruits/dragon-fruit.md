@@ -18,7 +18,6 @@ nutrition_source: https://www.pitayafoods.com/products/organic-dragon-fruit-snac
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 140
 nutrition_energy_method: "Rounded manufacturer label"
-nutrition_comparison_status: single-source
 energy_kcal_100g: 57.142857142857146
 protein_g_100g: 0.7142857142857143
 fiber_g_100g: 2.857142857142857
@@ -140,22 +139,16 @@ powder_price_source: https://www.microingredients.com/products/organic-dragon-fr
 
 ## Product prices
 
-Package ounces are weight unless marked fl oz.
-
 | Product                                 | Size  | Cost  | Pr Oz | Updated |
 | --------------------------------------- | ----- | ----- | ----- | ------- |
 | Pitaya Foods Frozen Dragon Fruit Pieces | 12 oz | $5.12 | 0.43  | 12/4/25 |
 
 ## Nutrients
 
-Reference product: **Pitaya Foods Organic Dragon Fruit Bite-Sized Pieces**. The manufacturer package-back image was visually checked and the UPC matches the 12-oz product family. The ingredient is organic dragon fruit; species is not declared and is not inferred from color. The cup weight applies to these pieces, not a blended recipe volume. Source label revision is retained as printed; the purchased lot remains unverified.
+Reference product: Pitaya Foods Organic Dragon Fruit Bite-Sized Pieces (12 oz).
 
-Source: [Pitaya Foods](https://www.pitayafoods.com/products/organic-dragon-fruit-snack-sized-pieces), UPC 853687004201; REF 200-062822-00; checked December 5, 2026. [Label image or transcription](https://www.pitayafoods.com/cdn/shop/files/Organic-Dragon-Fruit-Cubes-Back_43422e12-cd47-4fae-84fe-11379bd4fb15.png?v=1787696138).
-
-Serving mass: **140 g**, as declared in this reference. Label zeros and qualifiers are retained. Per-100-g values are calculated from rounded label amounts and are not an analytical assay; `Not reported` is not zero. Carbohydrate is shown as declared on the label without assuming a by-difference definition. The reference serving is not a recommendation to consume it.
+[Label image or transcription](https://www.pitayafoods.com/cdn/shop/files/Organic-Dragon-Fruit-Cubes-Back_43422e12-cd47-4fae-84fe-11379bd4fb15.png?v=1787696138).
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-2709234].
-
-[^nutrient-gap-usda-2709234]: [USDA 2709234](https://fdc.nal.usda.gov/food-details/2709234/nutrients), Dragon fruit.
+Gap-fill sources: [USDA 2709234](https://fdc.nal.usda.gov/food-details/2709234/nutrients) (Dragon fruit).

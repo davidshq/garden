@@ -16,7 +16,6 @@ nutrition_source: https://fdc.nal.usda.gov/food-details/2512379/nutrients
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 100
 nutrition_calculate_servings: true
-nutrition_comparison_status: unresolved
 nutrition_energy_method: Atwater specific factors
 energy_kcal_100g: 381
 protein_g_100g: 10
@@ -100,31 +99,6 @@ powder_form: "Sold as whole-grain flour"
 
 ## Nutrients
 
-Reference profile: **Millet, whole grain**. Dry whole-grain millet reference. Species is not specified; CoFID foxtail-millet flour is not selected as an equivalent grain.
-
-Source: [USDA 2512379](https://fdc.nal.usda.gov/food-details/2512379/nutrients), Foundation; October 2026; checked December 5, 2026. Record published 4/20/2023.
-
-Serving: weighed reference portion (chosen for comparison), **100 g**.
-
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
 
-Supplementary sources: [^nutrient-gap-usda-169702].
-
-[^nutrient-gap-usda-169702]: [USDA 169702](https://fdc.nal.usda.gov/food-details/169702/nutrients), Millet, raw.
-
-## Source comparisons
-
-[AFCD Release 3 F005692](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd/data-files), Millet, uncooked. Rows differing more than 20% from the primary profile, or zero versus positive:
-
-| Nutrient | Primary /100 g | AFCD /100 g | Difference /100 g | Relative difference | Difference per reference serving |
-| --- | --- | --- | --- | --- | --- |
-| Dietary fiber (g) | 2.62 | 3.7 | 1.08 | +41.22% | 1.08 |
-| Thiamin/B1 (mg) | 0.411 | 0.31 | -0.101 | -24.57% | -0.101 |
-| Riboflavin/B2 (mg) | 0.136 | 0.03 | -0.106 | -77.94% | -0.106 |
-| Iron (mg) | 2.53 | 5.2 | 2.67 | +105.53% | 2.67 |
-| Sodium (mg) | 0 | 1 | 1 | Zero vs positive | 1 |
-| Selenium (µg) | 23.1 | 13 | -10.1 | -43.72% | -10.1 |
-
-## Recorded AIP assessment
-
-Source placements: Millet (S4) in Grains and Pseudo-Grains. Status and stages reproduce the original list only where the identity is unambiguous; they are separate from current protocol review and do not establish personal tolerance. See the protocol review below.
+Gap-fill sources: [USDA 169702](https://fdc.nal.usda.gov/food-details/169702/nutrients) (Millet, raw).

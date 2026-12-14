@@ -18,7 +18,6 @@ nutrition_source: https://www.nowfoods.com/products/natural-foods/betterstevia-e
 nutrition_checked_on: 2026-12-12
 nutrition_serving_g: 0.045
 nutrition_energy_method: Rounded manufacturer label
-nutrition_comparison_status: single-source
 aip_reviewed_on: 2026-12-05
 aip_core_status: excluded
 aip_modified_status: excluded
@@ -179,10 +178,6 @@ powder_form: "Green leaf powder is whole; white stevia is an extract"
 
 ## Nutrients
 
-Reference product: **NOW BetterStevia organic stevia leaf extract powder**. Named reference product authorized by the user; it does not identify the product used in older recipes. The 45-mg serving has rounded label zeros. Those zeros are retained per serving but are insufficient to establish mass-based composition, so no per-100-g values or numeric Base comparison fields are derived.
-
-Source: [NOW Foods](https://www.nowfoods.com/products/natural-foods/betterstevia-extract-powder-organic), UPC 733739069603; pure extract, not a carrier blend; checked December 5, 2026.
-
-Serving mass: **0.045 g**, as declared in this reference. Label zeros and qualifiers are retained. Per-100-g values are calculated from rounded label amounts and are not an analytical assay; `Not reported` is not zero. Carbohydrate is shown as declared on the label without assuming a by-difference definition. The reference serving is not a recommendation to consume it.
+Reference product: NOW BetterStevia organic extract powder, 45 mg serving; the label rounds everything to zero.
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
