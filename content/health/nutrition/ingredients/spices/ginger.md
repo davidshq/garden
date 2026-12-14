@@ -89,6 +89,8 @@ powder_form: "Sold dried and ground"
 
 **Human evidence:** ginger may help pregnancy-related nausea and menstrual cramps, but most trials used supplements rather than food. These findings concern ginger preparations and do not establish that either isolated compound, or this note's 2 g fresh-root serving, produces the same effect. [NIH NCCIH: Ginger](https://www.nccih.nih.gov/health/ginger)
 
+**Additional evidence and safety:** supplements may modestly alleviate knee osteoarthritis symptoms, although study quality is limited. Most motion-sickness studies have not shown benefit. Oral ginger may cause heartburn, diarrhea or irritation. NCCIH considers pregnancy supplementation potentially safe but advises discussing it with a clinician; its assessment does not establish the older note's miscarriage claim. [NIH NCCIH: Ginger](https://www.nccih.nih.gov/health/ginger)
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

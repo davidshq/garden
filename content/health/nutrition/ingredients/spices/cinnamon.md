@@ -86,6 +86,8 @@ powder_form: "Sold dried and ground"
 
 **Human evidence:** studies of cinnamon do not clearly establish benefit for diabetes or weight loss; species and preparations differ. [NIH NCCIH: Cinnamon](https://www.nccih.nih.gov/health/cinnamon)
 
+**Coumarin:** cassia cinnamon contains substantially more coumarin than Ceylon cinnamon; sustained high intake can harm the liver in susceptible people. Germany's Federal Institute for Risk Assessment estimates that 2 g of average cassia cinnamon daily reaches the tolerable daily intake for a 60 kg adult. It recommends Ceylon cinnamon for frequent large culinary servings. Actual coumarin concentrations vary. [BfR: Coumarin in cinnamon](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/faq-on-coumarin-in-cinnamon-and-other-foods/)
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

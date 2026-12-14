@@ -86,6 +86,8 @@ powder_form: "Sold dried; ground or flaked"
 
 **Carnosic acid, carnosol, and rosmarinic acid:** compounds studied for antioxidant activity, especially in extracts and food preservation. [Grigore-Gurgu et al., 2025 review](https://www.mdpi.com/1420-3049/30/6/1304)
 
+**Human evidence:** the European Medicines Agency recognizes dried rosemary leaf preparations for traditional relief of indigestion and mild gastrointestinal spasms, based on longstanding use rather than adequate clinical trials. This does not establish therapeutic benefit from a culinary serving. [EMA: Rosemary leaf](https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium)
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
