@@ -91,6 +91,10 @@ usual_form: dry
 powder_form: "Sold as nut meal or flour; too oily to freeze-dry"
 ---
 
+## Bioactives and other valuable components
+
+**Selenium:** Brazil nuts can be exceptionally concentrated sources, and content varies by origin. Frequent large amounts can exceed the adult upper limit; selenium excess can cause hair and nail changes and other toxicity. [NIH ODS: Selenium](https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/).
+
 ## Nutrients
 
 Raw Brazil-nut kernels. Selenium varies across samples and origin; the mean is not a guarantee for an individual nut.

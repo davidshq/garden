@@ -92,6 +92,10 @@ usual_form: dry
 powder_form: "Sold as nut meal or flour; too oily to freeze-dry"
 ---
 
+## Bioactives and other valuable components
+
+**Phytosterols and phenolics:** hazelnuts contain these compounds and are a source of alpha-tocopherol. Nut consumption trials favor modest LDL lowering as a group; individual nut comparisons are less certain. [Systematic review: Tree-nut phytochemicals](https://pubmed.ncbi.nlm.nih.gov/22153059/); [NIH ODS: Vitamin E](https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/); [Tree-nut clinical trial meta-analysis](https://pubmed.ncbi.nlm.nih.gov/26561616/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

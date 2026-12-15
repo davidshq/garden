@@ -95,6 +95,10 @@ usual_form: dry
 powder_form: "Sold as nut meal or flour; too oily to freeze-dry"
 ---
 
+## Bioactives and other valuable components
+
+**Phytosterols and unsaturated fats:** composition studies document these in cashews. Tree-nut interventions generally improve LDL modestly, although trials do not establish that cashews outperform other nuts. [Systematic review: Tree-nut phytochemicals](https://pubmed.ncbi.nlm.nih.gov/22153059/); [Tree-nut clinical trial meta-analysis](https://pubmed.ncbi.nlm.nih.gov/26561616/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -88,6 +88,10 @@ usual_form: dry
 powder_form: "Sold as nut meal or flour; too oily to freeze-dry"
 ---
 
+## Bioactives and other valuable components
+
+**Phytosterols and unsaturated fats:** pine nuts supply these components; clinical evidence for pine nuts specifically is sparse relative to that for tree nuts as a group. [Systematic review: Tree-nut phytochemicals](https://pubmed.ncbi.nlm.nih.gov/22153059/); [Tree-nut clinical trial meta-analysis](https://pubmed.ncbi.nlm.nih.gov/26561616/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -77,6 +77,10 @@ usual_form: dry
 powder_form: "Sold as bean flour"
 ---
 
+## Bioactives and other valuable components
+
+**Favism:** fava beans can trigger red blood cell breakdown in people with glucose-6-phosphate dehydrogenase (G6PD) deficiency, even though cooked beans can be nutritious for others. [MedlinePlus: G6PD deficiency](https://medlineplus.gov/ency/article/000528.htm).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

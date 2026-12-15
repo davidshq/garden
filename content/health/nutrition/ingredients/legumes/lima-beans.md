@@ -71,6 +71,10 @@ usual_form: dry
 powder_form: "Sold as bean flour"
 ---
 
+## Bioactives and other valuable components
+
+**Preparation:** like other mature beans, lima beans are eaten thoroughly cooked, not raw. Research on whole pulses supports modest lipid improvements, without establishing a separate lima-bean effect. [Harvard Nutrition Source: Legumes and pulses](https://nutritionsource.hsph.harvard.edu/legumes-pulses/); [Pulse trial meta-analysis](https://pubmed.ncbi.nlm.nih.gov/42132198/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

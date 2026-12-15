@@ -72,6 +72,10 @@ usual_form: dry
 powder_form: "Sold as bean flour"
 ---
 
+## Bioactives and other valuable components
+
+**Phytohaemagglutinin:** raw or undercooked kidney beans can cause acute gastrointestinal illness from this lectin. Properly boil dried beans according to food-safety guidance; canned beans are already cooked. [FDA: Natural toxins in food](https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food). Cooked pulses as a group modestly reduce LDL in trials. [Pulse trial meta-analysis](https://pubmed.ncbi.nlm.nih.gov/42132198/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

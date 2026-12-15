@@ -76,6 +76,8 @@ powder_form: "Sold as bean flour"
 
 **Resistant starch:** the legume food group supplies starch that escapes small-intestinal digestion and can be fermented by colonic bacteria. Preparation affects the amount. [Oregon State LPI: Fiber](https://lpi.oregonstate.edu/mic/other-nutrients/fiber)
 
+**GOS and human evidence:** fermentable GOS can contribute to gas or IBS symptoms; draining canned lentils reduces some GOS. Whole pulses have modest LDL-lowering effects in randomized trials, but lentil-specific estimates remain uncertain. [Monash University: FODMAP FAQs](https://www.monashfodmap.com/about-fodmap-and-ibs/frequently-asked-questions/); [Pulse trial meta-analysis](https://pubmed.ncbi.nlm.nih.gov/42132198/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

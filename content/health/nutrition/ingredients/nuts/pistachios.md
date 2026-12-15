@@ -97,6 +97,10 @@ usual_form: dry
 powder_form: "Sold as nut meal or flour; too oily to freeze-dry"
 ---
 
+## Bioactives and other valuable components
+
+**Phytosterols and carotenoids:** pistachios contain lutein and other phytochemicals. A network meta-analysis suggested favorable lipid effects, but comparative rankings were based on limited-quality evidence. [Systematic review: Tree-nut phytochemicals](https://pubmed.ncbi.nlm.nih.gov/22153059/); [Network meta-analysis: Nut types and blood lipids](https://pubmed.ncbi.nlm.nih.gov/31773150/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
