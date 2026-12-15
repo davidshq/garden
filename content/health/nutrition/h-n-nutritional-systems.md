@@ -139,6 +139,26 @@ There are at least two distinct questions:
 - Consider conflicts of interest, commercial incentives, and whether the authors were involved in developing the system.
 - Distinguish clinical outcomes from surrogate markers, and both from theoretical nutritional calculations.
 
+## Independent evidence: actionable comparison
+
+The [American Heart Association's 2023 scientific statement](https://newsroom.heart.org/news/10-popular-diets-scored-for-heart-healthy-elements-some-need-improvement) compared popular dietary patterns against heart-health guidance. This measures alignment with evidence-based recommendations, not a trial comparing each diet against all others. DASH, Mediterranean, pescatarian and vegetarian patterns ranked highly; strict Paleo and ketogenic patterns aligned less well, especially around restrictions and fat quality.
+
+| Framework | What can be used with confidence | What remains unvalidated or uncertain |
+| --- | --- | --- |
+| DASH | Controlled feeding trials demonstrate blood-pressure benefits | No evidence that a particular branded adaptation provides extra benefit |
+| Mediterranean | Evidence from trials and cohorts supports cardiovascular benefits, especially in high-risk populations | Cochrane found uncertainty for some clinical endpoints; definitions and comparators vary |
+| Portfolio | Controlled trials demonstrate LDL reductions | Direct evidence on long-term cardiovascular events is less extensive |
+| Nutrivore | Comparing nutrient contributions and encouraging dietary variety are evidence-informed principles | No independent outcome validation of the proprietary score was identified in this focused search |
+| Nutritarian / ANDI / Nutrient IQ | Emphasis on plant foods and nutrient density overlaps established dietary guidance | Published Nutritarian studies include uncontrolled pilot work and retrospective reports; the score itself is not independently established as a clinical outcome predictor |
+| Core and Modified AIP | A staged trial of food tolerance may be useful in selected clinical contexts | Small preliminary AIP studies do not establish efficacy for every autoimmune disease or superiority of Core over Modified; restrictions can create nutritional and practical burdens |
+| Wahls | Preliminary controlled evidence for fatigue and quality of life in MS | Not established as a substitute for disease-modifying therapy |
+| DII | Research index associated with several outcomes in observational syntheses | Does not diagnose inflammation or identify individual trigger foods |
+| ZOE and other personalization programs | Published trials of complete programs can test program-level outcomes | Cannot isolate benefit of proprietary scores from coaching and dietary changes unless designed to do so |
+
+Further expert syntheses: [Cochrane: Mediterranean diet](https://www.cochrane.org/evidence/CD009825_mediterranean-style-diet-prevention-cardiovascular-disease); [umbrella review of Mediterranean cardiovascular evidence](https://pubmed.ncbi.nlm.nih.gov/39143663/); [2025 clinical review of AIP](https://pubmed.ncbi.nlm.nih.gov/39850611/); [Nutritarian workplace pilot](https://pubmed.ncbi.nlm.nih.gov/27622958/); [DII umbrella review](https://pubmed.ncbi.nlm.nih.gov/34095187/).
+
+A developer's professional qualifications and the scientific plausibility of their principles are relevant but do not validate proprietary weights, cutoffs or clinical claims. For general diet evaluation, an established dietary pattern plus a check of actual nutrient adequacy has clearer evidential grounding than treating any branded score as proof of optimal nutrition.
+
 # Practical Applications
 
 For [smoothie formulation](smoothies/h-n-smoothie-recipe.md), I see several distinct questions worth keeping separate:
