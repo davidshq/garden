@@ -104,6 +104,8 @@ Historically I've used apple juice, but I'm trying to move to apples and water.
 
 **Flavan-3-ols, proanthocyanidins, and flavonols:** polyphenols whose biological effects depend on absorption and metabolism. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
 
+**Pectin and peel:** apples supply fermentable pectin; much of the quercetin is in the skin. Whole apples retain fiber that is largely removed by filtering juice. Human studies of apples and cardiovascular risk are promising but not proof of prevention by apples alone. [Harvard Nutrition Source: Apples](https://nutritionsource.hsph.harvard.edu/food-features/apples/); [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

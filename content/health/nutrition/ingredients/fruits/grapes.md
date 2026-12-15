@@ -98,6 +98,10 @@ powder_price_source: https://www.harmonyhousefoods.com/products/freeze-dried-gra
 raw_price_per_100g_usd: 0.516
 ---
 
+## Bioactives and other valuable components
+
+**Resveratrol, anthocyanins and proanthocyanidins:** red grape skins contain polyphenols; seed extracts and concentrated resveratrol supplements differ from seedless table grapes. Laboratory cancer findings have not established cancer prevention from eating grapes. [AICR: Grapes](https://www.aicr.org/cancer-prevention/food-facts/grapes/); [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -98,6 +98,8 @@ powder_availability: none
 
 **Flavanones**, especially naringenin derivatives: citrus polyphenols investigated for vascular effects. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
 
+**Medication interactions:** grapefruit and its juice can inhibit intestinal CYP3A4, increasing exposure to some medications; effects on transporters can instead reduce absorption of other drugs. Check the specific medication with a pharmacist rather than assuming that separating consumption by a few hours is sufficient. [FDA: Grapefruit and medications](https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

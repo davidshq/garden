@@ -89,6 +89,10 @@ powder_retention: high
 raw_price_per_100g_usd: 0.47
 ---
 
+## Bioactives and other valuable components
+
+**Fiber and polyphenols:** pears provide soluble and insoluble fiber and phenolics; a systematic review identified relatively little pear-specific human research. [Systematic review: Pears and health](https://pubmed.ncbi.nlm.nih.gov/26663955/). Pears can also be high in fermentable fructose and sorbitol, relevant to IBS symptoms. [Monash University: FODMAP foods](https://www.monashfodmap.com/about-fodmap-and-ibs/high-and-low-fodmap-foods/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

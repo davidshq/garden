@@ -105,6 +105,8 @@ powder_form: "Juice powder only"
 
 **Lycopene:** the red pigment, with no vitamin A activity. Human evidence does not establish cancer prevention. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids)
 
+**L-citrulline:** an amino acid used in nitric oxide synthesis. Trials combining watermelon preparations and citrulline supplements suggest possible blood pressure effects in some adults, but supplement or concentrate findings do not establish the same effect from a serving of fresh flesh. [Systematic review: Citrulline/watermelon and blood pressure](https://pubmed.ncbi.nlm.nih.gov/40789388/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

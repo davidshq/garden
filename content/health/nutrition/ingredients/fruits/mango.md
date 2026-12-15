@@ -99,6 +99,10 @@ powder_price_source: https://www.harmonyhousefoods.com/products/freeze-dried-man
 raw_price_per_100g_usd: 0.453
 ---
 
+## Bioactives and other valuable components
+
+**Carotenoids and phenolics:** mango contains beta-carotene and polyphenols; research on mango and metabolic markers is emerging, with studies using differing preparations and relatively small samples. Evidence for isolated mangiferin should not be assigned to peeled mango flesh. [NIH ODS: Vitamin A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/); [Review: Mango fruit and health](https://pubmed.ncbi.nlm.nih.gov/41114828/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -114,6 +114,8 @@ One avocado is roughly 150 grams.
 
 **Lutein:** a macular pigment; avocado is a relatively bioavailable source despite modest concentrations. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids)
 
+**Unsaturated fats and blood lipids:** avocado trials pooled in a systematic review reported modest reductions in LDL and total cholesterol relative to control diets. Its effect depends on the comparison food and overall diet; the trials did not test heart attack prevention. [Systematic review: Avocado and lipids](https://pubmed.ncbi.nlm.nih.gov/40749705/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

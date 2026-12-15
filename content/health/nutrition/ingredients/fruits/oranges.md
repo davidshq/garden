@@ -95,6 +95,8 @@ raw_price_per_100g_usd: 0.467
 
 **Flavanones**, especially hesperetin derivatives: citrus polyphenols investigated for vascular effects. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
 
+**Whole fruit versus juice:** peeling preserves pulp and membranes when the segments are eaten whole; straining juice removes much of the fiber. Hesperidin studies examine vascular markers rather than proving that orange consumption prevents cardiovascular events. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids); [Harvard Nutrition Source: Vegetables and fruits](https://nutritionsource.hsph.harvard.edu/what-should-you-eat/vegetables-and-fruits/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
