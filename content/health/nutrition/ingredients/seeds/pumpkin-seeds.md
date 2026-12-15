@@ -96,6 +96,8 @@ powder_form: "Sold ground as seed meal"
 
 **Plant lignans:** polyphenolic precursors of gut-derived enterolignans. Presence is documented; disease-prevention benefits from these seeds' lignans are unestablished. [Oregon State LPI: Lignans](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/lignans)
 
+**Prostate and urinary symptoms:** a [2026 systematic review of eight randomized trials](https://pubmed.ncbi.nlm.nih.gov/43018017/) found a small, clinically marginal improvement in symptoms of benign prostatic hyperplasia at three months that did not persist at six months. Evidence certainty was low to very low; neither equivalence to medication nor an effective culinary dose is established. [Cleveland Clinic's dietitian overview](https://health.clevelandclinic.org/the-6-best-seeds-to-eat) highlights their unsaturated fats and mineral content; these nutritional strengths are distinct from claims about prostate treatment.
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

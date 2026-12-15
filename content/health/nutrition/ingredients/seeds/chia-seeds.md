@@ -120,6 +120,14 @@ powder_form: "Sold ground as seed meal"
 - Mayorga Organics Chia Seeds, 3 lbs.
   - I usually get from Costco. It's organic and "small former direct" which at least sounds nice.
 
+## Bioactives and other valuable components
+
+**ALA and mucilage:** chia supplies essential plant omega-3 fat and gel-forming soluble fiber. ALA conversion to EPA and DHA is limited; chia is not nutritionally equivalent to direct EPA/DHA sources. [NIH ODS: Omega-3 fatty acids](https://ods.od.nih.gov/factsheets/omega3fattyacids-healthprofessional/).
+
+**Human evidence:** [Harvard's Nutrition Source](https://nutritionsource.hsph.harvard.edu/food-features/chia-seeds/) emphasizes the nutritional value of chia rather than established therapeutic effects. Newer [2025 pooled trial evidence](https://pubmed.ncbi.nlm.nih.gov/39225983/) suggests blood-pressure reductions, but no clear benefit for body weight or glycemic control; the evidence base is small.
+
+**Preparation:** Harvard describes hydrated whole chia as suitable for consumption without milling. Mix with sufficient liquid before eating; swallowing dry seeds can cause esophageal obstruction, especially in people with swallowing difficulties.
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
