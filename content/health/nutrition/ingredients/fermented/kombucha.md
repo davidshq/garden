@@ -79,6 +79,10 @@ usual_form: prepared
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Fermentation products:** kombucha contains acids and compounds derived from tea and fermentation; residual sugar, alcohol and living microbes vary. Mayo Clinic notes that human evidence for claimed health benefits is limited; uncontrolled home fermentation can introduce contamination. [Mayo Clinic: Kombucha](https://www.mayoclinic.org/healthy-lifestyle/consumer-health/expert-answers/kombucha-tea/faq-20058126); [ISAPP scientific consensus on fermented foods](https://www.nature.com/articles/s41575-020-00390-5).
+
 ## Nutrients
 
 Flavored and juice-added kombuchas have more sugar.

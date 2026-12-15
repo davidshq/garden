@@ -71,6 +71,10 @@ powder_availability: none
 
 Cucumber pickles; see [[health/nutrition/ingredients/vegetables/cucumber|cucumber]].
 
+## Bioactives and other valuable components
+
+**Fermentation versus vinegar:** cucumbers preserved in vinegar are not necessarily fermented; naturally fermented pickles may contain live lactic acid bacteria unless heated. Neither the presence nor the proven benefit of specific probiotic strains follows from the generic pickle profile. [ISAPP scientific consensus on fermented foods](https://www.nature.com/articles/s41575-020-00390-5); [Review: Fermented foods and gastrointestinal health](https://pubmed.ncbi.nlm.nih.gov/38081933/).
+
 ## Nutrients
 
 Vinegar-packed, pasteurized pickles have no live cultures. Sour pickles (USDA 169379) run higher in sodium: 1,208 vs 809 mg per 100 g.

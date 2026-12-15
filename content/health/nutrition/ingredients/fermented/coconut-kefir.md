@@ -18,6 +18,10 @@ powder_availability: none
 
 Non-dairy kefir cultured from coconut milk or coconut water; distinct from dairy [[health/nutrition/ingredients/dairy-and-alternatives/kefir|kefir]] and from [[health/nutrition/ingredients/dairy-and-alternatives/coconut-yogurt|coconut yogurt]].
 
+## Bioactives and other valuable components
+
+**Fermentation cultures:** coconut-based kefir is a non-dairy substrate; lactose-digestion studies of milk kefir do not establish benefits for coconut kefir. Culture composition and survival vary by starter and processing, and live cultures alone do not establish probiotic efficacy. [ISAPP scientific consensus on fermented foods](https://www.nature.com/articles/s41575-020-00390-5); [Systematic review: Kefir RCTs](https://pubmed.ncbi.nlm.nih.gov/35913411/).
+
 ## Nutrients
 
 No profile yet: USDA has no coconut kefir record (its matches are coconut-flavored dairy kefir).

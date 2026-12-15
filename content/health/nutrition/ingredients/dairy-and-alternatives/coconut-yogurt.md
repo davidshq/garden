@@ -157,6 +157,10 @@ powder_availability: none
 
 Cultured coconut; see [[health/nutrition/ingredients/dairy-and-alternatives/coconut-milk|coconut milk]] and [[health/nutrition/ingredients/fermented/coconut-kefir|coconut kefir]].
 
+## Bioactives and other valuable components
+
+**Live cultures:** coconut yogurt may contain viable starter cultures; milk-yogurt evidence for lactose digestion does not establish a benefit in a naturally lactose-free coconut product. Added strains must have supporting clinical evidence at the amount consumed to be called probiotics. [ISAPP scientific consensus on fermented foods](https://www.nature.com/articles/s41575-020-00390-5); [NIH ODS: Probiotics](https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/).
+
 ## Nutrients
 
 Reference product: GT's Cocoyo Pure Living Coconut Yogurt (coconut, coconut water, cultures). Unfortified, so not a calcium or vitamin D source.

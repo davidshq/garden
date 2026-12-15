@@ -167,6 +167,10 @@ powder_availability: none
 
 Salt-brine fermented beet drink; see [[health/nutrition/ingredients/vegetables/beets|beets]].
 
+## Bioactives and other valuable components
+
+**Fermentation products:** lactic acid fermentation changes beet juice chemistry. A systematic review of beet kvass reports limited direct human evidence; nitrate content and viable cultures depend on the preparation and cannot be assumed from plain beetroot juice trials. [Systematic review: Fermented beetroot juice](https://pubmed.ncbi.nlm.nih.gov/43151472/); [ISAPP scientific consensus on fermented foods](https://www.nature.com/articles/s41575-020-00390-5).
+
 ## Nutrients
 
 Reference product: Oregon Brineworks Beet Kvass (water, beets, pink salt, caraway, rosemary). High sodium: 504 mg per 100 g.

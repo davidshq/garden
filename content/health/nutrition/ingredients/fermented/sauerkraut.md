@@ -73,6 +73,10 @@ powder_availability: none
 
 Fermented [[health/nutrition/ingredients/vegetables/cabbage|cabbage]].
 
+## Bioactives and other valuable components
+
+**Lactic acid fermentation:** raw fermented cabbage may contain live cultures, whereas canned/heat-treated sauerkraut generally does not. A small IBS trial found symptom improvements with both pasteurized and unpasteurized sauerkraut; neither was shown superior and there was no non-sauerkraut control. [Review: Fermented foods and gastrointestinal health](https://pubmed.ncbi.nlm.nih.gov/38081933/); [ISAPP scientific consensus on fermented foods](https://www.nature.com/articles/s41575-020-00390-5).
+
 ## Nutrients
 
 Canned sauerkraut is heat-treated; live cultures need raw, refrigerated sauerkraut. Sodium varies with the brine.
