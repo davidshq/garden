@@ -76,6 +76,8 @@ powder_form: "Leaf extract only"
 
 **Inulin-type fructans:** fermentable carbohydrates documented in this food, of interest as substrates for gut microbes. Content depends on plant part and processing. [Inulin fructans: food applications and plant sources, 2022 review](https://academic.oup.com/ijfst/article/57/9/5764/7807227)
 
+**Fructans and tolerance:** these fermentable carbohydrates can also trigger IBS symptoms in susceptible people; Monash reports that pickling can reduce fructans through leaching. Research on artichoke leaf extract should not be assigned to edible globe artichoke hearts. [Monash University: FODMAP foods](https://www.monashfodmap.com/about-fodmap-and-ibs/high-and-low-fodmap-foods/); [Monash University: FODMAP FAQs](https://www.monashfodmap.com/about-fodmap-and-ibs/frequently-asked-questions/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

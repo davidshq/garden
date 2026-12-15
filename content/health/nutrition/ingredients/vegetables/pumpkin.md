@@ -99,6 +99,8 @@ powder_retention: moderate
 
 **Carotenoids:** alpha-/beta-carotene and lutein/zeaxanthin are documented in pumpkin; published canned/cooked amounts do not establish raw-pumpkin concentrations. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids)
 
+**Food form:** pumpkin flesh contributes provitamin A carotenoids; research on pumpkin seed oils or extracts concerns different foods. [NIH ODS: Vitamin A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/); [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

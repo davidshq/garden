@@ -101,6 +101,8 @@ raw_price_per_100g_usd: 0.291
 
 **Beta-carotene:** a vitamin A precursor in orange-fleshed forms; absorption depends on preparation and dietary fat. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids)
 
+**Flesh color:** orange varieties are rich in beta-carotene; purple-fleshed varieties supply anthocyanins. Their relative composition varies, and health claims for purple sweet potato extracts cannot be assigned to this orange-fleshed profile. [Review: Sweet potato phytochemicals and processing](https://pmc.ncbi.nlm.nih.gov/articles/PMC9495970/); [NIH ODS: Vitamin A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

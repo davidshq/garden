@@ -94,6 +94,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Anthocyanins:** purple eggplant skin contains these pigments, and varieties differ in the pigments present. Laboratory antioxidant activity does not establish a health effect from eating eggplant. [Food analysis: Eggplant peel anthocyanins](https://pubmed.ncbi.nlm.nih.gov/18831559/); [Cleveland Clinic: Anthocyanins](https://health.clevelandclinic.org/anthocyanins).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
