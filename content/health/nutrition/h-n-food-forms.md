@@ -34,6 +34,21 @@ Bouzari, Holstege and Barrett compared eight commodities (including spinach, bro
 
 Commercially frozen vegetables are commonly blanched before freezing. Blanching inhibits enzymes associated with deterioration but can cause losses of water-soluble nutrients. Subsequent cooking, discarded cooking water and storage also matter. Frozen fruit commonly does not undergo the same blanching process.
 
+## Cooking, blending, and juicing
+
+| Method | Nutritional trade-off | Practical implication |
+| --- | --- | --- |
+| Boiling | Heat and leaching can lower vitamin C, folate and other water-soluble constituents; some dissolved oxalate leaves the solids | Discard the water when reducing oxalate is the goal; retain it in soups when nutrient retention is the priority |
+| Steaming | Less contact with water; shorter heating can preserve some heat-sensitive compounds | Useful for vegetables that need cooking; brief steaming of crucifers can preserve some myrosinase |
+| Microwaving | Short cooking with little water can limit leaching, but results depend on time, power and food | Follow frozen-product instructions, stir for even heating and allow the specified standing time |
+| Roasting | Concentrates solids as water evaporates; heat may degrade sensitive vitamins but soften plant cell walls | Compare cooked edible weight or retention per original portion, not raw and cooked per-100-g values alone |
+| Blending whole produce | Retains pulp and fiber if nothing is strained; breaks cells and changes particle size | May change release of carotenoids and eating rate; no universal blood-glucose response can be assumed |
+| Extracting juice | Discards much of the insoluble pulp; concentrates the easily consumed liquid | Use the actual juice composition rather than treating it as the same mass of whole fruit |
+
+Sources: [University of Minnesota Extension: blanching](https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/blanching-vegetables); [review of cooking and leafy vegetables](https://doi.org/10.1016/j.ijgfs.2020.100246); [Oregon State LPI: carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids) and [isothiocyanates](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/isothiocyanates); [Harvard: vegetables and fruits](https://nutritionsource.hsph.harvard.edu/what-should-you-eat/vegetables-and-fruits/).
+
+There is no single cooking method that maximizes every nutrient. Raw carrots, cooked carrots, boiled spinach drained of water and blended raw spinach optimize different characteristics. Food safety takes priority over retaining enzymes.
+
 ## Drying and Grinding
 
 Freeze-drying removes ice by sublimation under reduced pressure. Hot-air drying uses heated air; spray drying converts a liquid feed into particles and may require a carrier. Different combinations of temperature, oxygen, time and pretreatment produce different results.
