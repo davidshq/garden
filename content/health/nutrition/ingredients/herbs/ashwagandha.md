@@ -177,6 +177,10 @@ usual_form: dry
 powder_form: "Root powder; extracts sold separately"
 ---
 
+## Bioactives and other valuable components
+
+**Withanolides and safety:** some studied ashwagandha preparations may help stress or insomnia short term; the withanolide content and clinical equivalence of this root powder are not established. Long-term safety is uncertain; reported liver injury, thyroid effects, pregnancy and drug interactions warrant caution. [NCCIH: Ashwagandha](https://www.nccih.nih.gov/health/ashwagandha).
+
 ## Nutrients
 
 Reference product: Frontier Co-op ashwagandha root powder (Withania somnifera). The nutrition panel comes from a retailer transcription.

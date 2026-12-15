@@ -178,6 +178,10 @@ powder_price_source: https://www.microingredients.com/products/organic-spirulina
 
 > Anti-cancer, heart health, allergy relief, healthy immune system, eye health (zeaxanthin), oral health, weight loss. Could worsen autoimmune diseases
 
+## Bioactives and other valuable components
+
+**Clinical evidence and quality:** spirulina trials examine cholesterol and other cardiometabolic markers; evidence does not establish disease prevention from the recorded powder. Blue-green algae products can be contaminated by microcystins; lot-specific quality testing is relevant. [Meta-analysis: Chlorella and spirulina](https://pubmed.ncbi.nlm.nih.gov/40289965/); [FDA: Blue-green algae and microcystins](https://www.fda.gov/food/natural-toxins-food/blue-green-algae-products-and-microcystins).
+
 ## Nutrients
 
 Reference product: NOW organic spirulina powder. Older retailer panels claim vitamin A and B12 that the current label doesn't list.

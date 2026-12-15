@@ -190,6 +190,10 @@ powder_form: "Sold as powder"
 
 - Orgain Unflavored Collagen Peptides, 1 lb.
 
+## Bioactives and other valuable components
+
+**Collagen evidence:** hydrolyzed collagen has been studied in osteoarthritis trials, with modest pooled pain improvements; formulations differ. A skin-aging meta-analysis found favorable pooled results but no benefit in trials without industry funding, highlighting uncertainty. Hydrolyzed collagen lacks tryptophan and is not a complete protein replacement. [Review: Collagen and osteoarthritis](https://pubmed.ncbi.nlm.nih.gov/38218227/); [Review: Collagen and skin aging](https://pubmed.ncbi.nlm.nih.gov/40324552/); [MedlinePlus: Collagen peptides](https://www.medlineplus.gov/druginfo/natural/1606.html).
+
 ## Nutrients
 
 Reference product: Vital Proteins unflavored bovine collagen peptides, 20 g (two scoops).
