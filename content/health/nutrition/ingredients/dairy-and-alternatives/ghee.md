@@ -96,6 +96,10 @@ usual_form: prepared
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Clarified dairy fat:** ghee retains much of butter's fat while removing most water and milk solids. It remains a saturated-fat-rich cooking fat and is not guaranteed safe for milk allergy. [AHA: Saturated fats](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/saturated-fats); [FDA: Food allergies](https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know).
+
 ## Nutrients
 
 Gaps are filled from anhydrous butter oil.

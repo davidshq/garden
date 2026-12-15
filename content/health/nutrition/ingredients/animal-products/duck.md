@@ -71,6 +71,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Food form:** skin-on duck can have considerably more fat than meat-only preparations. The recorded profile is roasted meat only; effects attributed to fried or processed duck are not interchangeable. [AHA: Healthy proteins](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/picking-healthy-proteins/); [AHA: Saturated fats](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/saturated-fats).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

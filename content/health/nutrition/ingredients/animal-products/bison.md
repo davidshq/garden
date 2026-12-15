@@ -82,6 +82,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Red meat classification:** bison is mammalian red meat, not poultry. Lean bison can provide B12, heme iron and zinc, but animal-specific outcome trials are sparse; do not assume that it avoids the concerns identified for red meat as a group. [WCRF: Red and processed meat](https://www.wcrf.org/research-policy/evidence-for-our-recommendations/limit-red-processed-meat/); [NIH ODS: Vitamin B12](https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

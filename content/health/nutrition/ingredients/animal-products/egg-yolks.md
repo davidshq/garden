@@ -81,6 +81,8 @@ powder_price_source: https://www.judeesfromscratch.com/products/dried-egg-yolk-p
 
 **Lutein and zeaxanthin:** macular pigments. Yolks provide these in a readily absorbed food matrix. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids)
 
+**Choline and cholesterol:** egg yolk supplies choline, important for cell membranes and acetylcholine synthesis. Yolks also contain dietary cholesterol. Consider the overall dietary pattern and LDL response rather than assuming yolks have no cardiovascular implications. [NIH ODS: Choline](https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/); [AHA: Healthy proteins](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/picking-healthy-proteins/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

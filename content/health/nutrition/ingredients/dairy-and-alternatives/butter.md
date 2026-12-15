@@ -80,6 +80,10 @@ powder_availability: processed-only
 powder_form: Butter powder with milk solids
 ---
 
+## Bioactives and other valuable components
+
+**Fat substitution:** butter supplies substantial saturated fat. Replacing saturated fat with unsaturated plant oils can lower LDL; butter is not interchangeable with such oils. [AHA: Saturated fats](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/saturated-fats); [AHA: Healthy cooking oils](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/healthy-cooking-oils).
+
 ## Nutrients
 
 Salted; unsalted butter differs only in sodium.

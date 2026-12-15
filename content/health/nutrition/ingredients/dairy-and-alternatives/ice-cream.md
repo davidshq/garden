@@ -75,6 +75,10 @@ usual_form: prepared
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Food matrix:** ice cream is a sweetened dessert with dairy fat; evidence for plain yogurt or milk should not be generalized to it. Check added sugars and saturated fat in the actual product. [AHA: Saturated fats](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/saturated-fats); [WHO: Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -76,6 +76,10 @@ powder_price_per_100g_usd: 7.63
 powder_price_source: https://www.judeesfromscratch.com/products/dried-whole-egg-powder
 ---
 
+## Bioactives and other valuable components
+
+**Choline and protein:** whole eggs supply choline and high-quality protein; yolk contains most of the choline and cholesterol. Evidence does not support treating egg consumption independently of overall diet quality and other cardiovascular risk factors. [NIH ODS: Choline](https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/); [AHA: Healthy proteins](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/picking-healthy-proteins/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

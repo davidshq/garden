@@ -73,6 +73,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Food form:** fresh pork is classified as red meat despite its lighter cooked color. The evidence for cured/bacon/processed pork is not the same as for fresh ground pork. [WCRF: Red and processed meat](https://www.wcrf.org/research-policy/evidence-for-our-recommendations/limit-red-processed-meat/); [AHA: Healthy proteins](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/picking-healthy-proteins/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

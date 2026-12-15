@@ -73,6 +73,10 @@ usual_form: dry
 powder_form: "Sold as powder"
 ---
 
+## Bioactives and other valuable components
+
+**Protein characteristics:** gelatin is denatured collagen, rich in glycine and proline but lacking tryptophan; it should not replace complete dietary protein. Hydrolyzed collagen derivatives studied for joint symptoms are different preparations. [MedlinePlus: Gelatin](https://www.medlineplus.gov/druginfo/natural/1051.html); [Review: Collagen and osteoarthritis](https://pubmed.ncbi.nlm.nih.gov/38218227/).
+
 ## Nutrients
 
 Gelatin is not a complete protein: USDA reports 0 g tryptophan.

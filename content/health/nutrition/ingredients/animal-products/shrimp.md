@@ -71,6 +71,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Seafood and cholesterol:** shrimp is relatively low in saturated fat in plain preparations despite containing dietary cholesterol. FDA lists shrimp as a Best Choice for mercury-sensitive groups; shellfish allergy and added salt are separate considerations. [FDA: Advice about eating fish](https://www.fda.gov/food/consumers/advice-about-eating-fish); [AHA: Healthy proteins](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/picking-healthy-proteins/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

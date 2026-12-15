@@ -73,6 +73,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**EPA and DHA:** salmon supplies preformed long-chain omega-3 fatty acids, distinct from plant ALA. The FDA lists salmon as a Best Choice for mercury-sensitive groups. Research on seafood patterns is not equivalent to trials of high-dose omega-3 supplements. [NIH ODS: Omega-3](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/); [FDA: Advice about eating fish](https://www.fda.gov/food/consumers/advice-about-eating-fish).
+
 ## Nutrients
 
 Wild sockeye salmon, cooked with dry heat. Farmed Atlantic salmon has a different fat profile.

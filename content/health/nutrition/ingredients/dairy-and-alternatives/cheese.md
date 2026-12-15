@@ -78,6 +78,10 @@ powder_availability: processed-only
 powder_form: Cheese powder with whey, salt and emulsifying salts
 ---
 
+## Bioactives and other valuable components
+
+**Food matrix:** cheddar is a calcium-containing fermented dairy food; its saturated fat and sodium are relevant to overall intake. Cheese findings cannot be assumed to apply to butter or isolated milk fat. [NIH ODS: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/); [AHA: Healthy proteins](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/picking-healthy-proteins/).
+
 ## Nutrients
 
 Cheddar stands in for hard cheese; others differ in sodium and fat.

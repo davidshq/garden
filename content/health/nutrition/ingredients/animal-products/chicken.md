@@ -69,6 +69,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Protein source and cooking:** skinless breast is a relatively lean protein. Processed poultry, skin-on preparations and frying can have different sodium and fat profiles. Dietary guidance favors lean, unprocessed poultry over processed meats. [AHA: Healthy proteins](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/picking-healthy-proteins/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
