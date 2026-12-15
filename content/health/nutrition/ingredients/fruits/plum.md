@@ -80,6 +80,10 @@ powder_price_source: https://www.webstaurantstore.com/64729/fruit-powders.html
 raw_price_per_100g_usd: 0.623
 ---
 
+## Bioactives and other valuable components
+
+**Dried versus fresh:** dried plums (prunes) contain fiber, sorbitol and phenolics and have been studied for constipation; the results apply to prunes rather than an equivalent number of fresh plums. [Review: Dried plums](https://pubmed.ncbi.nlm.nih.gov/24090144/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

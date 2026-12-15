@@ -75,6 +75,8 @@ powder_form: "Sold ground as seed meal"
 
 **Plant lignans:** polyphenolic precursors of gut-derived enterolignans. Presence is documented; disease-prevention benefits from these seeds' lignans are unestablished. [Oregon State LPI: Lignans](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/lignans)
 
+**Food safety:** poppy seeds can be contaminated on their surface by opiate alkaloids from harvesting. FDA distinguishes ordinary culinary uses from unsafe concentrated poppy-seed drinks; avoid unwashed-seed preparations intended to concentrate alkaloids. [FDA: Opiate alkaloids on poppy seeds](https://www.fda.gov/food/natural-toxins-food/opiate-alkaloids-poppy-seeds).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

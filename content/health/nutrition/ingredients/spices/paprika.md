@@ -68,6 +68,10 @@ usual_form: dry
 powder_form: "Sold dried and ground"
 ---
 
+## Bioactives and other valuable components
+
+**Carotenoids:** red paprika contains capsanthin and other pigments; pungency/capsaicin varies by pepper variety. Findings from isolated capsaicin do not apply to all paprika. [Review: Capsicum carotenoids](https://pubmed.ncbi.nlm.nih.gov/31600964/); [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

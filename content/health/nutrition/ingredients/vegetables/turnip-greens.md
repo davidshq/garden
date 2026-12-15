@@ -82,6 +82,10 @@ powder_availability: none
 
 The edible leaves are separate from [[health/nutrition/ingredients/vegetables/turnips|turnip roots]].
 
+## Bioactives and other valuable components
+
+**Carotenoids and glucosinolates:** leafy turnip greens supply lutein and zeaxanthin as well as crucifer sulfur compounds; the root and green leaves have different profiles. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids); [Oregon State LPI: Isothiocyanates](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/isothiocyanates).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -17,6 +17,10 @@ powder_form: Already a flour
 
 Dried green plantain, ground; see [[health/nutrition/ingredients/fruits/plantains|plantains]].
 
+## Bioactives and other valuable components
+
+**Resistant starch:** unripe plantain flour can retain substantial resistant starch, but ripeness, milling, heating and cooling affect it. Raw flour and cooked dishes are not equivalent. [Review: Plantain flour production](https://pubmed.ncbi.nlm.nih.gov/39360957/); [Oregon State LPI: Fiber](https://lpi.oregonstate.edu/mic/other-nutrients/fiber).
+
 ## Nutrients
 
 No profile yet: USDA has no plantain flour record; green-banana flours are a different fruit.

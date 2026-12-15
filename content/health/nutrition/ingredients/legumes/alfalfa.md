@@ -85,6 +85,10 @@ powder_price_source: https://www.nutricost.com/products/nutricost-100-organic-al
 
 - [Cleveland Clinic: Alfalfa benefits](https://health.clevelandclinic.org/alfalfa-benefits)
 
+## Bioactives and other valuable components
+
+**Sprout safety:** warm, humid sprouting conditions favor bacterial growth; raw alfalfa sprouts have caused foodborne outbreaks. People at higher risk of foodborne illness should avoid raw sprouts; cook thoroughly. [FDA: Produce safety](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -154,6 +154,10 @@ powder_form: Already a flour
 
 Tigernut is a tuber (_Cyperus esculentus_), not a tree nut.
 
+## Bioactives and other valuable components
+
+**Food identity:** tiger nut is a sedge tuber, not a tree nut. Flour contains fiber/starch and lipids; human evidence specific to the flour is limited and findings with isolated fractions cannot be assigned to a serving. [Systematic review: Tiger nut](https://pubmed.ncbi.nlm.nih.gov/41276886/).
+
 ## Nutrients
 
 Reference product: Pamela's Organic Tiger Nut Flour. USDA has no tigernut record.

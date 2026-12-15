@@ -77,6 +77,10 @@ powder_price_per_100g_usd: 3.08
 powder_price_source: https://www.microingredients.com/products/organic-kelp-powder
 ---
 
+## Bioactives and other valuable components
+
+**Iodine:** edible seaweeds vary greatly in iodine content; one species' values cannot be transferred to another. Excess iodine can alter thyroid function, so concentrated seaweed products should not be assigned a generic iodine value. [NIH ODS: Iodine](https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/); [Review: Seaweed and iodine excess](https://pubmed.ncbi.nlm.nih.gov/39379288/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

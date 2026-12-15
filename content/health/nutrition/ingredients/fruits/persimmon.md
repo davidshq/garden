@@ -76,6 +76,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Tannins:** astringent cultivars contain soluble tannins; ripening and deastringency treatments change them. Mechanistic studies of persimmon tannins do not establish clinical benefit from eating the fruit. [Review: Persimmon tannins](https://pubmed.ncbi.nlm.nih.gov/37263329/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

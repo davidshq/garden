@@ -80,6 +80,8 @@ powder_availability: none
 
 **Glucosinolates:** precursors of bioactive isothiocyanates and indoles; conversion depends on chopping, cooking, and gut microbes. [Oregon State LPI: Cruciferous vegetables](https://lpi.oregonstate.edu/mic/food-beverages/cruciferous-vegetables)
 
+**Isothiocyanates:** comparative food analyses summarized by Oregon State found high measured isothiocyanate yield in mustard greens. This demonstrates composition, not a disease-prevention benefit. [Oregon State LPI: Isothiocyanates](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/isothiocyanates).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

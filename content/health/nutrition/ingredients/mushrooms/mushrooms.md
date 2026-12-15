@@ -56,6 +56,10 @@ One cup of white button mushrooms is roughly 70 grams.
 
 Check the label for fruiting body; many mushroom powders are mycelium grown on grain. Ergothioneine is heat-sensitive in wet processing: canning button mushrooms lost 33% in blanching and 59% in pasteurisation ([J Food Compos Anal 2024](https://www.aminer.org/pub/657c14b3939a5f40829cffe4/effect-of-hot-air-drying-and-pasteurization-on-ergothioneine-content-in-edible)). No study was found comparing freeze-dried and air-dried button mushroom powder. See [[health/nutrition/whole-food-powders|Whole-food powders]].
 
+## Bioactives and other valuable components
+
+**Human evidence:** a systematic review of mushroom consumption and cardiovascular health found limited evidence for metabolic and vascular outcomes. Research on specific mushrooms or extracts should not be assigned to mixed culinary mushrooms. [Systematic review: Mushrooms and cardiovascular health](https://pubmed.ncbi.nlm.nih.gov/33309597/).
+
 ## Nutrients
 
 See [[health/nutrition/ingredients/mushrooms/white-button#Nutrients|White button mushrooms — nutrients]].

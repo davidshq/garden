@@ -176,6 +176,10 @@ usual_form: dry
 powder_form: "Green leaf powder is whole; white stevia is an extract"
 ---
 
+## Bioactives and other valuable components
+
+**Steviol glycosides:** highly purified stevia extracts are non-sugar sweeteners. WHO's recommendation against using non-sugar sweeteners for long-term weight control is not a claim that approved glycosides are toxic or that sugar should replace them. [WHO: Non-sugar sweeteners guideline](https://www.who.int/publications/i/item/9789240073616).
+
 ## Nutrients
 
 Reference product: NOW BetterStevia organic extract powder, 45 mg serving; the label rounds everything to zero.

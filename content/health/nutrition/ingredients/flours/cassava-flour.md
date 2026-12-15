@@ -154,6 +154,10 @@ powder_form: Already a flour
 
 Whole-root flour; separate from [[health/nutrition/ingredients/vegetables/cassava|raw cassava root]] and from tapioca starch, which is the extracted starch only.
 
+## Bioactives and other valuable components
+
+**Processing:** cassava contains cyanogenic glycosides; commercial edible cassava flour is processed to reduce them. Use food-grade products and their cooking instructions, rather than preparing raw root flour by an improvised method. [Review: Cassava detoxification](https://pubmed.ncbi.nlm.nih.gov/7576161/); [FDA: Natural toxins](https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food).
+
 ## Nutrients
 
 Reference product: Bob's Red Mill Cassava Flour. USDA has no cassava flour record.

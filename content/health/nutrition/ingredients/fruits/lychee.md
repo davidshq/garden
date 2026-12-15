@@ -82,6 +82,10 @@ powder_price_per_100g_usd: 14.99
 powder_price_source: https://www.walmart.com/ip/15600903888
 ---
 
+## Bioactives and other valuable components
+
+**Food safety:** lychee fruit is distinct from seeds and unripe fruit. Outbreak investigations have associated consumption of unripe lychee in undernourished children with hypoglycemic illness; ordinary ripe fruit servings are a different exposure. [FDA: Natural toxins](https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

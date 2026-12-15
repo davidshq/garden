@@ -183,6 +183,10 @@ usual_form: dry
 powder_form: "Sold as powder"
 ---
 
+## Bioactives and other valuable components
+
+**Polyol:** mannitol is a poorly absorbed sugar alcohol that can draw water into the bowel and ferment; larger servings may provoke digestive symptoms, especially in people sensitive to FODMAPs. [Monash: Polyols](https://www.monashfodmap.com/blog/what-are-polyols/).
+
 ## Nutrients
 
 Reference product: BulkSupplements pure mannitol. Energy uses the FDA factor of 1.6 kcal/g (160 kcal/100 g).

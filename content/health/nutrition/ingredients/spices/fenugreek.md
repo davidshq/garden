@@ -96,6 +96,10 @@ usual_form: dry
 powder_form: "Sold dried and ground"
 ---
 
+## Bioactives and other valuable components
+
+**Clinical evidence and safety:** some small studies suggest potential glucose effects, but NCCIH considers many studies low-quality. Large supplemental amounts can cause digestive symptoms or hypoglycemia and are unsafe in pregnancy beyond normal food amounts. [NCCIH: Fenugreek](https://www.nccih.nih.gov/health/fenugreek).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

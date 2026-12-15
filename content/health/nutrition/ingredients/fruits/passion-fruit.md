@@ -81,6 +81,10 @@ powder_form: "Freeze-dried pulp powder (UK/NZ brands); US products are juice on 
 powder_retention: moderate
 ---
 
+## Bioactives and other valuable components
+
+**Food form:** edible pulp and seeds contain fiber and plant compounds; passion-fruit peel and seed extracts studied experimentally differ from the whole edible portion. [Review: Tropical fruit phytochemicals](https://pubmed.ncbi.nlm.nih.gov/36079920/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

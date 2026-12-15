@@ -94,6 +94,10 @@ powder_availability: processed-only
 powder_form: "Vinegar powder on maltodextrin"
 ---
 
+## Bioactives and other valuable components
+
+**Food form:** balsamic vinegar contains acetic acid and varying grape-derived compounds and sugars. Results from apple cider vinegar interventions cannot establish an equivalent effect for balsamic vinegar or glaze. [Umbrella review: Vinegar trials](https://pubmed.ncbi.nlm.nih.gov/42110393/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

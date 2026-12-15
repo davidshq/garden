@@ -100,6 +100,10 @@ powder_price_per_100g_usd: 6.16
 powder_price_source: https://www.microingredients.com/products/organic-goji-berry-powder
 ---
 
+## Bioactives and other valuable components
+
+**Zeaxanthin:** goji berries are a source of zeaxanthin compounds; carotenoid absorption depends on the food matrix and accompanying fat. Clinical findings from isolated supplements do not establish that dried goji prevents eye disease. [Review: Goji berry bioactives](https://pubmed.ncbi.nlm.nih.gov/42602799/); [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -143,6 +143,10 @@ powder_price_source: https://www.microingredients.com/products/organic-dragon-fr
 | --------------------------------------- | ----- | ----- | ----- | ------- |
 | Pitaya Foods Frozen Dragon Fruit Pieces | 12 oz | $5.12 | 0.43  | 12/4/25 |
 
+## Bioactives and other valuable components
+
+**Pigments:** red-fleshed pitaya contains betalains rather than anthocyanins as its characteristic red pigments; white and red cultivars differ. Much research addresses extracts, by-products or laboratory antioxidant activity. [Review: Tropical fruit phytochemicals](https://pubmed.ncbi.nlm.nih.gov/36079920/).
+
 ## Nutrients
 
 Reference product: Pitaya Foods Organic Dragon Fruit Bite-Sized Pieces (12 oz).

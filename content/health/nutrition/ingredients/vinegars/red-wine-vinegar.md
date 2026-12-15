@@ -124,6 +124,10 @@ usual_form: prepared
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Acetic acid:** red wine vinegar differs from wine and from standardized acetic acid preparations. Human vinegar trials are heterogeneous and do not establish an independent benefit from this vinegar. [Umbrella review: Vinegar trials](https://pubmed.ncbi.nlm.nih.gov/42110393/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

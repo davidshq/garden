@@ -92,6 +92,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Anthocyanins:** red pigments belong to the anthocyanin family; cultivar and food form affect concentrations. Evidence for isolated anthocyanins does not establish a clinical benefit of radicchio. [Review: Leafy green secondary metabolites](https://pubmed.ncbi.nlm.nih.gov/32391040/); [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

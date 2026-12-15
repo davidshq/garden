@@ -104,6 +104,8 @@ powder_retention: moderate
 
 **Inulin-type fructans:** fermentable carbohydrates documented in this food, of interest as substrates for gut microbes. Content depends on plant part and processing. [Inulin fructans: food applications and plant sources, 2022 review](https://academic.oup.com/ijfst/article/57/9/5764/7807227)
 
+**Fructans and tolerance:** leek bulb is rich in fructans, which may trigger symptoms in people sensitive to FODMAPs. Serving size and which part of leek is consumed matter. [Monash University: FODMAP foods](https://www.monashfodmap.com/about-fodmap-and-ibs/high-and-low-fodmap-foods/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -92,6 +92,10 @@ powder_price_per_100g_usd: 1.87
 powder_price_source: https://www.walmart.com/ip/JEB-FOODS-Plantain-flour-2-LB-100-Pure-Africa-Green-Plantain-Flour-Fufu-Flour-Fufu-Powder-for-Fufu-Paleo-Diet-Gluten-Free-Baking/316376740
 ---
 
+## Bioactives and other valuable components
+
+**Starch and ripeness:** underripe plantain is starch-rich; cooking and ripening change its starch structure and digestibility. Findings from raw resistant-starch fractions are not equivalent to cooked plantain. [Review: Plantain flour processing](https://pubmed.ncbi.nlm.nih.gov/39360957/); [Oregon State LPI: Fiber](https://lpi.oregonstate.edu/mic/other-nutrients/fiber).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

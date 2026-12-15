@@ -167,6 +167,10 @@ powder_price_source: https://terrasoul.com/products/acai-freeze-dried-powder
 | ------------------------------------------ | ----- | ----- | ----- | ------- |
 | Pitaya Foods Acai Berry Packs with Guarana | 14 oz | $6.24 | $0.45 | 12/4/25 |
 
+## Bioactives and other valuable components
+
+**Anthocyanins:** açaí contains pigments and other phenolics. Human studies are small and preparations differ; the guarana-containing smoothie pack is not plain açaí pulp and may contain caffeine. [Review: Human trials of açaí and juçara](https://pubmed.ncbi.nlm.nih.gov/33555024/).
+
 ## Nutrients
 
 Reference product: Pitaya Plus Acai Guarana pack (acai, guarana, cane sugar, citric acid); not unsweetened acai. The label prints vitamin D in mg, so it's left out.

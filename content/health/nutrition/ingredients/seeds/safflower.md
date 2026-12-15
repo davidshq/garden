@@ -96,6 +96,10 @@ smoothie_status: candidate
 usual_form: dry
 ---
 
+## Bioactives and other valuable components
+
+**Food form:** safflower kernels differ from safflower oil; whole seeds contain other components removed during oil extraction. The evidence for replacing saturated fats with vegetable oils is not evidence for a specific kernel serving. [AHA: Healthy cooking oils](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/healthy-cooking-oils).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -85,6 +85,8 @@ Unsweetened, plain. Separate from [[health/nutrition/ingredients/legumes/soy-bea
 
 **Isoflavones**, including genistein and daidzein: soy milk supplies these phytoestrogens, studied for menopausal symptoms and vascular function. Effects depend on preparation and metabolism; benefits of whole soy cannot all be attributed to isoflavones. [Oregon State LPI: Soy isoflavones](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/soy-isoflavones)
 
+**Food form:** unsweetened soy milk can supply meaningful protein; calcium, vitamin D and B12 depend on fortification. The health evidence for soy protein is stronger than for any specific beverage brand. [US plant milk nutrient comparison](https://pubmed.ncbi.nlm.nih.gov/38871080/); [NCCIH: Soy](https://www.nccih.nih.gov/health/soy).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per 100 g]]

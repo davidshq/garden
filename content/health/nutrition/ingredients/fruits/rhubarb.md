@@ -91,6 +91,10 @@ powder_form: "Freeze-dried powder, UK import only"
 powder_retention: moderate
 ---
 
+## Bioactives and other valuable components
+
+**Oxalate:** edible stalks are high in oxalate, relevant to some calcium oxalate stone formers. Leaves contain higher levels of toxic compounds and should not be eaten. [National Kidney Foundation: Kidney stone diet](https://www.kidney.org/kidney-topics/kidney-stones-diet-and-prevention); [FDA: Natural toxins](https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

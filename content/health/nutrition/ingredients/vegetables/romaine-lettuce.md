@@ -98,6 +98,10 @@ powder_availability: none
 
 - Romaine
 
+## Bioactives and other valuable components
+
+**Carotenoids:** dark green lettuce provides lutein and other carotenoids; absorption depends on preparation and fat consumed with the meal. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

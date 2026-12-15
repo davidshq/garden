@@ -74,6 +74,8 @@ powder_form: Instant coffee is a dried extract
 
 **Chlorogenic acids** are a major polyphenol family in coffee; laboratory antioxidant activity does not establish how much protection they provide in people. **Caffeine** has direct nervous-system effects through adenosine receptors. Brewing matters: unfiltered coffee also supplies more cafestol/kahweol, which can raise LDL cholesterol. [Oregon State LPI: Coffee](https://lpi.oregonstate.edu/mic/food-beverages/coffee)
 
+**Human findings:** observational studies associate coffee consumption with lower risk of several chronic diseases, but do not establish causation. Caffeine can impair sleep or cause palpitations in some people, and effects vary. [Harvard Nutrition Source: Coffee](https://nutritionsource.hsph.harvard.edu/food-features/coffee/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

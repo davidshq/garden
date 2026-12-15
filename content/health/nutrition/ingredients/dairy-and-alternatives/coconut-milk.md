@@ -77,6 +77,10 @@ powder_availability: processed-only
 powder_form: Coconut milk powder; most brands add a carrier
 ---
 
+## Bioactives and other valuable components
+
+**Fat and form:** canned coconut milk differs substantially from diluted coconut beverages. Its fat is rich in saturated fatty acids; clinical evidence for purified medium-chain triglyceride oil cannot be transferred to ordinary coconut milk. [Harvard: Coconut oil](https://nutritionsource.hsph.harvard.edu/food-features/coconut-oil/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
