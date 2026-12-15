@@ -57,6 +57,8 @@ its energy method; use the note to assess comparability before ranking foods.
 
 ## Bioactives and other valuable components
 
+See [[health/nutrition/phytonutrients|Phytonutrients]] for the major compound families, food sources and human evidence.
+
 Ingredient notes use this section for useful characteristics beyond the standard
 nutrient totals: named polyphenols, sulfur compounds, carotenoids, specific fiber
 types, and beneficial fermentation cultures. Record the component, why it may
