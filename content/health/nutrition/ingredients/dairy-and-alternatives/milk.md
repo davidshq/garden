@@ -78,6 +78,10 @@ powder_form: Dry whole or nonfat milk
 powder_retention: high
 ---
 
+## Bioactives and other valuable components
+
+**Calcium and lactose:** milk provides readily absorbed calcium and protein; vitamin D is often added to US milk. Lactose intolerance reflects reduced lactose digestion, not milk-protein allergy; lactose-free milk can retain the main nutrient profile. [NIH ODS: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/); [NIDDK: Lactose intolerance](https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance).
+
 ## Nutrients
 
 1% milk with added vitamins A and D.

@@ -68,6 +68,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Food form:** ground 93% lean turkey is a different exposure from deli turkey or other cured poultry products; ground blends differ in fat content. Guidance favors unprocessed lean poultry. [AHA: Healthy proteins](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/picking-healthy-proteins/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

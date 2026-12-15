@@ -73,6 +73,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Marine omega-3 and mercury:** halibut provides preformed EPA/DHA; the FDA classifies it as a Good Choice rather than a Best Choice for groups covered by fish-consumption advice, including pregnancy and children. Species and serving frequency matter. [NIH ODS: Omega-3](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/); [FDA: Advice about eating fish](https://www.fda.gov/food/consumers/advice-about-eating-fish).
+
 ## Nutrients
 
 Atlantic and Pacific halibut, cooked with dry heat. Greenland halibut is a different species with a higher fat content.

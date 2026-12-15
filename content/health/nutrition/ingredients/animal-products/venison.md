@@ -73,6 +73,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Red meat and source:** deer is mammalian red meat; lean venison can supply heme iron and B12, but direct species-specific clinical outcome evidence is limited. Red-meat group guidance still provides relevant context. [WCRF: Red and processed meat](https://www.wcrf.org/research-policy/evidence-for-our-recommendations/limit-red-processed-meat/); [NIH ODS: Vitamin B12](https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

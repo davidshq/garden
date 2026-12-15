@@ -79,6 +79,10 @@ powder_form: "Dehydrated bone broth powder"
 powder_retention: high
 ---
 
+## Bioactives and other valuable components
+
+**Collagen-derived amino acids:** chicken stock composition varies with ingredients and extraction. An analysis found bone broths did not reliably supply the collagen precursor amounts used in supplement trials; the recorded chicken stock is not a standardized collagen dose. [Food analysis: Bone broth and collagen precursors](https://pubmed.ncbi.nlm.nih.gov/29893587/); [Review: Collagen and osteoarthritis](https://pubmed.ncbi.nlm.nih.gov/38218227/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -70,6 +70,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Heme iron and food form:** beef supplies relatively bioavailable heme iron, zinc and B12. The evidence for processed meat and colorectal cancer is stronger than for unprocessed red meat, but WCRF recommends limiting red meat as a group. Choose cuts or ground blends with less saturated fat where appropriate. [WCRF: Red and processed meat](https://www.wcrf.org/research-policy/evidence-for-our-recommendations/limit-red-processed-meat/); [AHA: Healthy proteins](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/picking-healthy-proteins/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
