@@ -5,6 +5,8 @@ These are vegetables I use, consider using, or that I'd probably consider using 
 
 Note that some of these I couldn't find Fuhrman scores for, so I used AI and my questionable common sense.
 
+This historical brainstorming table mixes unverified estimates with published scores; neither the estimates nor the qualitative labels establish nutrient adequacy. Use [[health/nutrition/h-n-fuhrman|Fuhrman's recorded scores]] and the [[health/nutrition/ingredients/Ingredients.base|ingredient database]] for sourced comparisons.
+
 
 | Food             | Size  | Nutrient Value | Type      | Additional Info                                                     |
 | ---------------- | ----- | -------------- | --------- | ------------------------------------------------------------------- |
