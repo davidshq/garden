@@ -78,6 +78,10 @@ powder_availability: none
 
 Unsweetened, plain. Separate from [[health/nutrition/ingredients/nuts/almonds|almonds]].
 
+## Bioactives and other valuable components
+
+**Food form:** almond beverages are diluted and often fortified; they do not supply the same protein, fiber or phytochemical amounts per serving as whole almonds. Calcium and B12 depend on formulation. [US plant milk nutrient comparison](https://pubmed.ncbi.nlm.nih.gov/38871080/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per 100 g]]

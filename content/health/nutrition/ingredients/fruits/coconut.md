@@ -72,6 +72,10 @@ powder_form: "Desiccated coconut is the whole dried flesh; coconut milk powder u
 powder_retention: high
 ---
 
+## Bioactives and other valuable components
+
+**Food matrix:** coconut meat retains fiber absent from coconut oil, and contains saturated fat. Evidence for extracted MCT oil should not be assumed to establish a health effect for whole coconut. [Harvard Nutrition Source: Coconut oil](https://nutritionsource.hsph.harvard.edu/food-features/coconut-oil/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

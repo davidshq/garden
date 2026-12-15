@@ -95,6 +95,10 @@ usual_form: dry
 powder_form: "Sold dried; ground or flaked"
 ---
 
+## Bioactives and other valuable components
+
+**Aromatic compounds:** carvone-rich spearmint has been studied in tea and extract form, but clinical evidence for ordinary culinary leaves is limited. [Review: Spearmint phytochemistry](https://pubmed.ncbi.nlm.nih.gov/34087400/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

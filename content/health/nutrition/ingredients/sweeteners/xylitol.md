@@ -172,6 +172,10 @@ usual_form: dry
 powder_form: "Sold as granules"
 ---
 
+## Bioactives and other valuable components
+
+**Polyol and safety:** xylitol may cause digestive symptoms at larger amounts; it is highly toxic to dogs, even in products intended for humans. Store securely away from dogs. [Monash: Polyols](https://www.monashfodmap.com/blog/what-are-polyols/); [FDA: Xylitol is dangerous for dogs](https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs).
+
 ## Nutrients
 
 Reference product: NOW Real Food pure xylitol, 8 g serving. FDA factor 2.4 kcal/g gives 240 kcal/100 g; the label's rounded 20 kcal implies 250.

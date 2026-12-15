@@ -84,6 +84,10 @@ powder_form: "Date sugar or date powder (whole dried dates, ground)"
 powder_retention: high
 ---
 
+## Bioactives and other valuable components
+
+**Phenolics and fiber:** whole dates contain polyphenols and substantial naturally occurring sugars; research on medical claims remains heterogeneous, and date syrup or extract differs from whole fruit. [Review: Date fruit](https://pubmed.ncbi.nlm.nih.gov/22214443/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -78,6 +78,8 @@ powder_availability: none
 
 **Hydroxytyrosol and related phenolics** contribute a feature beyond olive oil's fatty acids. EFSA found human evidence for protection of blood lipids from oxidative damage at a defined phenolic intake: 5 mg hydroxytyrosol and derivatives per 20 g oil. This note's oil has no measured phenolic content, so that condition is not established. [EFSA, 2011](https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2011.2033)
 
+**Human evidence:** prospective studies associate olive oil consumption with lower cardiovascular risk and mortality. These are associations; benefits depend partly on which food or fat olive oil replaces. [Systematic review: Olive oil and health outcomes](https://pubmed.ncbi.nlm.nih.gov/38568797/); [AHA: Healthy cooking oils](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/healthy-cooking-oils).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

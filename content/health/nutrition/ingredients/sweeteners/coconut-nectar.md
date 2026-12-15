@@ -159,6 +159,10 @@ powder_form: "Coconut sugar (dried sap)"
 powder_retention: high
 ---
 
+## Bioactives and other valuable components
+
+**Free sugars:** coconut nectar is a concentrated sweetener. Trace minerals or a plant source do not exempt its sugars from free/added sugar guidance. [WHO: Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet).
+
 ## Nutrients
 
 Reference product: Big Tree Farms Organic Amber Coconut Nectar, 24 g serving (2018 label).

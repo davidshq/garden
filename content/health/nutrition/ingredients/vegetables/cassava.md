@@ -73,6 +73,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Cyanogenic glycosides:** cassava requires proper processing and cooking to reduce potential cyanide exposure; never use raw cassava in smoothies. Bitter varieties require specialized processing beyond ordinary cooking. [Review: Cassava detoxification](https://pubmed.ncbi.nlm.nih.gov/7576161/); [FDA: Natural toxins](https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

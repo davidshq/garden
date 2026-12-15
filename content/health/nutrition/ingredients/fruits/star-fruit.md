@@ -73,6 +73,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Kidney-related toxicity:** star fruit contains oxalate and caramboxin; impaired kidney function can permit serious neurological toxicity. People with kidney disease should avoid star fruit unless advised otherwise by their treating clinician. [Systematic review: Star fruit toxicity in renal patients](https://pubmed.ncbi.nlm.nih.gov/28748871/); [Cleveland Clinic: Starfruit](https://health.clevelandclinic.org/starfruit).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

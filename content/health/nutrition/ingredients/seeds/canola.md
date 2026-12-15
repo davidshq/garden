@@ -71,6 +71,10 @@ usual_form: prepared
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Fat substitution:** this is canola oil, not whole rapeseed. Canola oil supplies unsaturated fats and some ALA. Replacing saturated-fat-rich fats with unsaturated oils is the relevant cardiovascular comparison. [AHA: Healthy cooking oils](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/healthy-cooking-oils); [NIH ODS: Omega-3](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

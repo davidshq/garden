@@ -92,6 +92,10 @@ powder_availability: none
 
 Separate from [[health/nutrition/ingredients/seeds/hemp|hemp seeds]].
 
+## Bioactives and other valuable components
+
+**Formulation:** hemp beverages vary in protein, fat and fortification, and cannot be assigned the composition or clinical evidence of whole hemp seeds. [US plant milk nutrient comparison](https://pubmed.ncbi.nlm.nih.gov/38871080/).
+
 ## Nutrients
 
 The ingredient list identifies added vitamin D2 and tricalcium phosphate.

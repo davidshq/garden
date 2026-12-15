@@ -70,6 +70,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Sprout safety:** raw sprouts may harbor pathogens even after washing; thorough cooking reduces risk. Higher-risk groups should avoid raw or undercooked sprouts. [FDA: Produce safety](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

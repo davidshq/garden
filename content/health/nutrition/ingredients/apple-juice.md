@@ -82,6 +82,10 @@ powder_form: "Juice powder; whole-apple powder is the whole-food equivalent"
 | ---------------------------- | -------- | ----- | -------- | ------- |
 | Great Value 100% Apple Juice | 96 fl oz | $3.24 | $0.03    | 12/4/25 |
 
+## Bioactives and other valuable components
+
+**Food matrix:** unsweetened juice contains naturally occurring free sugars and substantially less fiber than an equivalent whole apple. Whole-fruit studies should not be applied to juice alone. [Harvard: Apples](https://nutritionsource.hsph.harvard.edu/food-features/apples/); [WHO: Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

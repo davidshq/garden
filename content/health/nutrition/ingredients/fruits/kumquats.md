@@ -74,6 +74,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Peel and pulp:** kumquats are often eaten with their edible peel, unlike peeled oranges. Citrus flavonoid contents vary by plant part; do not infer a dose from orange juice studies. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -100,6 +100,10 @@ powder_retention: moderate
 raw_price_per_100g_usd: 0.392
 ---
 
+## Bioactives and other valuable components
+
+**Carotenoids:** orange flesh supplies beta-carotene and related pigments; food structure and fat in the meal affect carotenoid absorption. [NIH ODS: Vitamin A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/); [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

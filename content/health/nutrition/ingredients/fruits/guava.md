@@ -79,6 +79,10 @@ powder_form: "Freeze-dried powder, one US retail brand plus wholesale"
 powder_retention: moderate
 ---
 
+## Bioactives and other valuable components
+
+**Carotenoids and phenolics:** guava fruit is distinct from guava leaf extracts, which feature in much of its medicinal literature. Pink varieties can contain lycopene; composition differs by variety. [Review: Guava phytochemistry](https://pubmed.ncbi.nlm.nih.gov/36296606/); [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

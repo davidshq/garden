@@ -75,6 +75,10 @@ powder_availability: processed-only
 powder_form: "Vinegar powder on maltodextrin"
 ---
 
+## Bioactives and other valuable components
+
+**Acetic acid:** some short-term studies suggest glucose-marker effects of vinegar, but studies differ in preparation and dose; evidence does not establish treatment of diabetes. Concentrated undiluted vinegar can irritate tissues. [Systematic review: Apple cider vinegar and glucose](https://pubmed.ncbi.nlm.nih.gov/39949546/); [Umbrella review: Vinegar trials](https://pubmed.ncbi.nlm.nih.gov/42110393/).
+
 ## Nutrients
 
 Only raw, unfiltered vinegar with the mother has live cultures.

@@ -76,6 +76,10 @@ usual_form: prepared
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Phenolics and brine:** table olives contain phenolic compounds such as hydroxytyrosol; curing changes their profile and can add significant sodium. Oil-specific trials cannot be transferred directly to brined olives. [Food analysis: Biophenols in table olives](https://pubmed.ncbi.nlm.nih.gov/12059143/); [AHA: Healthy cooking oils](https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/healthy-cooking-oils).
+
 ## Nutrients
 
 Sodium applies to brined olives, not fresh fruit.

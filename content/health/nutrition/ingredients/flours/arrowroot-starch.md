@@ -94,6 +94,10 @@ powder_form: Already a flour
 
 Sold as arrowroot starch, flour or powder; the names describe the same extracted starch.
 
+## Bioactives and other valuable components
+
+**Food form:** arrowroot starch is a refined starch ingredient, not the intact root and not interchangeable with a whole-root flour for fiber or micronutrients. Its health effects depend on use and preparation. [Oregon State LPI: Fiber](https://lpi.oregonstate.edu/mic/other-nutrients/fiber).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

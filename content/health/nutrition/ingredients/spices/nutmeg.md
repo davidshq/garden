@@ -72,6 +72,10 @@ usual_form: dry
 powder_form: "Sold dried and ground"
 ---
 
+## Bioactives and other valuable components
+
+**Safety:** culinary nutmeg contains aromatic compounds such as myristicin; consuming unusually large amounts can cause intoxication and serious symptoms. Food seasoning is distinct from concentrated or nonculinary use. [Review: Nutmeg toxicity](https://pubmed.ncbi.nlm.nih.gov/11185977/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

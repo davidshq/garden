@@ -74,6 +74,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Mucilage:** okra pods produce viscous polysaccharides, contributing to their gel-like texture. Their extraction and laboratory antioxidant properties differ from evidence for eating whole pods. [Food analysis: Okra mucilage](https://pubmed.ncbi.nlm.nih.gov/29876107/); [Oregon State LPI: Fiber](https://lpi.oregonstate.edu/mic/other-nutrients/fiber).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

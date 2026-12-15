@@ -77,6 +77,10 @@ usual_form: dry
 powder_form: "Sold dried and ground"
 ---
 
+## Bioactives and other valuable components
+
+**Glucosinolates and myrosinase:** ground mustard seed can supply myrosinase if not heat-inactivated, catalyzing glucosinolate conversion in cooked crucifers. The activity depends on the seed and processing. [Oregon State LPI: Isothiocyanates](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/isothiocyanates).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

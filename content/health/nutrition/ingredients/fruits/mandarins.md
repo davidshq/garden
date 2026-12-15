@@ -99,6 +99,10 @@ powder_retention: moderate
 raw_price_per_100g_usd: 0.454
 ---
 
+## Bioactives and other valuable components
+
+**Flavanones:** mandarins supply citrus flavanones, including hesperidin derivatives. Juice and peel extracts differ from peeled fruit; vascular findings from isolated hesperidin do not establish an effect from a mandarin serving. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

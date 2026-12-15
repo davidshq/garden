@@ -93,6 +93,10 @@ powder_retention: moderate
 raw_price_per_100g_usd: 0.902
 ---
 
+## Bioactives and other valuable components
+
+**Carotenoids:** apricot flesh supplies provitamin A carotenoids. Apricot kernels are different from flesh and can contain cyanogenic glycosides; kernel products should not be treated as innocuous fruit ingredients. [NIH ODS: Vitamin A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/); [FDA: Natural toxins](https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

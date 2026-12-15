@@ -79,6 +79,10 @@ powder_price_per_100g_usd: 9.99
 powder_price_source: https://www.judeesfromscratch.com/products/judees-fig-powder
 ---
 
+## Bioactives and other valuable components
+
+**Phenolics:** fresh and dried figs supply phenolic compounds and fiber, with differences due to variety and drying. Fruit, leaf extracts and dried fruit should be treated separately. [Review: Fresh and dried figs](https://pubmed.ncbi.nlm.nih.gov/30884655/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

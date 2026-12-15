@@ -82,6 +82,10 @@ powder_form: "Honey powder on a sugar or starch carrier"
 | --------------------------- | ----- | ----- | ----- | ------- |
 | Nature Nate's Georgia Honey | 16 oz | $7.97 | $0.50 | 12/4/25 |
 
+## Bioactives and other valuable components
+
+**Food form:** honey contains sugars and small amounts of phenolics that vary by floral source; it remains a free sugar, including raw honey. Evidence for medicinal-grade topical honey is not evidence for ingesting culinary honey. [WHO: Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

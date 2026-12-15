@@ -99,6 +99,10 @@ raw_price_per_100g_usd: 0.858
 
 Not AIP compliant. Often problematic.
 
+## Bioactives and other valuable components
+
+**Carotenoids:** yellow corn supplies lutein and zeaxanthin; white kernels contain less of these pigments. Fresh sweet corn, dry whole grain and refined corn starch differ in composition. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

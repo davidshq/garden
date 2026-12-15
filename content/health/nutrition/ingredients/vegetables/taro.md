@@ -71,6 +71,10 @@ powder_form: 'Pure taro root powder; most "taro powder" is a sweetened drink mix
 powder_retention: high
 ---
 
+## Bioactives and other valuable components
+
+**Oxalate and preparation:** raw taro contains irritating calcium oxalate crystals and is not a ready-to-eat raw ingredient. Proper cooking is necessary; oxalate content varies with preparation. [Review: Plant antinutrients](https://pmc.ncbi.nlm.nih.gov/articles/PMC7600777/); [Food analysis: Cooking and oxalate](https://pubmed.ncbi.nlm.nih.gov/15826055/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

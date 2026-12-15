@@ -71,6 +71,10 @@ powder_form: "Maple sugar (dehydrated syrup, no carrier)"
 powder_retention: high
 ---
 
+## Bioactives and other valuable components
+
+**Free sugars:** maple syrup contains trace compounds and minerals but is primarily a concentrated sugar source. Health effects of isolated maple phenolics should not be inferred from a syrup serving. [WHO: Healthy diet](https://www.who.int/news-room/fact-sheets/detail/healthy-diet).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

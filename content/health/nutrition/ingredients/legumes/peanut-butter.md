@@ -96,6 +96,10 @@ powder_availability: processed-only
 powder_form: "Powdered peanut butter is defatted"
 ---
 
+## Bioactives and other valuable components
+
+**Food form:** peanut butter retains much of the peanut's fat and protein but may contain added sugar, salt or oils. Evidence for whole nuts and peanuts concerns overall diet and blood lipids, not superiority of sweetened spreads. [Meta-analysis: Nuts and peanuts](https://pubmed.ncbi.nlm.nih.gov/38153311/).
+
 ## Nutrients
 
 Salt, sugar and added oils vary by brand; peanuts-only butter is lower in sodium and sugar.

@@ -73,6 +73,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Fermentable carbohydrates:** jicama root contains fructans including inulin; isolated jicama inulin has been investigated in simulated digestion and fermentation, not proof of clinical benefit from ordinary root servings. [Study: Jicama inulin](https://pubmed.ncbi.nlm.nih.gov/36618034/); [Oregon State LPI: Fiber](https://lpi.oregonstate.edu/mic/other-nutrients/fiber).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -100,6 +100,8 @@ powder_form: "Sold dried; ground or flaked"
 
 Some human evidence supports enteric-coated peppermint oil for IBS symptoms, but research on peppermint leaf is very limited; leaves in a smoothie are a different preparation. [NIH NCCIH: Peppermint oil](https://www.nccih.nih.gov/health/peppermint-oil)
 
+**Form matters:** enteric-coated oil preparations may relieve IBS symptoms, while oral oil can cause heartburn. Peppermint leaves and concentrated essential oil are not interchangeable. [NCCIH: Peppermint oil](https://www.nccih.nih.gov/health/peppermint-oil).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
