@@ -93,6 +93,10 @@ powder_retention: high
 raw_price_per_100g_usd: 0.25
 ---
 
+## Bioactives and other valuable components
+
+**Resistant starch and glycoalkaloids:** cooked and cooled potatoes can contain more resistant starch than potatoes served hot, depending on preparation. Green or sprouted potatoes can contain elevated toxic glycoalkaloids; avoid green, bitter or heavily sprouted potatoes. [Food analysis: Potato resistant starch](https://pubmed.ncbi.nlm.nih.gov/27132853/); [FDA: Natural toxins in food](https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

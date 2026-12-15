@@ -110,6 +110,8 @@ raw_price_per_100g_usd: 0.26
 
 **Inulin-type fructans:** fermentable carbohydrates documented in this food, of interest as substrates for gut microbes. Content depends on plant part and processing. [Inulin fructans: food applications and plant sources, 2022 review](https://academic.oup.com/ijfst/article/57/9/5764/7807227)
 
+**Quercetin:** onions are a dietary source of quercetin glycosides; peeling and processing affect their content. Clinical findings for isolated quercetin are not equivalent to those for an onion serving. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids); [Review: Onion flavonoids and processing](https://pubmed.ncbi.nlm.nih.gov/32331665/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

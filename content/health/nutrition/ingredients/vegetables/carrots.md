@@ -110,6 +110,8 @@ Baby carrots.
 
 **Alpha- and beta-carotene:** vitamin A precursors. Chopping, puréeing, and cooking with fat can improve availability. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids)
 
+**Provitamin A versus supplements:** beta-carotene in food contributes to vitamin A status; high-dose beta-carotene supplements have increased lung cancer risk in smokers in trials. These results are not a reason to avoid carrots. [NIH ODS: Vitamin A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

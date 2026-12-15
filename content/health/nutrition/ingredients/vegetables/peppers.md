@@ -97,6 +97,10 @@ powder_retention: moderate
 raw_price_per_100g_usd: 0.458
 ---
 
+## Bioactives and other valuable components
+
+**Capsanthin and other carotenoids:** capsanthin contributes to the red color of ripe bell peppers; other carotenoids include beta-carotene. Sweet bell peppers should not be equated with capsaicin-rich hot pepper interventions. [Review: Capsicum carotenoids](https://pubmed.ncbi.nlm.nih.gov/31600964/); [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -128,6 +128,8 @@ raw_price_per_100g_usd: 0.519
 
 **Lycopene:** a non-vitamin-A carotenoid. Heating with oil increases availability; evidence for preventing prostate cancer remains inconclusive. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids)
 
+**Human evidence:** observational and biomarker studies of tomatoes and lycopene have yielded mixed results for prostate cancer; no conclusion that tomato products prevent or treat prostate cancer is established. [AICR: Tomatoes](https://www.aicr.org/cancer-prevention/food-facts/tomatoes/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

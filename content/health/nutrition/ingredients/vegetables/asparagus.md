@@ -102,6 +102,8 @@ raw_price_per_100g_usd: 1.434
 
 **Inulin-type fructans:** fermentable carbohydrates documented in this food, of interest as substrates for gut microbes. Content depends on plant part and processing. [Inulin fructans: food applications and plant sources, 2022 review](https://academic.oup.com/ijfst/article/57/9/5764/7807227)
 
+**Digestive tolerance:** asparagus is listed among higher-FODMAP vegetables; fermentable carbohydrates may provoke symptoms in people with IBS, even though they can serve as microbial substrates. [Monash University: FODMAP foods](https://www.monashfodmap.com/about-fodmap-and-ibs/high-and-low-fodmap-foods/); [Oregon State LPI: Fiber](https://lpi.oregonstate.edu/mic/other-nutrients/fiber).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

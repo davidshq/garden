@@ -109,6 +109,8 @@ Nitrate survives drying but varies widely between products: beet juice products 
 
 **Dietary nitrate** can be converted to nitric oxide, a signaling molecule relevant to blood-vessel dilation and exercise efficiency. Human trials of beetroot juice/concentrate show some endurance benefits, especially in recreationally active people, but results vary. Nitrate amounts vary substantially among products; a serving of beet powder cannot be assumed to match a studied juice dose. [NIH ODS: Beetroot/beet juice](https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/)
 
+**Blood pressure:** a systematic review of beetroot juice in people with hypertension found a modest reduction in office systolic blood pressure; effects on other measurements were less consistent. Juice or standardized nitrate interventions should not be equated with raw beet servings. [Systematic review: Beetroot juice in hypertension](https://pubmed.ncbi.nlm.nih.gov/39069465/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

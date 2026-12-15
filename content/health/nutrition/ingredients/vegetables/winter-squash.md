@@ -23,6 +23,10 @@ smoothie_status: candidate
 
 Each variety has its own nutrient profile and powder availability.
 
+## Bioactives and other valuable components
+
+**Carotenoids:** orange-fleshed winter squash supplies provitamin A carotenoids; varieties and preparation affect content and absorption. Dietary fat can increase absorption. [NIH ODS: Vitamin A](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/); [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids).
+
 ## Fuhrman NIQ
 
 Fuhrman scores acorn, butternut and spaghetti squash together.

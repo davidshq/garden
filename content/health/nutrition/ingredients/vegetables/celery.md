@@ -104,6 +104,8 @@ raw_price_per_100g_usd: 0.401
 
 **Apigenin and luteolin:** flavones documented in celery; human benefits from culinary amounts remain unestablished. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
 
+**Mannitol:** celery contains this fermentable polyol, which may contribute to digestive symptoms for people sensitive to FODMAPs. [Monash University: FODMAP foods](https://www.monashfodmap.com/about-fodmap-and-ibs/high-and-low-fodmap-foods/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
