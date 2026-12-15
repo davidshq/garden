@@ -93,6 +93,10 @@ powder_retention: low
 
 Sugar water fermented with water kefir grains; distinct from dairy [[health/nutrition/ingredients/dairy-and-alternatives/kefir|kefir]] and [[health/nutrition/ingredients/fermented/coconut-kefir|coconut kefir]].
 
+## Bioactives and other valuable components
+
+**Fermentation cultures:** water kefir typically contains a mixed bacterial and yeast culture. Sugar, organic acids and ethanol vary with substrate, starter and fermentation; human evidence is limited. Milk kefir studies should not be assigned to water kefir. [Review: Water kefir](https://pubmed.ncbi.nlm.nih.gov/39035485/); [ISAPP scientific consensus on fermented foods](https://www.nature.com/articles/s41575-020-00390-5).
+
 ## Nutrients
 
 Reference product: Drift West Grapefruit Tangerine Water Kefir, 355 mL bottle. 1.1 g added sugars per 100 mL.

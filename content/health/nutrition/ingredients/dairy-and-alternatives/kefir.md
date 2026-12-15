@@ -77,6 +77,8 @@ powder_retention: low
 
 **Fermentation cultures and lactose digestion:** a small randomized feeding study in 15 adults with lactose maldigestion found better lactose digestion and tolerance with the tested kefir than with milk. This supports a specific digestive effect, rather than a general claim that every kefir improves gut health. [Hertzler and Clancy, 2003](https://pubmed.ncbi.nlm.nih.gov/12728216/)
 
+**Human evidence:** systematic reviews find limited evidence for broad health outcomes; a pooled analysis did not find significant overall changes in blood pressure or C-reactive protein. Milk kefir findings are not interchangeable with water or coconut kefir. [Systematic review: Kefir RCTs](https://pubmed.ncbi.nlm.nih.gov/35913411/); [Meta-analysis: Kefir, blood pressure and CRP](https://pubmed.ncbi.nlm.nih.gov/41139305/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

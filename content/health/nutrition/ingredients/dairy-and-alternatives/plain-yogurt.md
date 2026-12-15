@@ -103,6 +103,8 @@ powder_price_source: https://www.hoosierhillfarm.com/products/yogurt-powder-25lb
 
 **Live starter cultures** can improve lactose digestion in people who have difficulty digesting lactose. The European assessment specifies living _Lactobacillus delbrueckii_ subsp. _bulgaricus_ and _Streptococcus thermophilus_, at least 100 million CFU/g. Whether a particular yogurt meets this depends on its cultures and processing. [European Commission: Dairy products](https://knowledge-for-policy.ec.europa.eu/dairy-products_en)
 
+**Human evidence beyond lactose digestion:** prospective cohort studies associate yogurt intake with lower incidence of type 2 diabetes, but this does not establish that live cultures cause the association or that all yogurts have the same effect. [Meta-analysis: Fermented dairy and diabetes risk](https://pubmed.ncbi.nlm.nih.gov/35568432/); [NIH ODS: Probiotics](https://ods.od.nih.gov/factsheets/Probiotics-HealthProfessional/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
