@@ -97,6 +97,10 @@ usual_form: dry
 powder_form: "Sold as whole-grain flour"
 ---
 
+## Bioactives and other valuable components
+
+**Starch, fiber and processing:** randomized trials of finger and pearl millets suggest improvements in some short-term blood glucose markers; species, preparation and food matrix matter, and more long-term studies are needed. Results do not apply equally to every millet. [Systematic review: Millets and diabetes markers](https://pubmed.ncbi.nlm.nih.gov/42672549/); [Review: Underutilized grains and pseudocereals](https://pubmed.ncbi.nlm.nih.gov/43157184/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

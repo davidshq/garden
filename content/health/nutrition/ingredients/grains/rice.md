@@ -98,6 +98,8 @@ powder_form: "Sold as whole-grain flour"
 
 **Arabinoxylans and bound ferulic acid:** cereal cell-wall components investigated for microbial fermentation and release of phenolic metabolites. Bran, whole-grain, and refined products differ; much of the mechanistic evidence comes from laboratory and animal studies. [Zhang et al., 2022 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9344318/)
 
+**Whole versus refined grain and arsenic:** the recorded white rice has most of its bran removed. Brown rice retains more bran fiber and phenolics. FDA reports that cooking rice in excess water and draining can reduce inorganic arsenic, but also removes added nutrients from enriched rice; rinsing alone has little effect on arsenic. [Harvard Nutrition Source: Whole grains](https://nutritionsource.hsph.harvard.edu/what-should-you-eat/whole-grains/); [FDA: Limit arsenic exposure](https://www.fda.gov/food/environmental-contaminants-food/what-you-can-do-limit-exposure-arsenic).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

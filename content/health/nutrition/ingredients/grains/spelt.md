@@ -77,6 +77,10 @@ usual_form: dry
 powder_form: "Sold as whole-grain flour"
 ---
 
+## Bioactives and other valuable components
+
+**Grain identity:** spelt is wheat, not a gluten-free alternative. Whole spelt retains fiber-rich bran and germ, but no established health advantage over other whole wheat follows merely from its being an ancient grain. [Harvard Nutrition Source: Whole grains](https://nutritionsource.hsph.harvard.edu/what-should-you-eat/whole-grains/); [NIDDK: Celiac disease and diet](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

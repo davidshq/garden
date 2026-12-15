@@ -77,6 +77,10 @@ usual_form: dry
 powder_form: "Sold as whole-grain flour"
 ---
 
+## Bioactives and other valuable components
+
+**Saponins and other phenolics:** most saponins are concentrated in the outer seed layer and reduced by washing or abrasion. Small trials suggest possible improvement in glucose markers, but more research is needed. Quinoa is naturally gluten-free. [Review: Underutilized grains and pseudocereals](https://pubmed.ncbi.nlm.nih.gov/43157184/); [Meta-analysis: Quinoa and blood glucose](https://pubmed.ncbi.nlm.nih.gov/36847233/); [NIDDK: Celiac disease and diet](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -81,6 +81,8 @@ powder_form: "Sold as whole-grain flour"
 
 **Arabinoxylans and bound ferulic acid:** cereal cell-wall components investigated for microbial fermentation and release of phenolic metabolites. Bran, whole-grain, and refined products differ; much of the mechanistic evidence comes from laboratory and animal studies. [Zhang et al., 2022 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9344318/)
 
+**Whole grain evidence:** prospective studies associate whole-grain intake with reduced cardiovascular disease and mortality; refined wheat flour lacks much of the bran and germ. Whole and refined wheat contain gluten. [Systematic review: Whole grains and chronic disease](https://pubmed.ncbi.nlm.nih.gov/27301975/); [Harvard Nutrition Source: Whole grains](https://nutritionsource.hsph.harvard.edu/what-should-you-eat/whole-grains/); [NIDDK: Celiac disease and diet](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
