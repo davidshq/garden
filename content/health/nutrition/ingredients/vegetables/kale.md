@@ -113,6 +113,10 @@ Carotenoid content in spinach and kale leaves fell by more than 70% as drying te
 
 **Glucosinolates:** precursors of bioactive isothiocyanates and indoles; conversion depends on chopping, cooking, and gut microbes. [Oregon State LPI: Cruciferous vegetables](https://lpi.oregonstate.edu/mic/food-beverages/cruciferous-vegetables)
 
+**Carotenoids and calcium:** kale supplies lutein, which accumulates in the retina; consuming it with dietary fat can improve carotenoid absorption. Its calcium is also more readily absorbed than spinach's because kale has less oxalate. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids); [NIH ODS: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/).
+
+**Human evidence:** population studies associate leafy-green consumption with lower cardiovascular risk, but randomized trials have not consistently confirmed blood pressure or vascular benefits. Research on cancer similarly concerns broader dietary patterns rather than demonstrating that kale itself prevents cancer. [Systematic review of leafy greens and cardiovascular risk](https://pubmed.ncbi.nlm.nih.gov/42587937/); [AICR: Kale and dark leafy vegetables](https://www.aicr.org/cancer-prevention/food-facts/dark-green-leafy-vegetables/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -123,6 +123,12 @@ Carotenoid content in spinach and kale leaves fell by more than 70% as drying te
 
 **Lutein:** a carotenoid concentrated in the eye's macula. Dietary fat helps absorption. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids)
 
+**Oxalates and calcium:** spinach's calcium absorption is about 5% according to NIH, versus about 27% from milk, due to oxalate binding. Spinach is also a high-oxalate food of particular concern for people prone to calcium oxalate kidney stones. Boiling and discarding the water reduces soluble oxalate more than steaming; blending the cooking liquid back in would defeat that leaching benefit. Calcium eaten in the same meal helps reduce oxalate absorption. [NIH ODS: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/); [National Kidney Foundation: Kidney stone diet](https://www.kidney.org/kidney-topics/kidney-stones-diet-and-prevention); [Review: Plant compounds and oxalates](https://pmc.ncbi.nlm.nih.gov/articles/PMC7600777/).
+
+**Smoothie preparation:** simulated digestion studies found that blending raw spinach released more lutein than heating it; coconut milk or some dairy milks improved lutein release relative to water alone. These were laboratory digestion experiments, not measurements of absorption or health outcomes in people. [Chung et al. 2019](https://pubmed.ncbi.nlm.nih.gov/30502187/); [Neelissen et al. 2023](https://pubmed.ncbi.nlm.nih.gov/36771485/).
+
+**Human evidence:** cancer-risk studies generally examine larger food groups and carotenoid intake, rather than spinach alone. [AICR: Spinach](https://www.aicr.org/cancer-prevention/food-facts/spinach-and-cancer/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

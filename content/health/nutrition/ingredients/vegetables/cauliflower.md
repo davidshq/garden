@@ -111,6 +111,8 @@ Cauliflower: Marketside, ready to eat.
 
 **Glucosinolates:** precursors of bioactive isothiocyanates and indoles; conversion depends on chopping, cooking, and gut microbes. [Oregon State LPI: Cruciferous vegetables](https://lpi.oregonstate.edu/mic/food-beverages/cruciferous-vegetables)
 
+**Isothiocyanates:** cauliflower supplies glucoraphanin, but its measured isothiocyanate yield was much lower than that of several other crucifers in a comparative food analysis summarized by Oregon State. Brief steaming can preserve enzyme activity better than prolonged heating. Evidence of anticancer mechanisms is mainly preclinical, not proof that eating cauliflower prevents cancer. [Oregon State LPI: Isothiocyanates](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/isothiocyanates); [AICR: Cauliflower](https://www.aicr.org/cancer-prevention/food-facts/cauliflower-full-of-vitamin-c-and-health-protective-compounds/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

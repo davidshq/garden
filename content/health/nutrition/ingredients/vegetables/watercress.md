@@ -97,6 +97,8 @@ powder_price_source: https://www.herbco.com/p-1341-watercress-herb-powder.aspx
 
 **Gluconasturtiin → phenethyl isothiocyanate (PEITC).** This is a different precursor/product pair from broccoli's glucoraphanin/sulforaphane. PEITC is studied for cellular defense and carcinogen metabolism; human cancer-prevention evidence remains insufficient. Formation depends on preparation and enzyme activity. [Oregon State LPI: Isothiocyanates](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/isothiocyanates)
 
+**Human evidence:** small trials of raw watercress have reported changes in lymphocyte DNA damage and tobacco-carcinogen metabolism biomarkers; these endpoints do not show that eating watercress lowers cancer incidence. [Review of human isothiocyanate trials](https://pmc.ncbi.nlm.nih.gov/articles/PMC6226005/); [Systematic review: Watercress trials](https://pmc.ncbi.nlm.nih.gov/articles/PMC12141087/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
