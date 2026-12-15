@@ -106,6 +106,8 @@ raw_price_per_100g_usd: 0.547
 
 **Glucosinolates:** precursors of bioactive isothiocyanates and indoles; conversion depends on chopping, cooking, and gut microbes. [Oregon State LPI: Cruciferous vegetables](https://lpi.oregonstate.edu/mic/food-beverages/cruciferous-vegetables)
 
+**Carotenoids:** cooked collards contain lutein and zeaxanthin, pigments found in the macula of the eye. Consuming carotenoids alongside dietary fat improves their absorption. Associations between intake of leafy greens and cardiovascular health are encouraging but cannot be attributed to collards alone. [Oregon State LPI: Carotenoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids); [Systematic review of leafy greens and cardiovascular risk](https://pubmed.ncbi.nlm.nih.gov/42587937/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

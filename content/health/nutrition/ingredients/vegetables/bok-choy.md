@@ -101,6 +101,8 @@ powder_availability: none
 
 **Glucosinolates:** precursors of bioactive isothiocyanates and indoles; conversion depends on chopping, cooking, and gut microbes. [Oregon State LPI: Cruciferous vegetables](https://lpi.oregonstate.edu/mic/food-beverages/cruciferous-vegetables)
 
+**Calcium bioavailability:** bok choy is a non-dairy calcium source with relatively good absorption compared with high-oxalate greens such as spinach. The absorbed amount still depends on the quantity eaten. [NIH ODS: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/); [Review: Calcium from foods](https://pmc.ncbi.nlm.nih.gov/articles/PMC9306636/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

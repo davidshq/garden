@@ -105,6 +105,10 @@ raw_price_per_100g_usd: 0.234
 
 **Glucosinolates:** precursors of bioactive isothiocyanates and indoles; conversion depends on chopping, cooking, and gut microbes. [Oregon State LPI: Cruciferous vegetables](https://lpi.oregonstate.edu/mic/food-beverages/cruciferous-vegetables)
 
+**Thyroid function:** some glucosinolate breakdown products can interfere with iodine uptake or thyroid hormone synthesis. A 2024 systematic review found that ordinary dietary amounts of Brassica vegetables generally did not adversely affect thyroid function, particularly with sufficient iodine; evidence is less certain for very large raw intakes. Cooking reduces goitrogenic activity. [Systematic review: Brassica and thyroid function](https://pmc.ncbi.nlm.nih.gov/articles/PMC11012840/); [Oregon State LPI: Cruciferous vegetables](https://lpi.oregonstate.edu/mic/food-beverages/cruciferous-vegetables).
+
+**Anthocyanins:** red/purple cabbage contains these pigments; do not assume the same abundance in green cabbage. Human research on anthocyanin-rich diets suggests possible cardiovascular effects, but does not establish a specific effect of red cabbage. [Cleveland Clinic: Anthocyanins](https://health.clevelandclinic.org/anthocyanins).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

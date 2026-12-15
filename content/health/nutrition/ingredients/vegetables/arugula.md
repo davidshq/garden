@@ -97,6 +97,10 @@ powder_form: "Dried leaf powder, import listing only"
 powder_retention: moderate
 ---
 
+## Bioactives and other valuable components
+
+**Glucosinolates and nitrate:** rocket leaves contain sulfur compounds and can be particularly rich in nitrate, which the body can convert to nitric oxide involved in blood-vessel dilation. Higher leafy-green intake is associated with lower cardiovascular risk, but pooled randomized trials have not demonstrated consistent improvements in blood pressure or vascular function. [Review: Rocket composition](https://pubmed.ncbi.nlm.nih.gov/24736897/); [Review: Dietary nitrate and nitric oxide](https://pmc.ncbi.nlm.nih.gov/articles/PMC13448092/); [Systematic review of leafy greens and cardiovascular risk](https://pubmed.ncbi.nlm.nih.gov/42587937/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

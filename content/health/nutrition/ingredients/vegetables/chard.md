@@ -71,6 +71,10 @@ usual_form: fresh
 powder_availability: none
 ---
 
+## Bioactives and other valuable components
+
+**Oxalates:** Swiss chard is high in oxalate, relevant particularly to people who form calcium oxalate kidney stones. Boiling and draining removes more soluble oxalate than steaming; retaining the cooking liquid in a smoothie retains the leached oxalate. Limiting high-oxalate foods is not a universal requirement, and calcium consumed with meals helps bind oxalate in the gut. [National Kidney Foundation: Kidney stone diet](https://www.kidney.org/kidney-topics/kidney-stones-diet-and-prevention); [Review: Plant compounds and oxalates](https://pmc.ncbi.nlm.nih.gov/articles/PMC7600777/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

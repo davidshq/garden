@@ -103,6 +103,8 @@ powder_availability: none
 
 **Glucosinolates:** precursors of bioactive isothiocyanates and indoles; conversion depends on chopping, cooking, and gut microbes. [Oregon State LPI: Cruciferous vegetables](https://lpi.oregonstate.edu/mic/food-beverages/cruciferous-vegetables)
 
+**Sulfur compounds and thyroid:** Brussels sprouts contain sinigrin and glucoraphanin, precursors of allyl isothiocyanate and sulforaphane. Human evidence does not demonstrate that Brussels sprouts themselves prevent cancer. A small study of cooked sprouts (150 g daily for four weeks) found no adverse thyroid effects. [Oregon State LPI: Isothiocyanates](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/isothiocyanates); [Harvard Nutrition Source: Brussels sprouts](https://nutritionsource.hsph.harvard.edu/food-features/brussels-sprouts/); [Oregon State LPI: Cruciferous vegetables](https://lpi.oregonstate.edu/mic/food-beverages/cruciferous-vegetables). See [[cabbage]] for the broader thyroid evidence.
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
