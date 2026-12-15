@@ -29,6 +29,8 @@ Use age, sex and life-stage appropriate references for assessment. Requirements 
 
 A single day below an RDA does not establish deficiency. Repeated intake below the EAR raises concern; intake between EAR and RDA leaves uncertainty. Intake at or above AI supports adequacy, but intake below AI is not readily interpretable. Dietary assessment identifies possible gaps, whereas clinical assessment may also require history, examination and appropriate biomarkers.
 
+For meal-level factors that change absorption, including iron, oxalate, phytate and carotenoids, see [[health/nutrition/nutrient-bioavailability|Nutrient Bioavailability and Interactions]].
+
 ## Nutrients worth checking
 
 The [2025 Dietary Guidelines Advisory Committee scientific report](https://www.dietaryguidelines.gov/2025-advisory-committee-report) identified vitamin D, calcium, potassium and fiber as widespread underconsumption concerns in the US. Its findings are population-level evidence, not a diagnosis or a statement that every individual needs supplements.
