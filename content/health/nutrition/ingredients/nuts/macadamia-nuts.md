@@ -96,6 +96,10 @@ usual_form: dry
 powder_form: "Sold as nut meal or flour; too oily to freeze-dry"
 ---
 
+## Bioactives and other valuable components
+
+**Monounsaturated fats and phytosterols:** macadamia lipids are predominantly monounsaturated; smaller trials have investigated effects on LDL. Tree-nut meta-analyses support modest lipid improvements overall, not superiority of macadamias. [Systematic review: Tree-nut phytochemicals](https://pubmed.ncbi.nlm.nih.gov/22153059/); [Tree-nut clinical trial meta-analysis](https://pubmed.ncbi.nlm.nih.gov/26561616/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -93,6 +93,10 @@ usual_form: dry
 powder_form: "Peanut flour (often defatted)"
 ---
 
+## Bioactives and other valuable components
+
+**Unsaturated fat and phytosterols:** although botanically a legume, peanuts have lipid-rich composition similar to many tree nuts. Evidence from nut/peanut dietary studies concerns blood lipids and cardiovascular markers, not isolated peanut compounds. [Oregon State LPI: Heart attack](https://lpi.oregonstate.edu/mic/health-disease/heart-attack); [Network meta-analysis: Nuts and peanuts](https://pubmed.ncbi.nlm.nih.gov/38153311/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

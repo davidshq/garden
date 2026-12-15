@@ -76,6 +76,8 @@ powder_form: "Sold as bean flour"
 
 **Resistant starch:** the legume food group supplies starch that escapes small-intestinal digestion and can be fermented by colonic bacteria. Preparation affects the amount. [Oregon State LPI: Fiber](https://lpi.oregonstate.edu/mic/other-nutrients/fiber)
 
+**Galacto-oligosaccharides (GOS):** these fermentable carbohydrates can support microbial fermentation but provoke IBS symptoms in some people. Canning allows water-soluble GOS to leach into the brine; draining and rinsing lowers exposure. [Monash University: FODMAP FAQs](https://www.monashfodmap.com/about-fodmap-and-ibs/frequently-asked-questions/); [Harvard Nutrition Source: Legumes and pulses](https://nutritionsource.hsph.harvard.edu/legumes-pulses/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

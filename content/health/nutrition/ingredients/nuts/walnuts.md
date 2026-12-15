@@ -91,6 +91,8 @@ powder_form: "Sold as nut meal or flour; too oily to freeze-dry"
 
 **Ellagitannins:** polyphenolic precursors of gut-derived urolithins. A human metabolism study found substantial differences in urolithin production between people; it did not establish that walnut consumption reproduces benefits proposed for isolated urolithin supplements. [Selma et al., 2018](https://pubmed.ncbi.nlm.nih.gov/28347564/)
 
+**ALA and human evidence:** walnuts are a source of alpha-linolenic acid, with limited conversion to EPA and DHA. Trials support modest improvements in blood lipids when walnuts are included in the diet. [NIH ODS: Omega-3 fatty acids](https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/); [Network meta-analysis: Nut types and blood lipids](https://pubmed.ncbi.nlm.nih.gov/31773150/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

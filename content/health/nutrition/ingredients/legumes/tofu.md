@@ -110,6 +110,8 @@ Firm tofu made with calcium sulfate; calcium depends on the coagulant.
 
 **Isoflavones**, including genistein and daidzein: tofu supplies these phytoestrogens, studied for menopausal symptoms and vascular function. Effects depend on preparation and metabolism; benefits of whole soy cannot all be attributed to isoflavones. [Oregon State LPI: Soy isoflavones](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/soy-isoflavones)
 
+**Soy protein and calcium:** clinical evidence for soy protein suggests modest LDL lowering. Calcium-set tofu can also supply calcium, but products made with other coagulants may contain much less. [NCCIH: Soy](https://www.nccih.nih.gov/health/soy); [NIH ODS: Calcium](https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

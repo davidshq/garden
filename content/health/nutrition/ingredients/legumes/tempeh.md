@@ -115,6 +115,8 @@ powder_availability: none
 
 **Isoflavones**, including genistein and daidzein: tempeh supplies these phytoestrogens, studied for menopausal symptoms and vascular function. Effects depend on preparation and metabolism; benefits of whole soy cannot all be attributed to isoflavones. [Oregon State LPI: Soy isoflavones](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/soy-isoflavones)
 
+**Fermentation:** fungal fermentation changes soy composition, including isoflavone forms and phytate; cooking tempeh can kill live cultures. Evidence for soy protein and fermentation should not be conflated with probiotic efficacy. [NCCIH: Soy](https://www.nccih.nih.gov/health/soy); [ISAPP fermented-food consensus](https://www.nature.com/articles/s41575-020-00390-5). [Review: Fermented soy bioactives](https://pubmed.ncbi.nlm.nih.gov/39676350/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

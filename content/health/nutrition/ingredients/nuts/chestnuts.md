@@ -99,6 +99,10 @@ usual_form: dry
 powder_form: "Chestnut flour"
 ---
 
+## Bioactives and other valuable components
+
+**Starch and phenolics:** unlike most tree nuts, chestnuts are starch-rich and low in fat. Findings from trials of oil-rich nuts should not be assumed to apply to chestnuts. [Review: Nutritional biology of chestnuts](https://pubmed.ncbi.nlm.nih.gov/35777207/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -77,6 +77,8 @@ powder_form: "Sold as bean flour"
 
 **Isoflavones**, including genistein and daidzein: soybeans supplies these phytoestrogens, studied for menopausal symptoms and vascular function. Effects depend on preparation and metabolism; benefits of whole soy cannot all be attributed to isoflavones. [Oregon State LPI: Soy isoflavones](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/soy-isoflavones)
 
+**Soy protein and isoflavones:** soy protein can modestly lower LDL; isoflavone evidence for menopausal symptoms is mixed and benefits of soy foods should not be inferred from isolated doses. [NCCIH: Soy](https://www.nccih.nih.gov/health/soy); [Oregon State LPI: Soy isoflavones](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/soy-isoflavones).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

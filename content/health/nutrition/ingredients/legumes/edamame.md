@@ -91,6 +91,8 @@ powder_availability: none
 
 **Isoflavones**, including genistein and daidzein: green soybeans supplies these phytoestrogens, studied for menopausal symptoms and vascular function. Effects depend on preparation and metabolism; benefits of whole soy cannot all be attributed to isoflavones. [Oregon State LPI: Soy isoflavones](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/soy-isoflavones)
 
+**Soy protein:** replacing other proteins with soy protein may modestly reduce LDL; evidence does not establish an equivalent effect from a particular serving of edamame. [NCCIH: Soy](https://www.nccih.nih.gov/health/soy).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

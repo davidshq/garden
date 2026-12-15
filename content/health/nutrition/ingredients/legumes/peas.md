@@ -77,6 +77,10 @@ powder_form: "Freeze-dried peas or pea flour; pea protein isolate is not whole"
 powder_retention: high
 ---
 
+## Bioactives and other valuable components
+
+**Green versus dried peas:** fresh green peas differ in maturity and composition from dried split peas; pulse trials of mature dried peas do not establish the same effect for fresh green peas. [Harvard Nutrition Source: Legumes and pulses](https://nutritionsource.hsph.harvard.edu/legumes-pulses/); [Pulse trial meta-analysis](https://pubmed.ncbi.nlm.nih.gov/42132198/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

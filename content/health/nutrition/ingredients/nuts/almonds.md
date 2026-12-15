@@ -86,6 +86,10 @@ usual_form: dry
 powder_form: Sold as nut meal or flour; too oily to freeze-dry
 ---
 
+## Bioactives and other valuable components
+
+**Phytosterols and unsaturated fats:** these may contribute to the modest LDL reduction observed in tree-nut trials. Almond-enriched diets have also been tested directly; comparative rankings of individual nuts remain uncertain. [Systematic review: Tree-nut phytochemicals](https://pubmed.ncbi.nlm.nih.gov/22153059/); [Tree-nut clinical trial meta-analysis](https://pubmed.ncbi.nlm.nih.gov/26561616/); [Network meta-analysis: Nut types and blood lipids](https://pubmed.ncbi.nlm.nih.gov/31773150/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

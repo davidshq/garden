@@ -86,6 +86,10 @@ usual_form: dry
 powder_form: "Sold as nut meal or flour; too oily to freeze-dry"
 ---
 
+## Bioactives and other valuable components
+
+**Polyphenols and phytosterols:** composition varies with cultivar and processing. Human nut trials support modest LDL reductions; this is not proof that pecans prevent cardiovascular events. [Systematic review: Tree-nut phytochemicals](https://pubmed.ncbi.nlm.nih.gov/22153059/); [Updated meta-analysis: Nut consumption and blood lipids](https://pubmed.ncbi.nlm.nih.gov/39638677/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
