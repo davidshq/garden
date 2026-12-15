@@ -12,8 +12,7 @@ I'm using the [U.S. Department of Agriculture's FoodData Central](https://fdc.na
 ## Ingredient profiles and sources
 
 The ingredient expansion now uses USDA alongside government food-composition databases such as
-[UK CoFID](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid),
-[ANSES-Ciqual](https://ciqual.anses.fr/cms/en/2025-anses-ciqual-table), and
+[UK CoFID](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid) and
 [Australian AFCD](https://www.foodstandards.gov.au/science-data/food-nutrient-databases/afcd).
 A second database may
 borrow USDA data and is not automatically independent evidence.

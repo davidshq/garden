@@ -44,10 +44,10 @@ the powder is cheaper for equivalent dry matter, not necessarily equivalent nutr
 
 For recipe substitutions: powder grams = fresh edible grams × (100 − fresh water %) ÷ (100 − powder water %). Use the ingredient's recorded moisture and the product's moisture specification (5% is the Base assumption). This does not apply to extracts, juice powders, defatted products or powders on carriers.
 
-- **Leafy and cruciferous vegetables are cheaper as powder**: spinach 0.4× (air-dried
+- **Several recorded vegetable powders are cheaper**: spinach 0.4× (air-dried
   powder; freeze-dried costs more), kale 0.5×, tomatoes 0.5×, cauliflower 0.6×, celery 0.7×, broccoli 0.8×.
-- **Berries are close to parity**: strawberries 0.9×, blueberries 1.3×; raspberries 2.9×.
-- **Cheap, sweet fruit is far dearer as powder**: pomegranate 3.3×, papaya 4.0×,
+- **Some recorded berry powders are near parity**: strawberries 0.9×, blueberries 1.3×; raspberries 2.9×.
+- **Several recorded fruit powders cost more**: pomegranate 3.3×, papaya 4.0×,
   oranges 5.2×, cherries 5.6×, pineapple 7.2×, mango 9.3×, bananas 16.7×.
 
 Ratios for raspberries, bananas, mango, apples, grapes and corn use small jars of
@@ -65,9 +65,9 @@ blank.
 | Component                                          | Freeze-dried                                                                      | Hot-air or drum-dried                                                               | Source                                                                                                                                                                                         |
 | -------------------------------------------------- | --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Minerals, fibre, protein                           | Generally retained in whole-food solids                                                       | Kept                                                                                | General composition                                                                                                                                                                            |
-| Vitamin C                                          | Mostly kept; the most fragile vitamin                                             | Large losses; in jujube, oven- and sun-drying lost 90–93% relative to freeze-drying | [Plants 2023](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10181298/)                                                                                                                          |
+| Vitamin C                                          | Often better retained than after hot drying; losses vary                                             | Large losses; in jujube, oven- and sun-drying lost 90–93% relative to freeze-drying | [Plants 2023](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10181298/)                                                                                                                          |
 | Anthocyanins and phenolics (berries)               | Higher than air-dried in blueberries, tart cherries, strawberries and cranberries | Lower; about 57% of freeze-dried phenolics in jujube                                | [Food Chemistry 2018](https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_2038272092), [Stevanović 2021](https://agris.fao.org/search/zh/records/6474814f79cbb2c2c1b92233) |
-| Carotenoids (lutein, β-carotene) in leaves         | Kept                                                                              | Over 70% lower when drying temperature rises from −25 °C to 75 °C                   | [HortScience 2008](https://journals.ashs.org/view/journals/hortsci/43/6/article-p1731.xml)                                                                                                     |
+| Carotenoids (lutein, β-carotene) in leaves         | Often better retained than after hot drying                                        | Over 70% lower when drying temperature rises from −25 °C to 75 °C                   | [HortScience 2008](https://journals.ashs.org/view/journals/hortsci/43/6/article-p1731.xml)                                                                                                     |
 | B vitamins and tocopherols in kale                 | Best preserved, especially stored cold                                            | Lower                                                                               | [Korus 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8758846/)                                                                                                                            |
 | Enzyme-dependent compounds (sulforaphane, allicin) | Depends on whether the enzyme survives processing                                 | Often lost when the food is blanched or dried hot                                   | See [[health/nutrition/ingredients/vegetables/broccoli\|Broccoli]], [[health/nutrition/ingredients/herbs/garlic\|Garlic]]                                                                      |
 | Live cultures                                      | Depends on organism and process                                 | Depends on organism and process                                                    | Verify viable counts on product labels                                                                                                                                                                                 |
@@ -84,7 +84,7 @@ activity 0.05–0.07) and 78–89% at water activity 0.11–0.43
 blueberry powder held its anthocyanins for 130 days at 25 °C, and 4 °C storage
 preserved it best
 ([Fracassetti 2013](https://air.unimi.it/retrieve/handle/2434/224588/1032025/Fracassetti%20et%20al.,%20post-print%20JAFC.pdf)).
-Keep powders sealed, dry and cool; refrigerate or freeze opened pouches.
+Keep powders sealed, dry and cool according to package instructions. If cold storage is specified, avoid exposing cold powder to humid air and condensation.
 
 ## Health effects
 
@@ -94,8 +94,7 @@ Keep powders sealed, dry and cool; refrigerate or freeze opened pouches.
 - Structure is lost. Solid fruit is more filling than puréed fruit or juice
   ([Flood-Obbagy 2009](https://pubmed.ncbi.nlm.nih.gov/19110020/)). Blended whole
   fruit gave a lower glucose peak than chewed fruit in one trial
-  ([Crummett 2022](https://mdpi.com/2072-6643/14/21/4565)). Neither outcome has
-  been tested with rehydrated fruit powder.
+  ([Crummett 2022](https://mdpi.com/2072-6643/14/21/4565)). These cited studies did not test rehydrated fruit powder.
 - Fresh produce in a smoothie is already blended, so swapping in powder changes
   nutrient retention and price more than it changes structure.
 

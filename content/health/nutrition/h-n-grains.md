@@ -5,6 +5,8 @@ tags:
 ---
 
 
+This historical quinoa label is product-specific; the empty rice column is not a nutrient comparison. Use the [[health/nutrition/ingredients/Ingredients.base|ingredient database]] for current form-specific per-100-g and serving profiles.
+
 | Ingredient    | Quinoa(1)     | Rice |
 | ------------- | ------------- | ---- |
 | Serving Size  | 1/4 cup (44g) |      |

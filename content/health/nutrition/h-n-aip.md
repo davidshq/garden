@@ -90,12 +90,12 @@ Use the Core and Modified AIP columns to check each ingredient's status.
 ![[health/nutrition/ingredients/Ingredients.base#Refined Vegetable Oils]]
 
 ## Nuts
-- Due to lectins and phytic acid
+- Excluded during Core elimination under the protocol; this does not establish that lectins or phytate cause symptoms in everyone.
 
 ![[health/nutrition/ingredients/Ingredients.base#Nuts]]
 
 ## Seeds
-- Due to lectins and phytic acid
+- Excluded during Core elimination under the protocol; this does not establish that lectins or phytate cause symptoms in everyone.
 
 ![[health/nutrition/ingredients/Ingredients.base#Seeds]]
 
@@ -119,7 +119,7 @@ Use the Core and Modified AIP columns to check each ingredient's status.
 - Caffeine
 
 # Forbidden
-One initially avoids eating any forbidden foods. After a period of time on the strict elimination AIP one can begin to introduce foods one by one. There are four stages that one is meant to introduce - starting with Stage 1 and moving on up through Stage 4. The idea being that the items in Stage 1 are less likely to be the cause of issues than those in higher stages.
+One initially avoids eating any forbidden foods. After a period of time on the strict elimination AIP one can begin to introduce foods one by one. There are four stages that one is meant to introduce - starting with Stage 1 and moving on up through Stage 4. The stages reflect the protocol's proposed reintroduction order, not validated individual probabilities of a reaction. See the shared protocol references above; the Core and Modified elimination food lists differ.
 
 # Bibliography
 - Khuram Shahzad. [AIP Food List (2025): Eat This, Not That. Autoimmune Medics.](https://autoimmunemedics.com/aip-food-list/) 7/10/25.

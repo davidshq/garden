@@ -1,5 +1,6 @@
+## Historical label comparison
 
-
+These are older product-label notes, including an AI estimate. Zeros in this table are not verified analytical zeros; labels may omit unreported nutrients. The flax calcium unit is incomplete. Use the [[health/nutrition/ingredients/Ingredients.base|ingredient database]] for current sourced profiles and comparable gram weights.
 
 | Nutrition  | Chia Seeds(1) | Pumpkin Seeds(2) | Flax Seeds(4) |
 | ---------- | ------------- | ---------------- | ------------- |
