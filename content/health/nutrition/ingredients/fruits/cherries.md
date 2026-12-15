@@ -107,6 +107,10 @@ raw_price_per_100g_usd: 0.877
 | -------------------------------------- | ----- | ----- | ----- | ------- |
 | Great Value Pitted Dark Sweet Cherries | 40 oz | $9.12 | $0.23 | 12/4/25 |
 
+## Bioactives and other valuable components
+
+**Anthocyanins and other polyphenols:** trials summarized in a USDA-affiliated review suggest possible effects on inflammatory markers and recovery from strenuous exercise. Much of the research used tart cherry juice or concentrate rather than sweet cherries; evidence of improved health outcomes from sweet cherries is limited. [Review: Health benefits of cherries](https://pubmed.ncbi.nlm.nih.gov/29562604/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -107,6 +107,8 @@ This can vary a good bit based on the size of the bananas. I'd probably order 20
 
 **Resistant starch:** bananas supply starch available for colonic fermentation rather than small-intestinal digestion. The amount in the particular banana/preparation is not established here. [Oregon State LPI: Fiber](https://lpi.oregonstate.edu/mic/other-nutrients/fiber)
 
+**Ripeness:** green bananas contain more resistant starch; ripening converts much of the starch to sugars. Findings from green banana flour or resistant-starch isolates should not be transferred to this ripe-banana profile. [Harvard Nutrition Source: Bananas](https://nutritionsource.hsph.harvard.edu/food-features/bananas/); [Oregon State LPI: Fiber](https://lpi.oregonstate.edu/mic/other-nutrients/fiber).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

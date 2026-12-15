@@ -114,6 +114,10 @@ powder_price_source: https://vegan-america.com/products/freeze-dried-green-kiwi-
 raw_price_per_100g_usd: 0.822
 ---
 
+## Bioactives and other valuable components
+
+**Fiber and bowel function:** green kiwifruit has been studied for constipation. A systematic review found possible improvement in spontaneous bowel movements, but judged the evidence low-certainty; trials included whole fruit and extracts. [Systematic review: Kiwifruit and constipation](https://pubmed.ncbi.nlm.nih.gov/36247043/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

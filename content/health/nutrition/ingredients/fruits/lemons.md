@@ -89,6 +89,8 @@ powder_retention: moderate
 
 **Flavanones**, including hesperetin and eriodictyol derivatives: citrus polyphenols investigated for biological signaling effects. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
 
+**Citrate:** lemon juice supplies citrate, relevant to calcium stone formation because citrate can bind urinary calcium. Citrus beverages may help some stone formers, but are not equivalent to prescribed potassium citrate. [National Kidney Foundation: Kidney stone diet](https://www.kidney.org/kidney-topics/six-easy-ways-to-prevent-kidney-stones); [Mayo Clinic: Kidney stone diet misconceptions](https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2024/07/SCRIPT-MCM-Kidney-Stones-Misconceptions-SCRIPT-final.pdf).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -79,6 +79,10 @@ powder_price_source: https://www.microingredients.com/products/organic-papaya-po
 raw_price_per_100g_usd: 0.464
 ---
 
+## Bioactives and other valuable components
+
+**Carotenoids and enzymes:** ripe papaya supplies carotenoids; papain and chymopapain occur in unripe fruit, not the ripe fruit, so ordinary ripe papaya is not equivalent to papain supplements. [Cleveland Clinic: Papaya](https://health.clevelandclinic.org/papaya-benefits); [NIH LactMed: Papaya](https://pubmed.ncbi.nlm.nih.gov/30000941/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

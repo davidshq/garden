@@ -80,6 +80,8 @@ raw_price_per_100g_usd: 0.975
 
 Gut microbes can turn ellagitannin-derived compounds into urolithins, with large differences between people. This human metabolism study does not establish a clinical benefit from eating pomegranate. [Selma et al., 2018](https://pubmed.ncbi.nlm.nih.gov/28347564/)
 
+**Human evidence:** pooled short-term trials of pomegranate juice suggest reductions in blood pressure, but the findings apply to the tested juices rather than a measured dose of raw arils and do not establish cardiovascular event prevention. [Meta-analysis: Pomegranate juice and blood pressure](https://pubmed.ncbi.nlm.nih.gov/37461211/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

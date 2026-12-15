@@ -103,6 +103,10 @@ raw_price_per_100g_usd: 0.289
 | ------------------------------------- | ----- | ----- | ----- | ------- |
 | Great Value Pineapple Chunks (Frozen) | 48 oz | $8.12 | $0.17 | 12/4/25 |
 
+## Bioactives and other valuable components
+
+**Bromelain:** pineapple fruit and stem contain protein-cleaving enzymes. NCCIH notes that research on oral bromelain supplements is limited for many proposed uses; supplement doses and topical medical applications cannot be inferred from eating pineapple. [NCCIH: Bromelain](https://www.nccih.nih.gov/health/bromelain).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

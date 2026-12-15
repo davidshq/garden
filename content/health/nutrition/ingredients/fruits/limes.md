@@ -73,6 +73,10 @@ powder_price_per_100g_usd: 4.55
 powder_price_source: https://www.microingredients.com/products/organic-freeze-dried-lime-powder-1-5lbs
 ---
 
+## Bioactives and other valuable components
+
+**Citrate:** lime juice contains citric acid and may be useful in the dietary management of some kidney stones. It does not replace prescribed citrate therapy. [Mayo Clinic: Kidney stone diet misconceptions](https://newsnetwork.mayoclinic.org/n7-mcnn/7bcc9724adf7b803/uploads/2024/07/SCRIPT-MCM-Kidney-Stones-Misconceptions-SCRIPT-final.pdf); [National Kidney Foundation: Kidney stone diet](https://www.kidney.org/kidney-topics/six-easy-ways-to-prevent-kidney-stones).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
