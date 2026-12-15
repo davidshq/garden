@@ -102,6 +102,8 @@ powder_form: "Sold as whole-grain flour"
 
 **Avenanthramides** are oat phenolics investigated for antioxidant and inflammatory signaling effects. Human absorption has been demonstrated, but that alone does not establish a clinical benefit from an ordinary oat serving. [Oat-cookie absorption study](https://pubmed.ncbi.nlm.nih.gov/29430278/)
 
+**Human evidence:** Health Canada's expert assessment supports the cholesterol-lowering effect of oat beta-glucan (3 g/day of beta-glucan, not 3 g oats). Oats are often cross-contaminated with gluten-bearing grains; people with celiac disease need appropriately labeled oats and individualized guidance. [Health Canada: Oats and cholesterol](https://www.canada.ca/en/health-canada/services/food-nutrition/food-labelling/health-claims/assessments/products-blood-cholesterol-lowering-summary-assessment-health-claim-about-products-blood-cholesterol-lowering.html); [NIDDK: Celiac disease and diet](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

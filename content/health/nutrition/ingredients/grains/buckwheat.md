@@ -91,6 +91,10 @@ usual_form: dry
 powder_form: "Sold as whole-grain flour"
 ---
 
+## Bioactives and other valuable components
+
+**Rutin and other phenolics:** naturally gluten-free buckwheat contains flavonoids; a systematic review of cardiometabolic trials identified limited and heterogeneous evidence, so clinical effects remain uncertain. [Systematic review: Buckwheat and cardiometabolic health](https://pubmed.ncbi.nlm.nih.gov/36556161/); [Review: Underutilized grains and pseudocereals](https://pubmed.ncbi.nlm.nih.gov/43157184/); [NIDDK: Celiac disease and diet](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

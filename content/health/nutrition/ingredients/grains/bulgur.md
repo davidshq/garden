@@ -97,6 +97,10 @@ usual_form: dry
 powder_form: "Sold as whole-grain flour"
 ---
 
+## Bioactives and other valuable components
+
+**Food form:** bulgur is usually parboiled, dried and cracked wheat, retaining much of the grain when made from whole wheat. Whole-grain intake is associated with lower cardiovascular risk, but evidence does not establish an independent bulgur effect. It contains gluten. [Harvard Nutrition Source: Whole grains](https://nutritionsource.hsph.harvard.edu/what-should-you-eat/whole-grains/); [Systematic review: Whole grains and chronic disease](https://pubmed.ncbi.nlm.nih.gov/27301975/); [NIDDK: Celiac disease and diet](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

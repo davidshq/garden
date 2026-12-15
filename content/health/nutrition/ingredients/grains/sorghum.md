@@ -98,6 +98,10 @@ usual_form: dry
 powder_form: "Sold as whole-grain flour"
 ---
 
+## Bioactives and other valuable components
+
+**Phenolics and grain color:** sorghum varieties differ in tannins and other phenolics; findings from colored sorghum cannot all be assigned to this white grain. A systematic review did not find a significant post-meal glucose reduction for sorghum in its subgroup analysis, unlike some millets. [Review: Underutilized grains and pseudocereals](https://pubmed.ncbi.nlm.nih.gov/43157184/); [Systematic review: Millets and sorghum](https://pubmed.ncbi.nlm.nih.gov/42672549/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

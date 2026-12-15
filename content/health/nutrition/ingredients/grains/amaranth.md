@@ -72,6 +72,10 @@ usual_form: dry
 powder_form: "Sold as whole-grain flour"
 ---
 
+## Bioactives and other valuable components
+
+**Squalene and phenolics:** amaranth is a naturally gluten-free pseudocereal containing these compounds, including squalene in its lipid fraction. Research on isolated amaranth oil or extracts should not be transferred to cooked whole grain; human outcome evidence is limited. [Comprehensive review of amaranth grain](https://pubmed.ncbi.nlm.nih.gov/22515252/); [Review: Underutilized grains and pseudocereals](https://pubmed.ncbi.nlm.nih.gov/43157184/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

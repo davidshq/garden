@@ -88,6 +88,10 @@ usual_form: dry
 powder_form: "Sold as whole-grain flour"
 ---
 
+## Bioactives and other valuable components
+
+**Khorasan wheat:** small comparative studies have examined lipid and inflammatory markers, but research has not established that Khorasan wheat is clinically superior to ordinary whole wheat. It contains gluten. [Review: Khorasan wheat and health](https://pubmed.ncbi.nlm.nih.gov/27790934/); [NIDDK: Celiac disease and diet](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -76,6 +76,8 @@ powder_form: "Sold as whole-grain flour"
 
 **Beta-glucan** is a soluble fiber with good human evidence for lowering LDL cholesterol. Health Canada's assessment supports a daily intake of 3 g barley beta-glucan; this is the compound amount, not 3 g barley. The beta-glucan content of the barley recorded here has not been measured. [Health Canada assessment](https://www.canada.ca/en/health-canada/services/food-nutrition/food-labelling/health-claims/assessments/assessment-health-claim-about-barley-products-blood-cholesterol-lowering.html)
 
+**Food form and gluten:** pearling removes some outer layers, so pearled barley is not equivalent to whole hulled barley, although it still supplies beta-glucan. Both contain gluten and are unsuitable for celiac disease. [Harvard Nutrition Source: Whole grains](https://nutritionsource.hsph.harvard.edu/what-should-you-eat/whole-grains/); [NIDDK: Celiac disease and diet](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

@@ -75,6 +75,10 @@ usual_form: dry
 powder_form: "Sold as whole-grain flour"
 ---
 
+## Bioactives and other valuable components
+
+**Whole grain and phenolics:** teff is generally used whole due to its small size and supplies fiber and phenolic compounds. Food composition and preclinical investigations dominate the literature; direct clinical outcome evidence is limited. [Review: Teff nutritional characteristics](https://pubmed.ncbi.nlm.nih.gov/41096562/); [Harvard Nutrition Source: Whole grains](https://nutritionsource.hsph.harvard.edu/what-should-you-eat/whole-grains/).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

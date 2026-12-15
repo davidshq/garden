@@ -76,6 +76,8 @@ powder_form: Sold as whole-grain flour
 
 **Arabinoxylans and bound ferulic acid:** cereal cell-wall components investigated for microbial fermentation and release of phenolic metabolites. Bran, whole-grain, and refined products differ; much of the mechanistic evidence comes from laboratory and animal studies. [Zhang et al., 2022 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9344318/)
 
+**Human evidence:** trials of rye products have examined glucose and insulin responses; effects differ by product structure and comparator. Whole-grain rye differs from refined flour and contains gluten. [Systematic review: Rye and glycemic control](https://pubmed.ncbi.nlm.nih.gov/40165312/); [Harvard Nutrition Source: Whole grains](https://nutritionsource.hsph.harvard.edu/what-should-you-eat/whole-grains/); [NIDDK: Celiac disease and diet](https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/eating-diet-nutrition).
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
