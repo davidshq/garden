@@ -120,6 +120,8 @@ In a 12-week trial in adults aged 65–80, 26 g a day of freeze-dried wild blueb
 
 **Anthocyanins:** blue/purple polyphenol pigments studied for vascular effects. See the food-specific trial under Powder form. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
 
+**Vascular and cognitive health:** a [2026 systematic review of 14 randomized trials](https://pubmed.ncbi.nlm.nih.gov/41974068/) (632 healthy participants) found improved endothelial function (flow-mediated dilation, +1.11 percentage points), but no significant effect on blood pressure, executive function or mood. A [2025 meta-analysis](https://pubmed.ncbi.nlm.nih.gov/40856863/) found possible improvements in episodic memory among older adults with existing cognitive decline, not across all cognitive domains. These findings do not establish dementia prevention. [Harvard's berry overview](https://hsph.harvard.edu/news/fresh-berries-are-among-the-healthiest-foods-you-can-eat/) also discusses observational evidence for cardiometabolic health and considers frozen berries a useful alternative to fresh.
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

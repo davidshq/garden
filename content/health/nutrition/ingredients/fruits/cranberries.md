@@ -77,6 +77,10 @@ powder_price_source: https://www.nutricost.com/products/organic-cranberry
 
 **Proanthocyanidins (PACs)** may interfere with bacteria attaching to the bladder wall. Human evidence supports possible reduction of recurrent urinary tract infections in some women, with inconsistent findings across products and populations. Cranberry is not a treatment for an existing infection. Processing can lower PAC content. [NIH NCCIH: Cranberry](https://www.nccih.nih.gov/health/cranberry)
 
+**UTI prevention:** a [2023 Cochrane review](https://www.cochrane.org/evidence/CD001321_cranberries-preventing-urinary-tract-infections) of 50 trials (8,857 participants) found moderate-certainty evidence of reduced symptomatic, culture-confirmed UTIs with cranberry products overall (relative risk 0.70), including women with recurrent UTIs (relative risk 0.74). Benefits were not demonstrated for several other groups, including pregnant women and institutionalized older adults. Neither an optimal PAC dose nor equivalence between fresh berries, juice and supplements has been established.
+
+**Safety:** [NCCIH's expert summary](https://www.nccih.nih.gov/health/cranberry) notes possible digestive upset at high intakes and conflicting evidence of interaction with warfarin.
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

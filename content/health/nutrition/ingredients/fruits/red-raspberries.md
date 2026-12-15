@@ -116,6 +116,10 @@ Freeze-dried raspberries stored a year at 23 °C lost 27–32% of anthocyanins w
 
 **Anthocyanins**, including cyanidin derivatives: red pigments studied for vascular and metabolic effects. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
 
+**Ellagitannins:** another important polyphenol class, alongside anthocyanins. Their breakdown products can undergo microbial conversion to urolithins. [Cleveland Clinic: Raspberries](https://health.clevelandclinic.org/benefits-of-raspberries); [berry intake biomarker review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10416351/).
+
+**Metabolic health:** despite the favorable fiber content of whole raspberries, [2024 pooled trial evidence](https://pubmed.ncbi.nlm.nih.gov/38860149/) found no clear improvement in fasting glucose, HbA1c or insulin resistance; TNF-alpha declined, but other inflammatory markers did not consistently improve. A [separate review](https://pubmed.ncbi.nlm.nih.gov/38628181/) found no clear overall lipid or blood-pressure benefit. These reviews include differing raspberry preparations and types. An [eight-week trial](https://pubmed.ncbi.nlm.nih.gov/33348685/) using 280 g/day of frozen red raspberries found no meaningful improvement in conventional metabolic markers.
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

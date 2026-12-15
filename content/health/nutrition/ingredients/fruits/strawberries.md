@@ -110,6 +110,10 @@ raw_price_per_100g_usd: 0.722
 
 **Anthocyanins**, particularly pelargonidin derivatives: red pigments studied for vascular and metabolic effects. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
 
+**Cardiometabolic health:** a [UC Davis-led literature review](https://pubmed.ncbi.nlm.nih.gov/39262175/) covering 60 human studies of whole or freeze-dried strawberries reported promising findings for post-meal metabolism and lipid and inflammatory markers, especially in higher-risk populations. However, a [2025 blood-pressure meta-analysis](https://pubmed.ncbi.nlm.nih.gov/40969412/) found no overall benefit, and a [2026 cytokine meta-analysis](https://pubmed.ncbi.nlm.nih.gov/43110451/) found no significant effect on the inflammatory cytokines assessed.
+
+**Cognition:** [Cleveland Clinic's strawberry summary](https://health.clevelandclinic.org/benefits-of-strawberries) describes observational links to slower cognitive decline; these do not prove that strawberries prevent Alzheimer's disease. Their established nutritional value includes vitamin C, independently of the proposed polyphenol effects.
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
