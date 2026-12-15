@@ -32,6 +32,17 @@ In addition, there is the process of cutting up various ingredients - particular
 
 For avocados and bananas there is the added complexity of keeping them until they are ripe and then ensuring one cuts them up before they go bad. This hasn't kept me from making smoothies in the long-run, but it has frequently resulted in me postponing making smoothies (and running out) or in having to throw away produce that goes bad.
 
+## Safe handling of frozen ingredients and prepared batches
+
+- Freeze prepared ingredients promptly in freezer-safe straight-sided containers with headspace; smaller portions or shallow containers cool and thaw faster than half-gallon jars.
+- Thaw in the refrigerator at 40°F (4°C) or colder, preferably ahead of the blending day. Do not thaw large jars on the counter or in warm water. Food thawed in a refrigerator can be refrozen if kept cold, although quality can decline.
+- USDA's cold-water and microwave thawing methods call for immediate cooking after thawing; these are not substitutes for refrigerator thawing of ready-to-drink smoothies.
+- Wash produce under running water unless labeled prewashed, keep food-contact surfaces and equipment clean, and follow package cooking instructions for frozen vegetables.
+- Refrigerate or freeze perishable preparations within two hours (one hour if ambient temperature exceeds 90°F/32°C); keep refrigerated portions cold during successive blender runs. Freeze portions not used promptly. USDA's general 3–4-day refrigerated leftover limit is for cooked leftovers, not a validated shelf life for a homemade raw smoothie.
+- A freezer set to 0°F (−18°C) stops microbial growth but does not sterilize food. Do not rely on appearance, smell, lemon juice or refreezing as safety checks.
+
+[USDA: Safe thawing](https://ask.fsis.usda.gov/article/How-do-you-thaw-food-safely); [USDA: Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely); [FDA: Produce safety](https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely). See [[health/nutrition/h-n-food-forms|Fresh, Frozen, and Powdered Foods]] for nutrition trade-offs.
+
 # Solution 1: Batching Smoothies
 
 Instead of making a few smoothies at a time I make 50+ at a time. To be able to do this I:
