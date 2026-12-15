@@ -86,6 +86,8 @@ powder_form: "Sold dried; ground or flaked"
 
 **Carnosic acid, carnosol, and rosmarinic acid:** compounds studied for antioxidant activity, especially in extracts and food preservation. [Grigore-Gurgu et al., 2025 review](https://www.mdpi.com/1420-3049/30/6/1304)
 
+**Clinical evidence:** a [2026 systematic review of 14 studies](https://www.sciencedirect.com/science/article/pii/S221080332600062X) found no clear overall benefit for anxiety, depression or stress; oral-preparation subgroups suggested possible anxiety improvement, with substantial uncertainty. A [2023 review of culinary herbs and metabolic health](https://pubmed.ncbi.nlm.nih.gov/38068725/) found comparatively little rosemary research. These findings do not establish a therapeutic culinary dose.
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

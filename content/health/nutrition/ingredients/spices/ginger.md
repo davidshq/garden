@@ -89,6 +89,10 @@ powder_form: "Sold dried and ground"
 
 **Human evidence:** ginger may help pregnancy-related nausea and menstrual cramps, but most trials used supplements rather than food. These findings concern ginger preparations and do not establish that either isolated compound, or this note's 2 g fresh-root serving, produces the same effect. [NIH NCCIH: Ginger](https://www.nccih.nih.gov/health/ginger)
 
+**Clinical evidence:** pregnancy-associated nausea and menstrual pain have more encouraging evidence than motion sickness. Ginger may also modestly improve knee osteoarthritis symptoms; evidence for chemotherapy-associated nausea is mixed. Most research uses defined preparations rather than ordinary fresh-root servings. [NCCIH: Ginger](https://www.nccih.nih.gov/health/ginger); [MSK: Ginger](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/ginger)
+
+**Safety:** oral ginger can cause digestive irritation; concentrated or high-dose products may affect platelet function. NCCIH considers pregnancy supplementation potentially safe with clinical guidance; the older miscarriage claim above is not established by its assessment.
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

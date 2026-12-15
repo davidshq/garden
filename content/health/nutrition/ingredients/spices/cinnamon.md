@@ -86,6 +86,10 @@ powder_form: "Sold dried and ground"
 
 **Human evidence:** studies of cinnamon do not clearly establish benefit for diabetes or weight loss; species and preparations differ. [NIH NCCIH: Cinnamon](https://www.nccih.nih.gov/health/cinnamon)
 
+**Clinical evidence:** MSK reports that pooled trials suggest improvements in some glucose and lipid measures, but results vary considerably and do not establish cinnamon as a diabetes treatment. Human evidence for anti-inflammatory or arthritis benefits is inadequate. [MSK: Cinnamon](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/cinnamon)
+
+**Coumarin:** cassia generally contains more than Ceylon cinnamon; repeated high intake may damage the liver. Ceylon is preferable when using substantial amounts regularly. [NCCIH: Cinnamon](https://www.nccih.nih.gov/health/cinnamon)
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

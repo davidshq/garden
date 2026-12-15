@@ -96,6 +96,10 @@ powder_form: "Sold dried; ground or flaked"
 
 **Apigenin:** a flavone documented in parsley; human benefits from culinary amounts remain unestablished. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
 
+**Clinical evidence:** apigenin and other flavonoids have plausible biological mechanisms, but human therapeutic effects from parsley itself are not established. A [2023 scoping review of culinary herbs](https://pubmed.ncbi.nlm.nih.gov/38068725/) found no eligible parsley trials addressing metabolic syndrome outcomes. [Oregon State LPI: Flavonoids](https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/flavonoids)
+
+**Vitamin K:** the recorded fresh parsley profile supplies 16.4 µg/g; the older teaspoon claim above requires a matching gram weight and food form. Vitamin K supports normal coagulation and bone protein function; consistent intake matters with warfarin. [NIH ODS: Vitamin K](https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/)
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]

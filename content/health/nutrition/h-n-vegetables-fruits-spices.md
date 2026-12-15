@@ -46,3 +46,8 @@ Note that some of these I couldn't find Fuhrman scores for, so I used AI and my 
 | Dragon Fruit     |       | Low            | Fruit     |                                                                     |
 | Peaches          | 1x    | 19             | Fruit     |                                                                     |
 | Mango            | 1x    | 19             | Fruit     |                                                                     |
+
+## Cloves and cardamom
+
+- **Cloves:** eugenol is the principal constituent of clove oil. Laboratory findings suggest antimicrobial and anti-inflammatory activity, but clinical evidence for medicinal use of culinary cloves is inadequate. Concentrated oil can cause oral irritation and serious toxicity if swallowed in excess; it is not interchangeable with ground cloves. [Cleveland Clinic](https://health.clevelandclinic.org/benefits-of-cloves); [MedlinePlus](https://medlineplus.gov/druginfo/natural/251.html); [NIH LiverTox](https://www.ncbi.nlm.nih.gov/books/NBK551727/).
+- **Green cardamom:** two systematic reviews report possible improvements in inflammatory markers and small reductions in diastolic blood pressure; results for systolic pressure differ. Studies often use 3 g/day in adults with metabolic disorders, not a proven effective culinary dose. Small samples and inconsistent findings limit confidence. [2022 systematic review](https://pubmed.ncbi.nlm.nih.gov/36181264/); [2024 systematic review](https://pubmed.ncbi.nlm.nih.gov/38268891/).

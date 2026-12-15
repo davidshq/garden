@@ -121,6 +121,10 @@ Allicin forms from alliin only when the enzyme alliinase is active. Allicin pote
 
 **Alliin → allicin and other organosulfur compounds.** Crushing raw garlic brings alliin into contact with alliinase, generating unstable allicin and its breakdown products. Heating before crushing suppresses this pathway; aged extracts and garlic oils have different compound profiles. Human cardiovascular findings vary by preparation, so a benefit from one extract cannot be assigned to raw garlic or powder. [Oregon State LPI: Garlic](https://lpi.oregonstate.edu/mic/food-beverages/garlic)
 
+**Clinical evidence:** NCCIH and MSK describe possible modest reductions in cholesterol and blood pressure with supplements, particularly among people with elevated baseline levels. Findings for cancer prevention and common colds remain uncertain. [NCCIH: Garlic](https://www.nccih.nih.gov/health/garlic); [MSK: Garlic](https://www.mskcc.org/cancer-care/integrative-medicine/herbs/garlic)
+
+**Safety:** garlic supplements can increase bleeding risk, especially alongside anticoagulants or aspirin.
+
 ## Nutrients
 
 ![[health/nutrition/nutrients/Nutrients.base#Per Ingredient]]
