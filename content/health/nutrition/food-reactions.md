@@ -45,6 +45,21 @@ For suspected allergy, see the [AAAAI guide to food allergy](https://www.aaaai.o
 Previous reactions require individual assessment. Neither an ingredient list nor
 an IgG panel can diagnose food allergy.
 
+## Antinutrients and digestive tolerance
+
+| Component | Food examples | When it matters | Preparation or clinical context |
+| --- | --- | --- | --- |
+| Oxalate | Spinach, Swiss chard, rhubarb stalk | Can bind calcium; high urinary oxalate matters for some calcium-oxalate stone formers | Boiling and discarding water can remove soluble oxalate; dietary calcium consumed with meals binds some oxalate in the gut |
+| Phytate | Whole grains, legumes, seeds | Can reduce iron and zinc absorption, especially when diets are marginal in these minerals | Fermentation, germination and some soaking processes reduce phytate to varying degrees; not a universal reason to avoid these foods |
+| Lectins | Raw or improperly cooked kidney beans | Phytohaemagglutinin can cause acute gastrointestinal illness | Cook dried beans according to food-safety guidance; properly processed canned beans are cooked |
+| Glucosinolate breakdown products | Cabbage and other crucifers | Very high raw intake with iodine deficiency is a greater thyroid concern than ordinary food portions | Cooking lowers plant enzyme activity; available evidence does not support routine avoidance of crucifers for thyroid health |
+| FODMAPs | Fructans in onions; GOS in pulses; lactose in milk; polyols in some fruit | Can trigger gas, pain or altered stools in people with IBS | Portion and processing matter; a low-FODMAP diet is a short trial followed by reintroduction and personalization, preferably with a dietitian |
+| Histamine and other biogenic amines | Some aged and fermented foods; improperly stored fish can cause histamine poisoning | Food poisoning is distinct from suspected chronic histamine intolerance; symptoms have many possible causes | Histamine amounts depend on processing and storage. Clinical guidelines find insufficient evidence for a reliable stand-alone diagnostic test for histamine intolerance |
+
+Sources: [NIDDK: Diet and IBS](https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/eating-diet-nutrition); [National Kidney Foundation](https://www.kidney.org/kidney-topics/kidney-stones-diet-and-prevention); [FDA: Natural toxins in food](https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food); [review of antinutrients](https://pmc.ncbi.nlm.nih.gov/articles/PMC7600777/); [systematic review of Brassica and thyroid function](https://pmc.ncbi.nlm.nih.gov/articles/PMC11012840/); [clinical guideline on suspected reactions to ingested histamine](https://pubmed.ncbi.nlm.nih.gov/34651098/).
+
+Food allergy, celiac disease, enzyme deficiencies and IBS are different conditions. Food-specific IgG panels are not valid tests for food intolerance; IgG can reflect normal exposure ([AAAAI: IgG testing](https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/igg-food-test)). A symptom diary and clinically appropriate testing can help distinguish them. Do not undertake home reintroduction of a suspected serious allergen or stop eating gluten before celiac testing without clinical guidance.
+
 ## Property values and sources
 
 The [nutrition methodology](nutrition-methodology.md) describes how to update
