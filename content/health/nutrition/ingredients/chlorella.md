@@ -176,6 +176,10 @@ powder_price_source: https://www.nutricost.com/products/nutricost-chlorella-powd
 | ---- | -------- | ------- | --- | ----- | ----- | ----- | -------------- | --- |
 |      |          |         |     |       |       |       |                | N?  |
 
+## Bioactives and other valuable components
+
+**Clinical evidence:** short-term studies of chlorella supplementation examine cardiometabolic markers; heterogeneous results and limited clinical outcome data do not establish efficacy for this powder. [Meta-analysis: Chlorella and spirulina](https://pubmed.ncbi.nlm.nih.gov/40289965/).
+
 ## Nutrients
 
 Reference product: NOW organic broken-cell-wall chlorella powder. The manufacturer doesn't name the species.
